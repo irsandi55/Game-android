@@ -2677,109 +2677,109 @@ emstr_003:168182,emstr_003,2209,77577662,%N003%%l2040401%A house! What a great d
 emstr_003:168228,emstr_003,2209,77577708,%N002%%l2030003%I wanna make a field.,%N002%%l2030003%Aku ingin membuat ladang.
 emstr_003:168266,emstr_003,2209,77577746,Do you have a property with a garden?\K,Apa kau punya properti yang memiliki kebun?\K
 emstr_003:168361,emstr_003,2209,77577841,%N002%%l2030000%Shall we choose this Guild?\K,%N002%%l2030000%Bagaimana kalau kita memilih Guild ini?\K
-emstr_003:168448,emstr_003,2209,77577928,%N005%%l2050005%So let's go through the formalities right away!,
-emstr_003:168512,emstr_003,2209,77577992,"First, let me ask your names.\K",
-emstr_003:168756,emstr_003,2209,77578236,"%N000%%l2010500%(Come to think of it, she said she'd give us a house too.",
-emstr_003:168830,emstr_003,2209,77578310,It's what I'd expect of the Lord's granddaughter. ,
-emstr_003:168881,emstr_003,2209,77578361,She has various properties at her disposal...)\K,
-emstr_003:168942,emstr_003,2209,77578422,"%N000%%l2011106%(...It's not a place where something bad happened in the past, is it?)\K",
-emstr_003:169078,emstr_003,2209,77578558,"%N005%%l2050001%Okay, that's the registration complete.",
-emstr_003:169134,emstr_003,2209,77578614,Here are your Guild Cards.\K,
-emstr_003:169470,emstr_003,2209,77578950,"%N005%%l2050001%So let me show you to your house, right away.\K",
-emstr_003:169828,emstr_003,2209,77579308,%N005%%l2050001%This is it!\K,
-emstr_003:169980,emstr_003,2209,77579460,%N001%%l2020404%It's a very impressive house.\K,
-emstr_003:170041,emstr_003,2209,77579521,%N002%%l2030401%It's big enough for me to be able to grow so many different things ,
-emstr_003:170125,emstr_003,2209,77579605,in the field!\K,
-emstr_003:170155,emstr_003,2209,77579635,"%N003%%l2040517%I can't wait to eat what you grow, Drowt!\K",
-emstr_003:170237,emstr_003,2209,77579717,%N005%%l2050306%And... I have one request.\K,
-emstr_003:170330,emstr_003,2209,77579810,%N005%%l2050004%This was originally the mansion of the Lord.,
-emstr_003:170391,emstr_003,2209,77579871,I've asked my grandfather to move to a building separate from the ,
-emstr_003:170458,emstr_003,2209,77579938,"main house now, though...\K",
-emstr_003:170486,emstr_003,2209,77579966,%N005%%l2050302%So please let him use just that part!\K,
-emstr_003:170554,emstr_003,2209,77580034,%N000%%l2010310%Don't you think you're doing too much for the Guild?\K,
-emstr_003:170639,emstr_003,2209,77580119,"%N005%%l2051002%But if we don't do this, the Guild here will go bankrupt!",
+emstr_003:168448,emstr_003,2209,77577928,%N005%%l2050005%So let's go through the formalities right away!,"%N005%%l2050005%Kalau begitu, mari kita selesaikan urusan resminya sekarang juga!"
+emstr_003:168512,emstr_003,2209,77577992,"First, let me ask your names.\K","Pertama, sebutkan nama kalian.\K"
+emstr_003:168756,emstr_003,2209,77578236,"%N000%%l2010500%(Come to think of it, she said she'd give us a house too.","%N000%%l2010500%(Kalau dipikir-pikir, dia juga bilang akan memberi kita rumah."
+emstr_003:168830,emstr_003,2209,77578310,It's what I'd expect of the Lord's granddaughter. ,Memang pantas untuk cucu perempuan sang Penguasa.
+emstr_003:168881,emstr_003,2209,77578361,She has various properties at her disposal...)\K,Dia punya banyak properti yang bisa digunakannya...)\K
+emstr_003:168942,emstr_003,2209,77578422,"%N000%%l2011106%(...It's not a place where something bad happened in the past, is it?)\K",%N000%%l2011106%(...Jangan-jangan tempat ini menyimpan kejadian buruk di masa lalu?)\K
+emstr_003:169078,emstr_003,2209,77578558,"%N005%%l2050001%Okay, that's the registration complete.","%N005%%l2050001%Baiklah, pendaftaran kalian sudah selesai."
+emstr_003:169134,emstr_003,2209,77578614,Here are your Guild Cards.\K,Ini Kartu Guild kalian.\K
+emstr_003:169470,emstr_003,2209,77578950,"%N005%%l2050001%So let me show you to your house, right away.\K","%N005%%l2050001%Sekarang, akan kutunjukkan rumah kalian.\K"
+emstr_003:169828,emstr_003,2209,77579308,%N005%%l2050001%This is it!\K,%N005%%l2050001%Inilah rumahnya!\K
+emstr_003:169980,emstr_003,2209,77579460,%N001%%l2020404%It's a very impressive house.\K,%N001%%l2020404%Rumahnya megah sekali.\K
+emstr_003:170041,emstr_003,2209,77579521,%N002%%l2030401%It's big enough for me to be able to grow so many different things ,%N002%%l2030401%Ukurannya cukup besar untuk menanam banyak jenis tanaman
+emstr_003:170125,emstr_003,2209,77579605,in the field!\K,di ladang!\K
+emstr_003:170155,emstr_003,2209,77579635,"%N003%%l2040517%I can't wait to eat what you grow, Drowt!\K","%N003%%l2040517%Aku sudah tidak sabar mencicipi hasil kebunmu, Drowt!\K"
+emstr_003:170237,emstr_003,2209,77579717,%N005%%l2050306%And... I have one request.\K,%N005%%l2050306%Dan... ada satu permintaan dariku.\K
+emstr_003:170330,emstr_003,2209,77579810,%N005%%l2050004%This was originally the mansion of the Lord.,"%N005%%l2050004%Awalnya, tempat ini adalah rumah besar milik sang Penguasa."
+emstr_003:170391,emstr_003,2209,77579871,I've asked my grandfather to move to a building separate from the ,"Namun, sekarang aku sudah meminta kakekku pindah ke bangunan terpisah dari"
+emstr_003:170458,emstr_003,2209,77579938,"main house now, though...\K",rumah utama...\K
+emstr_003:170486,emstr_003,2209,77579966,%N005%%l2050302%So please let him use just that part!\K,"%N005%%l2050302%Jadi, tolong biarkan beliau memakai bagian itu saja!\K"
+emstr_003:170554,emstr_003,2209,77580034,%N000%%l2010310%Don't you think you're doing too much for the Guild?\K,"%N000%%l2010310%Menurutmu, bukankah kau sudah terlalu banyak berbuat untuk Guild ini?\K"
+emstr_003:170639,emstr_003,2209,77580119,"%N005%%l2051002%But if we don't do this, the Guild here will go bankrupt!","%N005%%l2051002%Namun, kalau kita tidak melakukan ini, Guild di sini akan bangkrut!"
 emstr_003:170746,emstr_003,2209,77580226,%N002%%l2030501%*hahaha*,%N002%%l2030501%*hahaha*
-emstr_003:170771,emstr_003,2209,77580251,"We don't mind, do we, %n3A%.\K",
-emstr_003:170819,emstr_003,2209,77580299,%N003%%l2041701%Of course not!\K,
-emstr_003:170852,emstr_003,2209,77580332,%N005%%l2050901%Thank you!,
-emstr_003:170879,emstr_003,2209,77580359,That's a great help!\K,
-emstr_003:170920,emstr_003,2209,77580400,"%N000%%l2010004%Anyway, Froot.",
-emstr_003:170951,emstr_003,2209,77580431,Where is our house?\K,
-emstr_003:170973,emstr_003,2209,77580453,"%N005%%l2051405%*hehehe* It's right in front of you, is it not?\K",
-emstr_003:171125,emstr_003,2209,77580605,%N000%%l2010410%You surely don't mean that we're all gonna live together?\K,
-emstr_003:171201,emstr_003,2209,77580681,%N005%%l2050501%That's right.,
-emstr_003:171231,emstr_003,2209,77580711,"Don't worry, there are rooms for four people.\K",
-emstr_003:171291,emstr_003,2209,77580771,%N000%%l2010202%The number of rooms isn't the problem!\K,
-emstr_003:171364,emstr_003,2209,77580844,"%N003%%l2040000%We don't mind, you know.\K",
-emstr_003:171438,emstr_003,2209,77580918,"%N001%%l2020800%If we each have our own room, there's no problem.\K",
-emstr_003:171534,emstr_003,2209,77581014,%N000%%l2010406%*urgh*,
-emstr_003:171557,emstr_003,2209,77581037,(This isn't a student dormitory or company housing!,
-emstr_003:171609,emstr_003,2209,77581089,Or is this normal in this world?)\K,
-emstr_003:171672,emstr_003,2209,77581152,"%N000%%l2010710%*sigh* I'm okay with this too, then.\K",
-emstr_003:171744,emstr_003,2209,77581224,%N003%%l2040505%It's decided!\K,
-emstr_003:171776,emstr_003,2209,77581256,%N005%%l2050301%That's a relief!,
-emstr_003:171809,emstr_003,2209,77581289,So let me move on.\K,
-emstr_003:171830,emstr_003,2209,77581310,"%N005%%l2050004%We've arranged our luggage, but we haven't prepared any new ",
-emstr_003:171907,emstr_003,2209,77581387,furniture yet.,
-emstr_003:171922,emstr_003,2209,77581402,Please take care of that yourselves.\K,
-emstr_003:172000,emstr_003,2209,77581480,"%N021%%h300%Hello, Miss. Are these the people?\K",
-emstr_003:172071,emstr_003,2209,77581551,"%N005%%l2050001%Yeah, that's right.\K",
-emstr_003:172131,emstr_003,2209,77581611,%N005%%l2050000%Let me introduce you.,
-emstr_003:172169,emstr_003,2209,77581649,"Hearing of your activities, this person opened a woodworking shop",
-emstr_003:172235,emstr_003,2209,77581715,here in this town.\K,
-emstr_003:172315,emstr_003,2209,77581795,%N076%%h300%This is to commemorate the opening.,
-emstr_003:172363,emstr_003,2209,77581843,"If you get me the materials, I'll make you some furniture for free.\K",
-emstr_003:172449,emstr_003,2209,77581929,%N076%%h300%Let me see...\K,
-emstr_003:172489,emstr_003,2209,77581969,%N076%%h300%Get me two pieces of Malcart Wood. It's available in Area 2 of ,
-emstr_003:172565,emstr_003,2209,77582045,Atabaki Plain.,
-emstr_003:172580,emstr_003,2209,77582060,And three Rent Fruits from Area 3.\K,
-emstr_003:172617,emstr_003,2209,77582097,%N076%%h300%Rent Fruit is dropped by monsters called Prestos.,
-emstr_003:172679,emstr_003,2209,77582159,They only appear during this period.\K,
-emstr_003:172718,emstr_003,2209,77582198,"%N001%%l2020005%Okay, we'll do that.\K",
-emstr_003:173004,emstr_003,2209,77582484,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(416,2)%%F(417,1)%\E",
-emstr_003:173273,emstr_003,2209,77582753,%N070%%h300%I received a report from a Guild member in the area.,
-emstr_003:173338,emstr_003,2209,77582818,It looks like you successfully defeated the designated monster.\K,
+emstr_003:170771,emstr_003,2209,77580251,"We don't mind, do we, %n3A%.\K","Kami tidak keberatan, kan, %n3A%?\K"
+emstr_003:170819,emstr_003,2209,77580299,%N003%%l2041701%Of course not!\K,%N003%%l2041701%Tentu saja tidak!\K
+emstr_003:170852,emstr_003,2209,77580332,%N005%%l2050901%Thank you!,%N005%%l2050901%Terima kasih!
+emstr_003:170879,emstr_003,2209,77580359,That's a great help!\K,Ini sangat membantu!\K
+emstr_003:170920,emstr_003,2209,77580400,"%N000%%l2010004%Anyway, Froot.","%N000%%l2010004%Ngomong-ngomong, Froot."
+emstr_003:170951,emstr_003,2209,77580431,Where is our house?\K,Di mana rumah kita?\K
+emstr_003:170973,emstr_003,2209,77580453,"%N005%%l2051405%*hehehe* It's right in front of you, is it not?\K",%N005%%l2051405%*hehehe* Bukankah rumahnya tepat di depan kalian?\K
+emstr_003:171125,emstr_003,2209,77580605,%N000%%l2010410%You surely don't mean that we're all gonna live together?\K,%N000%%l2010410%Jangan bilang kita semua akan tinggal bersama?\K
+emstr_003:171201,emstr_003,2209,77580681,%N005%%l2050501%That's right.,%N005%%l2050501%Benar.
+emstr_003:171231,emstr_003,2209,77580711,"Don't worry, there are rooms for four people.\K","Tenang saja, ada kamar untuk empat orang.\K"
+emstr_003:171291,emstr_003,2209,77580771,%N000%%l2010202%The number of rooms isn't the problem!\K,%N000%%l2010202%Bukan jumlah kamarnya yang jadi masalah!\K
+emstr_003:171364,emstr_003,2209,77580844,"%N003%%l2040000%We don't mind, you know.\K","%N003%%l2040000%Bagi kami tidak masalah, kok.\K"
+emstr_003:171438,emstr_003,2209,77580918,"%N001%%l2020800%If we each have our own room, there's no problem.\K","%N001%%l2020800%Asalkan masing-masing punya kamar sendiri, tidak ada masalah.\K"
+emstr_003:171534,emstr_003,2209,77581014,%N000%%l2010406%*urgh*,%N000%%l2010406%*ugh*
+emstr_003:171557,emstr_003,2209,77581037,(This isn't a student dormitory or company housing!,(Ini bukan asrama mahasiswa atau rumah dinas perusahaan!
+emstr_003:171609,emstr_003,2209,77581089,Or is this normal in this world?)\K,Apa memang begini hal yang biasa di dunia ini?)\K
+emstr_003:171672,emstr_003,2209,77581152,"%N000%%l2010710%*sigh* I'm okay with this too, then.\K","%N000%%l2010710%*hela napas* Kalau begitu, aku juga tidak masalah.\K"
+emstr_003:171744,emstr_003,2209,77581224,%N003%%l2040505%It's decided!\K,%N003%%l2040505%Sudah diputuskan!\K
+emstr_003:171776,emstr_003,2209,77581256,%N005%%l2050301%That's a relief!,%N005%%l2050301%Syukurlah!
+emstr_003:171809,emstr_003,2209,77581289,So let me move on.\K,"Sekarang, lanjut ke urusan berikutnya.\K"
+emstr_003:171830,emstr_003,2209,77581310,"%N005%%l2050004%We've arranged our luggage, but we haven't prepared any new ","%N005%%l2050004%Barang bawaan kalian sudah kami siapkan, tetapi kami belum menyediakan"
+emstr_003:171907,emstr_003,2209,77581387,furniture yet.,perabot baru.
+emstr_003:171922,emstr_003,2209,77581402,Please take care of that yourselves.\K,Silakan urus sendiri kebutuhan itu.\K
+emstr_003:172000,emstr_003,2209,77581480,"%N021%%h300%Hello, Miss. Are these the people?\K","%N021%%h300%Halo, Nona. Apakah mereka orang-orangnya?\K"
+emstr_003:172071,emstr_003,2209,77581551,"%N005%%l2050001%Yeah, that's right.\K","%N005%%l2050001%Ya, benar.\K"
+emstr_003:172131,emstr_003,2209,77581611,%N005%%l2050000%Let me introduce you.,%N005%%l2050000%Izinkan aku memperkenalkan kalian.
+emstr_003:172169,emstr_003,2209,77581649,"Hearing of your activities, this person opened a woodworking shop","Setelah mendengar kegiatan kalian, orang ini membuka bengkel pertukangan kayu"
+emstr_003:172235,emstr_003,2209,77581715,here in this town.\K,di kota ini.\K
+emstr_003:172315,emstr_003,2209,77581795,%N076%%h300%This is to commemorate the opening.,%N076%%h300%Ini sebagai kenang-kenangan atas pembukaan bengkel.
+emstr_003:172363,emstr_003,2209,77581843,"If you get me the materials, I'll make you some furniture for free.\K","Kalau kalian menyediakan bahannya, aku akan membuatkan perabot secara gratis.\K"
+emstr_003:172449,emstr_003,2209,77581929,%N076%%h300%Let me see...\K,%N076%%h300%Coba kulihat...\K
+emstr_003:172489,emstr_003,2209,77581969,%N076%%h300%Get me two pieces of Malcart Wood. It's available in Area 2 of ,%N076%%h300%Carikan dua batang Kayu Malcart. Bahan itu bisa ditemukan di Area 2
+emstr_003:172565,emstr_003,2209,77582045,Atabaki Plain.,Dataran Atabaki.
+emstr_003:172580,emstr_003,2209,77582060,And three Rent Fruits from Area 3.\K,"Lalu, tiga Buah Rent dari Area 3.\K"
+emstr_003:172617,emstr_003,2209,77582097,%N076%%h300%Rent Fruit is dropped by monsters called Prestos.,%N076%%h300%Buat Rent dijatuhkan oleh monster bernama Presto.
+emstr_003:172679,emstr_003,2209,77582159,They only appear during this period.\K,Monster itu hanya muncul pada periode ini.\K
+emstr_003:172718,emstr_003,2209,77582198,"%N001%%l2020005%Okay, we'll do that.\K","%N001%%l2020005%Baik, kami akan mengurusnya.\K"
+emstr_003:173004,emstr_003,2209,77582484,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(416,2)%%F(417,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(416,2)%%F(417,1)%\E"
+emstr_003:173273,emstr_003,2209,77582753,%N070%%h300%I received a report from a Guild member in the area.,%N070%%h300%Aku menerima laporan dari anggota Guild di daerah ini.
+emstr_003:173338,emstr_003,2209,77582818,It looks like you successfully defeated the designated monster.\K,Sepertinya kalian berhasil mengalahkan monster yang ditentukan.\K
 emstr_003:173404,emstr_003,2209,77582884,%N070%%h300%Congratulations.,%N070%%h300%Selamat.
-emstr_003:173433,emstr_003,2209,77582913,I confirm your promotion.\K,
-emstr_003:173657,emstr_003,2209,77583137,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%You have been promoted to %C2%Guild Rank D%C0%!\K,
-emstr_003:173744,emstr_003,2209,77583224,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%You are now able to go to the Dungeon 'Inzad Cliffs'!\K,
+emstr_003:173433,emstr_003,2209,77582913,I confirm your promotion.\K,Aku mengesahkan kenaikan peringkat kalian.\K
+emstr_003:173657,emstr_003,2209,77583137,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%You have been promoted to %C2%Guild Rank D%C0%!\K,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Kalian telah naik ke %C2%Peringkat Guild D%C0%!\K
+emstr_003:173744,emstr_003,2209,77583224,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%You are now able to go to the Dungeon 'Inzad Cliffs'!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Sekarang kalian bisa memasuki Dungeon 'Tebing Inzad'!\K
 emstr_003:173837,emstr_003,2209,77583317,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%The goods in the Equipment Shop and the Item Shop have been refreshed!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Barang di Toko Perlengkapan dan Toko Item telah diperbarui!\K
-emstr_003:174231,emstr_003,2209,77583711,%N005%%l2051401%You did it!,
-emstr_003:174259,emstr_003,2209,77583739,"Well done, the Hero party of my territory!\K",
-emstr_003:174321,emstr_003,2209,77583801,%N003%%l2041001%It's wonderful news!,
-emstr_003:174358,emstr_003,2209,77583838,Today we're gonna have a party!\K,
-emstr_003:174414,emstr_003,2209,77583894,"%N003%%l6040009%Drowt, I wanna eat a whole roasted chicken!\K",
-emstr_003:174514,emstr_003,2209,77583994,"%N002%%l2030501%Okay, leave it to your big brother!\K",
-emstr_003:174568,emstr_003,2209,77584048,%N001%%l2020505%*hehe* We still have a long way to go to reach rank S.\K,
-emstr_003:174641,emstr_003,2209,77584121,"%N001%%l2020101%It's important to take a break, though.",
-emstr_003:174697,emstr_003,2209,77584177,"%n2A%, can you make me some super-spicy food?\K",
-emstr_003:174777,emstr_003,2209,77584257,%N002%%l2030001%Of course!,
-emstr_003:174804,emstr_003,2209,77584284,"What do you wanna eat, %n0A% and Froot?\K",
-emstr_003:174860,emstr_003,2209,77584340,%N005%%l2050404%Am I invited too?\K,
-emstr_003:174970,emstr_003,2209,77584450,%N005%%l2051616%Erm... Erm...\K,
-emstr_003:175029,emstr_003,2209,77584509,"%N000%%l2010001%It's nothing so fancy, but come to think of it, I haven't eaten ",
-emstr_003:175110,emstr_003,2209,77584590,E-O-R since I was reincarnated.\K,
-emstr_003:175173,emstr_003,2209,77584653,"%N000%%l2010900%Ah, there's no soy sauce in Facultas, though.\K",
-emstr_003:175237,emstr_003,2209,77584717,"%N002%%l2031305%There is, %n0A%.\K",
-emstr_003:175322,emstr_003,2209,77584802,%N002%%l2031718%I was able to make a pretty close taste the other day.,
-emstr_003:175393,emstr_003,2209,77584873,I don't think you'll be disappointed.\K,
-emstr_003:175447,emstr_003,2209,77584927,%N005%%l2050404%E-O-R? What's that?\K,
-emstr_003:175546,emstr_003,2209,77585026,"%N000%%l2010501%Ah, it's egg on rice.",
-emstr_003:175584,emstr_003,2209,77585064,"You put a raw egg on rice, and then add soy sauce...\K",
-emstr_003:175655,emstr_003,2209,77585135,%N001%%l2021106%A raw egg...?\K,
-emstr_003:175703,emstr_003,2209,77585183,"%N005%%l2050204%Eat that, and you'll get an upset stomach!\K",
-emstr_003:175780,emstr_003,2209,77585260,"%N000%%l2010302%Ah, come to think of it, I heard that you get ill if you eat raw eggs",
-emstr_003:175866,emstr_003,2209,77585346,outside Japan.,
-emstr_003:175881,emstr_003,2209,77585361,Is it the same sort of thing here too?\K,
-emstr_003:175978,emstr_003,2209,77585458,%N002%%l2030105%Don't worry.,
-emstr_003:176007,emstr_003,2209,77585487,I get the ingredients from places with strict hygiene management.,
-emstr_003:176073,emstr_003,2209,77585553,"So it's egg on rice, then?\K",
-emstr_003:176102,emstr_003,2209,77585582,%N003%%l6040017%I wanna try E-O-R too!,
-emstr_003:176141,emstr_003,2209,77585621,"If you break it in your mouth, the yolk and white will spread out,",
-emstr_003:176208,emstr_003,2209,77585688,and it'll be absolutely delicious!\K,
-emstr_003:176261,emstr_003,2209,77585741,"%N000%%l2010903%No, you don't eat the whole shell.\K",
-emstr_003:176330,emstr_003,2209,77585810,%N005%%l2050805%*hehe* This and that... I can't make up my mind.\K,
-emstr_003:176415,emstr_003,2209,77585895,"%N002%%l2030501%*haha* Well, take your time deciding.\K",
+emstr_003:174231,emstr_003,2209,77583711,%N005%%l2051401%You did it!,%N005%%l2051401%Kalian berhasil!
+emstr_003:174259,emstr_003,2209,77583739,"Well done, the Hero party of my territory!\K","Kerja bagus, kelompok Pahlawan dari wilayahku!\K"
+emstr_003:174321,emstr_003,2209,77583801,%N003%%l2041001%It's wonderful news!,%N003%%l2041001%Ini kabar yang luar biasa!
+emstr_003:174358,emstr_003,2209,77583838,Today we're gonna have a party!\K,Hari ini kita akan mengadakan pesta!\K
+emstr_003:174414,emstr_003,2209,77583894,"%N003%%l6040009%Drowt, I wanna eat a whole roasted chicken!\K","%N003%%l6040009%Drowt, aku ingin makan ayam panggang utuh!\K"
+emstr_003:174514,emstr_003,2209,77583994,"%N002%%l2030501%Okay, leave it to your big brother!\K","%N002%%l2030501%Baik, serahkan saja kepada kakakmu!\K"
+emstr_003:174568,emstr_003,2209,77584048,%N001%%l2020505%*hehe* We still have a long way to go to reach rank S.\K,%N001%%l2020505%*hehe* Perjalanan kita masih panjang untuk mencapai Peringkat S.\K
+emstr_003:174641,emstr_003,2209,77584121,"%N001%%l2020101%It's important to take a break, though.","%N001%%l2020101%Meski begitu, beristirahat juga penting."
+emstr_003:174697,emstr_003,2209,77584177,"%n2A%, can you make me some super-spicy food?\K","%n2A%, bisakah kau membuatkan makanan yang sangat pedas?\K"
+emstr_003:174777,emstr_003,2209,77584257,%N002%%l2030001%Of course!,%N002%%l2030001%Tentu saja!
+emstr_003:174804,emstr_003,2209,77584284,"What do you wanna eat, %n0A% and Froot?\K","Mau makan apa, %n0A% dan Froot?\K"
+emstr_003:174860,emstr_003,2209,77584340,%N005%%l2050404%Am I invited too?\K,%N005%%l2050404%Aku juga diundang?\K
+emstr_003:174970,emstr_003,2209,77584450,%N005%%l2051616%Erm... Erm...\K,%N005%%l2051616%Ehm... Ehm...\K
+emstr_003:175029,emstr_003,2209,77584509,"%N000%%l2010001%It's nothing so fancy, but come to think of it, I haven't eaten ","%N000%%l2010001%Memang bukan makanan yang istimewa, tetapi kalau dipikir-pikir, sejak bereinkarnasi aku belum pernah makan"
+emstr_003:175110,emstr_003,2209,77584590,E-O-R since I was reincarnated.\K,E-O-R.\K
+emstr_003:175173,emstr_003,2209,77584653,"%N000%%l2010900%Ah, there's no soy sauce in Facultas, though.\K","%N000%%l2010900%Ah, tapi di Facultas tidak ada kecap asin.\K"
+emstr_003:175237,emstr_003,2209,77584717,"%N002%%l2031305%There is, %n0A%.\K","%N002%%l2031305%Ada, %n0A%.\K"
+emstr_003:175322,emstr_003,2209,77584802,%N002%%l2031718%I was able to make a pretty close taste the other day.,%N002%%l2031718%Beberapa hari lalu aku berhasil membuat rasa yang cukup mirip.
+emstr_003:175393,emstr_003,2209,77584873,I don't think you'll be disappointed.\K,Kurasa kau tidak akan kecewa.\K
+emstr_003:175447,emstr_003,2209,77584927,%N005%%l2050404%E-O-R? What's that?\K,%N005%%l2050404%E-O-R? Apa itu?\K
+emstr_003:175546,emstr_003,2209,77585026,"%N000%%l2010501%Ah, it's egg on rice.","%N000%%l2010501%Ah, nasi dengan telur."
+emstr_003:175584,emstr_003,2209,77585064,"You put a raw egg on rice, and then add soy sauce...\K","Telur mentah diletakkan di atas nasi, lalu ditambahkan kecap asin...\K"
+emstr_003:175655,emstr_003,2209,77585135,%N001%%l2021106%A raw egg...?\K,%N001%%l2021106%Telur mentah...?\K
+emstr_003:175703,emstr_003,2209,77585183,"%N005%%l2050204%Eat that, and you'll get an upset stomach!\K","%N005%%l2050204%Kalau memakannya, perutmu bisa sakit!\K"
+emstr_003:175780,emstr_003,2209,77585260,"%N000%%l2010302%Ah, come to think of it, I heard that you get ill if you eat raw eggs","%N000%%l2010302%Ah, kalau dipikir-pikir, aku pernah dengar orang bisa sakit jika makan telur mentah"
+emstr_003:175866,emstr_003,2209,77585346,outside Japan.,di luar Jepang.
+emstr_003:175881,emstr_003,2209,77585361,Is it the same sort of thing here too?\K,Apakah di sini juga begitu?\K
+emstr_003:175978,emstr_003,2209,77585458,%N002%%l2030105%Don't worry.,%N002%%l2030105%Jangan khawatir.
+emstr_003:176007,emstr_003,2209,77585487,I get the ingredients from places with strict hygiene management.,Bahan-bahannya kudapat dari tempat yang menerapkan standar kebersihan ketat.
+emstr_003:176073,emstr_003,2209,77585553,"So it's egg on rice, then?\K","Jadi, namanya nasi telur?\K"
+emstr_003:176102,emstr_003,2209,77585582,%N003%%l6040017%I wanna try E-O-R too!,%N003%%l6040017%Aku juga ingin mencoba E-O-R!
+emstr_003:176141,emstr_003,2209,77585621,"If you break it in your mouth, the yolk and white will spread out,","Kalau telurnya dipecahkan di mulut, kuning dan putih telurnya akan menyebar,"
+emstr_003:176208,emstr_003,2209,77585688,and it'll be absolutely delicious!\K,dan rasanya pasti sangat lezat!\K
+emstr_003:176261,emstr_003,2209,77585741,"%N000%%l2010903%No, you don't eat the whole shell.\K","%N000%%l2010903%Bukan, kulit telurnya tidak dimakan semuanya.\K"
+emstr_003:176330,emstr_003,2209,77585810,%N005%%l2050805%*hehe* This and that... I can't make up my mind.\K,%N005%%l2050805%*hehe* Ini dan itu... Aku jadi tidak bisa menentukan pilihan.\K
+emstr_003:176415,emstr_003,2209,77585895,"%N002%%l2030501%*haha* Well, take your time deciding.\K","%N002%%l2030501%*haha* Tidak apa-apa, pikirkan saja dulu.\K"
 emstr_003:176489,emstr_003,2209,77585969,%N005%%l2050404%Ah!,
 emstr_003:176509,emstr_003,2209,77585989,I completely forgot about work!\K,
 emstr_003:176604,emstr_003,2209,77586084,%N005%%l2050001%You've all reached Guild Rank D.,
