@@ -5,7 +5,7 @@ on:
     paths:
       - "tools/isekai_rondo/**"
       - ".github/workflows/isekai-rondo-*.yml"
-      - "projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv"
+      - "projects/rpg-isekai-rondo-v1.1.8g/indonesia_translation_bank.csv"
   push:
     branches: [main]
     paths:
@@ -35,7 +35,7 @@ jobs:
       - name: Smoke-test relocation bank using extracted source CSV
         run: |
           python tools/isekai_rondo/build_relocation_bank.py \
-            --input projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv \
+            --input projects/rpg-isekai-rondo-v1.1.8g/indonesia_translation_bank.csv \
             --output-dir /tmp/isekai-relocation-ci \
             --expansion-factor 3 \
             --min-slot-bytes 64
