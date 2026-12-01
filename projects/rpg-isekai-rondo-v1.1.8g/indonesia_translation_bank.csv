@@ -2980,107 +2980,107 @@ emstr_003:194673,emstr_003,2209,77604153,%N076%%h300%Yeah.,%N076%%h300%Benar.
 emstr_003:194691,emstr_003,2209,77604171,Those who are hit by this fall into that state.,Orang yang terkena bola ini akan mengalami kondisi tersebut.
 emstr_003:194739,emstr_003,2209,77604219,"It only works on some Passives, though.\K","Namun, efeknya hanya berlaku pada beberapa Skill Pasif.\K"
 emstr_003:194781,emstr_003,2209,77604261,"%N000%%l2010004%It seems convenient, but it's not become common despite that?\K","%N000%%l2010004%Kelihatannya berguna, tetapi kenapa benda ini belum menjadi barang umum?\K"
-emstr_003:194877,emstr_003,2209,77604357,"%N076%%h300%As you saw, the firing speed is slow. It only lasts for two seconds, ",
-emstr_003:194959,emstr_003,2209,77604439,"and it's uneven and can only be used once. What's more, there are ",
-emstr_003:195026,emstr_003,2209,77604506,"only a few Passives that it works on, so it's difficult to use.\K",
-emstr_003:195092,emstr_003,2209,77604572,"%N076%%h300%However, if it's made with Calamari Ore, the performance is greatly ",
-emstr_003:195185,emstr_003,2209,77604665,"%N076%%h300%The rate of fire is increased, and the duration is extended and ",
-emstr_003:195262,emstr_003,2209,77604742,"stabilized. Also, with the exception of special Passives like 'Sage', ",
-emstr_003:195333,emstr_003,2209,77604813,"it'll work on most Passives, and mass production is possible.\K",
-emstr_003:195397,emstr_003,2209,77604877,%N076%%h300%Calamari Ore can only be used for No More Passive Rings for one week,
-emstr_003:195478,emstr_003,2209,77604958,"after it's mined, but if the expected date of attack is correct,",
-emstr_003:195543,emstr_003,2209,77605023,that should be enough.\K,
-emstr_003:195568,emstr_003,2209,77605048,"%N076%%h300%Furthermore, this year is the one year in eight when Calamari Ore ",
-emstr_003:195647,emstr_003,2209,77605127,can be harvested.,
-emstr_003:195665,emstr_003,2209,77605145,...What do you think?\K,
-emstr_003:195689,emstr_003,2209,77605169,"%N001%%l2020005%We'll have all the townspeople, except for the children, create an ",
-emstr_003:195773,emstr_003,2209,77605253,"opening with the No More Passive Rings, and we'll attack the enemy.",
+emstr_003:194877,emstr_003,2209,77604357,"%N076%%h300%As you saw, the firing speed is slow. It only lasts for two seconds, ","%N076%%h300%Seperti yang kamu lihat, kecepatan tembaknya lambat. Efeknya hanya bertahan dua detik, "
+emstr_003:194959,emstr_003,2209,77604439,"and it's uneven and can only be used once. What's more, there are ","dan hasilnya tidak stabil serta hanya bisa digunakan sekali. Selain itu, "
+emstr_003:195026,emstr_003,2209,77604506,"only a few Passives that it works on, so it's difficult to use.\K","hanya beberapa skill Pasif yang bisa memakainya, jadi sulit digunakan.\K"
+emstr_003:195092,emstr_003,2209,77604572,"%N076%%h300%However, if it's made with Calamari Ore, the performance is greatly ","%N076%%h300%Namun, jika dibuat menggunakan Bijih Calamari, kinerjanya meningkat drastis."
+emstr_003:195185,emstr_003,2209,77604665,"%N076%%h300%The rate of fire is increased, and the duration is extended and ","%N076%%h300%Kecepatan tembaknya meningkat, durasinya lebih panjang, dan efeknya lebih stabil. "
+emstr_003:195262,emstr_003,2209,77604742,"stabilized. Also, with the exception of special Passives like 'Sage', ","Selain itu, kecuali skill Pasif khusus seperti 'Sage', "
+emstr_003:195333,emstr_003,2209,77604813,"it'll work on most Passives, and mass production is possible.\K",alat ini bisa digunakan pada sebagian besar skill Pasif dan dapat diproduksi massal.\K
+emstr_003:195397,emstr_003,2209,77604877,%N076%%h300%Calamari Ore can only be used for No More Passive Rings for one week,%N076%%h300%Bijih Calamari hanya bisa digunakan untuk membuat Cincin Anti-Pasif selama satu minggu
+emstr_003:195478,emstr_003,2209,77604958,"after it's mined, but if the expected date of attack is correct,","setelah ditambang, tetapi jika perkiraan tanggal serangan itu benar,"
+emstr_003:195543,emstr_003,2209,77605023,that should be enough.\K,waktu tersebut seharusnya cukup.\K
+emstr_003:195568,emstr_003,2209,77605048,"%N076%%h300%Furthermore, this year is the one year in eight when Calamari Ore ","%N076%%h300%Selain itu, tahun ini adalah salah satu tahun dalam siklus delapan tahunan ketika Bijih Calamari "
+emstr_003:195647,emstr_003,2209,77605127,can be harvested.,bisa dipanen.
+emstr_003:195665,emstr_003,2209,77605145,...What do you think?\K,...Bagaimana menurut kalian?\K
+emstr_003:195689,emstr_003,2209,77605169,"%N001%%l2020005%We'll have all the townspeople, except for the children, create an ","%N001%%l2020005%Kita akan meminta semua warga kota, kecuali anak-anak, membuat "
+emstr_003:195773,emstr_003,2209,77605253,"opening with the No More Passive Rings, and we'll attack the enemy.","celah dengan Cincin Anti-Pasif, lalu menyerang musuh."
 emstr_003:195841,emstr_003,2209,77605321,It's certainly a good idea.\K,emstr_003:195871,emstr_003,2209,77605351,%N001%%l2020001%We don't have much time left.,
-emstr_003:195917,emstr_003,2209,77605397,Let's go with these tactics.\K,
-emstr_003:195966,emstr_003,2209,77605446,%N076%%h300%Okay.,
-emstr_003:195984,emstr_003,2209,77605464,"Now, let me tell you some points to note when obtaining Calamari Ore.\K",
-emstr_003:196277,emstr_003,2209,77605757,%N003%%l2041104%Is it really gonna be okay?\K,
-emstr_003:196334,emstr_003,2209,77605814,%N000%%l2010006%There are elements of uncertainty.,
-emstr_003:196385,emstr_003,2209,77605865,Whether or not I can learn the necessary Passive is also important.\K,
-emstr_003:196455,emstr_003,2209,77605935,"%N000%%l2011301%But there's no option but to do it, right?\K",
-emstr_003:196530,emstr_003,2209,77606010,%N001%%l2020800%We'll never know whether we'll succeed or fail unless we try.\K,
-emstr_003:196610,emstr_003,2209,77606090,"%N001%%l2020001%For now, let's believe in everyone's power.\K",
-emstr_003:196689,emstr_003,2209,77606169,%N003%%l2040501%Yeah. Understood!\K,
-emstr_003:196736,emstr_003,2209,77606216,%N002%%l2030004%Calamari Ore can be obtained from the Calamars that appear in,
-emstr_003:196814,emstr_003,2209,77606294,"Area 1 of Habbal Ruins, right.\K",
-emstr_003:196847,emstr_003,2209,77606327,%N000%%l2010003%Is Habbal Ruins the next level after Atabaki Plain?\K,
-emstr_003:196930,emstr_003,2209,77606410,%N001%%l2020000%Yeah.,
-emstr_003:196952,emstr_003,2209,77606432,The gate in the deepest part of Area 3 of Atabaki Plain is the,
-emstr_003:197015,emstr_003,2209,77606495,entrance to Habbal Ruins.\K,
-emstr_003:197055,emstr_003,2209,77606535,%N001%%l2020002%Calamars are said to be metallic golem-type special monsters.,
-emstr_003:197133,emstr_003,2209,77606613,"Relying on that info, let's search for one as quick as we can.\K",
-emstr_003:197356,emstr_003,2209,77606836,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(421,2)%%F(422,1)%\E",
-emstr_003:197717,emstr_003,2209,77607197,"%N001%%l2020000%...Anyway, there were no other interview candidates.\K",
-emstr_003:197788,emstr_003,2209,77607268,%N005%%l2050001%I see.,
-emstr_003:197811,emstr_003,2209,77607291,Thank you. You were a great help.\K,
-emstr_003:197873,emstr_003,2209,77607353,"%N005%%l2050004%So, Angriff.",
-emstr_003:197902,emstr_003,2209,77607382,"I appoint you manager of the Arena, as of today.\K",
-emstr_003:197985,emstr_003,2209,77607465,%N000%%l2010402%Eh? What about an interview for the job?\K,
-emstr_003:198070,emstr_003,2209,77607550,"%N005%%l2050000%There's only one person, yeah?",
-emstr_003:198117,emstr_003,2209,77607597,There's no need for one.\K,
-emstr_003:198144,emstr_003,2209,77607624,%N000%%l2010706%What a good place to work... Or is it actually exploitative?\K,
-emstr_003:198302,emstr_003,2209,77607782,"%N000%%l2011103%Are you okay with that, Angriff?",
-emstr_003:198351,emstr_003,2209,77607831,Don't you care about your salary or how many days off you have?\K,
-emstr_003:198431,emstr_003,2209,77607911,%N012%%h300%I don't mind.,
-emstr_003:198457,emstr_003,2209,77607937,"If it's for you, %n0A%, I'd work 365 days a year for nothing.\K",
-emstr_003:198533,emstr_003,2209,77608013,%N000%%l2011002%There's a limit to how harsh a job can be!\K,
-emstr_003:198594,emstr_003,2209,77608074,"%N000%%l2010304%Well, I'm sure it won't get to anything like that.",
-emstr_003:198661,emstr_003,2209,77608141,"But if things get tough, just say.\K",
-emstr_003:198718,emstr_003,2209,77608198,%N012%%h300%Oh...! You're so kind to me...!\K,
-emstr_003:198819,emstr_003,2209,77608299,"%N000%%l2010002%Anyway, Froot.",
-emstr_003:198850,emstr_003,2209,77608330,"It's really okay not to hold an interview, yeah?\K",
-emstr_003:198917,emstr_003,2209,77608397,%N005%%l2051401%*hehehe* You worry too much.,
-emstr_003:198962,emstr_003,2209,77608442,"As long as there's nothing really bad, things'll be fine.\K",
-emstr_003:199022,emstr_003,2209,77608502,%N000%%l2010704%...Let's just hope those words don't come back to bite you.\K,
-emstr_003:199114,emstr_003,2209,77608594,"%N005%%l2050201%Anyway, Angriff.",
-emstr_003:199147,emstr_003,2209,77608627,Please do your best for the opening the day after tomorrow!\K,
-emstr_003:199223,emstr_003,2209,77608703,%N012%%h300%I won't let you down.\K,
-emstr_003:199677,emstr_003,2209,77609157,%N005%%l2050402%Hey! %n0A%!,
-emstr_003:199705,emstr_003,2209,77609185,What's all this about?\K,
-emstr_003:199730,emstr_003,2209,77609210,%N000%%l2010403%What do you mean?\K,
-emstr_003:199807,emstr_003,2209,77609287,"%N005%%l2050306%If he decides that something isn't for you personally, but for ",
-emstr_003:199887,emstr_003,2209,77609367,"the Guild or the territory, he won't listen to instructions at all!\K",
-emstr_003:199957,emstr_003,2209,77609437,%N000%%l2010302%I did ask if it was okay not to hold an interview.\K,
-emstr_003:200040,emstr_003,2209,77609520,%N005%%l2051002%He's making me really angry!\K,
-emstr_003:200101,emstr_003,2209,77609581,%N003%%l2041104%Do you mean that he doesn't work?\K,
-emstr_003:200153,emstr_003,2209,77609633,"%N005%%l2050704%...If he judges that you're even slightly involved in something,",
-emstr_003:200234,emstr_003,2209,77609714,"%n0A%, he's shockingly perfect.\K",
-emstr_003:200268,emstr_003,2209,77609748,"%N002%%l2030501%That's good, isn't it?\K",
-emstr_003:200323,emstr_003,2209,77609803,"%N005%%l2050302%No, it's not!",
-emstr_003:200353,emstr_003,2209,77609833,I'm his employer!\K,
-emstr_003:200384,emstr_003,2209,77609864,"%N000%%l2010901%Ah, Angriff?",
-emstr_003:200413,emstr_003,2209,77609893,I think the work here has something to do with us.,
-emstr_003:200464,emstr_003,2209,77609944,Could you listen to instructions a little more?\K,
-emstr_003:200544,emstr_003,2209,77610024,"%N012%%h300%If they're your instructions, %n0A%.\K",
-emstr_003:200685,emstr_003,2209,77610165,%N012%%h300%I've finished.\K,
-emstr_003:200750,emstr_003,2209,77610230,"%N005%%l2050501%Ah, it's perfect.",
-emstr_003:200784,emstr_003,2209,77610264,As I'd expect of a newcomer...\K,
-emstr_003:200831,emstr_003,2209,77610311,"%N005%%l2050310%...If you can do it so well, why do you not?\K",
-emstr_003:200894,emstr_003,2209,77610374,%N012%%h300%All of me is in %n0A%.\K,
-emstr_003:200945,emstr_003,2209,77610425,%N005%%l2051002%I don't understand what you're saying!\K,
-emstr_003:201060,emstr_003,2209,77610540,"%N005%%l2050704%Anyway, the Arena has opened without any problems.\K",
-emstr_003:201129,emstr_003,2209,77610609,"%N005%%l2050001%You can't get Guild Points, but you can get useful items.",
-emstr_003:201203,emstr_003,2209,77610683,You guys should give it a try for a break.,
-emstr_003:201276,emstr_003,2209,77610756,%N012%%h300%I'm responsible for the reception.,
-emstr_003:201323,emstr_003,2209,77610803,"I'm looking forward to you giving it a try, %n0A%.\K",
-emstr_003:201388,emstr_003,2209,77610868,%N000%%l2010501%Yeah. I'll ask you for help at that time.\K,
-emstr_003:201483,emstr_003,2209,77610963,"%N001%%l2020403%By the way, Angriff.\K",
-emstr_003:201522,emstr_003,2209,77611002,%N001%%l2020000%I wanna ask you how you got to be in the Dungeon with your status ,
-emstr_003:201605,emstr_003,2209,77611085,as 'Bad'. ,
-emstr_003:201616,emstr_003,2209,77611096,Will you tell us?\K,
-emstr_003:201653,emstr_003,2209,77611133,%N012%%h300%*pfft*,
-emstr_003:201672,emstr_003,2209,77611152,Why do I have to listen to your orders?\K,
-emstr_003:201725,emstr_003,2209,77611205,"%N000%%l2010705%Tell us, Angriff.\K",
-emstr_003:201775,emstr_003,2209,77611255,"%N012%%h300%As you wish, %n0A%.\K",
-emstr_003:201932,emstr_003,2209,77611412,"%N001%%l2020402%Jonojo, Quadruler of the Heavens, in the Dungeon?\K",
-emstr_003:202000,emstr_003,2209,77611480,%N002%%l2031106%Things are becoming troublesome.\K,
-emstr_003:202051,emstr_003,2209,77611531,%N000%%l2010203%Are there any other people who can infiltrate the Dungeon?\K,
-emstr_003:202128,emstr_003,2209,77611608,"%N012%%h300%Right now, there's Jonojo himself, and up to three companions.",
+emstr_003:195917,emstr_003,2209,77605397,Let's go with these tactics.\K,Kita gunakan taktik ini.\K
+emstr_003:195966,emstr_003,2209,77605446,%N076%%h300%Okay.,%N076%%h300%Baik.
+emstr_003:195984,emstr_003,2209,77605464,"Now, let me tell you some points to note when obtaining Calamari Ore.\K","Sekarang, akan kujelaskan beberapa hal yang perlu diperhatikan saat mendapatkan Bijih Calamari.\K"
+emstr_003:196277,emstr_003,2209,77605757,%N003%%l2041104%Is it really gonna be okay?\K,%N003%%l2041104%Apa ini benar-benar akan berhasil?\K
+emstr_003:196334,emstr_003,2209,77605814,%N000%%l2010006%There are elements of uncertainty.,%N000%%l2010006%Ada beberapa hal yang belum bisa dipastikan.
+emstr_003:196385,emstr_003,2209,77605865,Whether or not I can learn the necessary Passive is also important.\K,Kemampuan mempelajari skill Pasif yang dibutuhkan juga menjadi faktor penting.\K
+emstr_003:196455,emstr_003,2209,77605935,"%N000%%l2011301%But there's no option but to do it, right?\K","%N000%%l2011301%Tapi kita tidak punya pilihan lain, kan?\K"
+emstr_003:196530,emstr_003,2209,77606010,%N001%%l2020800%We'll never know whether we'll succeed or fail unless we try.\K,%N001%%l2020800%Kita tidak akan tahu berhasil atau gagal sebelum mencobanya.\K
+emstr_003:196610,emstr_003,2209,77606090,"%N001%%l2020001%For now, let's believe in everyone's power.\K","%N001%%l2020001%Untuk sekarang, mari percaya pada kemampuan semua orang.\K"
+emstr_003:196689,emstr_003,2209,77606169,%N003%%l2040501%Yeah. Understood!\K,%N003%%l2040501%Ya. Mengerti!\K
+emstr_003:196736,emstr_003,2209,77606216,%N002%%l2030004%Calamari Ore can be obtained from the Calamars that appear in,%N002%%l2030004%Bijih Calamari bisa didapatkan dari Calamar yang muncul di 
+emstr_003:196814,emstr_003,2209,77606294,"Area 1 of Habbal Ruins, right.\K","Area 1 Reruntuhan Habbal, benar?\K"
+emstr_003:196847,emstr_003,2209,77606327,%N000%%l2010003%Is Habbal Ruins the next level after Atabaki Plain?\K,%N000%%l2010003%Reruntuhan Habbal adalah tingkat berikutnya setelah Dataran Atabaki?\K
+emstr_003:196930,emstr_003,2209,77606410,%N001%%l2020000%Yeah.,%N001%%l2020000%Ya.
+emstr_003:196952,emstr_003,2209,77606432,The gate in the deepest part of Area 3 of Atabaki Plain is the,Gerbang di bagian terdalam Area 3 Dataran Atabaki adalah 
+emstr_003:197015,emstr_003,2209,77606495,entrance to Habbal Ruins.\K,pintu masuk menuju Reruntuhan Habbal.\K
+emstr_003:197055,emstr_003,2209,77606535,%N001%%l2020002%Calamars are said to be metallic golem-type special monsters.,%N001%%l2020002%Katanya Calamar adalah monster khusus berjenis golem logam.
+emstr_003:197133,emstr_003,2209,77606613,"Relying on that info, let's search for one as quick as we can.\K","Dengan mengandalkan informasi itu, mari cari satu secepat mungkin.\K"
+emstr_003:197356,emstr_003,2209,77606836,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(421,2)%%F(422,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(421,2)%%F(422,1)%\E"
+emstr_003:197717,emstr_003,2209,77607197,"%N001%%l2020000%...Anyway, there were no other interview candidates.\K","%N001%%l2020000%...Ngomong-ngomong, tidak ada kandidat wawancara lainnya.\K"
+emstr_003:197788,emstr_003,2209,77607268,%N005%%l2050001%I see.,"%N005%%l2050001%Begitu, ya."
+emstr_003:197811,emstr_003,2209,77607291,Thank you. You were a great help.\K,Terima kasih. Bantuanmu sangat berarti.\K
+emstr_003:197873,emstr_003,2209,77607353,"%N005%%l2050004%So, Angriff.","%N005%%l2050004%Jadi, Angriff."
+emstr_003:197902,emstr_003,2209,77607382,"I appoint you manager of the Arena, as of today.\K","Mulai hari ini, kuangkat kamu sebagai manajer Arena.\K"
+emstr_003:197985,emstr_003,2209,77607465,%N000%%l2010402%Eh? What about an interview for the job?\K,%N000%%l2010402%Hah? Bagaimana dengan wawancara kerja?\K
+emstr_003:198070,emstr_003,2209,77607550,"%N005%%l2050000%There's only one person, yeah?","%N005%%l2050000%Hanya ada satu orang, kan?"
+emstr_003:198117,emstr_003,2209,77607597,There's no need for one.\K,Tidak perlu wawancara.\K
+emstr_003:198144,emstr_003,2209,77607624,%N000%%l2010706%What a good place to work... Or is it actually exploitative?\K,%N000%%l2010706%Tempat kerja yang menyenangkan... atau sebenarnya ini eksploitasi?\K
+emstr_003:198302,emstr_003,2209,77607782,"%N000%%l2011103%Are you okay with that, Angriff?","%N000%%l2011103%Kamu tidak keberatan, Angriff?"
+emstr_003:198351,emstr_003,2209,77607831,Don't you care about your salary or how many days off you have?\K,Kamu tidak memikirkan gaji atau jumlah hari liburmu?\K
+emstr_003:198431,emstr_003,2209,77607911,%N012%%h300%I don't mind.,%N012%%h300%Aku tidak keberatan.
+emstr_003:198457,emstr_003,2209,77607937,"If it's for you, %n0A%, I'd work 365 days a year for nothing.\K","Demi dirimu, %n0A%, aku rela bekerja 365 hari setahun tanpa dibayar.\K"
+emstr_003:198533,emstr_003,2209,77608013,%N000%%l2011002%There's a limit to how harsh a job can be!\K,%N000%%l2011002%Pekerjaan tidak boleh sampai sekejam itu!\K
+emstr_003:198594,emstr_003,2209,77608074,"%N000%%l2010304%Well, I'm sure it won't get to anything like that.","%N000%%l2010304%Yah, kurasa tidak akan sampai separah itu."
+emstr_003:198661,emstr_003,2209,77608141,"But if things get tough, just say.\K","Tapi kalau keadaan mulai sulit, bilang saja.\K"
+emstr_003:198718,emstr_003,2209,77608198,%N012%%h300%Oh...! You're so kind to me...!\K,%N012%%h300%Oh...! Kamu baik sekali padaku...!\K
+emstr_003:198819,emstr_003,2209,77608299,"%N000%%l2010002%Anyway, Froot.","%N000%%l2010002%Ngomong-ngomong, Froot."
+emstr_003:198850,emstr_003,2209,77608330,"It's really okay not to hold an interview, yeah?\K","Kamu benar-benar yakin tidak perlu mengadakan wawancara, kan?\K"
+emstr_003:198917,emstr_003,2209,77608397,%N005%%l2051401%*hehehe* You worry too much.,%N005%%l2051401%*hehehe* Kamu terlalu khawatir.
+emstr_003:198962,emstr_003,2209,77608442,"As long as there's nothing really bad, things'll be fine.\K","Selama tidak terjadi sesuatu yang buruk, semuanya akan baik-baik saja.\K"
+emstr_003:199022,emstr_003,2209,77608502,%N000%%l2010704%...Let's just hope those words don't come back to bite you.\K,%N000%%l2010704%...Semoga ucapan itu tidak menjadi bumerang bagimu.\K
+emstr_003:199114,emstr_003,2209,77608594,"%N005%%l2050201%Anyway, Angriff.","%N005%%l2050201%Ngomong-ngomong, Angriff."
+emstr_003:199147,emstr_003,2209,77608627,Please do your best for the opening the day after tomorrow!\K,Tolong lakukan yang terbaik untuk pembukaan Arena lusa!\K
+emstr_003:199223,emstr_003,2209,77608703,%N012%%h300%I won't let you down.\K,%N012%%h300%Aku tidak akan mengecewakanmu.\K
+emstr_003:199677,emstr_003,2209,77609157,%N005%%l2050402%Hey! %n0A%!,%N005%%l2050402%Hei! %n0A%!
+emstr_003:199705,emstr_003,2209,77609185,What's all this about?\K,Apa maksud semua ini?\K
+emstr_003:199730,emstr_003,2209,77609210,%N000%%l2010403%What do you mean?\K,%N000%%l2010403%Apa maksudmu?\K
+emstr_003:199807,emstr_003,2209,77609287,"%N005%%l2050306%If he decides that something isn't for you personally, but for ","%N005%%l2050306%Kalau dia memutuskan bahwa sesuatu bukan untuk kepentinganmu pribadi, melainkan untuk "
+emstr_003:199887,emstr_003,2209,77609367,"the Guild or the territory, he won't listen to instructions at all!\K","Guild atau wilayah, dia sama sekali tidak mau mengikuti instruksi!\K"
+emstr_003:199957,emstr_003,2209,77609437,%N000%%l2010302%I did ask if it was okay not to hold an interview.\K,%N000%%l2010302%Aku memang sudah bertanya apakah wawancara tidak diperlukan.\K
+emstr_003:200040,emstr_003,2209,77609520,%N005%%l2051002%He's making me really angry!\K,%N005%%l2051002%Dia benar-benar membuatku kesal!\K
+emstr_003:200101,emstr_003,2209,77609581,%N003%%l2041104%Do you mean that he doesn't work?\K,%N003%%l2041104%Maksudmu dia tidak bekerja?\K
+emstr_003:200153,emstr_003,2209,77609633,"%N005%%l2050704%...If he judges that you're even slightly involved in something,","%N005%%l2050704%...Kalau dia menilai kamu sedikit saja terlibat dalam sesuatu,"
+emstr_003:200234,emstr_003,2209,77609714,"%n0A%, he's shockingly perfect.\K","%n0A%, dia akan bekerja dengan sempurna tanpa ragu.\K"
+emstr_003:200268,emstr_003,2209,77609748,"%N002%%l2030501%That's good, isn't it?\K",%N002%%l2030501%Bukankah itu bagus?\K
+emstr_003:200323,emstr_003,2209,77609803,"%N005%%l2050302%No, it's not!",%N005%%l2050302%Bukan begitu!
+emstr_003:200353,emstr_003,2209,77609833,I'm his employer!\K,Akulah atasannya!\K
+emstr_003:200384,emstr_003,2209,77609864,"%N000%%l2010901%Ah, Angriff?","%N000%%l2010901%Ah, Angriff?"
+emstr_003:200413,emstr_003,2209,77609893,I think the work here has something to do with us.,Kurasa pekerjaan di sini ada hubungannya dengan kami.
+emstr_003:200464,emstr_003,2209,77609944,Could you listen to instructions a little more?\K,Bisakah kamu sedikit lebih patuh pada instruksi?\K
+emstr_003:200544,emstr_003,2209,77610024,"%N012%%h300%If they're your instructions, %n0A%.\K","%N012%%h300%Kalau itu perintah darimu, %n0A%.\K"
+emstr_003:200685,emstr_003,2209,77610165,%N012%%h300%I've finished.\K,%N012%%h300%Aku sudah selesai.\K
+emstr_003:200750,emstr_003,2209,77610230,"%N005%%l2050501%Ah, it's perfect.","%N005%%l2050501%Ah, sempurna."
+emstr_003:200784,emstr_003,2209,77610264,As I'd expect of a newcomer...\K,Seperti yang kuduga dari pendatang baru...\K
+emstr_003:200831,emstr_003,2209,77610311,"%N005%%l2050310%...If you can do it so well, why do you not?\K","%N005%%l2050310%...Kalau kamu bisa melakukannya dengan baik, kenapa tidak dari tadi?\K"
+emstr_003:200894,emstr_003,2209,77610374,%N012%%h300%All of me is in %n0A%.\K,%N012%%h300%Seluruh diriku adalah milik %n0A%.\K
+emstr_003:200945,emstr_003,2209,77610425,%N005%%l2051002%I don't understand what you're saying!\K,%N005%%l2051002%Aku tidak mengerti apa yang kamu katakan!\K
+emstr_003:201060,emstr_003,2209,77610540,"%N005%%l2050704%Anyway, the Arena has opened without any problems.\K","%N005%%l2050704%Bagaimanapun, Arena sudah dibuka tanpa masalah.\K"
+emstr_003:201129,emstr_003,2209,77610609,"%N005%%l2050001%You can't get Guild Points, but you can get useful items.","%N005%%l2050001%Kamu memang tidak bisa mendapatkan Poin Guild, tetapi bisa memperoleh item berguna."
+emstr_003:201203,emstr_003,2209,77610683,You guys should give it a try for a break.,Kalian sebaiknya mencobanya untuk bersantai sejenak.
+emstr_003:201276,emstr_003,2209,77610756,%N012%%h300%I'm responsible for the reception.,%N012%%h300%Aku bertanggung jawab atas bagian penerimaan.
+emstr_003:201323,emstr_003,2209,77610803,"I'm looking forward to you giving it a try, %n0A%.\K","Aku menantikan kalian mencobanya, %n0A%.\K"
+emstr_003:201388,emstr_003,2209,77610868,%N000%%l2010501%Yeah. I'll ask you for help at that time.\K,%N000%%l2010501%Ya. Nanti aku akan meminta bantuanmu.\K
+emstr_003:201483,emstr_003,2209,77610963,"%N001%%l2020403%By the way, Angriff.\K","%N001%%l2020403%Ngomong-ngomong, Angriff.\K"
+emstr_003:201522,emstr_003,2209,77611002,%N001%%l2020000%I wanna ask you how you got to be in the Dungeon with your status ,%N001%%l2020000%Aku ingin bertanya bagaimana kamu bisa berada di Dungeon dengan statusmu 
+emstr_003:201605,emstr_003,2209,77611085,as 'Bad'. ,sebagai 'Buruk'. 
+emstr_003:201616,emstr_003,2209,77611096,Will you tell us?\K,Maukah kamu menceritakannya?\K
+emstr_003:201653,emstr_003,2209,77611133,%N012%%h300%*pfft*,%N012%%h300%*pfft*
+emstr_003:201672,emstr_003,2209,77611152,Why do I have to listen to your orders?\K,Kenapa aku harus mendengarkan perintah kalian?\K
+emstr_003:201725,emstr_003,2209,77611205,"%N000%%l2010705%Tell us, Angriff.\K","%N000%%l2010705%Ceritakan kepada kami, Angriff.\K"
+emstr_003:201775,emstr_003,2209,77611255,"%N012%%h300%As you wish, %n0A%.\K","%N012%%h300%Baiklah, %n0A%.\K"
+emstr_003:201932,emstr_003,2209,77611412,"%N001%%l2020402%Jonojo, Quadruler of the Heavens, in the Dungeon?\K","%N001%%l2020402%Jonojo, Penguasa Keempat Langit, berada di Dungeon?\K"
+emstr_003:202000,emstr_003,2209,77611480,%N002%%l2031106%Things are becoming troublesome.\K,%N002%%l2031106%Situasinya mulai merepotkan.\K
+emstr_003:202051,emstr_003,2209,77611531,%N000%%l2010203%Are there any other people who can infiltrate the Dungeon?\K,%N000%%l2010203%Apakah ada orang lain yang bisa menyusup ke Dungeon?\K
+emstr_003:202128,emstr_003,2209,77611608,"%N012%%h300%Right now, there's Jonojo himself, and up to three companions.","%N012%%h300%Saat ini, hanya Jonojo sendiri dan maksimal tiga rekannya."
 emstr_003:202203,emstr_003,2209,77611683,That's what was said.\K,
 emstr_003:202243,emstr_003,2209,77611723,"%N001%%l2020600%There are many restrictions, including that they can't be there",
 emstr_003:202323,emstr_003,2209,77611803,"for long, but it's a fact that the Dungeon has been infiltrated.",
