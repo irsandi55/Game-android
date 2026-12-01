@@ -54,7 +54,7 @@ jobs:
         if: ${{ inputs.task == 'prepare_bank' || inputs.task == 'audit_translations' || inputs.task == 'rebuild_apk' }}
         run: |
           python tools/isekai_rondo/build_relocation_bank.py \
-            --input projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv \
+            --input projects/rpg-isekai-rondo-v1.1.8g/indonesia_translation_bank.csv \
             --output-dir output \
             --expansion-factor "${{ inputs.expansion_factor }}" \
             --min-slot-bytes "${{ inputs.min_slot_bytes }}"
@@ -63,7 +63,7 @@ jobs:
         if: ${{ inputs.task == 'audit_translations' || inputs.task == 'rebuild_apk' }}
         run: |
           python tools/isekai_rondo/validate_translation.py \
-            --input projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv \
+            --input projects/rpg-isekai-rondo-v1.1.8g/indonesia_translation_bank.csv \
             --output-dir output
 
       - name: Download original APK
@@ -84,7 +84,7 @@ jobs:
         run: |
           python tools/isekai_rondo/rebuild_unity_apk.py \
             --apk input.apk \
-            --csv projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv \
+            --csv projects/rpg-isekai-rondo-v1.1.8g/indonesia_translation_bank.csv \
             --output output/translated-unsigned.apk
 
       - name: Set up Android SDK
@@ -122,7 +122,7 @@ jobs:
 
       - name: Include source bank and build notes
         run: |
-          cp projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv output/
+          cp projects/rpg-isekai-rondo-v1.1.8g/indonesia_translation_bank.csv output/
           cp projects/rpg-isekai-rondo-v1.1.8g/README.md output/PROJECT_README.md
           cat > output/BUILD_STATUS.txt <<'EOF'
           A successful rebuild_apk job creates a signed APK.
