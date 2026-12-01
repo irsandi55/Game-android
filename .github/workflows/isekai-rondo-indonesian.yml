@@ -68,7 +68,7 @@ jobs:
         run: |
           test -n "$APK_URL" || { echo "apk_url is required for inspect_apk"; exit 2; }
           case "$APK_URL" in https://*) ;; *) echo "Only HTTPS APK URLs are accepted"; exit 2;; esac
-          curl --fail --location --retry 3 --output input.apk "$APK_URL"
+          curl --fail --location --proto "=https" --proto-redir "=https" --retry 3 --output input.apk "$APK_URL"
           python tools/isekai_rondo/inspect_apk.py --apk input.apk --output output/apk_inspection.json
 
       - name: Include source bank and project notes
