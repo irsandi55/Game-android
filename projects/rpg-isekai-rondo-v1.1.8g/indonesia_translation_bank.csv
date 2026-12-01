@@ -2263,107 +2263,107 @@ emstr_003:135626,emstr_003,2209,77545106,Keep challenging yourself and get lots 
 emstr_003:135683,emstr_003,2209,77545163,"%N186%%h300%Anyway, this is the end!","%N186%%h300%Bagaimanapun, sampai di sini dulu!"
 emstr_003:135720,emstr_003,2209,77545200,Thank you for watching the games!%J('023084)%\K,Terima kasih telah menyaksikan pertandingan!%J('023084)%\K
 emstr_003:135792,emstr_003,2209,77545272,%M095%%N186%%h300%Oops! Did you get careless?,%M095%%N186%%h300%Ups! Apa kalian lengah?
-emstr_003:135838,emstr_003,2209,77545318,That was a terrible defeat!,
-emstr_003:135866,emstr_003,2209,77545346,Please retrain and try again!\K,
-emstr_003:136231,emstr_003,2209,77545711,"%N012%%h300%I see... I wanted to burn the image of you fighting into my eyes,",
-emstr_003:136309,emstr_003,2209,77545789,"%n0A%, but...",
-emstr_003:136323,emstr_003,2209,77545803,I'll look forward to the next opportunity.\K,
-emstr_003:136436,emstr_003,2209,77545916,%N187%%l2080100%Congratulations on completing the Rabbit Cup.,
-emstr_003:136498,emstr_003,2209,77545978,Just as I'd expect from %n4A%.\K,
-emstr_003:136546,emstr_003,2209,77546026,%N000%%l2010410%Andal... Andy!,
-emstr_003:136577,emstr_003,2209,77546057,Were you watching?\K,
-emstr_003:136700,emstr_003,2209,77546180,%N187%%l2080101%Yeah. It was a great fight.\K,
-emstr_003:136760,emstr_003,2209,77546240,"%N187%%l2080800%By the way, watching you guys made me want to get some exercise",
-emstr_003:136847,emstr_003,2209,77546327,%N187%%l2080205%How about it?,
-emstr_003:136877,emstr_003,2209,77546357,Are you willing to have a mock battle with me?\K,
-emstr_003:136938,emstr_003,2209,77546418,%N000%%l2010404%With you?\K,
-emstr_003:136966,emstr_003,2209,77546446,%N000%%l2011103%But you lost all your Passives half a year ago...\K,
-emstr_003:137034,emstr_003,2209,77546514,%N187%%l2080806%Yeah.,
-emstr_003:137056,emstr_003,2209,77546536,"At that time, I erased all my Passives with 'Restart Life', and I started",
-emstr_003:137130,emstr_003,2209,77546610,along a new path.\K,
-emstr_003:137150,emstr_003,2209,77546630,%N187%%l2080000%But it's not that I lost the experience I cultivated.,
-emstr_003:137220,emstr_003,2209,77546700,What I learned from my teacher remains in me.\K,
-emstr_003:137268,emstr_003,2209,77546748,%N187%%l2081305%Enough that I'm pretty sure I won't lose to you guys.\K,
-emstr_003:137340,emstr_003,2209,77546820,"%N000%%l2010205%Oh, you're pretty confident, aren't you.\K",
-emstr_003:137399,emstr_003,2209,77546879,"%N000%%l2010201%Yeah, okay. We'll take you on!\K",
-emstr_003:137448,emstr_003,2209,77546928,"%N187%%l2080100%Anyway, when you wanna fight, come to the exchange counter.",
-emstr_003:137524,emstr_003,2209,77547004,I'm looking forward to it.\K,
-emstr_003:137774,emstr_003,2209,77547254,"%N012%%h300%You wanna know about the Arena, do you.",
-emstr_003:137826,emstr_003,2209,77547306,"Okay, what do you want to ask?\K",
-emstr_003:137869,emstr_003,2209,77547349,%N999%%h300%%c(MSG_UP=1)%%G0%\P About the Arena \P,
-emstr_003:137920,emstr_003,2209,77547400,%G0%\P About the Exchanger \P,
-emstr_003:137984,emstr_003,2209,77547464,%N012%%h300%The Arena is an event sponsored by the Guild where you can win,
-emstr_003:138059,emstr_003,2209,77547539,prizes based on difficulty by fighting against virtual monsters ,
-emstr_003:138124,emstr_003,2209,77547604,created by the Guild.\K,
-emstr_003:138148,emstr_003,2209,77547628,"%N012%%h300%There are three stages: the Knight, Queen, and King Cups.",
-emstr_003:138218,emstr_003,2209,77547698,The rule is that you proceed in order from the 'Easy' level of ,
-emstr_003:138282,emstr_003,2209,77547762,the Knight Cup.\K,
-emstr_003:138300,emstr_003,2209,77547780,"%N012%%h300%There are three difficulty levels: Easy, Normal and Hard.",
-emstr_003:138370,emstr_003,2209,77547850,Enemies gradually become stronger.\K,
-emstr_003:138407,emstr_003,2209,77547887,"%N012%%h300%In Normal and above, special rules are applied.",
-emstr_003:138467,emstr_003,2209,77547947,"Unless you're careful, you'll easily be defeated.",
-emstr_003:138517,emstr_003,2209,77547997,Take care.\K,
-emstr_003:138530,emstr_003,2209,77548010,%N012%%h300%Each cup consists of three consecutive battles.,
-emstr_003:138590,emstr_003,2209,77548070,"If you're victorious, you can get Guild Coins.\K",
-emstr_003:138639,emstr_003,2209,77548119,%N012%%h300%If you complete all nine cups...,
-emstr_003:138684,emstr_003,2209,77548164,"What's on from there is a secret, %n0A%.",
-emstr_003:138725,emstr_003,2209,77548205,You should see the truth with your own eyes.\K,
-emstr_003:138772,emstr_003,2209,77548252,"%N012%%h300%By the way, the recommended level for each cup is the minimum.",
-emstr_003:138847,emstr_003,2209,77548327,"If you're not confident in your skills, it's a good idea to train",
-emstr_003:138913,emstr_003,2209,77548393,until you're satisfied before you try.\K,
-emstr_003:138954,emstr_003,2209,77548434,"%N012%%h300%Okay, what do you wanna ask next?%J('02382d)%\K",
-emstr_003:139039,emstr_003,2209,77548519,%N012%%h300%Guild Coins can be exchanged for prizes of your choice at the,
-emstr_003:139113,emstr_003,2209,77548593,"Exchanger, who's just the other side of Froot.\K",
-emstr_003:139179,emstr_003,2209,77548659,%N012%%h300%It seems that there are rare items that can only be obtained by ,
-emstr_003:139256,emstr_003,2209,77548736,exchange. Earn enough coins to empty the Exchanger's inventory.\K,
-emstr_003:139322,emstr_003,2209,77548802,"%N012%%h300%Okay, what do you wanna ask next?%J('02382d)%\K",
-emstr_003:139494,emstr_003,2209,77548974,%N012%%h300%Okay!,
-emstr_003:139512,emstr_003,2209,77548992,Now you can participate in the Arena with peace of mind!,
-emstr_003:139569,emstr_003,2209,77549049,"I'm looking forward to seeing you participate, %n0A%!\K",
-emstr_003:140104,emstr_003,2209,77549584,"%N012%%h300%If there's something you wanna know, I'll answer anything.",
-emstr_003:140175,emstr_003,2209,77549655,About the Arena. Or even about me.%J('024b63)%\K,
-emstr_003:140234,emstr_003,2209,77549714,%N012%%h300%Leave things to me.,
-emstr_003:140266,emstr_003,2209,77549746,"I'll be sure to get the info you want, %n0A%.%J('024b63)%\K",
-emstr_003:140336,emstr_003,2209,77549816,"%N012%%h300%I can't think of anything other than you, %n0A%.",
-emstr_003:140397,emstr_003,2209,77549877,"But for your sake, I swear to you that I will be considerate of others",
-emstr_003:140468,emstr_003,2209,77549948,as much as I can be.%J('024b63)%\K,
-emstr_003:140513,emstr_003,2209,77549993,"%N012%%h300%If you want titles, %n0A%, I can think of any number.",
-emstr_003:140579,emstr_003,2209,77550059,It'll be well over 100 a day.%J('024b63)%\K,
-emstr_003:140633,emstr_003,2209,77550113,"%N012%%h300%When you shot a gaze at me through the window, %n0A%, I thought",
-emstr_003:140709,emstr_003,2209,77550189,my heart had stopped.\K,
-emstr_003:140733,emstr_003,2209,77550213,"%N012%%h300%But... I want you to stop my heart really, %n0A%.",
-emstr_003:140820,emstr_003,2209,77550300,"%N012%%h300%If it's for you, %n0A%, I'll try to become cuter.%J('024b63)%\K",
-emstr_003:140906,emstr_003,2209,77550386,"%N012%%h300%...I'm gonna protect this place, believing in you, %n0A%.",
-emstr_003:140976,emstr_003,2209,77550456,You go to where you need to.%J('024b63)%\K,
-emstr_003:141029,emstr_003,2209,77550509,%N012%%h300%%n0A%... Be sure not to push yourself too hard.,
-emstr_003:141089,emstr_003,2209,77550569,"...You too, %n1A% and the others.%J('024b63)%\K",
-emstr_003:141147,emstr_003,2209,77550627,"%N012%%h300%If I were a deity, I'd do something to raise your rank immediately...%J('024b63)%\K",
-emstr_003:141253,emstr_003,2209,77550733,%N012%%h300%The Arena is closed until everything with Ashura is cleared up.,
-emstr_003:141329,emstr_003,2209,77550809,%n0A%... I'll be waiting for your safe return.%J('024b63)%\K,
-emstr_003:141400,emstr_003,2209,77550880,"%N012%%h300%Just you calling me, %n0A%, makes every part of my body tingle.",
-emstr_003:141476,emstr_003,2209,77550956,It makes me feel like I'm ascending to the heavens.,
-emstr_003:141531,emstr_003,2209,77551011,%N012%%h300%I can't imagine living without you anymore.%J('024b63)%\K,
-emstr_003:141611,emstr_003,2209,77551091,"%N012%%h300%The Aragostas are quite strong, as they only appear in the Rank A",
-emstr_003:141689,emstr_003,2209,77551169,levels. ,
-emstr_003:141698,emstr_003,2209,77551178,But you guys should be able to defeat them without difficulty.%J('024b63)%\K,
-emstr_003:141785,emstr_003,2209,77551265,%N012%%h300%The operations of the Guild and the Arena have been temporarily ,
-emstr_003:141862,emstr_003,2209,77551342,suspended.,
-emstr_003:141873,emstr_003,2209,77551353,Let's do all we can to deal with visitors.%J('024b63)%\K,
-emstr_003:141940,emstr_003,2209,77551420,"%N012%%h300%I heard that someone who's like a younger sister to you has showed up, ",
-emstr_003:142024,emstr_003,2209,77551504,"%n0A%. Is that true? Who's more important, her or me? ",
-emstr_003:142079,emstr_003,2209,77551559,"Me, of course. If not...%J('024b63)%\K",
-emstr_003:142128,emstr_003,2209,77551608,"%N012%%h300%Of course, we'll be sad if anyone in the party goes missing, not just",
-emstr_003:142217,emstr_003,2209,77551697,"Be sure to come back safely, all of you.%J('024b63)%\K",
-emstr_003:142282,emstr_003,2209,77551762,%N012%%h300%All of the Demons in town felt the power of the Overlord from that,
-emstr_003:142361,emstr_003,2209,77551841,"castle. I didn't think you'd have lost, %n0A%...",
-emstr_003:142410,emstr_003,2209,77551890,But I was really relieved when I saw you.%J('024b63)%\K,
-emstr_003:142476,emstr_003,2209,77551956,"%N012%%h300%Even if he's a former Hero, you guys should have no problem.",
-emstr_003:142549,emstr_003,2209,77552029,"After all, you have %n0A% with you!%J('024b63)%\K",
-emstr_003:142628,emstr_003,2209,77552108,I'm waiting for the victory party and the wedding ceremony.%J('024b63)%\K,
-emstr_003:142712,emstr_003,2209,77552192,"%N012%%h300%Ahh... You're divine today too, %n0A%!%J('024b63)%\K",
-emstr_003:142840,emstr_003,2209,77552320,%N070%%h300%The content of the Rank E exam is the investigation of property damage ,
-emstr_003:142924,emstr_003,2209,77552404,incidents.,
-emstr_003:142935,emstr_003,2209,77552415,"When there's some progress, make a report.\E",
+emstr_003:135838,emstr_003,2209,77545318,That was a terrible defeat!,Kekalahan itu benar-benar telak!
+emstr_003:135866,emstr_003,2209,77545346,Please retrain and try again!\K,"Berlatihlah lagi, lalu coba sekali lagi!\K"
+emstr_003:136231,emstr_003,2209,77545711,"%N012%%h300%I see... I wanted to burn the image of you fighting into my eyes,","%N012%%h300%Begitu rupanya... Aku ingin menyaksikan langsung pertarunganmu,"
+emstr_003:136309,emstr_003,2209,77545789,"%n0A%, but...","%n0A%, tetapi..."
+emstr_003:136323,emstr_003,2209,77545803,I'll look forward to the next opportunity.\K,Aku akan menantikan kesempatan berikutnya.\K
+emstr_003:136436,emstr_003,2209,77545916,%N187%%l2080100%Congratulations on completing the Rabbit Cup.,%N187%%l2080100%Selamat karena telah menyelesaikan Piala Kelinci.
+emstr_003:136498,emstr_003,2209,77545978,Just as I'd expect from %n4A%.\K,Memang sudah kuduga dari %n4A%.\K
+emstr_003:136546,emstr_003,2209,77546026,%N000%%l2010410%Andal... Andy!,%N000%%l2010410%Andal... Andy!
+emstr_003:136577,emstr_003,2209,77546057,Were you watching?\K,Kamu tadi menonton?\K
+emstr_003:136700,emstr_003,2209,77546180,%N187%%l2080101%Yeah. It was a great fight.\K,%N187%%l2080101%Ya. Pertarungannya luar biasa.\K
+emstr_003:136760,emstr_003,2209,77546240,"%N187%%l2080800%By the way, watching you guys made me want to get some exercise","%N187%%l2080800%Ngomong-ngomong, setelah melihat kalian bertarung, aku jadi ingin berolahraga"
+emstr_003:136847,emstr_003,2209,77546327,%N187%%l2080205%How about it?,%N187%%l2080205%Bagaimana menurut kalian?
+emstr_003:136877,emstr_003,2209,77546357,Are you willing to have a mock battle with me?\K,Maukah kalian melakukan pertandingan persahabatan denganku?\K
+emstr_003:136938,emstr_003,2209,77546418,%N000%%l2010404%With you?\K,%N000%%l2010404%Denganmu?\K
+emstr_003:136966,emstr_003,2209,77546446,%N000%%l2011103%But you lost all your Passives half a year ago...\K,%N000%%l2011103%Tapi semua skill Pasifmu hilang setengah tahun lalu...\K
+emstr_003:137034,emstr_003,2209,77546514,%N187%%l2080806%Yeah.,%N187%%l2080806%Benar.
+emstr_003:137056,emstr_003,2209,77546536,"At that time, I erased all my Passives with 'Restart Life', and I started","Saat itu, aku menghapus semua skill Pasifku dengan ""Memulai Hidup Kembali"", lalu memulai"
+emstr_003:137130,emstr_003,2209,77546610,along a new path.\K,jalan yang baru.\K
+emstr_003:137150,emstr_003,2209,77546630,%N187%%l2080000%But it's not that I lost the experience I cultivated.,"%N187%%l2080000%Namun, bukan berarti pengalaman yang telah kuasah ikut hilang."
+emstr_003:137220,emstr_003,2209,77546700,What I learned from my teacher remains in me.\K,Apa yang kupelajari dari guruku masih melekat dalam diriku.\K
+emstr_003:137268,emstr_003,2209,77546748,%N187%%l2081305%Enough that I'm pretty sure I won't lose to you guys.\K,%N187%%l2081305%Cukup yakin bahwa aku tidak akan kalah dari kalian.\K
+emstr_003:137340,emstr_003,2209,77546820,"%N000%%l2010205%Oh, you're pretty confident, aren't you.\K","%N000%%l2010205%Wah, kamu cukup percaya diri, ya.\K"
+emstr_003:137399,emstr_003,2209,77546879,"%N000%%l2010201%Yeah, okay. We'll take you on!\K","%N000%%l2010201%Ya, baiklah. Kami akan menerimanya!\K"
+emstr_003:137448,emstr_003,2209,77546928,"%N187%%l2080100%Anyway, when you wanna fight, come to the exchange counter.","%N187%%l2080100%Pokoknya, kalau kalian ingin bertarung, datanglah ke loket penukaran."
+emstr_003:137524,emstr_003,2209,77547004,I'm looking forward to it.\K,Aku menantikannya.\K
+emstr_003:137774,emstr_003,2209,77547254,"%N012%%h300%You wanna know about the Arena, do you.","%N012%%h300%Kalian ingin tahu tentang Arena, ya."
+emstr_003:137826,emstr_003,2209,77547306,"Okay, what do you want to ask?\K","Baiklah, apa yang ingin kalian tanyakan?\K"
+emstr_003:137869,emstr_003,2209,77547349,%N999%%h300%%c(MSG_UP=1)%%G0%\P About the Arena \P,%N999%%h300%%c(MSG_UP=1)%%G0%\P Tentang Arena \P
+emstr_003:137920,emstr_003,2209,77547400,%G0%\P About the Exchanger \P,%G0%\P Tentang Loket Penukaran \P
+emstr_003:137984,emstr_003,2209,77547464,%N012%%h300%The Arena is an event sponsored by the Guild where you can win,%N012%%h300%Arena adalah acara yang diselenggarakan Guild. Kalian bisa memenangkan
+emstr_003:138059,emstr_003,2209,77547539,prizes based on difficulty by fighting against virtual monsters ,hadiah sesuai tingkat kesulitan dengan bertarung melawan monster virtual 
+emstr_003:138124,emstr_003,2209,77547604,created by the Guild.\K,yang dibuat oleh Guild.\K
+emstr_003:138148,emstr_003,2209,77547628,"%N012%%h300%There are three stages: the Knight, Queen, and King Cups.","%N012%%h300%Ada tiga tahap: Piala Ksatria, Piala Ratu, dan Piala Raja."
+emstr_003:138218,emstr_003,2209,77547698,The rule is that you proceed in order from the 'Easy' level of ,"Aturannya, kalian harus memulai dari tingkat ""Mudah"" pada "
+emstr_003:138282,emstr_003,2209,77547762,the Knight Cup.\K,Piala Ksatria.\K
+emstr_003:138300,emstr_003,2209,77547780,"%N012%%h300%There are three difficulty levels: Easy, Normal and Hard.","%N012%%h300%Ada tiga tingkat kesulitan: Mudah, Normal, dan Sulit."
+emstr_003:138370,emstr_003,2209,77547850,Enemies gradually become stronger.\K,Musuh akan menjadi semakin kuat.\K
+emstr_003:138407,emstr_003,2209,77547887,"%N012%%h300%In Normal and above, special rules are applied.","%N012%%h300%Pada tingkat Normal ke atas, aturan khusus akan diberlakukan."
+emstr_003:138467,emstr_003,2209,77547947,"Unless you're careful, you'll easily be defeated.","Jika tidak berhati-hati, kalian akan mudah dikalahkan."
+emstr_003:138517,emstr_003,2209,77547997,Take care.\K,Berhati-hatilah.\K
+emstr_003:138530,emstr_003,2209,77548010,%N012%%h300%Each cup consists of three consecutive battles.,%N012%%h300%Setiap piala terdiri dari tiga pertarungan berturut-turut.
+emstr_003:138590,emstr_003,2209,77548070,"If you're victorious, you can get Guild Coins.\K","Jika menang, kalian bisa mendapatkan Koin Guild.\K"
+emstr_003:138639,emstr_003,2209,77548119,%N012%%h300%If you complete all nine cups...,%N012%%h300%Jika kalian berhasil menyelesaikan kesembilan piala...
+emstr_003:138684,emstr_003,2209,77548164,"What's on from there is a secret, %n0A%.","Apa yang menanti setelah itu masih rahasia, %n0A%."
+emstr_003:138725,emstr_003,2209,77548205,You should see the truth with your own eyes.\K,Kalian harus melihat sendiri kebenarannya.\K
+emstr_003:138772,emstr_003,2209,77548252,"%N012%%h300%By the way, the recommended level for each cup is the minimum.","%N012%%h300%Ngomong-ngomong, level yang direkomendasikan untuk setiap piala adalah batas minimum."
+emstr_003:138847,emstr_003,2209,77548327,"If you're not confident in your skills, it's a good idea to train","Jika belum yakin dengan kemampuan kalian, sebaiknya berlatih"
+emstr_003:138913,emstr_003,2209,77548393,until you're satisfied before you try.\K,sampai merasa siap sebelum mencobanya.\K
+emstr_003:138954,emstr_003,2209,77548434,"%N012%%h300%Okay, what do you wanna ask next?%J('02382d)%\K","%N012%%h300%Baiklah, apa lagi yang ingin kalian tanyakan?%J('02382d)%\K"
+emstr_003:139039,emstr_003,2209,77548519,%N012%%h300%Guild Coins can be exchanged for prizes of your choice at the,%N012%%h300%Koin Guild bisa ditukar dengan hadiah pilihan kalian di
+emstr_003:139113,emstr_003,2209,77548593,"Exchanger, who's just the other side of Froot.\K","loket penukaran, tepat di seberang Froot.\K"
+emstr_003:139179,emstr_003,2209,77548659,%N012%%h300%It seems that there are rare items that can only be obtained by ,%N012%%h300%Sepertinya ada barang langka yang hanya bisa diperoleh dengan 
+emstr_003:139256,emstr_003,2209,77548736,exchange. Earn enough coins to empty the Exchanger's inventory.\K,penukaran. Kumpulkan cukup banyak koin untuk menghabiskan seluruh persediaan loket.\K
+emstr_003:139322,emstr_003,2209,77548802,"%N012%%h300%Okay, what do you wanna ask next?%J('02382d)%\K","%N012%%h300%Baiklah, apa lagi yang ingin kalian tanyakan?%J('02382d)%\K"
+emstr_003:139494,emstr_003,2209,77548974,%N012%%h300%Okay!,%N012%%h300%Baik!
+emstr_003:139512,emstr_003,2209,77548992,Now you can participate in the Arena with peace of mind!,Sekarang kalian bisa mengikuti Arena dengan tenang!
+emstr_003:139569,emstr_003,2209,77549049,"I'm looking forward to seeing you participate, %n0A%!\K","Aku menantikan keikutsertaan kalian, %n0A%!\K"
+emstr_003:140104,emstr_003,2209,77549584,"%N012%%h300%If there's something you wanna know, I'll answer anything.","%N012%%h300%Kalau ada yang ingin kalian ketahui, aku akan menjawab apa pun."
+emstr_003:140175,emstr_003,2209,77549655,About the Arena. Or even about me.%J('024b63)%\K,Tentang Arena. Atau bahkan tentang diriku.%J('024b63)%\K
+emstr_003:140234,emstr_003,2209,77549714,%N012%%h300%Leave things to me.,%N012%%h300%Serahkan semuanya kepadaku.
+emstr_003:140266,emstr_003,2209,77549746,"I'll be sure to get the info you want, %n0A%.%J('024b63)%\K","Aku pasti akan mencari informasi yang kalian inginkan, %n0A%.%J('024b63)%\K"
+emstr_003:140336,emstr_003,2209,77549816,"%N012%%h300%I can't think of anything other than you, %n0A%.","%N012%%h300%Tidak ada hal lain yang kupikirkan selain dirimu, %n0A%."
+emstr_003:140397,emstr_003,2209,77549877,"But for your sake, I swear to you that I will be considerate of others","Tetapi demi dirimu, aku berjanji akan berusaha memperhatikan orang lain"
+emstr_003:140468,emstr_003,2209,77549948,as much as I can be.%J('024b63)%\K,sebisa mungkin.%J('024b63)%\K
+emstr_003:140513,emstr_003,2209,77549993,"%N012%%h300%If you want titles, %n0A%, I can think of any number.","%N012%%h300%Kalau kamu menginginkan gelar, %n0A%, aku bisa memikirkan sebanyak apa pun."
+emstr_003:140579,emstr_003,2209,77550059,It'll be well over 100 a day.%J('024b63)%\K,Jumlahnya bisa lebih dari 100 dalam sehari.%J('024b63)%\K
+emstr_003:140633,emstr_003,2209,77550113,"%N012%%h300%When you shot a gaze at me through the window, %n0A%, I thought","%N012%%h300%Saat kamu menatapku dari jendela, %n0A%, aku merasa"
+emstr_003:140709,emstr_003,2209,77550189,my heart had stopped.\K,jantungku seperti berhenti berdetak.\K
+emstr_003:140733,emstr_003,2209,77550213,"%N012%%h300%But... I want you to stop my heart really, %n0A%.","%N012%%h300%Namun... aku ingin kamu benar-benar membuat jantungku berhenti, %n0A%."
+emstr_003:140820,emstr_003,2209,77550300,"%N012%%h300%If it's for you, %n0A%, I'll try to become cuter.%J('024b63)%\K","%N012%%h300%Demi dirimu, %n0A%, aku akan berusaha menjadi lebih manis.%J('024b63)%\K"
+emstr_003:140906,emstr_003,2209,77550386,"%N012%%h300%...I'm gonna protect this place, believing in you, %n0A%.","%N012%%h300%...Aku akan melindungi tempat ini sambil memercayaimu, %n0A%."
+emstr_003:140976,emstr_003,2209,77550456,You go to where you need to.%J('024b63)%\K,Pergilah ke tempat yang harus kamu tuju.%J('024b63)%\K
+emstr_003:141029,emstr_003,2209,77550509,%N012%%h300%%n0A%... Be sure not to push yourself too hard.,%N012%%h300%%n0A%... Jangan memaksakan diri terlalu keras.
+emstr_003:141089,emstr_003,2209,77550569,"...You too, %n1A% and the others.%J('024b63)%\K","...Kamu juga, %n1A% dan yang lainnya.%J('024b63)%\K"
+emstr_003:141147,emstr_003,2209,77550627,"%N012%%h300%If I were a deity, I'd do something to raise your rank immediately...%J('024b63)%\K","%N012%%h300%Andaikan aku seorang dewa, aku akan langsung menaikkan peringkatmu...%J('024b63)%\K"
+emstr_003:141253,emstr_003,2209,77550733,%N012%%h300%The Arena is closed until everything with Ashura is cleared up.,%N012%%h300%Arena ditutup sampai semua masalah terkait Ashura selesai.
+emstr_003:141329,emstr_003,2209,77550809,%n0A%... I'll be waiting for your safe return.%J('024b63)%\K,%n0A%... Aku akan menunggu kepulanganmu dengan selamat.%J('024b63)%\K
+emstr_003:141400,emstr_003,2209,77550880,"%N012%%h300%Just you calling me, %n0A%, makes every part of my body tingle.","%N012%%h300%Hanya dengan mendengar kamu memanggilku, %n0A%, seluruh tubuhku bergetar."
+emstr_003:141476,emstr_003,2209,77550956,It makes me feel like I'm ascending to the heavens.,Rasanya seperti aku sedang naik menuju surga.
+emstr_003:141531,emstr_003,2209,77551011,%N012%%h300%I can't imagine living without you anymore.%J('024b63)%\K,%N012%%h300%Aku tidak bisa lagi membayangkan hidup tanpamu.%J('024b63)%\K
+emstr_003:141611,emstr_003,2209,77551091,"%N012%%h300%The Aragostas are quite strong, as they only appear in the Rank A",%N012%%h300%Aragosta cukup kuat karena hanya muncul di lantai Peringkat A
+emstr_003:141689,emstr_003,2209,77551169,levels. ,saja. 
+emstr_003:141698,emstr_003,2209,77551178,But you guys should be able to defeat them without difficulty.%J('024b63)%\K,Tetapi kalian seharusnya bisa mengalahkannya tanpa kesulitan.%J('024b63)%\K
+emstr_003:141785,emstr_003,2209,77551265,%N012%%h300%The operations of the Guild and the Arena have been temporarily ,%N012%%h300%Kegiatan Guild dan Arena untuk sementara 
+emstr_003:141862,emstr_003,2209,77551342,suspended.,dihentikan.
+emstr_003:141873,emstr_003,2209,77551353,Let's do all we can to deal with visitors.%J('024b63)%\K,Mari kita lakukan yang terbaik untuk membantu para pengunjung.%J('024b63)%\K
+emstr_003:141940,emstr_003,2209,77551420,"%N012%%h300%I heard that someone who's like a younger sister to you has showed up, ","%N012%%h300%Aku dengar seseorang yang seperti adik perempuan bagimu datang, "
+emstr_003:142024,emstr_003,2209,77551504,"%n0A%. Is that true? Who's more important, her or me? ","%n0A%. Benarkah? Siapa yang lebih penting, dia atau aku? "
+emstr_003:142079,emstr_003,2209,77551559,"Me, of course. If not...%J('024b63)%\K",Tentu saja aku. Kalau tidak...%J('024b63)%\K
+emstr_003:142128,emstr_003,2209,77551608,"%N012%%h300%Of course, we'll be sad if anyone in the party goes missing, not just","%N012%%h300%Tentu saja, kami akan sedih jika ada anggota kelompok yang menghilang, siapa pun itu."
+emstr_003:142217,emstr_003,2209,77551697,"Be sure to come back safely, all of you.%J('024b63)%\K",Kalian semua harus kembali dengan selamat.%J('024b63)%\K
+emstr_003:142282,emstr_003,2209,77551762,%N012%%h300%All of the Demons in town felt the power of the Overlord from that,%N012%%h300%Semua Iblis di kota merasakan kekuatan Overlord dari kastel itu.
+emstr_003:142361,emstr_003,2209,77551841,"castle. I didn't think you'd have lost, %n0A%...","Aku tidak menyangka kamu akan kalah, %n0A%..."
+emstr_003:142410,emstr_003,2209,77551890,But I was really relieved when I saw you.%J('024b63)%\K,Tetapi aku benar-benar lega saat melihatmu.%J('024b63)%\K
+emstr_003:142476,emstr_003,2209,77551956,"%N012%%h300%Even if he's a former Hero, you guys should have no problem.","%N012%%h300%Meski dia mantan Pahlawan, kalian seharusnya tidak akan kesulitan."
+emstr_003:142549,emstr_003,2209,77552029,"After all, you have %n0A% with you!%J('024b63)%\K","Bagaimanapun, %n0A% ada bersama kalian!%J('024b63)%\K"
+emstr_003:142628,emstr_003,2209,77552108,I'm waiting for the victory party and the wedding ceremony.%J('024b63)%\K,Aku menantikan pesta kemenangan dan upacara pernikahan.%J('024b63)%\K
+emstr_003:142712,emstr_003,2209,77552192,"%N012%%h300%Ahh... You're divine today too, %n0A%!%J('024b63)%\K","%N012%%h300%Ahh... Hari ini pun kamu tampak memesona, %n0A%!%J('024b63)%\K"
+emstr_003:142840,emstr_003,2209,77552320,%N070%%h300%The content of the Rank E exam is the investigation of property damage ,%N070%%h300%Isi ujian Peringkat E adalah menyelidiki insiden kerusakan properti 
+emstr_003:142924,emstr_003,2209,77552404,incidents.,dan berbagai kasus sejenis.
+emstr_003:142935,emstr_003,2209,77552415,"When there's some progress, make a report.\E",Laporkan jika ada perkembangan.\E
 emstr_003:143009,emstr_003,2209,77552489,%N070%%h300%The content of the exam for Rank D is 'victory over a specified monster'.,
 emstr_003:143095,emstr_003,2209,77552575,"Find a Rutile, a monster that appears in Area 3 of Zircon Forest, ",
 emstr_003:143162,emstr_003,2209,77552642,and be victorious in the battle.\K,
@@ -2431,7 +2431,7 @@ emstr_003:148280,emstr_003,2209,77557760,"said you were from, %n0A%.\K",
 emstr_003:148309,emstr_003,2209,77557789,%N005%%l2050001%It's spread quickly because it has a good ring to it.,
 emstr_003:148379,emstr_003,2209,77557859,And I also told the people who visited the Guild...\K,
 emstr_003:148453,emstr_003,2209,77557933,%N005%%l2050402%What are we gonna do?\K,
-emstr_003:148533,emstr_003,2209,77558013,%N012%%h300%Leave things to me.,
+emstr_003:148533,emstr_003,2209,77558013,%N012%%h300%Leave things to me.,%N012%%h300%Serahkan semuanya kepadaku.
 emstr_003:148565,emstr_003,2209,77558045,Let's erase the memories of those who know that title.\K,
 emstr_003:148667,emstr_003,2209,77558147,%N000%%l2010302%You're definitely thinking about something dangerous. ,
 emstr_003:148738,emstr_003,2209,77558218,"Rejected, rejected.\K",
@@ -14003,7 +14003,7 @@ emstr_029:003596,emstr_029,2443,83424180,That's right.\K,
 emstr_029:003612,emstr_029,2443,83424196,%N010%%h300%But that was some ability.,
 emstr_029:003651,emstr_029,2443,83424235,You've got so much stronger than in the Rank S exam.\K,
 emstr_029:003706,emstr_029,2443,83424290,"%N010%%h300%You guys can aim for even higher, I'd say.",
-emstr_029:003761,emstr_029,2443,83424345,I'm looking forward to it.\K,
+emstr_029:003761,emstr_029,2443,83424345,I'm looking forward to it.\K,Aku menantikannya.\K
 emstr_029:003790,emstr_029,2443,83424374,"%N001%%l2020001%Yeah, thank you.\K",
 emstr_029:003825,emstr_029,2443,83424409,"%N010%%h300%Anyway, let me give you the present I promised.\K",
 emstr_029:003918,emstr_029,2443,83424502,%N003%%l6040501%Yippee! I'm so excited!%J('002e12)%\K,
@@ -14059,7 +14059,7 @@ emstr_029:007066,emstr_029,2443,83427650,%G0%%Y1%Magistone x600 received!%J('003
 emstr_029:007123,emstr_029,2443,83427707,%N010%%h300%I still have other presents.\K,
 emstr_029:007166,emstr_029,2443,83427750,%N010%%h300%The difficulty level... Is that what it's called?,
 emstr_029:007228,emstr_029,2443,83427812,"Change it, and come and challenge yourselves again.",
-emstr_029:007280,emstr_029,2443,83427864,I'm looking forward to it.\K,
+emstr_029:007280,emstr_029,2443,83427864,I'm looking forward to it.\K,Aku menantikannya.\K
 emstr_029:007309,emstr_029,2443,83427893,"%N001%%l2020001%Yeah, we'll do that.\K",
 emstr_029:007414,emstr_029,2443,83427998,"%N010%%h300%Oh, you've gained all the medals, have you.",
 emstr_029:007470,emstr_029,2443,83428054,Impressive ability.\K,
