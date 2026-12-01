@@ -1825,205 +1825,205 @@ emstr_003:102279,emstr_003,2209,77511759,%N055%%l2050501%A base for you just one
 emstr_003:102349,emstr_003,2209,77511829,"You're gonna decide right away to become a member, aren't you! ","Kalian pasti langsung memutuskan untuk menjadi anggota sekarang, kan! "
 emstr_003:102413,emstr_003,2209,77511893,Aren't you? *jump*\K,"Benar, kan? *lompat*\K"
 emstr_003:102434,emstr_003,2209,77511914,%N000%%l2011104%There's something strange about you being that desperate.,%N000%%l2011104%Ada yang aneh dengan caramu begitu mati-matian.
-emstr_003:102508,emstr_003,2209,77511988,Is there something you're hiding?\K,
-emstr_003:102559,emstr_003,2209,77512039,%N055%%l2051004%Of course not!,
-emstr_003:102590,emstr_003,2209,77512070,I really have a problem!\K,
-emstr_003:102633,emstr_003,2209,77512113,%N001%%l2020003%Please calm down.,
-emstr_003:102667,emstr_003,2209,77512147,First I'd like to check something.,
-emstr_003:102702,emstr_003,2209,77512182,Are you definitely the granddaughter of the Lord?\K,
-emstr_003:102754,emstr_003,2209,77512234,"%N005%%l2051400%Yeah. I'm Froot, the granddaughter of Lord Sanshin.",
-emstr_003:102822,emstr_003,2209,77512302,"I'm the Guild Chief, and the Lord's representative. *jump*\K",
-emstr_003:102895,emstr_003,2209,77512375,"%N000%%l2010306%(The Lord's granddaughter, dressed like that and with that jump... ",
-emstr_003:102979,emstr_003,2209,77512459,It makes me uneasy.)\K,
-emstr_003:103002,emstr_003,2209,77512482,%N001%%l2020002%Guild Chief.,
-emstr_003:103031,emstr_003,2209,77512511,Please tell us about the recent achievements of this Guild.,
-emstr_003:103091,emstr_003,2209,77512571,"If you don't have many quests, it could be a problem.\K",
-emstr_003:103161,emstr_003,2209,77512641,%N005%%l2050006%...There are quests.\K,
-emstr_003:103200,emstr_003,2209,77512680,"%N005%%l2050703%However, since the number of members is small, and they don't actively",
-emstr_003:103287,emstr_003,2209,77512767,"accept quests, the clients tend to give up and recruit again in ",
-emstr_003:103352,emstr_003,2209,77512832,another territory.\K,
-emstr_003:103387,emstr_003,2209,77512867,%N000%%l2011103%Isn't it that the awards are too low?\K,
-emstr_003:103443,emstr_003,2209,77512923,%N005%%l2050304%They're set at an average value.,
-emstr_003:103492,emstr_003,2209,77512972,"The mercenaries aren't satisfied with that, and so the deal gets ",
-emstr_003:103570,emstr_003,2209,77513050,%N000%%l2010304%So there are selfish mercenaries too.\K,
-emstr_003:103626,emstr_003,2209,77513106,"%N005%%l2050704%That's why I followed the townspeople's advice, and tried adding",
-emstr_003:103707,emstr_003,2209,77513187,"perks and acting like a rabbit, but it's had no effect at all.",
-emstr_003:103815,emstr_003,2209,77513295,%N001%%l2020800%Is that so?\K,
-emstr_003:103845,emstr_003,2209,77513325,"%N001%%l2020002%First of all, would you please stop jumping like that?",
-emstr_003:103916,emstr_003,2209,77513396,It's making the conversation difficult.\K,
-emstr_003:103972,emstr_003,2209,77513452,%N005%%l2050707%Uh... I understand.\K,
-emstr_003:104010,emstr_003,2209,77513490,%N000%%l2010004%You can take the ears off too.\K,
-emstr_003:104059,emstr_003,2209,77513539,%N005%%l2051203%I'd love to be able to do that...,
-emstr_003:104109,emstr_003,2209,77513589,"But they're attached with a strong glue, and they can't be removed.\K",
-emstr_003:104179,emstr_003,2209,77513659,"%N000%%l2010900%...It's obvious that you're very passionate about your work, Froot.\K",
-emstr_003:104277,emstr_003,2209,77513757,%N001%%l2020004%I'll join the Guild here.\K,
-emstr_003:104361,emstr_003,2209,77513841,"%N001%%l2021300%For personal reasons, I have to raise my Guild Rank as quickly as",
-emstr_003:104443,emstr_003,2209,77513923,"possible. Since there are few members, I can complete the promotion ",
-emstr_003:104512,emstr_003,2209,77513992,exams quickly.\K,
-emstr_003:104529,emstr_003,2209,77514009,"%N001%%l2020003%As for the number of quests, if it's known that there are people ",
-emstr_003:104611,emstr_003,2209,77514091,"who'll take them on, they should increase naturally.\K",
-emstr_003:104666,emstr_003,2209,77514146,"%N001%%l2020800%(And what's more, here there's...)\K",
-emstr_003:104747,emstr_003,2209,77514227,"%N001%%l2020003%What are you gonna do, %n0A%?\K",
-emstr_003:104811,emstr_003,2209,77514291,"%N000%%l2010001%If you say so, %n1A%, I don't think it'll be a problem for me either.",
-emstr_003:104897,emstr_003,2209,77514377,I'll become a member here.\K,
-emstr_003:104940,emstr_003,2209,77514420,%N005%%l2050501%Great!,
-emstr_003:104963,emstr_003,2209,77514443,Thank you!\K,
-emstr_003:104976,emstr_003,2209,77514456,"%N005%%l2050201%Okay then, let me register you both before you change your minds.",
-emstr_003:105058,emstr_003,2209,77514538,Please tell me your names.\K,
-emstr_003:105160,emstr_003,2209,77514640,%N000%%l2010003%My name is %n0A%.\K,
-emstr_003:105302,emstr_003,2209,77514782,"%N000%%l2010410%Ah, that's a computer!\K",
-emstr_003:105359,emstr_003,2209,77514839,%N001%%l2020004%Do you know of computers?\K,
-emstr_003:105414,emstr_003,2209,77514894,%N000%%l2010002%Of course I know of them! They're from the world I was in before!,
-emstr_003:105496,emstr_003,2209,77514976,But why are they in the middle of a fantasy world...?\K,
-emstr_003:105595,emstr_003,2209,77515075,"%N005%%l2050001%You're a reincarnated person, %n0A%, aren't you.",
-emstr_003:105660,emstr_003,2209,77515140,This was made long ago by reincarnated person using a Passive.,
-emstr_003:105723,emstr_003,2209,77515203,The info in the Guild is all managed on computers.\K,
-emstr_003:105786,emstr_003,2209,77515266,%N000%%l2010404%Wow. What's the energy source?\K,
-emstr_003:105880,emstr_003,2209,77515360,%N005%%l2050000%Electricity.,
-emstr_003:105909,emstr_003,2209,77515389,You rub the board next to it...\K,
-emstr_003:106035,emstr_003,2209,77515515,%c(MSG_UP=1)%%N999%%h300%%G0%*crackle* *crackle*\K,
-emstr_003:106183,emstr_003,2209,77515663,%N005%%l2050305%...Like that.\K,
-emstr_003:106215,emstr_003,2209,77515695,%N000%%l2010900%(Static electricity...)\K,
-emstr_003:106296,emstr_003,2209,77515776,Let her dispose of that Guild Card for you.,
-emstr_003:106340,emstr_003,2209,77515820,There's no benefit in keeping it.\K,
-emstr_003:106676,emstr_003,2209,77516156,%N001%%l2020003%It's something that %n0A%'s body before his reincarnation had.,
-emstr_003:106755,emstr_003,2209,77516235,There's no problem with %n0A% himself.\K,
-emstr_003:106812,emstr_003,2209,77516292,%N005%%l2050901%That's a relief. I thought he was someone dangerous.\K,
-emstr_003:106938,emstr_003,2209,77516418,"%N005%%l2050001%Okay, that's all done.%i(4,012,1)%\K",
-emstr_003:107090,emstr_003,2209,77516570,%M201%%c(MSG_UP=1)%%N999%%h300%%G0%%C7%Formal Guild Card%C0% received!\K,
-emstr_003:107163,emstr_003,2209,77516643,"%N000%%l2010406%This is a real Guild Card, is it.",
-emstr_003:107226,emstr_003,2209,77516706,%N005%%l2050001%Guild Rank.,
-emstr_003:107254,emstr_003,2209,77516734,It's a value that shows the person's ability.\K,
-emstr_003:107302,emstr_003,2209,77516782,"%N005%%l2051304%You start from F, and progress through E to A.",
-emstr_003:107365,emstr_003,2209,77516845,"In the end, you can raise your rank to S.\K",
-emstr_003:107425,emstr_003,2209,77516905,"%N001%%l2020004%To raise your rank, it's necessary to build up points through quests",
-emstr_003:107510,emstr_003,2209,77516990,and so on.\K,
-emstr_003:107523,emstr_003,2209,77517003,"%N001%%l2020003%When you build up points to the standard value, you can take a",
-emstr_003:107602,emstr_003,2209,77517082,promotion exam at the Guild you belong to.,
-emstr_003:107645,emstr_003,2209,77517125,"If you pass, your rank goes up.\K",
-emstr_003:107679,emstr_003,2209,77517159,"%N005%%l2050001%As your rank rises, the quests you can take on increase, and you can",
-emstr_003:107764,emstr_003,2209,77517244,go to deeper levels in the Dungeon.\K,
-emstr_003:107802,emstr_003,2209,77517282,%N000%%l2010001%I see.,
-emstr_003:107825,emstr_003,2209,77517305,"If F is the beginner rank, to make my living as a mercenary, it would",
-emstr_003:107895,emstr_003,2209,77517375,be good to raise my rank to a certain extent.\K,
-emstr_003:107943,emstr_003,2209,77517423,%N005%%l2050005%That's correct.\K,
-emstr_003:107977,emstr_003,2209,77517457,%N005%%l2050000%You can take on and report quests here.,
-emstr_003:108033,emstr_003,2209,77517513,"There aren't any quests I can tell you about yet, but I'll arrange",
-emstr_003:108100,emstr_003,2209,77517580,things so that I can introduce one to you by the end of the day.\K,
-emstr_003:108167,emstr_003,2209,77517647,"%N005%%l2050101%Ah, yeah.",
-emstr_003:108193,emstr_003,2209,77517673,"When you complete a quest, in addition to Guild Points you'll receive",
-emstr_003:108263,emstr_003,2209,77517743,things called Guild Coins as an award.\K,
-emstr_003:108316,emstr_003,2209,77517796,%N005%%l2050105%The Guild Coins you build up can be exchanged for a prize of your,
-emstr_003:108398,emstr_003,2209,77517878,choice at the counter on your right.,
-emstr_003:108450,emstr_003,2209,77517930,"%N005%%l2050004%And you guys are gonna act as a party, right?",
-emstr_003:108512,emstr_003,2209,77517992,"In that case, you'll build up Guild Points for the party, so you'll",
-emstr_003:108580,emstr_003,2209,77518060,need to register a party name.\K,
-emstr_003:108613,emstr_003,2209,77518093,%N005%%l2050001%What are you gonna choose for a name?\K,
-emstr_003:108669,emstr_003,2209,77518149,%N000%%l2011104%I need time to decide...\K,
-emstr_003:108724,emstr_003,2209,77518204,"%N001%%l2020800%In that case, I've already decided.\K",
-emstr_003:108794,emstr_003,2209,77518274,%N001%%l2020003%It's White Pure White White Wing.\K,
-emstr_003:108907,emstr_003,2209,77518387,%N001%%l2021305%It's White Pure White White Wing.\K,
-emstr_003:108981,emstr_003,2209,77518461,"%N000%%l2011502%(That's too long, and there are three 'whites'!)\K",
-emstr_003:109073,emstr_003,2209,77518553,"%N005%%l2050801%Okay, White Pure White White Wing.\K",
-emstr_003:109168,emstr_003,2209,77518648,"%N000%%l2010414%(No, wait.",
-emstr_003:109195,emstr_003,2209,77518675,Am I gonna be called by that party name too?,
-emstr_003:109240,emstr_003,2209,77518720,I wanna be sure to avoid that!)\K,
-emstr_003:109316,emstr_003,2209,77518796,"%N005%%l2050304%Ah, it's too long.",
-emstr_003:109351,emstr_003,2209,77518831,Can't you make it a little shorter?\K,
-emstr_003:109436,emstr_003,2209,77518916,%N001%%l2021603%White Pure White Wing...\K,
-emstr_003:109492,emstr_003,2209,77518972,%N000%%l2010306%(It's no good! I can't leave it to her!,
-emstr_003:109548,emstr_003,2209,77519028,Can't I think of a good idea...?)\K,
-emstr_003:109602,emstr_003,2209,77519082,"%N000%%l2010401%Ah, I know!\K",
-emstr_003:109681,emstr_003,2209,77519161,How about that?\K,
-emstr_003:109715,emstr_003,2209,77519195,%N001%%l2020105%I see.,
-emstr_003:109738,emstr_003,2209,77519218,"I feel it's sorta lacking something, but it's in line with what",
-emstr_003:109824,emstr_003,2209,77519304,"%N001%%l2020001%Guild Chief, we'll go with %n4A%, please.\K",
-emstr_003:109884,emstr_003,2209,77519364,%N005%%l2050501%No problem.\K,
-emstr_003:109989,emstr_003,2209,77519469,"%N005%%l2051400%So finally, let me appraise you, as a perk.\K",
-emstr_003:110200,emstr_003,2209,77519680,%N005%%l2050410%What! Eh! Eh?,
-emstr_003:110230,emstr_003,2209,77519710,"Were you a Sage, %n0A%?\K",
-emstr_003:110256,emstr_003,2209,77519736,%N000%%l2010403%Is that so shocking?\K,
-emstr_003:110309,emstr_003,2209,77519789,"%N005%%l2050402%Yeah, it's shocking!",
-emstr_003:110346,emstr_003,2209,77519826,It's a natural job for becoming a Hero!\K,
-emstr_003:110410,emstr_003,2209,77519890,%N000%%l2010303%Eh... I just wanna spend a normal life.,
-emstr_003:110466,emstr_003,2209,77519946,"Well, I guess it's okay if I don't get involved.\K",
-emstr_003:110531,emstr_003,2209,77520011,%N005%%l2050701%That calmness...,
-emstr_003:110564,emstr_003,2209,77520044,"I guess not knowing is invincibility, in a sense.\K",
-emstr_003:110639,emstr_003,2209,77520119,"%N005%%l2050304%%n1A%... You're a Swordsman, okay.",
-emstr_003:110690,emstr_003,2209,77520170,Oh no. I wanted you to tell me about %n0A% first.\K,
-emstr_003:110798,emstr_003,2209,77520278,%N005%%l2050004%That's it finished.,
-emstr_003:110834,emstr_003,2209,77520314,"You're the same as before, %n1A%.",
-emstr_003:110868,emstr_003,2209,77520348,"It seems that you've learned one Passive, %n0A%.\K",
-emstr_003:111307,emstr_003,2209,77520787,%N005%%l2050001%We call that just now 'Deity's Charity'.,
-emstr_003:111364,emstr_003,2209,77520844,It's always triggered when you learn a Passive.\K,
-emstr_003:111414,emstr_003,2209,77520894,%N005%%l2050204%It can be heard a certain distance from the person.,
-emstr_003:111482,emstr_003,2209,77520962,So be careful if you don't want the people around you to know.\K,
-emstr_003:111599,emstr_003,2209,77521079,"%N005%%l2050404%By the way, what was that Passive just now?",
-emstr_003:111659,emstr_003,2209,77521139,I've never heard of it before.\K,
-emstr_003:111731,emstr_003,2209,77521211,%N000%%l2011706%Hmmm... An always-activated type...? ,
-emstr_003:111785,emstr_003,2209,77521265,It seems to be a high-level Appraising Passive.\K,
-emstr_003:112174,emstr_003,2209,77521654,%N000%%l2010303%*ugh* Private information isn't private at all.\K,
-emstr_003:112328,emstr_003,2209,77521808,"%N000%%l2010004%This Passive is really something, though.\K",
-emstr_003:112388,emstr_003,2209,77521868,%N000%%l2010807%Your job is Guild Chief and Representative of the Lord.,
-emstr_003:112460,emstr_003,2209,77521940,"Your Level is 10, and your status is 'Good'.",
-emstr_003:112505,emstr_003,2209,77521985,I even know that those ears are heavy.\K,
-emstr_003:112687,emstr_003,2209,77522167,%N000%%l2010402%What's wrong?\K,
-emstr_003:112733,emstr_003,2209,77522213,%N005%%l2051002%How could you learn that so easily?\K,
-emstr_003:112801,emstr_003,2209,77522281,%N005%%l2051010%It's mine!,
-emstr_003:112828,emstr_003,2209,77522308,It's my identity!,
-emstr_003:112854,emstr_003,2209,77522334,%N000%%l2011104%Is it enough to cry over?\K,
-emstr_003:112933,emstr_003,2209,77522413,%N001%%l2020003%It's that precious.,
-emstr_003:112969,emstr_003,2209,77522449,"Especially when a Passive is high-level, it's good if there's only ",
-emstr_003:113037,emstr_003,2209,77522517,one person per town with it.\K,
-emstr_003:113068,emstr_003,2209,77522548,"%N001%%l2020005%I've never heard of an always-activated high-level Appraising Passive,",
-emstr_003:113155,emstr_003,2209,77522635,"but you often learn Passives, so it's just right for you.\K",
-emstr_003:113265,emstr_003,2209,77522745,%N000%%l2011306%(But can't this appraising ability narrow down the info ,
-emstr_003:113338,emstr_003,2209,77522818,a little more?)\K,
-emstr_003:113356,emstr_003,2209,77522836,%N000%%l2010807%(Maybe it's a matter of feelings... Hold them in check...)\K,
-emstr_003:113672,emstr_003,2209,77523152,"%N000%%l2010003%(Ah, I guess I can see everything.",
-emstr_003:113723,emstr_003,2209,77523203,I need to think about when I use it...)\K,
-emstr_003:113896,emstr_003,2209,77523376,%N000%%l2010003%Hey.,
-emstr_003:113917,emstr_003,2209,77523397,"Why is your job a Hero, %n1A%?\K",
-emstr_003:113964,emstr_003,2209,77523444,%N001%%l2020403%...How come...? How could you...?\K,
-emstr_003:114016,emstr_003,2209,77523496,"%N000%%l2010006%How...? Well, that's what I could see.\K",
-emstr_003:114091,emstr_003,2209,77523571,%N001%%l2020202%That's impossible!\K,
-emstr_003:114235,emstr_003,2209,77523715,%N005%%l2050901%*haha* *hahahaha*\K,
-emstr_003:114297,emstr_003,2209,77523777,%N005%%l2051101%After all that fuss.,
-emstr_003:114334,emstr_003,2209,77523814,"Your Appraising Passive is nothing that special after all, is it,",
-emstr_003:114409,emstr_003,2209,77523889,"%N005%%l2050301%You must be pretty kind, %n1A%, to go along with a joke like that.",
-emstr_003:114509,emstr_003,2209,77523989,%N001%%l2020202%It's not a joke!,
-emstr_003:114542,emstr_003,2209,77524022,I really am...!\K,
-emstr_003:114576,emstr_003,2209,77524056,"%N005%%l2051101%I mean, there are already three Heroes, right?",
-emstr_003:114639,emstr_003,2209,77524119,There's no way there'd be a fourth.\K,
-emstr_003:114732,emstr_003,2209,77524212,%N001%%l2020203%Please come with me.\K,
-emstr_003:115088,emstr_003,2209,77524568,"%N000%%l2010402%What's wrong, all of a sudden?\K",emstr_003:115201,emstr_003,2209,77524681,"I'd kept it hidden until now, but I'm one of those three Heroes.\K",
-emstr_003:115268,emstr_003,2209,77524748,%N000%%l2010006%...Yeah. That's what I could see of you.\K,
-emstr_003:115327,emstr_003,2209,77524807,%N001%%l2020302%That's what's strange.\K,
-emstr_003:115368,emstr_003,2209,77524848,"%N001%%l2020003%To fool the Overlord's Army, the job of a Hero should be unable to be",
-emstr_003:115454,emstr_003,2209,77524934,seen even with high-level appraising.\K,
-emstr_003:115494,emstr_003,2209,77524974,"%N001%%l2020002%So unless the Hero chooses to reveal it themselves, only other Heroes",
-emstr_003:115580,emstr_003,2209,77525060,should be able to know that fact.\K,
-emstr_003:115616,emstr_003,2209,77525096,"%N001%%l2020803%Even so, you were able to see that.\K",
-emstr_003:115758,emstr_003,2209,77525238,Please be my ally.\K,
-emstr_003:115779,emstr_003,2209,77525259,"%N001%%l2020202%Not as a mercenary, but as a member of the party of Heroes.\K",
-emstr_003:115883,emstr_003,2209,77525363,%N000%%l2010402%No way!\K,
-emstr_003:115971,emstr_003,2209,77525451,%N001%%l2020302%I understand that this is not what you want.,
-emstr_003:116032,emstr_003,2209,77525512,"Really, I didn't want to get you involved either.\K",
-emstr_003:116084,emstr_003,2209,77525564,%N001%%l2020203%But you can see through us as Heroes.,
-emstr_003:116138,emstr_003,2209,77525618,It's dangerous to leave you alone.\K,
-emstr_003:116175,emstr_003,2209,77525655,%N001%%l2021300%I'm not doubting you.,
-emstr_003:116213,emstr_003,2209,77525693,"However, since you are unfamiliar with this world, there is the",
-emstr_003:116277,emstr_003,2209,77525757,possibility that you may unintentionally leak information.\K,
-emstr_003:116338,emstr_003,2209,77525818,"%N001%%l2020804%And if the Overlord's Army finds out about this, you will be captured",
-emstr_003:116424,emstr_003,2209,77525904,and used.\K,
-emstr_003:116436,emstr_003,2209,77525916,%N001%%l2020206%You'll become a tool for finding and killing Heroes.\K,
-emstr_003:116507,emstr_003,2209,77525987,%N001%%l2020302%I don't want you to end up like that.\K,
-emstr_003:116585,emstr_003,2209,77526065,%N001%%l2020203%Just lend a hand a little. That'll be enough.,
-emstr_003:116647,emstr_003,2209,77526127,"Whatever happens, I'll be sure to protect you.\K",
-emstr_003:116714,emstr_003,2209,77526194,%N001%%l2020302%So please...\K,
-emstr_003:116745,emstr_003,2209,77526225,%N000%%l2010706%(I'm sure that %n1A% really is worried about me.,
-emstr_003:116810,emstr_003,2209,77526290,She's gone that far for me.,
-emstr_003:116838,emstr_003,2209,77526318,I don't wanna just ignore her feelings.)\K,
+emstr_003:102508,emstr_003,2209,77511988,Is there something you're hiding?\K,Ada sesuatu yang kamu sembunyikan?\K
+emstr_003:102559,emstr_003,2209,77512039,%N055%%l2051004%Of course not!,%N055%%l2051004%Tentu tidak!
+emstr_003:102590,emstr_003,2209,77512070,I really have a problem!\K,Aku benar-benar punya masalah!\K
+emstr_003:102633,emstr_003,2209,77512113,%N001%%l2020003%Please calm down.,%N001%%l2020003%Tenang dulu.
+emstr_003:102667,emstr_003,2209,77512147,First I'd like to check something.,"Pertama, aku ingin memastikan sesuatu."
+emstr_003:102702,emstr_003,2209,77512182,Are you definitely the granddaughter of the Lord?\K,Kamu benar-benar cucu Lord?\K
+emstr_003:102754,emstr_003,2209,77512234,"%N005%%l2051400%Yeah. I'm Froot, the granddaughter of Lord Sanshin.","%N005%%l2051400%Benar. Aku Froot, cucu Lord Sanshin."
+emstr_003:102822,emstr_003,2209,77512302,"I'm the Guild Chief, and the Lord's representative. *jump*\K",Aku Kepala Guild sekaligus wakil Lord. *lompat*\K
+emstr_003:102895,emstr_003,2209,77512375,"%N000%%l2010306%(The Lord's granddaughter, dressed like that and with that jump... ","%N000%%l2010306%(Cucu Lord, berpakaian seperti itu dan terus melompat... "
+emstr_003:102979,emstr_003,2209,77512459,It makes me uneasy.)\K,Entah kenapa aku jadi gelisah.)\K
+emstr_003:103002,emstr_003,2209,77512482,%N001%%l2020002%Guild Chief.,%N001%%l2020002%Kepala Guild.
+emstr_003:103031,emstr_003,2209,77512511,Please tell us about the recent achievements of this Guild.,Tolong ceritakan pencapaian terbaru Guild ini.
+emstr_003:103091,emstr_003,2209,77512571,"If you don't have many quests, it could be a problem.\K","Kalau quest yang tersedia sedikit, itu bisa menjadi masalah.\K"
+emstr_003:103161,emstr_003,2209,77512641,%N005%%l2050006%...There are quests.\K,%N005%%l2050006%...Quest memang ada.\K
+emstr_003:103200,emstr_003,2209,77512680,"%N005%%l2050703%However, since the number of members is small, and they don't actively","%N005%%l2050703%Namun, karena jumlah anggotanya sedikit dan mereka tidak terlalu aktif"
+emstr_003:103287,emstr_003,2209,77512767,"accept quests, the clients tend to give up and recruit again in ","menerima quest, para klien biasanya menyerah lalu mencari anggota lagi di "
+emstr_003:103352,emstr_003,2209,77512832,another territory.\K,Wilayah lain.\K
+emstr_003:103387,emstr_003,2209,77512867,%N000%%l2011103%Isn't it that the awards are too low?\K,%N000%%l2011103%Bukankah hadiahnya terlalu kecil?\K
+emstr_003:103443,emstr_003,2209,77512923,%N005%%l2050304%They're set at an average value.,%N005%%l2050304%Nilainya sudah ditetapkan berdasarkan rata-rata.
+emstr_003:103492,emstr_003,2209,77512972,"The mercenaries aren't satisfied with that, and so the deal gets ","Para tentara bayaran tidak puas dengan jumlah itu, sehingga kesepakatannya batal."
+emstr_003:103570,emstr_003,2209,77513050,%N000%%l2010304%So there are selfish mercenaries too.\K,%N000%%l2010304%Jadi ada juga tentara bayaran yang egois.\K
+emstr_003:103626,emstr_003,2209,77513106,"%N005%%l2050704%That's why I followed the townspeople's advice, and tried adding",%N005%%l2050704%Karena itu aku mengikuti saran warga kota dan mencoba menambahkan
+emstr_003:103707,emstr_003,2209,77513187,"perks and acting like a rabbit, but it's had no effect at all.","bonus serta bertingkah seperti kelinci, tetapi sama sekali tidak berhasil."
+emstr_003:103815,emstr_003,2209,77513295,%N001%%l2020800%Is that so?\K,%N001%%l2020800%Begitukah?\K
+emstr_003:103845,emstr_003,2209,77513325,"%N001%%l2020002%First of all, would you please stop jumping like that?","%N001%%l2020002%Pertama-tama, bisakah kamu berhenti melompat seperti itu?"
+emstr_003:103916,emstr_003,2209,77513396,It's making the conversation difficult.\K,Itu membuat percakapan jadi sulit.\K
+emstr_003:103972,emstr_003,2209,77513452,%N005%%l2050707%Uh... I understand.\K,%N005%%l2050707%Eh... Baiklah.\K
+emstr_003:104010,emstr_003,2209,77513490,%N000%%l2010004%You can take the ears off too.\K,%N000%%l2010004%Kamu juga bisa melepas telinganya.\K
+emstr_003:104059,emstr_003,2209,77513539,%N005%%l2051203%I'd love to be able to do that...,%N005%%l2051203%Andai saja aku bisa...
+emstr_003:104109,emstr_003,2209,77513589,"But they're attached with a strong glue, and they can't be removed.\K","Tapi telinga ini direkatkan dengan lem yang kuat, jadi tidak bisa dilepas.\K"
+emstr_003:104179,emstr_003,2209,77513659,"%N000%%l2010900%...It's obvious that you're very passionate about your work, Froot.\K","%N000%%l2010900%...Jelas sekali kamu sangat bersemangat menjalankan tugasmu, Froot.\K"
+emstr_003:104277,emstr_003,2209,77513757,%N001%%l2020004%I'll join the Guild here.\K,%N001%%l2020004%Aku akan bergabung dengan Guild ini.\K
+emstr_003:104361,emstr_003,2209,77513841,"%N001%%l2021300%For personal reasons, I have to raise my Guild Rank as quickly as",%N001%%l2021300%Ada urusan pribadi yang mengharuskanku menaikkan Peringkat Guild secepat
+emstr_003:104443,emstr_003,2209,77513923,"possible. Since there are few members, I can complete the promotion ","mungkin. Karena jumlah anggotanya sedikit, aku bisa menyelesaikan ujian kenaikan "
+emstr_003:104512,emstr_003,2209,77513992,exams quickly.\K,peringkat dengan cepat.\K
+emstr_003:104529,emstr_003,2209,77514009,"%N001%%l2020003%As for the number of quests, if it's known that there are people ","%N001%%l2020003%Untuk jumlah quest, kalau orang-orang tahu ada anggota yang bersedia"
+emstr_003:104611,emstr_003,2209,77514091,"who'll take them on, they should increase naturally.\K","menerimanya, jumlah quest seharusnya bertambah dengan sendirinya.\K"
+emstr_003:104666,emstr_003,2209,77514146,"%N001%%l2020800%(And what's more, here there's...)\K","%N001%%l2020800%(Dan terlebih lagi, di sini ada...)\K"
+emstr_003:104747,emstr_003,2209,77514227,"%N001%%l2020003%What are you gonna do, %n0A%?\K","%N001%%l2020003%Bagaimana menurutmu, %n0A%?\K"
+emstr_003:104811,emstr_003,2209,77514291,"%N000%%l2010001%If you say so, %n1A%, I don't think it'll be a problem for me either.","%N000%%l2010001%Kalau kamu bilang begitu, %n1A%, kurasa aku juga tidak keberatan."
+emstr_003:104897,emstr_003,2209,77514377,I'll become a member here.\K,Aku akan menjadi anggota di sini.\K
+emstr_003:104940,emstr_003,2209,77514420,%N005%%l2050501%Great!,%N005%%l2050501%Bagus!
+emstr_003:104963,emstr_003,2209,77514443,Thank you!\K,Terima kasih!\K
+emstr_003:104976,emstr_003,2209,77514456,"%N005%%l2050201%Okay then, let me register you both before you change your minds.","%N005%%l2050201%Kalau begitu, akan kudaftarkan kalian berdua sebelum berubah pikiran."
+emstr_003:105058,emstr_003,2209,77514538,Please tell me your names.\K,Silakan sebutkan nama kalian.\K
+emstr_003:105160,emstr_003,2209,77514640,%N000%%l2010003%My name is %n0A%.\K,%N000%%l2010003%Namaku %n0A%.\K
+emstr_003:105302,emstr_003,2209,77514782,"%N000%%l2010410%Ah, that's a computer!\K","%N000%%l2010410%Ah, itu komputer!\K"
+emstr_003:105359,emstr_003,2209,77514839,%N001%%l2020004%Do you know of computers?\K,%N001%%l2020004%Kamu tahu komputer?\K
+emstr_003:105414,emstr_003,2209,77514894,%N000%%l2010002%Of course I know of them! They're from the world I was in before!,%N000%%l2010002%Tentu saja! Itu berasal dari dunia tempatku hidup sebelumnya!
+emstr_003:105496,emstr_003,2209,77514976,But why are they in the middle of a fantasy world...?\K,Tapi kenapa benda seperti itu ada di tengah dunia fantasi...?\K
+emstr_003:105595,emstr_003,2209,77515075,"%N005%%l2050001%You're a reincarnated person, %n0A%, aren't you.","%N005%%l2050001%Kamu orang yang bereinkarnasi, %n0A%, bukan?"
+emstr_003:105660,emstr_003,2209,77515140,This was made long ago by reincarnated person using a Passive.,Benda ini dibuat sejak lama oleh seseorang yang bereinkarnasi dengan menggunakan skill Pasif.
+emstr_003:105723,emstr_003,2209,77515203,The info in the Guild is all managed on computers.\K,Semua informasi Guild dikelola menggunakan komputer.\K
+emstr_003:105786,emstr_003,2209,77515266,%N000%%l2010404%Wow. What's the energy source?\K,%N000%%l2010404%Wah. Apa sumber energinya?\K
+emstr_003:105880,emstr_003,2209,77515360,%N005%%l2050000%Electricity.,%N005%%l2050000%Listrik.
+emstr_003:105909,emstr_003,2209,77515389,You rub the board next to it...\K,Kamu cukup menggosok papan di sebelahnya...\K
+emstr_003:106035,emstr_003,2209,77515515,%c(MSG_UP=1)%%N999%%h300%%G0%*crackle* *crackle*\K,%c(MSG_UP=1)%%N999%%h300%%G0%*kresek* *kresek*\K
+emstr_003:106183,emstr_003,2209,77515663,%N005%%l2050305%...Like that.\K,%N005%%l2050305%...Seperti itu.\K
+emstr_003:106215,emstr_003,2209,77515695,%N000%%l2010900%(Static electricity...)\K,%N000%%l2010900%(Listrik statis...)\K
+emstr_003:106296,emstr_003,2209,77515776,Let her dispose of that Guild Card for you.,Biarkan dia membuang Kartu Guild itu untukmu.
+emstr_003:106340,emstr_003,2209,77515820,There's no benefit in keeping it.\K,Tidak ada manfaatnya menyimpannya.\K
+emstr_003:106676,emstr_003,2209,77516156,%N001%%l2020003%It's something that %n0A%'s body before his reincarnation had.,%N001%%l2020003%Itu adalah sesuatu yang dimiliki tubuh %n0A% sebelum dia bereinkarnasi.
+emstr_003:106755,emstr_003,2209,77516235,There's no problem with %n0A% himself.\K,Tidak ada masalah dengan %n0A% sendiri.\K
+emstr_003:106812,emstr_003,2209,77516292,%N005%%l2050901%That's a relief. I thought he was someone dangerous.\K,%N005%%l2050901%Syukurlah. Tadinya kupikir dia orang yang berbahaya.\K
+emstr_003:106938,emstr_003,2209,77516418,"%N005%%l2050001%Okay, that's all done.%i(4,012,1)%\K","%N005%%l2050001%Baiklah, semuanya selesai.%i(4,012,1)%\K"
+emstr_003:107090,emstr_003,2209,77516570,%M201%%c(MSG_UP=1)%%N999%%h300%%G0%%C7%Formal Guild Card%C0% received!\K,%M201%%c(MSG_UP=1)%%N999%%h300%%G0%%C7%Kartu Guild Resmi%C0% diterima!\K
+emstr_003:107163,emstr_003,2209,77516643,"%N000%%l2010406%This is a real Guild Card, is it.","%N000%%l2010406%Jadi, ini benar-benar Kartu Guild."
+emstr_003:107226,emstr_003,2209,77516706,%N005%%l2050001%Guild Rank.,%N005%%l2050001%Peringkat Guild.
+emstr_003:107254,emstr_003,2209,77516734,It's a value that shows the person's ability.\K,Itu adalah nilai yang menunjukkan kemampuan seseorang.\K
+emstr_003:107302,emstr_003,2209,77516782,"%N005%%l2051304%You start from F, and progress through E to A.","%N005%%l2051304%Kalian mulai dari F, lalu naik melalui E hingga A."
+emstr_003:107365,emstr_003,2209,77516845,"In the end, you can raise your rank to S.\K","Pada akhirnya, kalian bisa mencapai peringkat S.\K"
+emstr_003:107425,emstr_003,2209,77516905,"%N001%%l2020004%To raise your rank, it's necessary to build up points through quests","%N001%%l2020004%Untuk menaikkan peringkat, kalian perlu mengumpulkan poin melalui quest"
+emstr_003:107510,emstr_003,2209,77516990,and so on.\K,dan kegiatan lainnya.\K
+emstr_003:107523,emstr_003,2209,77517003,"%N001%%l2020003%When you build up points to the standard value, you can take a","%N001%%l2020003%Setelah poin mencapai nilai standar, kalian bisa mengikuti ujian"
+emstr_003:107602,emstr_003,2209,77517082,promotion exam at the Guild you belong to.,kenaikan peringkat di Guild tempat kalian terdaftar.
+emstr_003:107645,emstr_003,2209,77517125,"If you pass, your rank goes up.\K","Jika lulus, peringkat kalian akan naik.\K"
+emstr_003:107679,emstr_003,2209,77517159,"%N005%%l2050001%As your rank rises, the quests you can take on increase, and you can","%N005%%l2050001%Semakin tinggi peringkat kalian, semakin banyak quest yang bisa diambil, dan kalian bisa"
+emstr_003:107764,emstr_003,2209,77517244,go to deeper levels in the Dungeon.\K,masuk lebih dalam ke Dungeon.\K
+emstr_003:107802,emstr_003,2209,77517282,%N000%%l2010001%I see.,%N000%%l2010001%Begitu rupanya.
+emstr_003:107825,emstr_003,2209,77517305,"If F is the beginner rank, to make my living as a mercenary, it would","Jika F adalah peringkat pemula, untuk mencari nafkah sebagai tentara bayaran,"
+emstr_003:107895,emstr_003,2209,77517375,be good to raise my rank to a certain extent.\K,ada baiknya aku menaikkan peringkat sampai tingkat tertentu.\K
+emstr_003:107943,emstr_003,2209,77517423,%N005%%l2050005%That's correct.\K,%N005%%l2050005%Benar sekali.\K
+emstr_003:107977,emstr_003,2209,77517457,%N005%%l2050000%You can take on and report quests here.,%N005%%l2050000%Kalian bisa menerima dan melaporkan penyelesaian quest di sini.
+emstr_003:108033,emstr_003,2209,77517513,"There aren't any quests I can tell you about yet, but I'll arrange","Saat ini belum ada quest yang bisa kutawarkan, tetapi akan kuatur"
+emstr_003:108100,emstr_003,2209,77517580,things so that I can introduce one to you by the end of the day.\K,agar aku bisa memperkenalkan satu quest kepada kalian sebelum hari ini berakhir.\K
+emstr_003:108167,emstr_003,2209,77517647,"%N005%%l2050101%Ah, yeah.","%N005%%l2050101%Ah, ya."
+emstr_003:108193,emstr_003,2209,77517673,"When you complete a quest, in addition to Guild Points you'll receive","Saat menyelesaikan quest, selain Poin Guild kalian juga akan menerima"
+emstr_003:108263,emstr_003,2209,77517743,things called Guild Coins as an award.\K,koin yang disebut Koin Guild sebagai hadiah.\K
+emstr_003:108316,emstr_003,2209,77517796,%N005%%l2050105%The Guild Coins you build up can be exchanged for a prize of your,%N005%%l2050105%Koin Guild yang kalian kumpulkan bisa ditukar dengan hadiah pilihan kalian
+emstr_003:108398,emstr_003,2209,77517878,choice at the counter on your right.,di loket sebelah kanan.
+emstr_003:108450,emstr_003,2209,77517930,"%N005%%l2050004%And you guys are gonna act as a party, right?","%N005%%l2050004%Dan kalian akan beraksi sebagai satu kelompok, bukan?"
+emstr_003:108512,emstr_003,2209,77517992,"In that case, you'll build up Guild Points for the party, so you'll","Kalau begitu, Poin Guild akan dikumpulkan atas nama kelompok, jadi kalian"
+emstr_003:108580,emstr_003,2209,77518060,need to register a party name.\K,perlu mendaftarkan nama kelompok terlebih dahulu.\K
+emstr_003:108613,emstr_003,2209,77518093,%N005%%l2050001%What are you gonna choose for a name?\K,%N005%%l2050001%Nama apa yang akan kalian pilih?\K
+emstr_003:108669,emstr_003,2209,77518149,%N000%%l2011104%I need time to decide...\K,%N000%%l2011104%Aku perlu waktu untuk memikirkannya...\K
+emstr_003:108724,emstr_003,2209,77518204,"%N001%%l2020800%In that case, I've already decided.\K","%N001%%l2020800%Kalau begitu, aku sudah menentukan nama.\K"
+emstr_003:108794,emstr_003,2209,77518274,%N001%%l2020003%It's White Pure White White Wing.\K,%N001%%l2020003%Namanya Sayap Putih Putih Murni Putih.\K
+emstr_003:108907,emstr_003,2209,77518387,%N001%%l2021305%It's White Pure White White Wing.\K,%N001%%l2021305%Namanya Sayap Putih Putih Murni Putih.\K
+emstr_003:108981,emstr_003,2209,77518461,"%N000%%l2011502%(That's too long, and there are three 'whites'!)\K","%N000%%l2011502%(Terlalu panjang, dan ada tiga kata ""putih""!)\K"
+emstr_003:109073,emstr_003,2209,77518553,"%N005%%l2050801%Okay, White Pure White White Wing.\K","%N005%%l2050801%Baiklah, Sayap Putih Putih Murni Putih.\K"
+emstr_003:109168,emstr_003,2209,77518648,"%N000%%l2010414%(No, wait.","%N000%%l2010414%(Tidak, tunggu dulu."
+emstr_003:109195,emstr_003,2209,77518675,Am I gonna be called by that party name too?,Apa aku juga akan dipanggil dengan nama kelompok itu?
+emstr_003:109240,emstr_003,2209,77518720,I wanna be sure to avoid that!)\K,Aku benar-benar ingin menghindari hal itu!)\K
+emstr_003:109316,emstr_003,2209,77518796,"%N005%%l2050304%Ah, it's too long.","%N005%%l2050304%Ah, terlalu panjang."
+emstr_003:109351,emstr_003,2209,77518831,Can't you make it a little shorter?\K,Tidak bisa dibuat sedikit lebih singkat?\K
+emstr_003:109436,emstr_003,2209,77518916,%N001%%l2021603%White Pure White Wing...\K,%N001%%l2021603%Sayap Putih Putih Murni...\K
+emstr_003:109492,emstr_003,2209,77518972,%N000%%l2010306%(It's no good! I can't leave it to her!,%N000%%l2010306%(Tidak bisa begini! Aku tidak bisa menyerahkan keputusan kepadanya!
+emstr_003:109548,emstr_003,2209,77519028,Can't I think of a good idea...?)\K,Tidak bisakah aku memikirkan nama yang lebih bagus...?)\K
+emstr_003:109602,emstr_003,2209,77519082,"%N000%%l2010401%Ah, I know!\K","%N000%%l2010401%Ah, aku tahu!\K"
+emstr_003:109681,emstr_003,2209,77519161,How about that?\K,Bagaimana dengan itu?\K
+emstr_003:109715,emstr_003,2209,77519195,%N001%%l2020105%I see.,%N001%%l2020105%Begitu rupanya.
+emstr_003:109738,emstr_003,2209,77519218,"I feel it's sorta lacking something, but it's in line with what","Rasanya masih ada yang kurang, tetapi nama itu sesuai dengan"
+emstr_003:109824,emstr_003,2209,77519304,"%N001%%l2020001%Guild Chief, we'll go with %n4A%, please.\K","%N001%%l2020001%Kepala Guild, kami akan memakai nama %n4A%.\K"
+emstr_003:109884,emstr_003,2209,77519364,%N005%%l2050501%No problem.\K,%N005%%l2050501%Tidak masalah.\K
+emstr_003:109989,emstr_003,2209,77519469,"%N005%%l2051400%So finally, let me appraise you, as a perk.\K","%N005%%l2051400%Kalau begitu, sebagai bonus terakhir, biar aku menilai kalian.\K"
+emstr_003:110200,emstr_003,2209,77519680,%N005%%l2050410%What! Eh! Eh?,%N005%%l2050410%Apa! Eh! Eh?
+emstr_003:110230,emstr_003,2209,77519710,"Were you a Sage, %n0A%?\K","Kamu seorang Sage, %n0A%?\K"
+emstr_003:110256,emstr_003,2209,77519736,%N000%%l2010403%Is that so shocking?\K,%N000%%l2010403%Memangnya itu mengejutkan?\K
+emstr_003:110309,emstr_003,2209,77519789,"%N005%%l2050402%Yeah, it's shocking!",%N005%%l2050402%Tentu saja mengejutkan!
+emstr_003:110346,emstr_003,2209,77519826,It's a natural job for becoming a Hero!\K,Itu pekerjaan yang cocok untuk menjadi Pahlawan!\K
+emstr_003:110410,emstr_003,2209,77519890,%N000%%l2010303%Eh... I just wanna spend a normal life.,%N000%%l2010303%Eh... Aku hanya ingin menjalani hidup biasa.
+emstr_003:110466,emstr_003,2209,77519946,"Well, I guess it's okay if I don't get involved.\K","Yah, kurasa tidak masalah selama aku tidak terlibat.\K"
+emstr_003:110531,emstr_003,2209,77520011,%N005%%l2050701%That calmness...,%N005%%l2050701%Ketenangan itu...
+emstr_003:110564,emstr_003,2209,77520044,"I guess not knowing is invincibility, in a sense.\K","Kurasa, dalam arti tertentu, ketidaktahuan adalah kekuatan.\K"
+emstr_003:110639,emstr_003,2209,77520119,"%N005%%l2050304%%n1A%... You're a Swordsman, okay.","%N005%%l2050304%%n1A%... Kamu seorang Pendekar Pedang, ya."
+emstr_003:110690,emstr_003,2209,77520170,Oh no. I wanted you to tell me about %n0A% first.\K,"Oh, tidak. Aku ingin menilai %n0A% terlebih dahulu.\K"
+emstr_003:110798,emstr_003,2209,77520278,%N005%%l2050004%That's it finished.,%N005%%l2050004%Sudah selesai.
+emstr_003:110834,emstr_003,2209,77520314,"You're the same as before, %n1A%.","Kamu masih sama seperti sebelumnya, %n1A%."
+emstr_003:110868,emstr_003,2209,77520348,"It seems that you've learned one Passive, %n0A%.\K","Sepertinya kamu telah mempelajari satu skill Pasif, %n0A%.\K"
+emstr_003:111307,emstr_003,2209,77520787,%N005%%l2050001%We call that just now 'Deity's Charity'.,"%N005%%l2050001%Skill yang tadi itu disebut ""Anugerah Sang Dewa""."
+emstr_003:111364,emstr_003,2209,77520844,It's always triggered when you learn a Passive.\K,Skill itu selalu terpicu setiap kali kamu mempelajari skill Pasif.\K
+emstr_003:111414,emstr_003,2209,77520894,%N005%%l2050204%It can be heard a certain distance from the person.,%N005%%l2050204%Suara itu bisa terdengar hingga jarak tertentu dari orang yang mengaktifkannya.
+emstr_003:111482,emstr_003,2209,77520962,So be careful if you don't want the people around you to know.\K,Jadi berhati-hatilah kalau tidak ingin orang-orang di sekitarmu mengetahuinya.\K
+emstr_003:111599,emstr_003,2209,77521079,"%N005%%l2050404%By the way, what was that Passive just now?","%N005%%l2050404%Ngomong-ngomong, skill Pasif apa yang tadi itu?"
+emstr_003:111659,emstr_003,2209,77521139,I've never heard of it before.\K,Aku belum pernah mendengarnya.\K
+emstr_003:111731,emstr_003,2209,77521211,%N000%%l2011706%Hmmm... An always-activated type...? ,%N000%%l2011706%Hmm... Jenis yang selalu aktif...? 
+emstr_003:111785,emstr_003,2209,77521265,It seems to be a high-level Appraising Passive.\K,Sepertinya itu skill Pasif Penilaian tingkat tinggi.\K
+emstr_003:112174,emstr_003,2209,77521654,%N000%%l2010303%*ugh* Private information isn't private at all.\K,%N000%%l2010303%*ugh* Informasi pribadi ternyata sama sekali tidak pribadi.\K
+emstr_003:112328,emstr_003,2209,77521808,"%N000%%l2010004%This Passive is really something, though.\K","%N000%%l2010004%Namun, skill Pasif ini benar-benar luar biasa.\K"
+emstr_003:112388,emstr_003,2209,77521868,%N000%%l2010807%Your job is Guild Chief and Representative of the Lord.,%N000%%l2010807%Pekerjaanmu adalah Kepala Guild dan wakil Lord.
+emstr_003:112460,emstr_003,2209,77521940,"Your Level is 10, and your status is 'Good'.","Level-mu 10, dan statusmu ""Baik""."
+emstr_003:112505,emstr_003,2209,77521985,I even know that those ears are heavy.\K,Aku bahkan tahu telinga itu berat.\K
+emstr_003:112687,emstr_003,2209,77522167,%N000%%l2010402%What's wrong?\K,%N000%%l2010402%Ada apa?\K
+emstr_003:112733,emstr_003,2209,77522213,%N005%%l2051002%How could you learn that so easily?\K,%N005%%l2051002%Bagaimana kamu bisa mempelajarinya semudah itu?\K
+emstr_003:112801,emstr_003,2209,77522281,%N005%%l2051010%It's mine!,%N005%%l2051010%Itu milikku!
+emstr_003:112828,emstr_003,2209,77522308,It's my identity!,Itulah jati diriku!
+emstr_003:112854,emstr_003,2209,77522334,%N000%%l2011104%Is it enough to cry over?\K,%N000%%l2011104%Apa sampai harus menangis karenanya?\K
+emstr_003:112933,emstr_003,2209,77522413,%N001%%l2020003%It's that precious.,%N001%%l2020003%Itu sangat berharga bagiku.
+emstr_003:112969,emstr_003,2209,77522449,"Especially when a Passive is high-level, it's good if there's only ","Terutama untuk skill Pasif tingkat tinggi, sebaiknya hanya ada "
+emstr_003:113037,emstr_003,2209,77522517,one person per town with it.\K,satu orang di setiap kota yang memilikinya.\K
+emstr_003:113068,emstr_003,2209,77522548,"%N001%%l2020005%I've never heard of an always-activated high-level Appraising Passive,","%N001%%l2020005%Aku belum pernah mendengar skill Pasif Penilaian tingkat tinggi yang selalu aktif,"
+emstr_003:113155,emstr_003,2209,77522635,"but you often learn Passives, so it's just right for you.\K","tetapi karena kamu sering mempelajari skill Pasif, kemampuan itu cocok untukmu.\K"
+emstr_003:113265,emstr_003,2209,77522745,%N000%%l2011306%(But can't this appraising ability narrow down the info ,"%N000%%l2011306%(Namun, bukankah kemampuan penilaian ini bisa membatasi informasi "
+emstr_003:113338,emstr_003,2209,77522818,a little more?)\K,agar sedikit lebih spesifik?)\K
+emstr_003:113356,emstr_003,2209,77522836,%N000%%l2010807%(Maybe it's a matter of feelings... Hold them in check...)\K,%N000%%l2010807%(Mungkin ini masalah perasaan... Kendalikan diri...)\K
+emstr_003:113672,emstr_003,2209,77523152,"%N000%%l2010003%(Ah, I guess I can see everything.","%N000%%l2010003%(Ah, sepertinya aku bisa melihat semuanya."
+emstr_003:113723,emstr_003,2209,77523203,I need to think about when I use it...)\K,Aku harus memikirkan kapan sebaiknya menggunakannya...)\K
+emstr_003:113896,emstr_003,2209,77523376,%N000%%l2010003%Hey.,%N000%%l2010003%Hei.
+emstr_003:113917,emstr_003,2209,77523397,"Why is your job a Hero, %n1A%?\K","Kenapa pekerjaanmu adalah Pahlawan, %n1A%?\K"
+emstr_003:113964,emstr_003,2209,77523444,%N001%%l2020403%...How come...? How could you...?\K,%N001%%l2020403%...Bagaimana bisa...? Kenapa kamu tahu...?\K
+emstr_003:114016,emstr_003,2209,77523496,"%N000%%l2010006%How...? Well, that's what I could see.\K","%N000%%l2010006%Bagaimana...? Yah, memang itu yang kulihat.\K"
+emstr_003:114091,emstr_003,2209,77523571,%N001%%l2020202%That's impossible!\K,%N001%%l2020202%Itu tidak mungkin!\K
+emstr_003:114235,emstr_003,2209,77523715,%N005%%l2050901%*haha* *hahahaha*\K,%N005%%l2050901%*haha* *hahahaha*\K
+emstr_003:114297,emstr_003,2209,77523777,%N005%%l2051101%After all that fuss.,%N005%%l2051101%Padahal tadi kamu begitu ribut.
+emstr_003:114334,emstr_003,2209,77523814,"Your Appraising Passive is nothing that special after all, is it,","Ternyata skill Pasif Penilaianmu tidak terlalu istimewa, ya,"
+emstr_003:114409,emstr_003,2209,77523889,"%N005%%l2050301%You must be pretty kind, %n1A%, to go along with a joke like that.","%N005%%l2050301%Kamu pasti baik hati sekali, %n1A%, sampai mau meladeni lelucon seperti itu."
+emstr_003:114509,emstr_003,2209,77523989,%N001%%l2020202%It's not a joke!,%N001%%l2020202%Ini bukan lelucon!
+emstr_003:114542,emstr_003,2209,77524022,I really am...!\K,Aku sungguh...!\K
+emstr_003:114576,emstr_003,2209,77524056,"%N005%%l2051101%I mean, there are already three Heroes, right?","%N005%%l2051101%Maksudku, sudah ada tiga Pahlawan, bukan?"
+emstr_003:114639,emstr_003,2209,77524119,There's no way there'd be a fourth.\K,Tidak mungkin ada Pahlawan keempat.\K
+emstr_003:114732,emstr_003,2209,77524212,%N001%%l2020203%Please come with me.\K,%N001%%l2020203%Ikutlah denganku.\K
+emstr_003:115088,emstr_003,2209,77524568,"%N000%%l2010402%What's wrong, all of a sudden?\K",%N000%%l2010402%Ada apa tiba-tiba?\Kemstr_003:115201,emstr_003,2209,77524681,"I'd kept it hidden until now, but I'm one of those three Heroes.\K","Selama ini kusembunyikan, tetapi aku adalah salah satu dari tiga Pahlawan itu.\K"
+emstr_003:115268,emstr_003,2209,77524748,%N000%%l2010006%...Yeah. That's what I could see of you.\K,%N000%%l2010006%...Ya. Itulah yang kulihat tentang dirimu.\K
+emstr_003:115327,emstr_003,2209,77524807,%N001%%l2020302%That's what's strange.\K,%N001%%l2020302%Justru itu yang aneh.\K
+emstr_003:115368,emstr_003,2209,77524848,"%N001%%l2020003%To fool the Overlord's Army, the job of a Hero should be unable to be","%N001%%l2020003%Untuk mengelabui Tentara Overlord, pekerjaan seorang Pahlawan seharusnya tidak bisa"
+emstr_003:115454,emstr_003,2209,77524934,seen even with high-level appraising.\K,dilihat bahkan dengan kemampuan penilaian tingkat tinggi.\K
+emstr_003:115494,emstr_003,2209,77524974,"%N001%%l2020002%So unless the Hero chooses to reveal it themselves, only other Heroes","%N001%%l2020002%Jadi, kecuali Pahlawan itu sendiri memilih untuk mengungkapkannya, hanya Pahlawan lain"
+emstr_003:115580,emstr_003,2209,77525060,should be able to know that fact.\K,yang seharusnya bisa mengetahui fakta tersebut.\K
+emstr_003:115616,emstr_003,2209,77525096,"%N001%%l2020803%Even so, you were able to see that.\K","%N001%%l2020803%Meski begitu, kamu bisa melihatnya.\K"
+emstr_003:115758,emstr_003,2209,77525238,Please be my ally.\K,Tolong jadilah sekutuku.\K
+emstr_003:115779,emstr_003,2209,77525259,"%N001%%l2020202%Not as a mercenary, but as a member of the party of Heroes.\K","%N001%%l2020202%Bukan sebagai tentara bayaran, melainkan sebagai anggota kelompok Pahlawan.\K"
+emstr_003:115883,emstr_003,2209,77525363,%N000%%l2010402%No way!\K,%N000%%l2010402%Tidak mungkin!\K
+emstr_003:115971,emstr_003,2209,77525451,%N001%%l2020302%I understand that this is not what you want.,%N001%%l2020302%Aku mengerti bahwa ini bukan sesuatu yang kamu inginkan.
+emstr_003:116032,emstr_003,2209,77525512,"Really, I didn't want to get you involved either.\K","Sebenarnya, aku juga tidak ingin melibatkanmu.\K"
+emstr_003:116084,emstr_003,2209,77525564,%N001%%l2020203%But you can see through us as Heroes.,"%N001%%l2020203%Namun, kamu bisa mengetahui identitas kami sebagai Pahlawan."
+emstr_003:116138,emstr_003,2209,77525618,It's dangerous to leave you alone.\K,Terlalu berbahaya jika membiarkanmu sendirian.\K
+emstr_003:116175,emstr_003,2209,77525655,%N001%%l2021300%I'm not doubting you.,%N001%%l2021300%Bukan berarti aku meragukanmu.
+emstr_003:116213,emstr_003,2209,77525693,"However, since you are unfamiliar with this world, there is the","Namun, karena kamu belum terbiasa dengan dunia ini, ada kemungkinan"
+emstr_003:116277,emstr_003,2209,77525757,possibility that you may unintentionally leak information.\K,kamu tanpa sengaja membocorkan informasi.\K
+emstr_003:116338,emstr_003,2209,77525818,"%N001%%l2020804%And if the Overlord's Army finds out about this, you will be captured","%N001%%l2020804%Dan jika Tentara Overlord mengetahui hal ini, kamu akan ditangkap"
+emstr_003:116424,emstr_003,2209,77525904,and used.\K,dan dimanfaatkan.\K
+emstr_003:116436,emstr_003,2209,77525916,%N001%%l2020206%You'll become a tool for finding and killing Heroes.\K,%N001%%l2020206%Kamu akan dijadikan alat untuk menemukan dan membunuh para Pahlawan.\K
+emstr_003:116507,emstr_003,2209,77525987,%N001%%l2020302%I don't want you to end up like that.\K,%N001%%l2020302%Aku tidak ingin hal itu terjadi padamu.\K
+emstr_003:116585,emstr_003,2209,77526065,%N001%%l2020203%Just lend a hand a little. That'll be enough.,%N001%%l2020203%Bantu kami sedikit saja. Itu sudah cukup.
+emstr_003:116647,emstr_003,2209,77526127,"Whatever happens, I'll be sure to protect you.\K","Apa pun yang terjadi, aku pasti akan melindungimu.\K"
+emstr_003:116714,emstr_003,2209,77526194,%N001%%l2020302%So please...\K,"%N001%%l2020302%Jadi, kumohon...\K"
+emstr_003:116745,emstr_003,2209,77526225,%N000%%l2010706%(I'm sure that %n1A% really is worried about me.,%N000%%l2010706%(Aku yakin %n1A% benar-benar mengkhawatirkanku.
+emstr_003:116810,emstr_003,2209,77526290,She's gone that far for me.,Dia sudah melakukan sejauh itu demi diriku.
+emstr_003:116838,emstr_003,2209,77526318,I don't wanna just ignore her feelings.)\K,Aku tidak ingin mengabaikan perasaannya begitu saja.)\K
 emstr_003:116964,emstr_003,2209,77526444,"%N000%%l2010000%It's just a suggestion, but how about we help each other?",
 emstr_003:117041,emstr_003,2209,77526521,"%N000%%l2010004%No matter how much I have incredible power, we don't know if I'll be",
 emstr_003:117126,emstr_003,2209,77526606,"able to acquire ability appropriate for an ally of the Heroes, do we?",
@@ -7373,7 +7373,7 @@ emstr_005:044807,emstr_005,2293,79733663,%N000%%l2010004%Maybe you're putting to
 emstr_005:044869,emstr_005,2293,79733725,Do you like dancing?\K,
 emstr_005:044926,emstr_005,2293,79733782,%N000%%l2010101%Maybe you're too conscious of trying to dance well.,
 emstr_005:044994,emstr_005,2293,79733850,"Relax a little more, think only about fun things, and then try...",
-emstr_005:045060,emstr_005,2293,79733916,How about that?\K,
+emstr_005:045060,emstr_005,2293,79733916,How about that?\K,Bagaimana dengan itu?\K
 emstr_005:045094,emstr_005,2293,79733950,%N026%%h300%Only fun things...\K,
 emstr_005:045145,emstr_005,2293,79734001,%N026%%h300%I get it! I'll give it a try!\K,
 emstr_005:045546,emstr_005,2293,79734402,%N026%%h300%Ta! Ta! Ta!\K,
@@ -9478,7 +9478,7 @@ emstr_010:029167,emstr_010,2521,85384663,"%N003%%l2040406%Ah, who are these peop
 emstr_010:029231,emstr_010,2521,85384727,%N002%%l2030005%%n0A% and %n1A%.,
 emstr_010:029264,emstr_010,2521,85384760,"They helped me to look for you, %n3A%.\K",
 emstr_010:029321,emstr_010,2521,85384817,%N003%%l2040501%Really?,
-emstr_010:029345,emstr_010,2521,85384841,Thank you!\K,
+emstr_010:029345,emstr_010,2521,85384841,Thank you!\K,Terima kasih!\K
 emstr_010:029533,emstr_010,2521,85385029,%N003%%l2040001%There it is!\K,
 emstr_010:029613,emstr_010,2521,85385109,%N003%%l2040501%I got back the old man's treasure!\K,
 emstr_010:029722,emstr_010,2521,85385218,%c(MSG_UP=1)%%N999%%h300%%G0%*tick* *tick* *tick*\K,
@@ -14585,7 +14585,7 @@ emstr_030:038057,emstr_030,2322,80313953,Please help!\K,
 emstr_030:038204,emstr_030,2322,80314100,"%N000%%l2010303%(Wow, it came out of Leila's body.",
 emstr_030:038255,emstr_030,2322,80314151,Is it okay to take it...?)\K,
 emstr_030:038313,emstr_030,2322,80314209,"%N198%%l2100501%Ah, that's it.",
-emstr_030:038344,emstr_030,2322,80314240,Thank you!\K,
+emstr_030:038344,emstr_030,2322,80314240,Thank you!\K,Terima kasih!\K
 emstr_030:038369,emstr_030,2322,80314265,%N000%%l2010909%You're welcome...\K,
 emstr_030:038509,emstr_030,2322,80314405,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
 emstr_030:038536,emstr_030,2322,80314432,%M201%%G0%%C7%Maiden's Wallstone gained!\K,
