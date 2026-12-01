@@ -2364,215 +2364,215 @@ emstr_003:142712,emstr_003,2209,77552192,"%N012%%h300%Ahh... You're divine today
 emstr_003:142840,emstr_003,2209,77552320,%N070%%h300%The content of the Rank E exam is the investigation of property damage ,%N070%%h300%Isi ujian Peringkat E adalah menyelidiki insiden kerusakan properti 
 emstr_003:142924,emstr_003,2209,77552404,incidents.,dan berbagai kasus sejenis.
 emstr_003:142935,emstr_003,2209,77552415,"When there's some progress, make a report.\E",Laporkan jika ada perkembangan.\E
-emstr_003:143009,emstr_003,2209,77552489,%N070%%h300%The content of the exam for Rank D is 'victory over a specified monster'.,
-emstr_003:143095,emstr_003,2209,77552575,"Find a Rutile, a monster that appears in Area 3 of Zircon Forest, ",
-emstr_003:143162,emstr_003,2209,77552642,and be victorious in the battle.\K,
-emstr_003:143197,emstr_003,2209,77552677,Guild members will be checking your actions on site.,
-emstr_003:143250,emstr_003,2209,77552730,Keep in mind that cheating won't help you.\E,
-emstr_003:143409,emstr_003,2209,77552889,"%N070%%h300%Okay, are you gonna attempt the trial?\K",
-emstr_003:143462,emstr_003,2209,77552942,%N999%%h300%%G0%\P Attempt the Trial \P,
-emstr_003:143502,emstr_003,2209,77552982,%G0%\P Don't Attempt the Trial \P\S1\M1\U,
-emstr_003:143551,emstr_003,2209,77553031,"%N070%%h300%When you're prepared, come and tell me.\K",
-emstr_003:143635,emstr_003,2209,77553115,"%N070%%h300%So, let's move to the Arena, shall we.\K",
-emstr_003:143823,emstr_003,2209,77553303,"%N070%%h300%Anyway, %n4A%...",
-emstr_003:143852,emstr_003,2209,77553332,%M002%The exam for promotion to Guild Rank C... Start!\K,
-emstr_003:144108,emstr_003,2209,77553588,%N070%%h300%The damage this time was %n85%!\K,
-emstr_003:144154,emstr_003,2209,77553634,"%N070%%h300%Unfortunately, you failed because you didn't meet the requirements.\K",
-emstr_003:144236,emstr_003,2209,77553716,%N070%%h300%You can take the test as many times as you like.,
-emstr_003:144297,emstr_003,2209,77553777,Please reconsider your equipment and tactics and try again.\K,
-emstr_003:144567,emstr_003,2209,77554047,%N070%%h300%The damage this time was %n85%!\K,
-emstr_003:144627,emstr_003,2209,77554107,%N070%%h300%Congratulations! You were successful!\K,
-emstr_003:144886,emstr_003,2209,77554366,"%N070%%h300%Once again, congratulations on passing the exam!",
-emstr_003:144947,emstr_003,2209,77554427,"Starting today, you're Rank C, %n4A%!\K",
-emstr_003:145218,emstr_003,2209,77554698,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%You have been promoted to %C2%Guild Rank C%C0%!\K,
-emstr_003:145303,emstr_003,2209,77554783,"%M201%%N999%%h300%%G0%You are now able to go to the Dungeon 'Toona Sanctuary',",
-emstr_003:145382,emstr_003,2209,77554862,%G0%and the Dungeon 'Turquoise Wetlands'!\K,
-emstr_003:145428,emstr_003,2209,77554908,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%The goods in the Equipment Shop and the Item Shop have been refreshed!\K,
-emstr_003:145776,emstr_003,2209,77555256,%N012%%h300%Great!,
-emstr_003:145795,emstr_003,2209,77555275,"Good job, %n0A% and your friends! Just what I'd expect!\K",
-emstr_003:145893,emstr_003,2209,77555373,%N001%%l2021104%What's with that blank face?\K,
-emstr_003:145967,emstr_003,2209,77555447,%N005%%l2050302%It's because I didn't think you guys would pass the exam so easily.,
-emstr_003:146051,emstr_003,2209,77555531,"It's beyond amazing, it's pretty abnormal.",
-emstr_003:146097,emstr_003,2209,77555577,%N000%%l2010403%Was our rank-up so fast?\K,
-emstr_003:146182,emstr_003,2209,77555662,%N002%%l2030001%From Rank D to Rank C takes... It takes about 3 months on average.,
-emstr_003:146265,emstr_003,2209,77555745,"Come to think of it, it certainly was quick.\K",
-emstr_003:146312,emstr_003,2209,77555792,%N001%%l2020505%I'm sure %n0A%'s Passives have a lot to do with it.,
-emstr_003:146383,emstr_003,2209,77555863,"%N001%%l2020001%Because of the effect of 'Precocious Talent', the levels of all of us",
-emstr_003:146469,emstr_003,2209,77555949,"rise rapidly, so we can overcome any difficulties immediately.\K",
-emstr_003:146534,emstr_003,2209,77556014,"%N001%%l2020105%Thank you for everything, %n0A%.\K",
-emstr_003:146755,emstr_003,2209,77556235,%N012%%h300%%n0A% of the world! Three cheers!\K,
-emstr_003:146827,emstr_003,2209,77556307,"%N000%%l2010901%No, no, I should be thanking you guys!\K",
-emstr_003:146918,emstr_003,2209,77556398,"%N005%%l2050703%...Ah, it doesn't matter.\K",
-emstr_003:146962,emstr_003,2209,77556442,"%N005%%l2050001%In any case, I gave you a title, %n1A%. ",
-emstr_003:147019,emstr_003,2209,77556499,It's in honor of what you did.\K,
-emstr_003:147134,emstr_003,2209,77556614,%N001%%l2020402%A title?,
-emstr_003:147159,emstr_003,2209,77556639,You can't have one unless you have a history of activity of at least,
-emstr_003:147228,emstr_003,2209,77556708,one year!\K,
-emstr_003:147240,emstr_003,2209,77556720,%N005%%l2050401%Yeah. That's right.\K,
-emstr_003:147294,emstr_003,2209,77556774,"%N005%%l2050501%Anyway, the title is 'White Light'. 'White Light' %n1A%.",
-emstr_003:147367,emstr_003,2209,77556847,Continue to do your best to live up to it.\K,
-emstr_003:147446,emstr_003,2209,77556926,%N001%%l2020401%'White Light'...,
-emstr_003:147479,emstr_003,2209,77556959,"It's a title that's no less good than what I thought of, ",
-emstr_003:147537,emstr_003,2209,77557017,'White Light Shining in the White Moonlight' %n1A%.\K,
-emstr_003:147603,emstr_003,2209,77557083,%N000%%l2010700%(I'm glad it didn't turn out to be that...)\K,
-emstr_003:147665,emstr_003,2209,77557145,"%N005%%l2050001%What's more, as an exception among exceptions, there's a title ",
-emstr_003:147745,emstr_003,2209,77557225,"for you too, %n0A%.",
-emstr_003:147765,emstr_003,2209,77557245,The way you dealt with that recent attack was highly praised.\K,
-emstr_003:147829,emstr_003,2209,77557309,%N000%%l2010404%What's my title?\K,
-emstr_003:147864,emstr_003,2209,77557344,%M099%%N005%%l2051401%'Cheat King' %n0A%!\K,
-emstr_003:147950,emstr_003,2209,77557430,%N005%%l2051104%Oh? Aren't you happy?\K,
-emstr_003:148002,emstr_003,2209,77557482,%N000%%l2011010%How could I be happy?,
-emstr_003:148040,emstr_003,2209,77557520,"In my previous life, it means something bad!\K",
-emstr_003:148087,emstr_003,2209,77557567,%N005%%l2050406%Is that so?\K,
-emstr_003:148117,emstr_003,2209,77557597,"%N000%%l2010310%Yes, it is!",
-emstr_003:148145,emstr_003,2209,77557625,Who on earth thought of such an disgraceful title?\K,
-emstr_003:148198,emstr_003,2209,77557678,"%N005%%l2051604%Erm... It was a Guild Member who knew about the Earth, where you ",
-emstr_003:148280,emstr_003,2209,77557760,"said you were from, %n0A%.\K",
-emstr_003:148309,emstr_003,2209,77557789,%N005%%l2050001%It's spread quickly because it has a good ring to it.,
-emstr_003:148379,emstr_003,2209,77557859,And I also told the people who visited the Guild...\K,
-emstr_003:148453,emstr_003,2209,77557933,%N005%%l2050402%What are we gonna do?\K,
+emstr_003:143009,emstr_003,2209,77552489,%N070%%h300%The content of the exam for Rank D is 'victory over a specified monster'.,"%N070%%h300%Isi ujian Peringkat D adalah ""mengalahkan monster tertentu""."
+emstr_003:143095,emstr_003,2209,77552575,"Find a Rutile, a monster that appears in Area 3 of Zircon Forest, ","Carilah Rutile, monster yang muncul di Area 3 Hutan Zirkon, "
+emstr_003:143162,emstr_003,2209,77552642,and be victorious in the battle.\K,lalu menangkan pertarungan melawannya.\K
+emstr_003:143197,emstr_003,2209,77552677,Guild members will be checking your actions on site.,Anggota Guild akan memeriksa tindakan kalian langsung di lokasi.
+emstr_003:143250,emstr_003,2209,77552730,Keep in mind that cheating won't help you.\E,"Ingat, berbuat curang tidak akan membantu kalian.\E"
+emstr_003:143409,emstr_003,2209,77552889,"%N070%%h300%Okay, are you gonna attempt the trial?\K","%N070%%h300%Baiklah, apakah kalian akan mencoba ujian ini?\K"
+emstr_003:143462,emstr_003,2209,77552942,%N999%%h300%%G0%\P Attempt the Trial \P,%N999%%h300%%G0%\P Ikuti Ujian \P
+emstr_003:143502,emstr_003,2209,77552982,%G0%\P Don't Attempt the Trial \P\S1\M1\U,%G0%\P Jangan Ikuti Ujian \P\S1\M1\U
+emstr_003:143551,emstr_003,2209,77553031,"%N070%%h300%When you're prepared, come and tell me.\K","%N070%%h300%Kalau sudah siap, datang dan beri tahu aku.\K"
+emstr_003:143635,emstr_003,2209,77553115,"%N070%%h300%So, let's move to the Arena, shall we.\K","%N070%%h300%Kalau begitu, mari kita pindah ke Arena.\K"
+emstr_003:143823,emstr_003,2209,77553303,"%N070%%h300%Anyway, %n4A%...","%N070%%h300%Bagaimanapun, %n4A%..."
+emstr_003:143852,emstr_003,2209,77553332,%M002%The exam for promotion to Guild Rank C... Start!\K,%M002%Ujian kenaikan ke Peringkat Guild C... Dimulai!\K
+emstr_003:144108,emstr_003,2209,77553588,%N070%%h300%The damage this time was %n85%!\K,%N070%%h300%Kerusakan yang kalian terima kali ini adalah %n85%!\K
+emstr_003:144154,emstr_003,2209,77553634,"%N070%%h300%Unfortunately, you failed because you didn't meet the requirements.\K","%N070%%h300%Sayangnya, kalian gagal karena belum memenuhi persyaratan.\K"
+emstr_003:144236,emstr_003,2209,77553716,%N070%%h300%You can take the test as many times as you like.,%N070%%h300%Kalian boleh mengikuti ujian ini sebanyak apa pun.
+emstr_003:144297,emstr_003,2209,77553777,Please reconsider your equipment and tactics and try again.\K,"Tinjau kembali perlengkapan dan taktik kalian, lalu coba lagi.\K"
+emstr_003:144567,emstr_003,2209,77554047,%N070%%h300%The damage this time was %n85%!\K,%N070%%h300%Kerusakan yang kalian terima kali ini adalah %n85%!\K
+emstr_003:144627,emstr_003,2209,77554107,%N070%%h300%Congratulations! You were successful!\K,%N070%%h300%Selamat! Kalian berhasil!\K
+emstr_003:144886,emstr_003,2209,77554366,"%N070%%h300%Once again, congratulations on passing the exam!","%N070%%h300%Sekali lagi, selamat karena telah lulus ujian!"
+emstr_003:144947,emstr_003,2209,77554427,"Starting today, you're Rank C, %n4A%!\K","Mulai hari ini, %n4A% berada di Peringkat C!\K"
+emstr_003:145218,emstr_003,2209,77554698,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%You have been promoted to %C2%Guild Rank C%C0%!\K,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Kalian telah naik ke %C2%Peringkat Guild C%C0%!\K
+emstr_003:145303,emstr_003,2209,77554783,"%M201%%N999%%h300%%G0%You are now able to go to the Dungeon 'Toona Sanctuary',","%M201%%N999%%h300%%G0%Sekarang kalian bisa memasuki Dungeon ""Suaka Toona"","
+emstr_003:145382,emstr_003,2209,77554862,%G0%and the Dungeon 'Turquoise Wetlands'!\K,"%G0%dan Dungeon ""Lahan Basah Turkuois""!\K"
+emstr_003:145428,emstr_003,2209,77554908,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%The goods in the Equipment Shop and the Item Shop have been refreshed!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Barang di Toko Perlengkapan dan Toko Item telah diperbarui!\K
+emstr_003:145776,emstr_003,2209,77555256,%N012%%h300%Great!,%N012%%h300%Hebat!
+emstr_003:145795,emstr_003,2209,77555275,"Good job, %n0A% and your friends! Just what I'd expect!\K","Kerja bagus, %n0A% dan teman-teman! Memang pantas diharapkan dari kalian!\K"
+emstr_003:145893,emstr_003,2209,77555373,%N001%%l2021104%What's with that blank face?\K,%N001%%l2021104%Kenapa wajahmu datar begitu?\K
+emstr_003:145967,emstr_003,2209,77555447,%N005%%l2050302%It's because I didn't think you guys would pass the exam so easily.,%N005%%l2050302%Karena aku tidak menyangka kalian bisa lulus ujian dengan begitu mudah.
+emstr_003:146051,emstr_003,2209,77555531,"It's beyond amazing, it's pretty abnormal.","Ini bukan sekadar hebat, ini sudah tidak normal."
+emstr_003:146097,emstr_003,2209,77555577,%N000%%l2010403%Was our rank-up so fast?\K,%N000%%l2010403%Apakah kenaikan peringkat kita secepat itu?\K
+emstr_003:146182,emstr_003,2209,77555662,%N002%%l2030001%From Rank D to Rank C takes... It takes about 3 months on average.,%N002%%l2030001%Dari Peringkat D ke Peringkat C biasanya... rata-rata membutuhkan sekitar tiga bulan.
+emstr_003:146265,emstr_003,2209,77555745,"Come to think of it, it certainly was quick.\K","Kalau dipikir-pikir, memang cepat sekali.\K"
+emstr_003:146312,emstr_003,2209,77555792,%N001%%l2020505%I'm sure %n0A%'s Passives have a lot to do with it.,%N001%%l2020505%Kurasa skill Pasif milik %n0A% sangat berpengaruh.
+emstr_003:146383,emstr_003,2209,77555863,"%N001%%l2020001%Because of the effect of 'Precocious Talent', the levels of all of us","%N001%%l2020001%Berkat efek ""Bakat Dini"", level kami semua"
+emstr_003:146469,emstr_003,2209,77555949,"rise rapidly, so we can overcome any difficulties immediately.\K","naik dengan cepat, sehingga kami bisa segera mengatasi kesulitan apa pun.\K"
+emstr_003:146534,emstr_003,2209,77556014,"%N001%%l2020105%Thank you for everything, %n0A%.\K","%N001%%l2020105%Terima kasih atas semuanya, %n0A%.\K"
+emstr_003:146755,emstr_003,2209,77556235,%N012%%h300%%n0A% of the world! Three cheers!\K,%N012%%h300%Sorak untuk %n0A% sang kebanggaan dunia!\K
+emstr_003:146827,emstr_003,2209,77556307,"%N000%%l2010901%No, no, I should be thanking you guys!\K","%N000%%l2010901%Bukan, bukan, justru aku yang harus berterima kasih kepada kalian!\K"
+emstr_003:146918,emstr_003,2209,77556398,"%N005%%l2050703%...Ah, it doesn't matter.\K","%N005%%l2050703%...Ah, sudahlah.\K"
+emstr_003:146962,emstr_003,2209,77556442,"%N005%%l2050001%In any case, I gave you a title, %n1A%. ","%N005%%l2050001%Bagaimanapun, aku telah memberikan sebuah gelar kepadamu, %n1A%. "
+emstr_003:147019,emstr_003,2209,77556499,It's in honor of what you did.\K,Gelar itu sebagai penghargaan atas apa yang telah kamu lakukan.\K
+emstr_003:147134,emstr_003,2209,77556614,%N001%%l2020402%A title?,%N001%%l2020402%Sebuah gelar?
+emstr_003:147159,emstr_003,2209,77556639,You can't have one unless you have a history of activity of at least,Kamu tidak bisa mendapatkannya kecuali sudah memiliki riwayat aktivitas setidaknya
+emstr_003:147228,emstr_003,2209,77556708,one year!\K,satu tahun!\K
+emstr_003:147240,emstr_003,2209,77556720,%N005%%l2050401%Yeah. That's right.\K,%N005%%l2050401%Ya. Benar sekali.\K
+emstr_003:147294,emstr_003,2209,77556774,"%N005%%l2050501%Anyway, the title is 'White Light'. 'White Light' %n1A%.","%N005%%l2050501%Pokoknya, gelarmu adalah ""Cahaya Putih"". ""Cahaya Putih"", %n1A%."
+emstr_003:147367,emstr_003,2209,77556847,Continue to do your best to live up to it.\K,Teruslah berusaha agar pantas menyandangnya.\K
+emstr_003:147446,emstr_003,2209,77556926,%N001%%l2020401%'White Light'...,"%N001%%l2020401%""Cahaya Putih""..."
+emstr_003:147479,emstr_003,2209,77556959,"It's a title that's no less good than what I thought of, ","Gelar itu tidak kalah bagus dari gelar yang kupikirkan,"
+emstr_003:147537,emstr_003,2209,77557017,'White Light Shining in the White Moonlight' %n1A%.\K,"""Cahaya Putih yang Bersinar di Bawah Rembulan Putih"", %n1A%.\K"
+emstr_003:147603,emstr_003,2209,77557083,%N000%%l2010700%(I'm glad it didn't turn out to be that...)\K,%N000%%l2010700%(Syukurlah bukan gelar itu...)\K
+emstr_003:147665,emstr_003,2209,77557145,"%N005%%l2050001%What's more, as an exception among exceptions, there's a title ","%N005%%l2050001%Selain itu, sebagai pengecualian dari segala pengecualian, ada juga gelar "
+emstr_003:147745,emstr_003,2209,77557225,"for you too, %n0A%.","untukmu, %n0A%."
+emstr_003:147765,emstr_003,2209,77557245,The way you dealt with that recent attack was highly praised.\K,Cara kalian menangani serangan baru-baru ini mendapat banyak pujian.\K
+emstr_003:147829,emstr_003,2209,77557309,%N000%%l2010404%What's my title?\K,%N000%%l2010404%Apa gelarku?\K
+emstr_003:147864,emstr_003,2209,77557344,%M099%%N005%%l2051401%'Cheat King' %n0A%!\K,"%M099%%N005%%l2051401%""Raja Curang"", %n0A%!\K"
+emstr_003:147950,emstr_003,2209,77557430,%N005%%l2051104%Oh? Aren't you happy?\K,%N005%%l2051104%Oh? Kamu tidak senang?\K
+emstr_003:148002,emstr_003,2209,77557482,%N000%%l2011010%How could I be happy?,%N000%%l2011010%Mana mungkin aku senang?
+emstr_003:148040,emstr_003,2209,77557520,"In my previous life, it means something bad!\K","Di kehidupan sebelumnya, kata itu punya arti buruk!\K"
+emstr_003:148087,emstr_003,2209,77557567,%N005%%l2050406%Is that so?\K,%N005%%l2050406%Begitukah?\K
+emstr_003:148117,emstr_003,2209,77557597,"%N000%%l2010310%Yes, it is!",%N000%%l2010310%Benar sekali!
+emstr_003:148145,emstr_003,2209,77557625,Who on earth thought of such an disgraceful title?\K,Siapa sebenarnya yang memikirkan gelar memalukan seperti itu?\K
+emstr_003:148198,emstr_003,2209,77557678,"%N005%%l2051604%Erm... It was a Guild Member who knew about the Earth, where you ","%N005%%l2051604%Ehm... Itu anggota Guild yang tahu tentang Bumi, tempat asalmu "
+emstr_003:148280,emstr_003,2209,77557760,"said you were from, %n0A%.\K",%n0A%.\K
+emstr_003:148309,emstr_003,2209,77557789,%N005%%l2050001%It's spread quickly because it has a good ring to it.,%N005%%l2050001%Gelar itu cepat menyebar karena terdengar keren.
+emstr_003:148379,emstr_003,2209,77557859,And I also told the people who visited the Guild...\K,Dan aku juga sudah memberi tahu orang-orang yang datang ke Guild...\K
+emstr_003:148453,emstr_003,2209,77557933,%N005%%l2050402%What are we gonna do?\K,%N005%%l2050402%Apa yang harus kita lakukan?\K
 emstr_003:148533,emstr_003,2209,77558013,%N012%%h300%Leave things to me.,%N012%%h300%Serahkan semuanya kepadaku.
-emstr_003:148565,emstr_003,2209,77558045,Let's erase the memories of those who know that title.\K,
-emstr_003:148667,emstr_003,2209,77558147,%N000%%l2010302%You're definitely thinking about something dangerous. ,
-emstr_003:148738,emstr_003,2209,77558218,"Rejected, rejected.\K",
-emstr_003:148772,emstr_003,2209,77558252,"%N002%%l2031106%People use a title of themselves sometimes, but if the Guild comes",
-emstr_003:148855,emstr_003,2209,77558335,"up with an idea, that'll spread.\K",
-emstr_003:148906,emstr_003,2209,77558386,%N003%%l2040501%It's okay!,
-emstr_003:148933,emstr_003,2209,77558413,"If you build up your achievements, you'll soon get a different title!\K",
-emstr_003:149041,emstr_003,2209,77558521,%N005%%l2050004%That's right.,
-emstr_003:149071,emstr_003,2209,77558551,"If the party achieves an honorable achievement, sometimes all of",
-emstr_003:149136,emstr_003,2209,77558616,the members are given a title.\K,
-emstr_003:149209,emstr_003,2209,77558689,"%N005%%l2050001%Depending on the future success of %n4A%, I think you'll get",
-emstr_003:149286,emstr_003,2209,77558766,"a more suitable title, %n0A%.\K",
-emstr_003:149318,emstr_003,2209,77558798,%N005%%l2050505%I will also inform the Guild that your current title is not really,
-emstr_003:149432,emstr_003,2209,77558912,"%N012%%h300%So then, let's propose a suitable title for our %n0A%.",
-emstr_003:149517,emstr_003,2209,77558997,"%N001%%l2020201%No, I'll take care of this.",
-emstr_003:149561,emstr_003,2209,77559041,"Actually, I already have several candidates.\K",
-emstr_003:149627,emstr_003,2209,77559107,%N000%%l2010206%I politely refuse.,
-emstr_003:149662,emstr_003,2209,77559142,Especially suggestions from you two.\K,
-emstr_003:149825,emstr_003,2209,77559305,"%N000%%l2010016%All right, so now we've reached Rank C.",
-emstr_003:149881,emstr_003,2209,77559361,Let's aim for Area 3 in Toona Sanctuary!\K,
-emstr_003:149945,emstr_003,2209,77559425,"%N003%%l2040001%Yeah, let's set off!\K",
-emstr_003:150127,emstr_003,2209,77559607,"%N001%%l2020402%Ah, just a minute!",
-emstr_003:150162,emstr_003,2209,77559642,The leader is me!\K,
-emstr_003:150226,emstr_003,2209,77559706,%N012%%h300%%n0A%! The title I thought of!\K,
-emstr_003:150530,emstr_003,2209,77560010,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(446,2)%%F(447,1)%\E",
-emstr_003:150697,emstr_003,2209,77560177,%N070%%h300%Are you prepared?\K,
-emstr_003:150729,emstr_003,2209,77560209,%N999%%h300%%G0%\P Attempt the Trial \P,
-emstr_003:150769,emstr_003,2209,77560249,%G0%\P Don't Attempt the Trial \P\S1\M1\U,
-emstr_003:150818,emstr_003,2209,77560298,"%N070%%h300%So when you're ready, come and talk to me.\K",
-emstr_003:150905,emstr_003,2209,77560385,%N070%%h300%So let's move to the Arena.\K,
-emstr_003:151151,emstr_003,2209,77560631,"%N070%%h300%Anyway, let's begin. Exam start!\K",
-emstr_003:151331,emstr_003,2209,77560811,%M095%%N070%%h300%That's enough!\K,
-emstr_003:151561,emstr_003,2209,77561041,%N070%%h300%Excellent work.,
-emstr_003:151589,emstr_003,2209,77561069,Congratulations on passing the exam.,
-emstr_003:151626,emstr_003,2209,77561106,"From today, %n4A% is Rank B!\K",
-emstr_003:151853,emstr_003,2209,77561333,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%You have been promoted to %C2%Guild Rank B%C0%!\K,
-emstr_003:151940,emstr_003,2209,77561420,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%You are now able to go to the Dungeon 'Holy Waters of Saxorun'!\K,
-emstr_003:152043,emstr_003,2209,77561523,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%The goods in the Equipment Shop and the Item Shop have been refreshed!\K,
-emstr_003:152198,emstr_003,2209,77561678,%N070%%h300%Clearing the exam so quickly is truly cheat-class speed.,
-emstr_003:152267,emstr_003,2209,77561747,"However, right now, that swiftness is encouraging.",
-emstr_003:152339,emstr_003,2209,77561819,%N000%%l2010402%Ah!,
-emstr_003:152359,emstr_003,2209,77561839,The Guild member who chose 'Cheat King' for my title...,
-emstr_003:152415,emstr_003,2209,77561895,Surely it wasn't...\K,
-emstr_003:152437,emstr_003,2209,77561917,%N070%%h300%You understand well. It was me.\K,
-emstr_003:152506,emstr_003,2209,77561986,%N000%%l2011102%It's so obvious!,
-emstr_003:152539,emstr_003,2209,77562019,Even the name of the monster used in the exam was another name,
-emstr_003:152602,emstr_003,2209,77562082,for beer in Japan!\K,
-emstr_003:152637,emstr_003,2209,77562117,"%N002%%l2030401%Ah, so that's it, is it.",
-emstr_003:152678,emstr_003,2209,77562158,The color was also like beer.\K,
-emstr_003:152724,emstr_003,2209,77562204,%N070%%h300%Is that so?,
-emstr_003:152748,emstr_003,2209,77562228,All my knowledge about the Earth came from my late grandfather.,
-emstr_003:152815,emstr_003,2209,77562295,"%N070%%h300%He often used to say 'draft beer first', so I based the name on that.",
-emstr_003:152900,emstr_003,2209,77562380,"%N070%%h300%However, I'm sorry that I thought of your title without fully",
-emstr_003:152974,emstr_003,2209,77562454,understanding its meaning.\K,
-emstr_003:153003,emstr_003,2209,77562483,%N070%%h300%I promise to propose a more suitable title when this crisis,
-emstr_003:153075,emstr_003,2209,77562555,is over.\K,
-emstr_003:153086,emstr_003,2209,77562566,"%N000%%l2010300%I'm begging you, really.\K",
-emstr_003:153229,emstr_003,2209,77562709,%N070%%h300%The content of this exam is 'to complete the Arena'.,
-emstr_003:153294,emstr_003,2209,77562774,"Try the Arena here at this Guild, and complete the Easy course of the",
-emstr_003:153364,emstr_003,2209,77562844,King Cup.\E,
-emstr_003:153567,emstr_003,2209,77563047,%N070%%h300%Congratulations on completing the Easy course of the King Cup!,
-emstr_003:153645,emstr_003,2209,77563125,%N070%%h300%This concludes the exam.,
-emstr_003:153682,emstr_003,2209,77563162,"From today, %n4A% is promoted to Rank A!\K",
-emstr_003:153921,emstr_003,2209,77563401,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%You have been promoted to Guild Rank A!\K,
-emstr_003:153998,emstr_003,2209,77563478,"%M201%%N999%%h300%%G0%You are now able to go to the Dungeon 'Seagal Ruins',",
-emstr_003:154074,emstr_003,2209,77563554,%G0%and the Dungeon 'Corrundum Plain'!\K,
-emstr_003:154117,emstr_003,2209,77563597,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%The goods in the Equipment Shop and the Item Shop have been refreshed!\K,
-emstr_003:154286,emstr_003,2209,77563766,%N070%%h300%Congratulations!,
-emstr_003:154315,emstr_003,2209,77563795,"I'm so glad I was able to be at your exam, %n0A% and %n2A%... ",
-emstr_003:154378,emstr_003,2209,77563858,I'll never forget this!\K,
-emstr_003:154441,emstr_003,2209,77563921,"%N002%%l2030001%You really like Japanese people, don't you.",
-emstr_003:154501,emstr_003,2209,77563981,Maybe you're indebted to them for something?\K,
-emstr_003:154568,emstr_003,2209,77564048,"%N070%%h300%Yeah. Actually, I'm also a reincarnated person from Earth.",
-emstr_003:154639,emstr_003,2209,77564119,"I wasn't from Japan, but I once worked at a branch office there when ",
-emstr_003:154709,emstr_003,2209,77564189,I was young.\K,
-emstr_003:154738,emstr_003,2209,77564218,%N070%%h300%One day I was depressed in the park because my presentation hadn't ,
-emstr_003:154818,emstr_003,2209,77564298,"gone well,  and my important papers were blown away by the wind...\K",
-emstr_003:154901,emstr_003,2209,77564381,"%N070%%h300%At that moment, a Japanese office worker happened to pass by.",
-emstr_003:154975,emstr_003,2209,77564455,"He helped me to find the documents, getting covered in mud while",
-emstr_003:155040,emstr_003,2209,77564520,doing so.\K,
-emstr_003:155066,emstr_003,2209,77564546,"%N070%%h300%On top of that, he said he had the same problem, and he stayed with",
-emstr_003:155146,emstr_003,2209,77564626,me until sunset to practice my presentation.\K,
-emstr_003:155207,emstr_003,2209,77564687,"%N070%%h300%Thanks to him, the next presentation I did was a success and was",
-emstr_003:155284,emstr_003,2209,77564764,"highly evaluated, which led to a promotion!\K",
-emstr_003:155344,emstr_003,2209,77564824,%N000%%l2010800%(That brings back memories... I had a similar experience.)\K,
-emstr_003:155421,emstr_003,2209,77564901,%N000%%l2010003%(I met a guy on my way to buy limited-edition cosmetics on the order ,
-emstr_003:155507,emstr_003,2209,77564987,"of my boss, and saw him practicing his presentation...)\K",
-emstr_003:155565,emstr_003,2209,77565045,"%N000%%l2010700%(In the end, the cosmetics were sold out, and I got fired for skipping",
-emstr_003:155678,emstr_003,2209,77565158,%N000%%l2010100%(I hope that guy is doing well too...)\K,
-emstr_003:155763,emstr_003,2209,77565243,%N070%%h300%I couldn't forget the taste of the 'Sakura Mochi Coffee' that he bought,
-emstr_003:155847,emstr_003,2209,77565327,"for me at that time, saying he recommended it.",
-emstr_003:155894,emstr_003,2209,77565374,I even tried to recreate it in Facultas.\K,
-emstr_003:155955,emstr_003,2209,77565435,%N000%%l2010410%(Wait a minute...! The person he's talking about is me!)\K,
-emstr_003:156030,emstr_003,2209,77565510,"%N000%%l2010702%(That drink was only on sale in a small area, and it disappeared from",
-emstr_003:156116,emstr_003,2209,77565596,sale within a week... I can't imagine that any other office worker,
-emstr_003:156183,emstr_003,2209,77565663,would have recommended it to a foreigner!)\K,
-emstr_003:156242,emstr_003,2209,77565722,"%N070%%h300%I wanted to thank him when I saw him again someday, but I had to",
-emstr_003:156319,emstr_003,2209,77565799,"return to my home country soon after that, and my life ended without",
-emstr_003:156388,emstr_003,2209,77565868,me being able to go back to Japan...\K,
-emstr_003:156441,emstr_003,2209,77565921,%N070%%h300%That's why I'm really happy to have been involved with you two guys,
-emstr_003:156521,emstr_003,2209,77566001,"from Japan, even if you're unrelated to the guy who bought me coffee!",
-emstr_003:156594,emstr_003,2209,77566074,%N002%%l2030501%I see. It was a good meeting.\K,
-emstr_003:156696,emstr_003,2209,77566176,"%N070%%h300%Anyway, I'm gonna return to Kentron.",
-emstr_003:156745,emstr_003,2209,77566225,I wish %n4A% good luck in the future!\K,
-emstr_003:156913,emstr_003,2209,77566393,"%N000%%l2010700%(When I got fired, I regretted what a stupid thing I'd done.)",
-emstr_003:156994,emstr_003,2209,77566474,"%N000%%l2010706%(In that world, I couldn't even be a cog in society, so I felt I'd left",
-emstr_003:157082,emstr_003,2209,77566562,nothing behind...)\K,
-emstr_003:157103,emstr_003,2209,77566583,%N000%%l2010805%(But that wasn't the case.)\K,
-emstr_003:157149,emstr_003,2209,77566629,%N000%%l2010500%(There was someone who remembered me even after he was,
-emstr_003:157220,emstr_003,2209,77566700,reincarnated like this.)\K,
-emstr_003:157276,emstr_003,2209,77566756,%N003%%l2040101%You look so happy.,
-emstr_003:157311,emstr_003,2209,77566791,"Were you happy to meet that person too, %n0A%?\K",
-emstr_003:157360,emstr_003,2209,77566840,"%N000%%l2010501%Yeah, really!\K",
-emstr_003:157409,emstr_003,2209,77566889,%N003%%l2040501%That's good!\K,
-emstr_003:157470,emstr_003,2209,77566950,"%N000%%l2010001%Okay, so now we can go to Seagal Ruins.\K",
-emstr_003:157528,emstr_003,2209,77567008,%N001%%l2020001%Yeah.,
-emstr_003:157550,emstr_003,2209,77567030,"Let's head to Area 3, and get a Tricolor Tentacle!\K",
-emstr_003:157762,emstr_003,2209,77567242,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(476,2)%%F(477,1)%\E",
-emstr_003:157929,emstr_003,2209,77567409,%N010%%h300%Are your preparations complete?\K,
-emstr_003:157975,emstr_003,2209,77567455,%N999%%h300%%G0%\P Attempt the Trial \P,
-emstr_003:158015,emstr_003,2209,77567495,%G0%\P Don't Attempt the Trial \P\S1\M1\U,
-emstr_003:158064,emstr_003,2209,77567544,%N010%%h300%There'll be no special treatment.,
-emstr_003:158110,emstr_003,2209,77567590,Make sure you're well prepared.\K,
-emstr_003:158174,emstr_003,2209,77567654,%N010%%h300%Okay.,
-emstr_003:158192,emstr_003,2209,77567672,So let's move to the location.\K,
-emstr_003:158423,emstr_003,2209,77567903,"%N010%%h300%Now, let's remember the old days just a little...\K",
-emstr_003:158629,emstr_003,2209,77568109,"%N010%%h300%Okay, let's go!\K",
-emstr_003:158731,emstr_003,2209,77568211,%N001%%l2021302%*huff* *puff*\K,
-emstr_003:158840,emstr_003,2209,77568320,%N010%%h300%Hmmm... Good skills.,
-emstr_003:158873,emstr_003,2209,77568353,"So, let's talk back at the Guild.\K",
-emstr_003:159110,emstr_003,2209,77568590,"%N010%%h300%Anyway, the result of the exam...\K",
-emstr_003:159184,emstr_003,2209,77568664,%N010%%h300%You passed.,
-emstr_003:159208,emstr_003,2209,77568688,I recognize %n4A% as Rank S.\K,
-emstr_003:159435,emstr_003,2209,77568915,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%You have been promoted to Guild Rank S!\K,
-emstr_003:159514,emstr_003,2209,77568994,%M201%%c(MSG_UP=1)%%N999%%h300%%G0%You are now able to go to the Dungeon 'Hichiriki Shrine'!\K,
-emstr_003:159611,emstr_003,2209,77569091,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%The goods in the Equipment Shop and the Item Shop have been refreshed!\K,
-emstr_003:159783,emstr_003,2209,77569263,%N003%%l2040501%We did it!\K,
-emstr_003:159812,emstr_003,2209,77569292,%N001%%l2020005%Thank you.\K,
-emstr_003:159841,emstr_003,2209,77569321,%N000%%l2010004%Kairen.,
-emstr_003:159865,emstr_003,2209,77569345,What Passive did you use back then?\K,
-emstr_003:159903,emstr_003,2209,77569383,%N002%%l2030002%Do Passives to make you younger exist?\K,
+emstr_003:148565,emstr_003,2209,77558045,Let's erase the memories of those who know that title.\K,Mari kita hapus ingatan semua orang yang tahu gelar itu.\K
+emstr_003:148667,emstr_003,2209,77558147,%N000%%l2010302%You're definitely thinking about something dangerous. ,%N000%%l2010302%Kamu pasti sedang memikirkan sesuatu yang berbahaya. 
+emstr_003:148738,emstr_003,2209,77558218,"Rejected, rejected.\K","Tidak boleh, tidak boleh.\K"
+emstr_003:148772,emstr_003,2209,77558252,"%N002%%l2031106%People use a title of themselves sometimes, but if the Guild comes","%N002%%l2031106%Orang terkadang membuat gelar untuk dirinya sendiri, tetapi kalau Guild yang"
+emstr_003:148855,emstr_003,2209,77558335,"up with an idea, that'll spread.\K","mencetuskan sebuah gelar, nama itu akan menyebar.\K"
+emstr_003:148906,emstr_003,2209,77558386,%N003%%l2040501%It's okay!,%N003%%l2040501%Tidak apa-apa!
+emstr_003:148933,emstr_003,2209,77558413,"If you build up your achievements, you'll soon get a different title!\K","Kalau kamu terus menambah prestasi, sebentar lagi kamu akan mendapat gelar lain!\K"
+emstr_003:149041,emstr_003,2209,77558521,%N005%%l2050004%That's right.,%N005%%l2050004%Benar juga.
+emstr_003:149071,emstr_003,2209,77558551,"If the party achieves an honorable achievement, sometimes all of","Jika kelompok berhasil meraih prestasi terhormat, terkadang seluruh"
+emstr_003:149136,emstr_003,2209,77558616,the members are given a title.\K,anggotanya akan diberi gelar.\K
+emstr_003:149209,emstr_003,2209,77558689,"%N005%%l2050001%Depending on the future success of %n4A%, I think you'll get","%N005%%l2050001%Melihat keberhasilan %n4A% di masa depan, kurasa kamu akan mendapatkan"
+emstr_003:149286,emstr_003,2209,77558766,"a more suitable title, %n0A%.\K","gelar yang lebih cocok, %n0A%.\K"
+emstr_003:149318,emstr_003,2209,77558798,%N005%%l2050505%I will also inform the Guild that your current title is not really,%N005%%l2050505%Aku juga akan memberi tahu Guild bahwa gelar yang kamu sandang sekarang belum sepenuhnya tepat.
+emstr_003:149432,emstr_003,2209,77558912,"%N012%%h300%So then, let's propose a suitable title for our %n0A%.","%N012%%h300%Kalau begitu, mari kita usulkan gelar yang cocok untuk %n0A% kita."
+emstr_003:149517,emstr_003,2209,77558997,"%N001%%l2020201%No, I'll take care of this.","%N001%%l2020201%Tidak, biar aku yang mengurusnya."
+emstr_003:149561,emstr_003,2209,77559041,"Actually, I already have several candidates.\K","Sebenarnya, aku sudah punya beberapa pilihan.\K"
+emstr_003:149627,emstr_003,2209,77559107,%N000%%l2010206%I politely refuse.,"%N000%%l2010206%Dengan segala hormat, aku menolak."
+emstr_003:149662,emstr_003,2209,77559142,Especially suggestions from you two.\K,Terutama usulan dari kalian berdua.\K
+emstr_003:149825,emstr_003,2209,77559305,"%N000%%l2010016%All right, so now we've reached Rank C.","%N000%%l2010016%Baiklah, sekarang kita sudah mencapai Peringkat C."
+emstr_003:149881,emstr_003,2209,77559361,Let's aim for Area 3 in Toona Sanctuary!\K,Mari kita menuju Area 3 di Suaka Toona!\K
+emstr_003:149945,emstr_003,2209,77559425,"%N003%%l2040001%Yeah, let's set off!\K","%N003%%l2040001%Ya, ayo berangkat!\K"
+emstr_003:150127,emstr_003,2209,77559607,"%N001%%l2020402%Ah, just a minute!","%N001%%l2020402%Ah, tunggu sebentar!"
+emstr_003:150162,emstr_003,2209,77559642,The leader is me!\K,Akulah pemimpinnya!\K
+emstr_003:150226,emstr_003,2209,77559706,%N012%%h300%%n0A%! The title I thought of!\K,%N012%%h300%%n0A%! Gelar yang kupikirkan untukmu!\K
+emstr_003:150530,emstr_003,2209,77560010,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(446,2)%%F(447,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(446,2)%%F(447,1)%\E"
+emstr_003:150697,emstr_003,2209,77560177,%N070%%h300%Are you prepared?\K,%N070%%h300%Apakah kalian sudah siap?\K
+emstr_003:150729,emstr_003,2209,77560209,%N999%%h300%%G0%\P Attempt the Trial \P,%N999%%h300%%G0%\P Ikuti Ujian \P
+emstr_003:150769,emstr_003,2209,77560249,%G0%\P Don't Attempt the Trial \P\S1\M1\U,%G0%\P Jangan Ikuti Ujian \P\S1\M1\U
+emstr_003:150818,emstr_003,2209,77560298,"%N070%%h300%So when you're ready, come and talk to me.\K","%N070%%h300%Kalau sudah siap, datang dan bicaralah denganku.\K"
+emstr_003:150905,emstr_003,2209,77560385,%N070%%h300%So let's move to the Arena.\K,"%N070%%h300%Kalau begitu, mari kita pindah ke Arena.\K"
+emstr_003:151151,emstr_003,2209,77560631,"%N070%%h300%Anyway, let's begin. Exam start!\K","%N070%%h300%Baiklah, mari kita mulai. Ujian dimulai!\K"
+emstr_003:151331,emstr_003,2209,77560811,%M095%%N070%%h300%That's enough!\K,%M095%%N070%%h300%Cukup!\K
+emstr_003:151561,emstr_003,2209,77561041,%N070%%h300%Excellent work.,%N070%%h300%Kerja yang luar biasa.
+emstr_003:151589,emstr_003,2209,77561069,Congratulations on passing the exam.,Selamat karena telah lulus ujian.
+emstr_003:151626,emstr_003,2209,77561106,"From today, %n4A% is Rank B!\K","Mulai hari ini, %n4A% berada di Peringkat B!\K"
+emstr_003:151853,emstr_003,2209,77561333,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%You have been promoted to %C2%Guild Rank B%C0%!\K,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Kalian telah naik ke %C2%Peringkat Guild B%C0%!\K
+emstr_003:151940,emstr_003,2209,77561420,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%You are now able to go to the Dungeon 'Holy Waters of Saxorun'!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Sekarang kalian sudah bisa memasuki Dungeon 'Perairan Suci Saxorun'!\K
+emstr_003:152043,emstr_003,2209,77561523,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%The goods in the Equipment Shop and the Item Shop have been refreshed!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Barang di Toko Perlengkapan dan Toko Item telah diperbarui!\K
+emstr_003:152198,emstr_003,2209,77561678,%N070%%h300%Clearing the exam so quickly is truly cheat-class speed.,%N070%%h300%Menyelesaikan ujian secepat itu benar-benar kecepatan kelas curang.
+emstr_003:152267,emstr_003,2209,77561747,"However, right now, that swiftness is encouraging.","Namun, untuk saat ini, kecepatan itu justru menggembirakan."
+emstr_003:152339,emstr_003,2209,77561819,%N000%%l2010402%Ah!,%N000%%l2010402%Ah!
+emstr_003:152359,emstr_003,2209,77561839,The Guild member who chose 'Cheat King' for my title...,Anggota Guild yang memilih gelar 'Raja Curang' untukku...
+emstr_003:152415,emstr_003,2209,77561895,Surely it wasn't...\K,Jangan-jangan...\K
+emstr_003:152437,emstr_003,2209,77561917,%N070%%h300%You understand well. It was me.\K,"%N070%%h300%Kamu sudah paham, kan? Akulah orangnya.\K"
+emstr_003:152506,emstr_003,2209,77561986,%N000%%l2011102%It's so obvious!,%N000%%l2011102%Sudah jelas sekali!
+emstr_003:152539,emstr_003,2209,77562019,Even the name of the monster used in the exam was another name,Bahkan nama monster yang dipakai dalam ujian itu adalah nama lain
+emstr_003:152602,emstr_003,2209,77562082,for beer in Japan!\K,untuk bir di Jepang!\K
+emstr_003:152637,emstr_003,2209,77562117,"%N002%%l2030401%Ah, so that's it, is it.","%N002%%l2030401%Oh, jadi begitu rupanya."
+emstr_003:152678,emstr_003,2209,77562158,The color was also like beer.\K,Warnanya juga mirip bir.\K
+emstr_003:152724,emstr_003,2209,77562204,%N070%%h300%Is that so?,%N070%%h300%Benarkah?
+emstr_003:152748,emstr_003,2209,77562228,All my knowledge about the Earth came from my late grandfather.,Semua pengetahuanku tentang Bumi berasal dari mendiang kakekku.
+emstr_003:152815,emstr_003,2209,77562295,"%N070%%h300%He often used to say 'draft beer first', so I based the name on that.","%N070%%h300%Dia sering berkata, 'bir draft dulu', jadi aku mengambil nama itu dari ucapannya."
+emstr_003:152900,emstr_003,2209,77562380,"%N070%%h300%However, I'm sorry that I thought of your title without fully","%N070%%h300%Namun, maaf karena aku memberimu gelar tanpa benar-benar"
+emstr_003:152974,emstr_003,2209,77562454,understanding its meaning.\K,memahami artinya.\K
+emstr_003:153003,emstr_003,2209,77562483,%N070%%h300%I promise to propose a more suitable title when this crisis,%N070%%h300%Aku berjanji akan mengusulkan gelar yang lebih cocok setelah krisis ini
+emstr_003:153075,emstr_003,2209,77562555,is over.\K,berakhir.\K
+emstr_003:153086,emstr_003,2209,77562566,"%N000%%l2010300%I'm begging you, really.\K","%N000%%l2010300%Aku mohon, sungguh.\K"
+emstr_003:153229,emstr_003,2209,77562709,%N070%%h300%The content of this exam is 'to complete the Arena'.,%N070%%h300%Isi ujian ini adalah 'menyelesaikan Arena'.
+emstr_003:153294,emstr_003,2209,77562774,"Try the Arena here at this Guild, and complete the Easy course of the",Cobalah Arena di Guild ini dan selesaikan jalur Mudah dari
+emstr_003:153364,emstr_003,2209,77562844,King Cup.\E,Piala Raja.\E
+emstr_003:153567,emstr_003,2209,77563047,%N070%%h300%Congratulations on completing the Easy course of the King Cup!,%N070%%h300%Selamat karena telah menyelesaikan jalur Mudah Piala Raja!
+emstr_003:153645,emstr_003,2209,77563125,%N070%%h300%This concludes the exam.,"%N070%%h300%Dengan ini, ujian selesai."
+emstr_003:153682,emstr_003,2209,77563162,"From today, %n4A% is promoted to Rank A!\K","Mulai hari ini, %n4A% naik ke Peringkat A!\K"
+emstr_003:153921,emstr_003,2209,77563401,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%You have been promoted to Guild Rank A!\K,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Kalian telah naik ke Peringkat Guild A!\K
+emstr_003:153998,emstr_003,2209,77563478,"%M201%%N999%%h300%%G0%You are now able to go to the Dungeon 'Seagal Ruins',","%M201%%N999%%h300%%G0%Sekarang kalian bisa memasuki Dungeon 'Reruntuhan Seagal',"
+emstr_003:154074,emstr_003,2209,77563554,%G0%and the Dungeon 'Corrundum Plain'!\K,%G0%dan Dungeon 'Dataran Corrundum'!\K
+emstr_003:154117,emstr_003,2209,77563597,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%The goods in the Equipment Shop and the Item Shop have been refreshed!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Barang di Toko Perlengkapan dan Toko Item telah diperbarui!\K
+emstr_003:154286,emstr_003,2209,77563766,%N070%%h300%Congratulations!,%N070%%h300%Selamat!
+emstr_003:154315,emstr_003,2209,77563795,"I'm so glad I was able to be at your exam, %n0A% and %n2A%... ","Senang sekali aku bisa hadir di ujian kalian, %n0A% dan %n2A%... "
+emstr_003:154378,emstr_003,2209,77563858,I'll never forget this!\K,Aku tidak akan pernah melupakan hari ini!\K
+emstr_003:154441,emstr_003,2209,77563921,"%N002%%l2030001%You really like Japanese people, don't you.","%N002%%l2030001%Kau memang sangat menyukai orang Jepang, ya."
+emstr_003:154501,emstr_003,2209,77563981,Maybe you're indebted to them for something?\K,Apa kau punya utang budi kepada mereka?\K
+emstr_003:154568,emstr_003,2209,77564048,"%N070%%h300%Yeah. Actually, I'm also a reincarnated person from Earth.","%N070%%h300%Benar. Sebenarnya, aku juga orang yang bereinkarnasi dari Bumi."
+emstr_003:154639,emstr_003,2209,77564119,"I wasn't from Japan, but I once worked at a branch office there when ","Aku bukan berasal dari Jepang, tetapi saat masih muda aku pernah bekerja di kantor cabang di sana ketika"
+emstr_003:154709,emstr_003,2209,77564189,I was young.\K,aku masih muda.\K
+emstr_003:154738,emstr_003,2209,77564218,%N070%%h300%One day I was depressed in the park because my presentation hadn't ,"%N070%%h300%Suatu hari, aku sedang sedih di taman karena presentasiku tidak berjalan"
+emstr_003:154818,emstr_003,2209,77564298,"gone well,  and my important papers were blown away by the wind...\K","lancar, lalu angin menerbangkan dokumen pentingku...\K"
+emstr_003:154901,emstr_003,2209,77564381,"%N070%%h300%At that moment, a Japanese office worker happened to pass by.","%N070%%h300%Saat itu, kebetulan seorang pekerja kantoran Jepang lewat."
+emstr_003:154975,emstr_003,2209,77564455,"He helped me to find the documents, getting covered in mud while","Dia membantuku mencari dokumen-dokumen itu, sampai tubuhnya"
+emstr_003:155040,emstr_003,2209,77564520,doing so.\K,berlumuran lumpur.\K
+emstr_003:155066,emstr_003,2209,77564546,"%N070%%h300%On top of that, he said he had the same problem, and he stayed with","%N070%%h300%Bukan hanya itu, dia bilang pernah mengalami hal serupa, lalu menemaniku"
+emstr_003:155146,emstr_003,2209,77564626,me until sunset to practice my presentation.\K,sampai matahari terbenam untuk berlatih presentasi.\K
+emstr_003:155207,emstr_003,2209,77564687,"%N070%%h300%Thanks to him, the next presentation I did was a success and was","%N070%%h300%Berkat bantuannya, presentasiku berikutnya berhasil dan mendapat"
+emstr_003:155284,emstr_003,2209,77564764,"highly evaluated, which led to a promotion!\K","penilaian sangat baik, hingga akhirnya aku mendapat promosi!\K"
+emstr_003:155344,emstr_003,2209,77564824,%N000%%l2010800%(That brings back memories... I had a similar experience.)\K,%N000%%l2010800%(Jadi teringat masa lalu... Aku pernah mengalami hal serupa.)\K
+emstr_003:155421,emstr_003,2209,77564901,%N000%%l2010003%(I met a guy on my way to buy limited-edition cosmetics on the order ,%N000%%l2010003%(Aku bertemu seorang pria saat hendak membeli kosmetik edisi terbatas atas pesanan
+emstr_003:155507,emstr_003,2209,77564987,"of my boss, and saw him practicing his presentation...)\K","atasanku, dan melihatnya sedang berlatih presentasi...)\K"
+emstr_003:155565,emstr_003,2209,77565045,"%N000%%l2010700%(In the end, the cosmetics were sold out, and I got fired for skipping","%N000%%l2010700%(Pada akhirnya, kosmetiknya sudah habis terjual, dan aku dipecat karena bolos"
+emstr_003:155678,emstr_003,2209,77565158,%N000%%l2010100%(I hope that guy is doing well too...)\K,%N000%%l2010100%(Semoga pria itu juga baik-baik saja...)\K
+emstr_003:155763,emstr_003,2209,77565243,%N070%%h300%I couldn't forget the taste of the 'Sakura Mochi Coffee' that he bought,%N070%%h300%Aku tidak bisa melupakan rasa 'Kopi Mochi Sakura' yang dia belikan
+emstr_003:155847,emstr_003,2209,77565327,"for me at that time, saying he recommended it.","untukku saat itu. Katanya, minuman itu rekomendasinya."
+emstr_003:155894,emstr_003,2209,77565374,I even tried to recreate it in Facultas.\K,Aku bahkan mencoba membuatnya kembali di Facultas.\K
+emstr_003:155955,emstr_003,2209,77565435,%N000%%l2010410%(Wait a minute...! The person he's talking about is me!)\K,%N000%%l2010410%(Tunggu sebentar...! Orang yang dia ceritakan itu adalah aku!)\K
+emstr_003:156030,emstr_003,2209,77565510,"%N000%%l2010702%(That drink was only on sale in a small area, and it disappeared from","%N000%%l2010702%(Minuman itu hanya dijual di daerah kecil, dan dalam waktu seminggu sudah ditarik"
+emstr_003:156116,emstr_003,2209,77565596,sale within a week... I can't imagine that any other office worker,dari pasaran... Aku tidak bisa membayangkan ada pekerja kantoran lain
+emstr_003:156183,emstr_003,2209,77565663,would have recommended it to a foreigner!)\K,yang akan merekomendasikannya kepada orang asing!)\K
+emstr_003:156242,emstr_003,2209,77565722,"%N070%%h300%I wanted to thank him when I saw him again someday, but I had to","%N070%%h300%Aku ingin berterima kasih kepadanya saat bertemu lagi suatu hari nanti, tetapi aku harus"
+emstr_003:156319,emstr_003,2209,77565799,"return to my home country soon after that, and my life ended without","segera kembali ke negara asalku setelah itu, dan hidupku berakhir tanpa"
+emstr_003:156388,emstr_003,2209,77565868,me being able to go back to Japan...\K,sempat kembali ke Jepang...\K
+emstr_003:156441,emstr_003,2209,77565921,%N070%%h300%That's why I'm really happy to have been involved with you two guys,%N070%%h300%Karena itulah aku benar-benar senang bisa bertemu dan terlibat dengan kalian berdua
+emstr_003:156521,emstr_003,2209,77566001,"from Japan, even if you're unrelated to the guy who bought me coffee!","yang berasal dari Jepang, meskipun kalian bukan orang yang dulu membelikanku kopi!"
+emstr_003:156594,emstr_003,2209,77566074,%N002%%l2030501%I see. It was a good meeting.\K,%N002%%l2030501%Begitu rupanya. Pertemuan yang menyenangkan.\K
+emstr_003:156696,emstr_003,2209,77566176,"%N070%%h300%Anyway, I'm gonna return to Kentron.","%N070%%h300%Bagaimanapun, aku akan kembali ke Kentron."
+emstr_003:156745,emstr_003,2209,77566225,I wish %n4A% good luck in the future!\K,Semoga %n4A% sukses di masa depan!\K
+emstr_003:156913,emstr_003,2209,77566393,"%N000%%l2010700%(When I got fired, I regretted what a stupid thing I'd done.)","%N000%%l2010700%(Saat dipecat, aku menyesali kebodohanku melakukan hal seperti itu.)"
+emstr_003:156994,emstr_003,2209,77566474,"%N000%%l2010706%(In that world, I couldn't even be a cog in society, so I felt I'd left","%N000%%l2010706%(Di dunia itu, aku bahkan tidak bisa menjadi bagian dari masyarakat, jadi kupikir aku tidak meninggalkan"
+emstr_003:157082,emstr_003,2209,77566562,nothing behind...)\K,apa pun...)\K
+emstr_003:157103,emstr_003,2209,77566583,%N000%%l2010805%(But that wasn't the case.)\K,"%N000%%l2010805%(Namun, ternyata tidak begitu.)\K"
+emstr_003:157149,emstr_003,2209,77566629,%N000%%l2010500%(There was someone who remembered me even after he was,%N000%%l2010500%(Ternyata ada seseorang yang masih mengingatku bahkan setelah dia
+emstr_003:157220,emstr_003,2209,77566700,reincarnated like this.)\K,bereinkarnasi seperti ini.)\K
+emstr_003:157276,emstr_003,2209,77566756,%N003%%l2040101%You look so happy.,%N003%%l2040101%Kau terlihat bahagia.
+emstr_003:157311,emstr_003,2209,77566791,"Were you happy to meet that person too, %n0A%?\K","Apa kau juga senang bertemu orang itu, %n0A%?\K"
+emstr_003:157360,emstr_003,2209,77566840,"%N000%%l2010501%Yeah, really!\K","%N000%%l2010501%Iya, sangat senang!\K"
+emstr_003:157409,emstr_003,2209,77566889,%N003%%l2040501%That's good!\K,%N003%%l2040501%Syukurlah!\K
+emstr_003:157470,emstr_003,2209,77566950,"%N000%%l2010001%Okay, so now we can go to Seagal Ruins.\K","%N000%%l2010001%Baiklah, sekarang kita bisa pergi ke Reruntuhan Seagal.\K"
+emstr_003:157528,emstr_003,2209,77567008,%N001%%l2020001%Yeah.,%N001%%l2020001%Ya.
+emstr_003:157550,emstr_003,2209,77567030,"Let's head to Area 3, and get a Tricolor Tentacle!\K",Mari kita menuju Area 3 dan dapatkan Tentakel Tiga Warna!\K
+emstr_003:157762,emstr_003,2209,77567242,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(476,2)%%F(477,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(476,2)%%F(477,1)%\E"
+emstr_003:157929,emstr_003,2209,77567409,%N010%%h300%Are your preparations complete?\K,%N010%%h300%Persiapan kalian sudah lengkap?\K
+emstr_003:157975,emstr_003,2209,77567455,%N999%%h300%%G0%\P Attempt the Trial \P,%N999%%h300%%G0%\P Ikuti Ujian \P
+emstr_003:158015,emstr_003,2209,77567495,%G0%\P Don't Attempt the Trial \P\S1\M1\U,%G0%\P Jangan Ikuti Ujian \P\S1\M1\U
+emstr_003:158064,emstr_003,2209,77567544,%N010%%h300%There'll be no special treatment.,%N010%%h300%Tidak akan ada perlakuan khusus.
+emstr_003:158110,emstr_003,2209,77567590,Make sure you're well prepared.\K,Pastikan kalian sudah mempersiapkan diri dengan baik.\K
+emstr_003:158174,emstr_003,2209,77567654,%N010%%h300%Okay.,%N010%%h300%Baik.
+emstr_003:158192,emstr_003,2209,77567672,So let's move to the location.\K,"Kalau begitu, mari kita menuju lokasi.\K"
+emstr_003:158423,emstr_003,2209,77567903,"%N010%%h300%Now, let's remember the old days just a little...\K","%N010%%h300%Sekarang, mari kita mengenang masa lalu sebentar...\K"
+emstr_003:158629,emstr_003,2209,77568109,"%N010%%h300%Okay, let's go!\K","%N010%%h300%Baiklah, ayo berangkat!\K"
+emstr_003:158731,emstr_003,2209,77568211,%N001%%l2021302%*huff* *puff*\K,%N001%%l2021302%*terengah-engah*\K
+emstr_003:158840,emstr_003,2209,77568320,%N010%%h300%Hmmm... Good skills.,%N010%%h300%Hmm... Keterampilan yang bagus.
+emstr_003:158873,emstr_003,2209,77568353,"So, let's talk back at the Guild.\K","Kalau begitu, mari kita lanjutkan pembicaraan di Guild.\K"
+emstr_003:159110,emstr_003,2209,77568590,"%N010%%h300%Anyway, the result of the exam...\K","%N010%%h300%Bagaimanapun, hasil ujiannya...\K"
+emstr_003:159184,emstr_003,2209,77568664,%N010%%h300%You passed.,%N010%%h300%Kalian lulus.
+emstr_003:159208,emstr_003,2209,77568688,I recognize %n4A% as Rank S.\K,Aku mengakui %n4A% sebagai Peringkat S.\K
+emstr_003:159435,emstr_003,2209,77568915,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%You have been promoted to Guild Rank S!\K,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Kalian telah naik ke Peringkat Guild S!\K
+emstr_003:159514,emstr_003,2209,77568994,%M201%%c(MSG_UP=1)%%N999%%h300%%G0%You are now able to go to the Dungeon 'Hichiriki Shrine'!\K,%M201%%c(MSG_UP=1)%%N999%%h300%%G0%Sekarang kalian bisa memasuki Dungeon 'Kuil Hichiriki'!\K
+emstr_003:159611,emstr_003,2209,77569091,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%The goods in the Equipment Shop and the Item Shop have been refreshed!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Barang di Toko Perlengkapan dan Toko Item telah diperbarui!\K
+emstr_003:159783,emstr_003,2209,77569263,%N003%%l2040501%We did it!\K,%N003%%l2040501%Kita berhasil!\K
+emstr_003:159812,emstr_003,2209,77569292,%N001%%l2020005%Thank you.\K,%N001%%l2020005%Terima kasih.\K
+emstr_003:159841,emstr_003,2209,77569321,%N000%%l2010004%Kairen.,%N000%%l2010004%Kairen.
+emstr_003:159865,emstr_003,2209,77569345,What Passive did you use back then?\K,Skill Pasif apa yang kau gunakan waktu itu?\K
+emstr_003:159903,emstr_003,2209,77569383,%N002%%l2030002%Do Passives to make you younger exist?\K,%N002%%l2030002%Apa ada Skill Pasif yang bisa membuatmu lebih muda?\K
 emstr_003:159974,emstr_003,2209,77569454,%N010%%h300%*hohoho*,
 emstr_003:159995,emstr_003,2209,77569475,Is that what it looked like?\K,
 emstr_003:160026,emstr_003,2209,77569506,%N010%%h300%I didn't do anything special.,
@@ -2649,7 +2649,7 @@ emstr_003:165670,emstr_003,2209,77575150,"From today, you're Rank E.\K",
 emstr_003:165895,emstr_003,2209,77575375,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%You have been promoted to %C2%Guild Rank E%C0%!\K,
 emstr_003:165980,emstr_003,2209,77575460,"%M201%%N999%%h300%%G0%You are now able to go to the Dungeon 'Habbal Ruins',",
 emstr_003:166056,emstr_003,2209,77575536,%G0%and the Dungeon 'Zircon Forest'!\K,
-emstr_003:166097,emstr_003,2209,77575577,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%The goods in the Equipment Shop and the Item Shop have been refreshed!\K,
+emstr_003:166097,emstr_003,2209,77575577,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%The goods in the Equipment Shop and the Item Shop have been refreshed!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Barang di Toko Perlengkapan dan Toko Item telah diperbarui!\K
 emstr_003:166312,emstr_003,2209,77575792,%N000%%l2010402%Is that really okay?,
 emstr_003:166349,emstr_003,2209,77575829,"The criminal escaped, after all.\K",
 emstr_003:166404,emstr_003,2209,77575884,%N070%%h300%It would be too much of a burden to have to capture criminals bad ,
@@ -2743,7 +2743,7 @@ emstr_003:173404,emstr_003,2209,77582884,%N070%%h300%Congratulations.,
 emstr_003:173433,emstr_003,2209,77582913,I confirm your promotion.\K,
 emstr_003:173657,emstr_003,2209,77583137,%c(MSG_UP=1)%%M202%%N999%%h300%%G0%You have been promoted to %C2%Guild Rank D%C0%!\K,
 emstr_003:173744,emstr_003,2209,77583224,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%You are now able to go to the Dungeon 'Inzad Cliffs'!\K,
-emstr_003:173837,emstr_003,2209,77583317,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%The goods in the Equipment Shop and the Item Shop have been refreshed!\K,
+emstr_003:173837,emstr_003,2209,77583317,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%The goods in the Equipment Shop and the Item Shop have been refreshed!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Barang di Toko Perlengkapan dan Toko Item telah diperbarui!\K
 emstr_003:174231,emstr_003,2209,77583711,%N005%%l2051401%You did it!,
 emstr_003:174259,emstr_003,2209,77583739,"Well done, the Hero party of my territory!\K",
 emstr_003:174321,emstr_003,2209,77583801,%N003%%l2041001%It's wonderful news!,
@@ -6698,7 +6698,7 @@ emstr_004:104089,emstr_004,2285,79469761,%N000%%l2010100%So you want us to get s
 emstr_004:104166,emstr_004,2285,79469838,%N115%%h300%Yeah.,
 emstr_004:104184,emstr_004,2285,79469856,"However, Soil Treants are quite ferocious.",
 emstr_004:104227,emstr_004,2285,79469899,It may not be easy.\K,
-emstr_004:104285,emstr_004,2285,79469957,%N003%%l2040501%It's okay!,
+emstr_004:104285,emstr_004,2285,79469957,%N003%%l2040501%It's okay!,%N003%%l2040501%Tidak apa-apa!
 emstr_004:104312,emstr_004,2285,79469984,Leave it to us!\K,
 emstr_004:104350,emstr_004,2285,79470022,"%N115%%h300%If you have that much confidence, you won't have any problems.",
 emstr_004:104425,emstr_004,2285,79470097,Soil Treants have withered leaves. That's what you need to look for.,
@@ -10915,7 +10915,7 @@ emstr_013:012653,emstr_013,2596,87184837,%N003%%l2040410%It's gonna escape!\K,
 emstr_013:012995,emstr_013,2596,87185179,%N002%%l2030402%What was that?\K,
 emstr_013:013040,emstr_013,2596,87185224,"%N001%%l2020202%Whatever it was, this is a good chance.",
 emstr_013:013096,emstr_013,2596,87185280,"Let's defeat it, while we can!\K",
-emstr_013:013385,emstr_013,2596,87185569,%N003%%l2040501%We did it!\K,
+emstr_013:013385,emstr_013,2596,87185569,%N003%%l2040501%We did it!\K,%N003%%l2040501%Kita berhasil!\K
 emstr_013:013478,emstr_013,2596,87185662,"%N000%%l2010002%That was a special monster, but even so, it wasn't so strong.\K",
 emstr_013:013558,emstr_013,2596,87185742,%N001%%l2020000%'Special monsters' refers to monsters that aren't normally found,
 emstr_013:013639,emstr_013,2596,87185823,on a specific level.\K,
@@ -11525,7 +11525,7 @@ emstr_015:014075,emstr_015,2389,82288099,How about you?\K,
 emstr_015:014111,emstr_015,2389,82288135,%N003%%l2041701%I aimed to learn a Passive I could combine with my brother's!,
 emstr_015:014192,emstr_015,2389,82288216,"%N002%%l2030005%We thought we'd have you check us with 'Soul Appraiser', because",
 emstr_015:014273,emstr_015,2389,82288297,we have a clear idea of the objective now...\K,
-emstr_015:015101,emstr_015,2389,82289125,%N003%%l2040501%We did it!\K,
+emstr_015:015101,emstr_015,2389,82289125,%N003%%l2040501%We did it!\K,%N003%%l2040501%Kita berhasil!\K
 emstr_015:015130,emstr_015,2389,82289154,"%N002%%l2030501%Well done, %n3A%. I'm so proud of you.\K",
 emstr_015:015230,emstr_015,2389,82289254,%N000%%l2010006%So now there's only %n1A%.\K,
 emstr_015:015651,emstr_015,2389,82289675,%N000%%l2010005%Hey there.\K,
