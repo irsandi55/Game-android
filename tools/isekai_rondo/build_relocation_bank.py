@@ -100,7 +100,7 @@ def main() -> int:
         "runtime_linked": False,
         "warning": "Separate relocation bank only; not yet wired into the Unity runtime or APK."
     }
-    (args.output_dir / "relocation_bank_report.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    (args.output_dir / "relocation_bank_report.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False, indent=2))
     return 0
 
