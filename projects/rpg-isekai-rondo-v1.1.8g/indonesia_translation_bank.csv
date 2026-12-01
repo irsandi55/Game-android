@@ -2129,140 +2129,140 @@ emstr_003:124473,emstr_003,2209,77533953,"%N005%%l2050200%You're finally heading
 emstr_003:124545,emstr_003,2209,77534025,I'll be waiting for you. I believe that you can do it.%J('0207fd)%\K,Aku akan menunggu kalian. Aku yakin kalian bisa melakukannya.%J('0207fd)%\K
 emstr_003:124624,emstr_003,2209,77534104,%N005%%l2051116%Are there really ghosts?,%N005%%l2051116%Apa benar-benar ada hantu?
 emstr_003:124665,emstr_003,2209,77534145,"Ah, I'm not doubting you, %n0A%...%J('0207fd)%\K","Ah, aku tidak meragukanmu, %n0A%...%J('0207fd)%\K"
-emstr_003:124724,emstr_003,2209,77534204,"%N005%%l2050501%When the exam starts, I'll secretly go to watch and cheer you on!%J('0207fd)%\K",
-emstr_003:124830,emstr_003,2209,77534310,%N005%%l2050000%It's because you can say 'Welcome back!' that you can say 'Have a nice,
-emstr_003:124926,emstr_003,2209,77534406,%N005%%l2050005%Have a nice day.,
-emstr_003:124959,emstr_003,2209,77534439,Be sure to come back.%J('0207fd)%\K,
-emstr_003:125005,emstr_003,2209,77534485,%N005%%l2050101%My brother went to the Dungeon.,
-emstr_003:125053,emstr_003,2209,77534533,He said he was gonna go to a new level right away.%J('0207fd)%\K,
-emstr_003:125128,emstr_003,2209,77534608,%N005%%l2050000%The Deity Sero seems to want a battle with you.,
-emstr_003:125192,emstr_003,2209,77534672,"He'll be waiting somewhere in the lowest level, apparently.\K",
-emstr_003:125254,emstr_003,2209,77534734,%N005%%l2051010%...Why do I have to be entrusted with such a role...?,
-emstr_003:125349,emstr_003,2209,77534829,%N005%%l2050410%Wow!,
-emstr_003:125370,emstr_003,2209,77534850,"Did you really fight against the Deity Sero, and actually win?\K",
-emstr_003:125435,emstr_003,2209,77534915,"%N005%%l2050301%I can't challenge you guys to a fight, even by mistake...%J('0207fd)%\K",
-emstr_003:126476,emstr_003,2209,77535956,"%N005%%l2050401%Ah, you achieved the regulation points!",
-emstr_003:126532,emstr_003,2209,77536012,I'll make an application for the promotion exam.\K,
-emstr_003:126583,emstr_003,2209,77536063,%N005%%l2050501%It'll take a while for the application to go through.,
-emstr_003:126653,emstr_003,2209,77536133,"Until then, continue to aim for the next exam.",
-emstr_003:126700,emstr_003,2209,77536180,"I recommend you build up your Guild Points.%H(206,1)%%J('0207fd)%\K",
-emstr_003:126778,emstr_003,2209,77536258,"%N005%%l2050401%Ah, you achieved the regulation points!",
-emstr_003:126834,emstr_003,2209,77536314,I'll make an application for the promotion exam.\K,
-emstr_003:126885,emstr_003,2209,77536365,%N005%%l2050501%It'll take a while for the application to go through.,
-emstr_003:126955,emstr_003,2209,77536435,"Until then, continue to aim for the next exam.",
-emstr_003:127002,emstr_003,2209,77536482,"I recommend you build up your Guild Points.%H(206,1)%%J('0207fd)%\K",
-emstr_003:127080,emstr_003,2209,77536560,%N005%%l2050404%Eh? Did we achieve the regulation points?\K,
-emstr_003:127140,emstr_003,2209,77536620,%N005%%l2051106%I don't think there's anything dishonest about you guys.,
-emstr_003:127213,emstr_003,2209,77536693,I mean that.\K,
-emstr_003:127228,emstr_003,2209,77536708,%N005%%l2050001%Understood.,
-emstr_003:127256,emstr_003,2209,77536736,I'll apply for the promotion exam.\K,
-emstr_003:127293,emstr_003,2209,77536773,"%N005%%l2050501%You'll need to wait a while for the application to go through.%H(206,1)%%J('0207fd)%\K",
-emstr_003:127406,emstr_003,2209,77536886,%N005%%l2050003%...Cheat King.\K,
-emstr_003:127466,emstr_003,2209,77536946,%N005%%l2050401%Ah! No! I didn't say anything!,
-emstr_003:127513,emstr_003,2209,77536993,I'll make an application for the promotion exam.\K,
-emstr_003:127564,emstr_003,2209,77537044,"%N005%%l2050501%You'll need to wait a while for the application to go through.%H(206,1)%%J('0207fd)%\K",
-emstr_003:127677,emstr_003,2209,77537157,%N005%%l2050909%You achieved the conditions to take the exam as expected... ,
-emstr_003:127754,emstr_003,2209,77537234,"No, faster than expected.\K",
-emstr_003:127782,emstr_003,2209,77537262,%N005%%l2050105%I'll apply for the promotion exam right away.\K,
-emstr_003:127846,emstr_003,2209,77537326,%N005%%l2050501%Do what you can until your application is approved.,
-emstr_003:127914,emstr_003,2209,77537394,"I'm sure there'll be people who need your strength.%H(206,1)%%J('0207fd)%\K",
-emstr_003:128000,emstr_003,2209,77537480,%N005%%l2050404%Eh? Now?,
-emstr_003:128025,emstr_003,2209,77537505,Are you gonna take the exam now?\K,
-emstr_003:128060,emstr_003,2209,77537540,"%N005%%l2050301%Well, it's the rule, so I'll deal with it...",
-emstr_003:128121,emstr_003,2209,77537601,"Okay, I applied.\K",
-emstr_003:128140,emstr_003,2209,77537620,%N005%%l2050501%Do what you can until your application is approved.,
-emstr_003:128208,emstr_003,2209,77537688,"I'm sure there'll be people who need your strength.%H(206,1)%%J('0207fd)%\K",
-emstr_003:128294,emstr_003,2209,77537774,%N005%%l2050301%Your application for the promotion exam hasn't gone through.,
-emstr_003:128371,emstr_003,2209,77537851,"Until then, continue to aim for the next exam.",
-emstr_003:128418,emstr_003,2209,77537898,I recommend you build up your Guild Points.%J('0207fd)%\K,
-emstr_003:128486,emstr_003,2209,77537966,%N005%%l2050000%The application for the promotion exam went through.,
-emstr_003:128555,emstr_003,2209,77538035,"The examiner is gonna come tomorrow, so get a good rest today.",
-emstr_003:128643,emstr_003,2209,77538123,%N005%%l2050100%The application for the promotion exam went through.,
-emstr_003:128712,emstr_003,2209,77538192,"The examiner is gonna come tomorrow, so get a good rest today.",
-emstr_003:128800,emstr_003,2209,77538280,%N005%%l2050001%The application for the promotion exam went through.,
-emstr_003:128869,emstr_003,2209,77538349,"The examiner is gonna come tomorrow, so get a good rest today.",
-emstr_003:128957,emstr_003,2209,77538437,"%N005%%l2050501%Good job, you've reached the Regulation Points!\K",
-emstr_003:129023,emstr_003,2209,77538503,"%N005%%l2050004%Actually, it's urgent, so the examiner is standing by in the back.",
-emstr_003:129106,emstr_003,2209,77538586,I'll call him now.%J('04f709)%\K,
-emstr_003:129149,emstr_003,2209,77538629,%N005%%l2050001%The application for the promotion exam went through.,
-emstr_003:129218,emstr_003,2209,77538698,"The examiner is gonna come tomorrow, so get a good rest today.",
-emstr_003:129306,emstr_003,2209,77538786,%N005%%l2050001%The application for the promotion exam went through.,
-emstr_003:129375,emstr_003,2209,77538855,"The examiner is gonna come tomorrow, so get a good rest today.",
-emstr_003:129463,emstr_003,2209,77538943,%N005%%l2050001%You can ask the examiner about the promotion exam.,
-emstr_003:129530,emstr_003,2209,77539010,Do your best!%J('0207fd)%\K,
-emstr_003:129665,emstr_003,2209,77539145,%N012%%h300%Welcome!,
+emstr_003:124724,emstr_003,2209,77534204,"%N005%%l2050501%When the exam starts, I'll secretly go to watch and cheer you on!%J('0207fd)%\K","%N005%%l2050501%Saat ujian dimulai, aku akan diam-diam datang untuk menonton dan menyemangati kalian!%J('0207fd)%\K"
+emstr_003:124830,emstr_003,2209,77534310,%N005%%l2050000%It's because you can say 'Welcome back!' that you can say 'Have a nice,"%N005%%l2050000%Karena kita bisa berkata ""Selamat datang kembali!"", kita juga bisa berkata ""Semoga harimu"
+emstr_003:124926,emstr_003,2209,77534406,%N005%%l2050005%Have a nice day.,%N005%%l2050005%menyenangkan. Apa pun itu.
+emstr_003:124959,emstr_003,2209,77534439,Be sure to come back.%J('0207fd)%\K,Pastikan kalian kembali lagi.%J('0207fd)%\K
+emstr_003:125005,emstr_003,2209,77534485,%N005%%l2050101%My brother went to the Dungeon.,%N005%%l2050101%Kakakku pergi ke Dungeon.
+emstr_003:125053,emstr_003,2209,77534533,He said he was gonna go to a new level right away.%J('0207fd)%\K,Katanya dia akan langsung mencoba lantai baru.%J('0207fd)%\K
+emstr_003:125128,emstr_003,2209,77534608,%N005%%l2050000%The Deity Sero seems to want a battle with you.,%N005%%l2050000%Dewi Sero sepertinya ingin bertarung melawan kalian.
+emstr_003:125192,emstr_003,2209,77534672,"He'll be waiting somewhere in the lowest level, apparently.\K",Kabarnya dia akan menunggu di suatu tempat di lantai paling bawah.\K
+emstr_003:125254,emstr_003,2209,77534734,%N005%%l2051010%...Why do I have to be entrusted with such a role...?,%N005%%l2051010%...Kenapa aku harus diberi tugas seperti ini...? 
+emstr_003:125349,emstr_003,2209,77534829,%N005%%l2050410%Wow!,%N005%%l2050410%Wah!
+emstr_003:125370,emstr_003,2209,77534850,"Did you really fight against the Deity Sero, and actually win?\K",Kalian benar-benar bertarung melawan Dewi Sero dan berhasil menang?\K
+emstr_003:125435,emstr_003,2209,77534915,"%N005%%l2050301%I can't challenge you guys to a fight, even by mistake...%J('0207fd)%\K","%N005%%l2050301%Aku bahkan tidak berani menantang kalian bertarung, meski hanya bercanda...%J('0207fd)%\K"
+emstr_003:126476,emstr_003,2209,77535956,"%N005%%l2050401%Ah, you achieved the regulation points!","%N005%%l2050401%Ah, kalian sudah mencapai jumlah Poin yang disyaratkan!"
+emstr_003:126532,emstr_003,2209,77536012,I'll make an application for the promotion exam.\K,Aku akan mengajukan permohonan ujian kenaikan peringkat.\K
+emstr_003:126583,emstr_003,2209,77536063,%N005%%l2050501%It'll take a while for the application to go through.,%N005%%l2050501%Permohonannya akan membutuhkan waktu untuk diproses.
+emstr_003:126653,emstr_003,2209,77536133,"Until then, continue to aim for the next exam.","Sambil menunggu, teruslah bersiap untuk ujian berikutnya."
+emstr_003:126700,emstr_003,2209,77536180,"I recommend you build up your Guild Points.%H(206,1)%%J('0207fd)%\K","Aku sarankan kalian mengumpulkan Poin Guild.%H(206,1)%%J('0207fd)%\K"
+emstr_003:126778,emstr_003,2209,77536258,"%N005%%l2050401%Ah, you achieved the regulation points!","%N005%%l2050401%Ah, kalian sudah mencapai jumlah Poin yang disyaratkan!"
+emstr_003:126834,emstr_003,2209,77536314,I'll make an application for the promotion exam.\K,Aku akan mengajukan permohonan ujian kenaikan peringkat.\K
+emstr_003:126885,emstr_003,2209,77536365,%N005%%l2050501%It'll take a while for the application to go through.,%N005%%l2050501%Permohonannya akan membutuhkan waktu untuk diproses.
+emstr_003:126955,emstr_003,2209,77536435,"Until then, continue to aim for the next exam.","Sambil menunggu, teruslah bersiap untuk ujian berikutnya."
+emstr_003:127002,emstr_003,2209,77536482,"I recommend you build up your Guild Points.%H(206,1)%%J('0207fd)%\K","Aku sarankan kalian mengumpulkan Poin Guild.%H(206,1)%%J('0207fd)%\K"
+emstr_003:127080,emstr_003,2209,77536560,%N005%%l2050404%Eh? Did we achieve the regulation points?\K,%N005%%l2050404%Eh? Apa kita sudah mencapai jumlah Poin yang disyaratkan?\K
+emstr_003:127140,emstr_003,2209,77536620,%N005%%l2051106%I don't think there's anything dishonest about you guys.,%N005%%l2051106%Kurasa kalian tidak punya niat buruk.
+emstr_003:127213,emstr_003,2209,77536693,I mean that.\K,Aku serius.\K
+emstr_003:127228,emstr_003,2209,77536708,%N005%%l2050001%Understood.,%N005%%l2050001%Dimengerti.
+emstr_003:127256,emstr_003,2209,77536736,I'll apply for the promotion exam.\K,Aku akan mengajukan permohonan ujian kenaikan peringkat.\K
+emstr_003:127293,emstr_003,2209,77536773,"%N005%%l2050501%You'll need to wait a while for the application to go through.%H(206,1)%%J('0207fd)%\K","%N005%%l2050501%Kalian harus menunggu beberapa saat sampai permohonannya diproses.%H(206,1)%%J('0207fd)%\K"
+emstr_003:127406,emstr_003,2209,77536886,%N005%%l2050003%...Cheat King.\K,%N005%%l2050003%...Raja Curang.\K
+emstr_003:127466,emstr_003,2209,77536946,%N005%%l2050401%Ah! No! I didn't say anything!,%N005%%l2050401%Ah! Tidak! Aku tidak mengatakan apa-apa!
+emstr_003:127513,emstr_003,2209,77536993,I'll make an application for the promotion exam.\K,Aku akan mengajukan permohonan ujian kenaikan peringkat.\K
+emstr_003:127564,emstr_003,2209,77537044,"%N005%%l2050501%You'll need to wait a while for the application to go through.%H(206,1)%%J('0207fd)%\K","%N005%%l2050501%Kalian harus menunggu beberapa saat sampai permohonannya diproses.%H(206,1)%%J('0207fd)%\K"
+emstr_003:127677,emstr_003,2209,77537157,%N005%%l2050909%You achieved the conditions to take the exam as expected... ,%N005%%l2050909%Kalian berhasil memenuhi syarat untuk mengikuti ujian seperti yang kuduga... 
+emstr_003:127754,emstr_003,2209,77537234,"No, faster than expected.\K","Tidak, bahkan lebih cepat dari perkiraanku.\K"
+emstr_003:127782,emstr_003,2209,77537262,%N005%%l2050105%I'll apply for the promotion exam right away.\K,%N005%%l2050105%Aku akan langsung mengajukan permohonan ujian kenaikan peringkat.\K
+emstr_003:127846,emstr_003,2209,77537326,%N005%%l2050501%Do what you can until your application is approved.,%N005%%l2050501%Lakukan yang terbaik sambil menunggu permohonan kalian disetujui.
+emstr_003:127914,emstr_003,2209,77537394,"I'm sure there'll be people who need your strength.%H(206,1)%%J('0207fd)%\K","Aku yakin akan ada orang-orang yang membutuhkan kekuatan kalian.%H(206,1)%%J('0207fd)%\K"
+emstr_003:128000,emstr_003,2209,77537480,%N005%%l2050404%Eh? Now?,%N005%%l2050404%Eh? Sekarang?
+emstr_003:128025,emstr_003,2209,77537505,Are you gonna take the exam now?\K,Apa kalian akan mengikuti ujiannya sekarang?\K
+emstr_003:128060,emstr_003,2209,77537540,"%N005%%l2050301%Well, it's the rule, so I'll deal with it...","%N005%%l2050301%Yah, itu memang aturannya, jadi akan kuurus..."
+emstr_003:128121,emstr_003,2209,77537601,"Okay, I applied.\K","Baiklah, permohonannya sudah kuajukan.\K"
+emstr_003:128140,emstr_003,2209,77537620,%N005%%l2050501%Do what you can until your application is approved.,%N005%%l2050501%Lakukan yang terbaik sambil menunggu permohonan kalian disetujui.
+emstr_003:128208,emstr_003,2209,77537688,"I'm sure there'll be people who need your strength.%H(206,1)%%J('0207fd)%\K","Aku yakin akan ada orang-orang yang membutuhkan kekuatan kalian.%H(206,1)%%J('0207fd)%\K"
+emstr_003:128294,emstr_003,2209,77537774,%N005%%l2050301%Your application for the promotion exam hasn't gone through.,%N005%%l2050301%Permohonan ujian kenaikan peringkat kalian belum diproses.
+emstr_003:128371,emstr_003,2209,77537851,"Until then, continue to aim for the next exam.","Sambil menunggu, teruslah bersiap untuk ujian berikutnya."
+emstr_003:128418,emstr_003,2209,77537898,I recommend you build up your Guild Points.%J('0207fd)%\K,Aku sarankan kalian mengumpulkan Poin Guild.%J('0207fd)%\K
+emstr_003:128486,emstr_003,2209,77537966,%N005%%l2050000%The application for the promotion exam went through.,%N005%%l2050000%Permohonan ujian kenaikan peringkat kalian sudah diproses.
+emstr_003:128555,emstr_003,2209,77538035,"The examiner is gonna come tomorrow, so get a good rest today.","Pengujinya akan datang besok, jadi istirahatlah yang cukup hari ini."
+emstr_003:128643,emstr_003,2209,77538123,%N005%%l2050100%The application for the promotion exam went through.,%N005%%l2050100%Permohonan ujian kenaikan peringkat kalian sudah diproses.
+emstr_003:128712,emstr_003,2209,77538192,"The examiner is gonna come tomorrow, so get a good rest today.","Pengujinya akan datang besok, jadi istirahatlah yang cukup hari ini."
+emstr_003:128800,emstr_003,2209,77538280,%N005%%l2050001%The application for the promotion exam went through.,%N005%%l2050001%Permohonan ujian kenaikan peringkat kalian sudah diproses.
+emstr_003:128869,emstr_003,2209,77538349,"The examiner is gonna come tomorrow, so get a good rest today.","Pengujinya akan datang besok, jadi istirahatlah yang cukup hari ini."
+emstr_003:128957,emstr_003,2209,77538437,"%N005%%l2050501%Good job, you've reached the Regulation Points!\K","%N005%%l2050501%Kerja bagus, kalian sudah mencapai jumlah Poin yang disyaratkan!\K"
+emstr_003:129023,emstr_003,2209,77538503,"%N005%%l2050004%Actually, it's urgent, so the examiner is standing by in the back.","%N005%%l2050004%Sebenarnya ini mendesak, jadi pengujinya sudah menunggu di belakang."
+emstr_003:129106,emstr_003,2209,77538586,I'll call him now.%J('04f709)%\K,Akan kupanggil dia sekarang.%J('04f709)%\K
+emstr_003:129149,emstr_003,2209,77538629,%N005%%l2050001%The application for the promotion exam went through.,%N005%%l2050001%Permohonan ujian kenaikan peringkat kalian sudah diproses.
+emstr_003:129218,emstr_003,2209,77538698,"The examiner is gonna come tomorrow, so get a good rest today.","Pengujinya akan datang besok, jadi istirahatlah yang cukup hari ini."
+emstr_003:129306,emstr_003,2209,77538786,%N005%%l2050001%The application for the promotion exam went through.,%N005%%l2050001%Permohonan ujian kenaikan peringkat kalian sudah diproses.
+emstr_003:129375,emstr_003,2209,77538855,"The examiner is gonna come tomorrow, so get a good rest today.","Pengujinya akan datang besok, jadi istirahatlah yang cukup hari ini."
+emstr_003:129463,emstr_003,2209,77538943,%N005%%l2050001%You can ask the examiner about the promotion exam.,%N005%%l2050001%Kalian bisa bertanya kepada penguji tentang ujian kenaikan peringkat.
+emstr_003:129530,emstr_003,2209,77539010,Do your best!%J('0207fd)%\K,Lakukan yang terbaik!%J('0207fd)%\K
+emstr_003:129665,emstr_003,2209,77539145,%N012%%h300%Welcome!,%N012%%h300%Selamat datang!
 emstr_003:129686,emstr_003,2209,77539166,What do you want today?\K,Ada keperluan apa hari ini?\K
-emstr_003:129712,emstr_003,2209,77539192,%N999%%h300%%G0%\P Attempt the Arena \P,
-emstr_003:129752,emstr_003,2209,77539232,%G0%\P What's the Arena? \P,
-emstr_003:129780,emstr_003,2209,77539260,%G0%\P I Wanna Talk \P\S2\M2\U,
-emstr_003:129929,emstr_003,2209,77539409,"%N012%%h300%The %C2%Rabbit Cup%C0%, eh. No problem.%J('021a4a)%\K",
-emstr_003:130005,emstr_003,2209,77539485,"%N012%%h300%The %C2%King Cup%C0%, eh. No problem.%J('021a4a)%\K",
-emstr_003:130079,emstr_003,2209,77539559,"%N012%%h300%The %C2%Queen Cup%C0%, eh. No problem.%J('021a4a)%\K",
-emstr_003:130154,emstr_003,2209,77539634,"%N012%%h300%The %C2%Knight Cup%C0%, eh. No problem.\K",
-emstr_003:130218,emstr_003,2209,77539698,%N012%%h300%The challenge will start soon.You should wait at the venue.\K,
-emstr_003:130547,emstr_003,2209,77540027,%N186%%h300%Ladies and Gentlemen!,
-emstr_003:130581,emstr_003,2209,77540061,Challengers have appeared in the Arena today!\K,
-emstr_003:130629,emstr_003,2209,77540109,"Will it be the deity of victory who smiles, or...?",
-emstr_003:130680,emstr_003,2209,77540160,"Okay, let's get started with the world's best three consecutive battles!",
-emstr_003:130753,emstr_003,2209,77540233,Ready... Attack boldly!\K,
-emstr_003:131187,emstr_003,2209,77540667,%M095%%N186%%h300%The challengers win!,
-emstr_003:131226,emstr_003,2209,77540706,"Now, as a token of your victory, please accept these Guild Coins!\K",
+emstr_003:129712,emstr_003,2209,77539192,%N999%%h300%%G0%\P Attempt the Arena \P,%N999%%h300%%G0%\P Ikuti Arena \P
+emstr_003:129752,emstr_003,2209,77539232,%G0%\P What's the Arena? \P,%G0%\P Apa itu Arena? \P
+emstr_003:129780,emstr_003,2209,77539260,%G0%\P I Wanna Talk \P\S2\M2\U,%G0%\P Aku Mau Bicara \P\S2\M2\U
+emstr_003:129929,emstr_003,2209,77539409,"%N012%%h300%The %C2%Rabbit Cup%C0%, eh. No problem.%J('021a4a)%\K","%N012%%h300%Piala %C2%Kelinci%C0%, ya. Tidak masalah.%J('021a4a)%\K"
+emstr_003:130005,emstr_003,2209,77539485,"%N012%%h300%The %C2%King Cup%C0%, eh. No problem.%J('021a4a)%\K","%N012%%h300%Piala %C2%Raja%C0%, ya. Tidak masalah.%J('021a4a)%\K"
+emstr_003:130079,emstr_003,2209,77539559,"%N012%%h300%The %C2%Queen Cup%C0%, eh. No problem.%J('021a4a)%\K","%N012%%h300%Piala %C2%Ratu%C0%, ya. Tidak masalah.%J('021a4a)%\K"
+emstr_003:130154,emstr_003,2209,77539634,"%N012%%h300%The %C2%Knight Cup%C0%, eh. No problem.\K","%N012%%h300%Piala %C2%Ksatria%C0%, ya. Tidak masalah.\K"
+emstr_003:130218,emstr_003,2209,77539698,%N012%%h300%The challenge will start soon.You should wait at the venue.\K,%N012%%h300%Tantangan akan segera dimulai. Kalian sebaiknya menunggu di arena.\K
+emstr_003:130547,emstr_003,2209,77540027,%N186%%h300%Ladies and Gentlemen!,%N186%%h300%Hadirin sekalian!
+emstr_003:130581,emstr_003,2209,77540061,Challengers have appeared in the Arena today!\K,Hari ini para penantang telah tiba di Arena!\K
+emstr_003:130629,emstr_003,2209,77540109,"Will it be the deity of victory who smiles, or...?","Apakah Dewi Kemenangan akan tersenyum kepada mereka, atau...?"
+emstr_003:130680,emstr_003,2209,77540160,"Okay, let's get started with the world's best three consecutive battles!","Baiklah, mari kita mulai tiga pertarungan beruntun terbaik di dunia!"
+emstr_003:130753,emstr_003,2209,77540233,Ready... Attack boldly!\K,Bersiaplah... Serang dengan berani!\K
+emstr_003:131187,emstr_003,2209,77540667,%M095%%N186%%h300%The challengers win!,%M095%%N186%%h300%Para penantang menang!
+emstr_003:131226,emstr_003,2209,77540706,"Now, as a token of your victory, please accept these Guild Coins!\K","Sebagai tanda kemenangan kalian, silakan terima Koin Guild ini!\K"
 emstr_003:131427,emstr_003,2209,77540907,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
-emstr_003:131442,emstr_003,2209,77540922,%M201%%N999%%h300%%G0%%Y0%Guild Coin received!%J('022477)%\K,
+emstr_003:131442,emstr_003,2209,77540922,%M201%%N999%%h300%%G0%%Y0%Guild Coin received!%J('022477)%\K,%M201%%N999%%h300%%G0%%Y0%Koin Guild diterima!%J('022477)%\K
 emstr_003:131530,emstr_003,2209,77541010,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
-emstr_003:131545,emstr_003,2209,77541025,%M201%%N999%%h300%%G0%%Y0%Guild Coin x4 received!%J('022477)%\K,
+emstr_003:131545,emstr_003,2209,77541025,%M201%%N999%%h300%%G0%%Y0%Guild Coin x4 received!%J('022477)%\K,%M201%%N999%%h300%%G0%%Y0%Mendapatkan 4 Koin Guild!%J('022477)%\K
 emstr_003:131636,emstr_003,2209,77541116,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
-emstr_003:131651,emstr_003,2209,77541131,%M201%%N999%%h300%%G0%%Y0%Guild Coin x7 received!%J('022477)%\K,
+emstr_003:131651,emstr_003,2209,77541131,%M201%%N999%%h300%%G0%%Y0%Guild Coin x7 received!%J('022477)%\K,%M201%%N999%%h300%%G0%%Y0%Mendapatkan 7 Koin Guild!%J('022477)%\K
 emstr_003:131743,emstr_003,2209,77541223,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
-emstr_003:131758,emstr_003,2209,77541238,%M201%%N999%%h300%%G0%%Y0%Guild Coin x12 received!%J('022477)%\K,
+emstr_003:131758,emstr_003,2209,77541238,%M201%%N999%%h300%%G0%%Y0%Guild Coin x12 received!%J('022477)%\K,%M201%%N999%%h300%%G0%%Y0%Mendapatkan 12 Koin Guild!%J('022477)%\K
 emstr_003:131919,emstr_003,2209,77541399,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
-emstr_003:131934,emstr_003,2209,77541414,%M201%%N999%%h300%%G0%%Y0%Guild Coin x2 received!%J('022477)%\K,
+emstr_003:131934,emstr_003,2209,77541414,%M201%%N999%%h300%%G0%%Y0%Guild Coin x2 received!%J('022477)%\K,%M201%%N999%%h300%%G0%%Y0%Mendapatkan 2 Koin Guild!%J('022477)%\K
 emstr_003:132025,emstr_003,2209,77541505,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
-emstr_003:132040,emstr_003,2209,77541520,%M201%%N999%%h300%%G0%%Y0%Guild Coin x5 received!%J('022477)%\K,
+emstr_003:132040,emstr_003,2209,77541520,%M201%%N999%%h300%%G0%%Y0%Guild Coin x5 received!%J('022477)%\K,%M201%%N999%%h300%%G0%%Y0%Mendapatkan 5 Koin Guild!%J('022477)%\K
 emstr_003:132131,emstr_003,2209,77541611,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
-emstr_003:132146,emstr_003,2209,77541626,%M201%%N999%%h300%%G0%%Y0%Guild Coin x8 received!%J('022477)%\K,
+emstr_003:132146,emstr_003,2209,77541626,%M201%%N999%%h300%%G0%%Y0%Guild Coin x8 received!%J('022477)%\K,%M201%%N999%%h300%%G0%%Y0%Mendapatkan 8 Koin Guild!%J('022477)%\K
 emstr_003:132238,emstr_003,2209,77541718,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
-emstr_003:132253,emstr_003,2209,77541733,%M201%%N999%%h300%%G0%%Y0%Guild Coin x15 received!%J('022477)%\K,
+emstr_003:132253,emstr_003,2209,77541733,%M201%%N999%%h300%%G0%%Y0%Guild Coin x15 received!%J('022477)%\K,%M201%%N999%%h300%%G0%%Y0%Mendapatkan 15 Koin Guild!%J('022477)%\K
 emstr_003:132414,emstr_003,2209,77541894,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
-emstr_003:132429,emstr_003,2209,77541909,%M201%%N999%%h300%%G0%%Y0%Guild Coin x3 received!%J('022477)%\K,
+emstr_003:132429,emstr_003,2209,77541909,%M201%%N999%%h300%%G0%%Y0%Guild Coin x3 received!%J('022477)%\K,%M201%%N999%%h300%%G0%%Y0%Mendapatkan 3 Koin Guild!%J('022477)%\K
 emstr_003:132520,emstr_003,2209,77542000,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
-emstr_003:132535,emstr_003,2209,77542015,%M201%%N999%%h300%%G0%%Y0%Guild Coin x6 received!%J('022477)%\K,
+emstr_003:132535,emstr_003,2209,77542015,%M201%%N999%%h300%%G0%%Y0%Guild Coin x6 received!%J('022477)%\K,%M201%%N999%%h300%%G0%%Y0%Mendapatkan 6 Koin Guild!%J('022477)%\K
 emstr_003:132626,emstr_003,2209,77542106,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
-emstr_003:132641,emstr_003,2209,77542121,%M201%%N999%%h300%%G0%%Y0%Guild Coin x9 received!%J('022477)%\K,
+emstr_003:132641,emstr_003,2209,77542121,%M201%%N999%%h300%%G0%%Y0%Guild Coin x9 received!%J('022477)%\K,%M201%%N999%%h300%%G0%%Y0%Mendapatkan 9 Koin Guild!%J('022477)%\K
 emstr_003:132733,emstr_003,2209,77542213,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
-emstr_003:132748,emstr_003,2209,77542228,%M201%%N999%%h300%%G0%%Y0%Guild Coin x20 received!%J('022477)%\K,
-emstr_003:132990,emstr_003,2209,77542470,"%M117%%N186%%h300%You have just cleared the Knight Cup, so you have earned the right",
-emstr_003:133075,emstr_003,2209,77542555,"to attempt the %C2%Queen Cup%C0%!%F(132,1)%\K",
-emstr_003:133135,emstr_003,2209,77542615,"%N186%%h300%And finally, I'd like to present you with a prize to say congratulations",
-emstr_003:133220,emstr_003,2209,77542700,for clearing the Knight Cup!,
+emstr_003:132748,emstr_003,2209,77542228,%M201%%N999%%h300%%G0%%Y0%Guild Coin x20 received!%J('022477)%\K,%M201%%N999%%h300%%G0%%Y0%Mendapatkan 20 Koin Guild!%J('022477)%\K
+emstr_003:132990,emstr_003,2209,77542470,"%M117%%N186%%h300%You have just cleared the Knight Cup, so you have earned the right","%M117%%N186%%h300%Kalian baru saja menyelesaikan Piala Ksatria, jadi kalian berhak"
+emstr_003:133075,emstr_003,2209,77542555,"to attempt the %C2%Queen Cup%C0%!%F(132,1)%\K","mengikuti %C2%Piala Ratu%C0%!%F(132,1)%\K"
+emstr_003:133135,emstr_003,2209,77542615,"%N186%%h300%And finally, I'd like to present you with a prize to say congratulations","%N186%%h300%Terakhir, aku ingin memberikan hadiah sebagai ucapan selamat"
+emstr_003:133220,emstr_003,2209,77542700,for clearing the Knight Cup!,karena kalian telah menyelesaikan Piala Ksatria!
 emstr_003:133264,emstr_003,2209,77542744,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
-emstr_003:133279,emstr_003,2209,77542759,%M201%%N999%%h300%%G0%%C7%Restorative Tonic M x3 received!%J('022f01)%\K,
-emstr_003:133470,emstr_003,2209,77542950,"%M117%%N186%%h300%You have just cleared the Queen Cup, so you have earned the right",
-emstr_003:133554,emstr_003,2209,77543034,"to attempt the %C2%King Cup%C0%!%F(132,2)%\K",
-emstr_003:133613,emstr_003,2209,77543093,"%N186%%h300%And finally, I'd like to present you with a prize to say congratulations",
-emstr_003:133698,emstr_003,2209,77543178,for clearing the Queen Cup!,
+emstr_003:133279,emstr_003,2209,77542759,%M201%%N999%%h300%%G0%%C7%Restorative Tonic M x3 received!%J('022f01)%\K,%M201%%N999%%h300%%G0%%C7%Mendapatkan 3 Tonik Pemulih M!%J('022f01)%\K
+emstr_003:133470,emstr_003,2209,77542950,"%M117%%N186%%h300%You have just cleared the Queen Cup, so you have earned the right","%M117%%N186%%h300%Kalian baru saja menyelesaikan Piala Ratu, jadi kalian berhak"
+emstr_003:133554,emstr_003,2209,77543034,"to attempt the %C2%King Cup%C0%!%F(132,2)%\K","mengikuti %C2%Piala Raja%C0%!%F(132,2)%\K"
+emstr_003:133613,emstr_003,2209,77543093,"%N186%%h300%And finally, I'd like to present you with a prize to say congratulations","%N186%%h300%Terakhir, aku ingin memberikan hadiah sebagai ucapan selamat"
+emstr_003:133698,emstr_003,2209,77543178,for clearing the Queen Cup!,karena kalian telah menyelesaikan Piala Ratu!
 emstr_003:133741,emstr_003,2209,77543221,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
-emstr_003:133756,emstr_003,2209,77543236,%M201%%N999%%h300%%G0%%C7%Cliff Lord's Hoof%C0% received!%J('022f01)%\K,
-emstr_003:133946,emstr_003,2209,77543426,"%M117%%N186%%h300%You have just cleared the King Cup, so you have earned the right",
-emstr_003:134029,emstr_003,2209,77543509,"to attempt the rare %C2%Rabbit Cup%C0%!%F(132,3)%\K",
-emstr_003:134146,emstr_003,2209,77543626,"%N999%%h300%%G0%(To attempt the Rabbit Cup, you need to complete Story 96.",
-emstr_003:134221,emstr_003,2209,77543701,%G0%Please be careful.),
-emstr_003:134297,emstr_003,2209,77543777,"%N186%%h300%And finally, I'd like to present you with a prize to say congratulations",
-emstr_003:134382,emstr_003,2209,77543862,for clearing the King Cup!,
+emstr_003:133756,emstr_003,2209,77543236,%M201%%N999%%h300%%G0%%C7%Cliff Lord's Hoof%C0% received!%J('022f01)%\K,%M201%%N999%%h300%%G0%%C7%Kuku Lord Tebing%C0% diterima!%J('022f01)%\K
+emstr_003:133946,emstr_003,2209,77543426,"%M117%%N186%%h300%You have just cleared the King Cup, so you have earned the right","%M117%%N186%%h300%Kalian baru saja menyelesaikan Piala Raja, jadi kalian berhak"
+emstr_003:134029,emstr_003,2209,77543509,"to attempt the rare %C2%Rabbit Cup%C0%!%F(132,3)%\K","mengikuti %C2%Piala Kelinci%C0% yang langka!%F(132,3)%\K"
+emstr_003:134146,emstr_003,2209,77543626,"%N999%%h300%%G0%(To attempt the Rabbit Cup, you need to complete Story 96.","%N999%%h300%%G0%(Untuk mengikuti Piala Kelinci, kalian harus menyelesaikan Cerita 96."
+emstr_003:134221,emstr_003,2209,77543701,%G0%Please be careful.),%G0%Harap diperhatikan.)
+emstr_003:134297,emstr_003,2209,77543777,"%N186%%h300%And finally, I'd like to present you with a prize to say congratulations","%N186%%h300%Terakhir, aku ingin memberikan hadiah sebagai ucapan selamat"
+emstr_003:134382,emstr_003,2209,77543862,for clearing the King Cup!,karena kalian telah menyelesaikan Piala Raja!
 emstr_003:134424,emstr_003,2209,77543904,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
-emstr_003:134439,emstr_003,2209,77543919,%M201%%N999%%h300%%G0%%C7%Bag of Cureall Potion received!%J('022f01)%\K,
-emstr_003:134629,emstr_003,2209,77544109,%M202%%M117%%N186%%h300%You have finally cleared the Rabbit Cup!,
-emstr_003:134694,emstr_003,2209,77544174,The challengers will be awarded the title of 'Arena Hero (Cheater)'!,
-emstr_003:134763,emstr_003,2209,77544243,"It's just a name, though. There are no special benefits.%F(132,4)%\K",
-emstr_003:134849,emstr_003,2209,77544329,"%N186%%h300%Finally, we will present the standard commemorative gift!",
-emstr_003:134919,emstr_003,2209,77544399,This is a gift for the challengers who have become new Arena heroes!,
-emstr_003:135029,emstr_003,2209,77544509,%M201%%N999%%h300%%G0%%C7%Ultimate Flower and %C7%Excellent Flower,
-emstr_003:135096,emstr_003,2209,77544576,%G0%x3 each received!\K,
-emstr_003:135550,emstr_003,2209,77545030,%N186%%h300%You can attempt the cups you have cleared as often as you want.,
-emstr_003:135626,emstr_003,2209,77545106,Keep challenging yourself and get lots of Guild Coins!\K,
-emstr_003:135683,emstr_003,2209,77545163,"%N186%%h300%Anyway, this is the end!",
-emstr_003:135720,emstr_003,2209,77545200,Thank you for watching the games!%J('023084)%\K,
-emstr_003:135792,emstr_003,2209,77545272,%M095%%N186%%h300%Oops! Did you get careless?,
+emstr_003:134439,emstr_003,2209,77543919,%M201%%N999%%h300%%G0%%C7%Bag of Cureall Potion received!%J('022f01)%\K,%M201%%N999%%h300%%G0%%C7%Mendapatkan Kantong Ramuan Penyembuh Segala Penyakit!%J('022f01)%\K
+emstr_003:134629,emstr_003,2209,77544109,%M202%%M117%%N186%%h300%You have finally cleared the Rabbit Cup!,%M202%%M117%%N186%%h300%Kalian akhirnya menyelesaikan Piala Kelinci!
+emstr_003:134694,emstr_003,2209,77544174,The challengers will be awarded the title of 'Arena Hero (Cheater)'!,"Para penantang akan dianugerahi gelar ""Pahlawan Arena (Curang)""!"
+emstr_003:134763,emstr_003,2209,77544243,"It's just a name, though. There are no special benefits.%F(132,4)%\K","Namun, itu hanya nama. Tidak ada manfaat khusus.%F(132,4)%\K"
+emstr_003:134849,emstr_003,2209,77544329,"%N186%%h300%Finally, we will present the standard commemorative gift!","%N186%%h300%Terakhir, kami akan memberikan hadiah kenang-kenangan resmi!"
+emstr_003:134919,emstr_003,2209,77544399,This is a gift for the challengers who have become new Arena heroes!,Ini hadiah bagi para penantang yang kini menjadi Pahlawan Arena baru!
+emstr_003:135029,emstr_003,2209,77544509,%M201%%N999%%h300%%G0%%C7%Ultimate Flower and %C7%Excellent Flower,%M201%%N999%%h300%%G0%%C7%Mendapatkan Bunga Ultim dan %C7%Bunga Unggul
+emstr_003:135096,emstr_003,2209,77544576,%G0%x3 each received!\K,%G0%x3 masing-masing!\K
+emstr_003:135550,emstr_003,2209,77545030,%N186%%h300%You can attempt the cups you have cleared as often as you want.,%N186%%h300%Kalian bisa mengikuti kembali piala yang sudah diselesaikan sesering yang kalian mau.
+emstr_003:135626,emstr_003,2209,77545106,Keep challenging yourself and get lots of Guild Coins!\K,Teruslah menantang diri kalian dan kumpulkan banyak Koin Guild!\K
+emstr_003:135683,emstr_003,2209,77545163,"%N186%%h300%Anyway, this is the end!","%N186%%h300%Bagaimanapun, sampai di sini dulu!"
+emstr_003:135720,emstr_003,2209,77545200,Thank you for watching the games!%J('023084)%\K,Terima kasih telah menyaksikan pertandingan!%J('023084)%\K
+emstr_003:135792,emstr_003,2209,77545272,%M095%%N186%%h300%Oops! Did you get careless?,%M095%%N186%%h300%Ups! Apa kalian lengah?
 emstr_003:135838,emstr_003,2209,77545318,That was a terrible defeat!,
 emstr_003:135866,emstr_003,2209,77545346,Please retrain and try again!\K,
 emstr_003:136231,emstr_003,2209,77545711,"%N012%%h300%I see... I wanted to burn the image of you fighting into my eyes,",
@@ -4684,8 +4684,8 @@ emstr_003:311337,emstr_003,2209,77720817,"There's no way I'll miss your brave fi
 emstr_003:311465,emstr_003,2209,77720945,"%N001%%l2020401%This is one of the 44 Hero Tools, isn't it!\K","%N001%%l2020401%Ini salah satu dari 44 Peralatan Pahlawan, bukan!\K"
 emstr_003:311527,emstr_003,2209,77721007,%N001%%l2020805%Thanks to the guidance of the White Light!\K,%N001%%l2020805%Berkat bimbingan Cahaya Putih!\K
 emstr_003:311656,emstr_003,2209,77721136,"%c(MSG_UP=1)%%M201%%N999%%h300%%G0%One of the 44 Hero Tools, %C7%'Young Hero's Shield'%C0% gained!\K",
-emstr_003:311803,emstr_003,2209,77721283,"%N005%%l2050401%Ah, you achieved the regulation points!",
-emstr_003:311859,emstr_003,2209,77721339,I'll make an application for the promotion exam.\K,
+emstr_003:311803,emstr_003,2209,77721283,"%N005%%l2050401%Ah, you achieved the regulation points!","%N005%%l2050401%Ah, kalian sudah mencapai jumlah Poin yang disyaratkan!"
+emstr_003:311859,emstr_003,2209,77721339,I'll make an application for the promotion exam.\K,Aku akan mengajukan permohonan ujian kenaikan peringkat.\K
 emstr_003:312162,emstr_003,2209,77721642,%N070%%h300%I'm the examiner who'll be in charge of your exam.\K,
 emstr_003:312227,emstr_003,2209,77721707,%N070%%h300%The exam content is the investigation of property damage incidents.,
 emstr_003:312307,emstr_003,2209,77721787,Recently there have been a number of incidents of vandalism in shops,
@@ -4728,8 +4728,8 @@ emstr_003:314807,emstr_003,2209,77724287,"%N001%%l2020004%First let's take the c
 emstr_003:314891,emstr_003,2209,77724371,"in the west area, and see what the owner has to say.",
 emstr_003:315089,emstr_003,2209,77724569,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%%n2A% has joined the party!\K,
 emstr_003:315214,emstr_003,2209,77724694,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(412,2)%%F(413,1)%\E",
-emstr_003:315309,emstr_003,2209,77724789,"%N005%%l2050401%Ah, you achieved the regulation points!",
-emstr_003:315365,emstr_003,2209,77724845,I'll make an application for the promotion exam.\K,
+emstr_003:315309,emstr_003,2209,77724789,"%N005%%l2050401%Ah, you achieved the regulation points!","%N005%%l2050401%Ah, kalian sudah mencapai jumlah Poin yang disyaratkan!"
+emstr_003:315365,emstr_003,2209,77724845,I'll make an application for the promotion exam.\K,Aku akan mengajukan permohonan ujian kenaikan peringkat.\K
 emstr_003:315729,emstr_003,2209,77725209,%N070%%h300%I'm the examiner who'll be in charge of your exam.\K,
 emstr_003:315794,emstr_003,2209,77725274,%N070%%h300%The content of this test is 'victory against a designated monster'.,
 emstr_003:315874,emstr_003,2209,77725354,"Discover a Rutile, a monster that appears in Area 3 in Zircon Forest,",
@@ -4738,8 +4738,8 @@ emstr_003:315961,emstr_003,2209,77725441,%N070%%h300%Rutiles are butterfly-type 
 emstr_003:316043,emstr_003,2209,77725523,Use this information to find one.\K,
 emstr_003:316079,emstr_003,2209,77725559,%N070%%h300%I wish you all good luck.\K,
 emstr_003:316294,emstr_003,2209,77725774,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(431,2)%%F(432,1)%\E",
-emstr_003:316389,emstr_003,2209,77725869,"%N005%%l2050401%Ah, you achieved the regulation points!",
-emstr_003:316445,emstr_003,2209,77725925,I'll make an application for the promotion exam.\K,
+emstr_003:316389,emstr_003,2209,77725869,"%N005%%l2050401%Ah, you achieved the regulation points!","%N005%%l2050401%Ah, kalian sudah mencapai jumlah Poin yang disyaratkan!"
+emstr_003:316445,emstr_003,2209,77725925,I'll make an application for the promotion exam.\K,Aku akan mengajukan permohonan ujian kenaikan peringkat.\K
 emstr_003:316792,emstr_003,2209,77726272,"%N070%%h300%Yes, yes, I'm the examiner in charge of your exam this time.",
 emstr_003:316865,emstr_003,2209,77726345,"It's good to be working with you, even if only for  a short time.\K",
 emstr_003:316933,emstr_003,2209,77726413,%N070%%h300%This exam is really simple. You need to get the specified amount ,
@@ -4751,9 +4751,9 @@ emstr_003:317254,emstr_003,2209,77726734,"as you want as long as you don't infli
 emstr_003:317319,emstr_003,2209,77726799,"various things, such as increasing your attack power.\K",
 emstr_003:317375,emstr_003,2209,77726855,"%N070%%h300%Okay, when you're ready, call me.\K",
 emstr_003:317538,emstr_003,2209,77727018,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(445,2)%%F(446,1)%\E",
-emstr_003:317633,emstr_003,2209,77727113,%N005%%l2050003%...Cheat King.\K,
+emstr_003:317633,emstr_003,2209,77727113,%N005%%l2050003%...Cheat King.\K,%N005%%l2050003%...Raja Curang.\K
 emstr_003:317693,emstr_003,2209,77727173,%N005%%l2050401%Oh! No! I didn't say anything!,
-emstr_003:317740,emstr_003,2209,77727220,I'll make an application for the promotion exam.\K,
+emstr_003:317740,emstr_003,2209,77727220,I'll make an application for the promotion exam.\K,Aku akan mengajukan permohonan ujian kenaikan peringkat.\K
 emstr_003:317985,emstr_003,2209,77727465,%N070%%h300%I am the examiner in charge of this exam.,
 emstr_003:318039,emstr_003,2209,77727519,I'll explain the contents of the test immediately.\K,
 emstr_003:318092,emstr_003,2209,77727572,%N070%%h300%The test this time is victory against a virtual monster.,
@@ -4761,9 +4761,9 @@ emstr_003:318161,emstr_003,2209,77727641,The location is the Arena here.\K,
 emstr_003:318195,emstr_003,2209,77727675,%N070%%h300%The preparations for this exam have already been completed.,
 emstr_003:318267,emstr_003,2209,77727747,Call me when you're ready.\K,
 emstr_003:318411,emstr_003,2209,77727891,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(466,2)%%F(467,1)%\E",
-emstr_003:318506,emstr_003,2209,77727986,%N005%%l2050909%You achieved the conditions to take the exam as expected... ,
-emstr_003:318583,emstr_003,2209,77728063,"No, faster than expected.\K",
-emstr_003:318611,emstr_003,2209,77728091,%N005%%l2050105%I'll apply for the promotion exam right away.\K,
+emstr_003:318506,emstr_003,2209,77727986,%N005%%l2050909%You achieved the conditions to take the exam as expected... ,%N005%%l2050909%Kalian berhasil memenuhi syarat untuk mengikuti ujian seperti yang kuduga... 
+emstr_003:318583,emstr_003,2209,77728063,"No, faster than expected.\K","Tidak, bahkan lebih cepat dari perkiraanku.\K"
+emstr_003:318611,emstr_003,2209,77728091,%N005%%l2050105%I'll apply for the promotion exam right away.\K,%N005%%l2050105%Aku akan langsung mengajukan permohonan ujian kenaikan peringkat.\K
 emstr_003:318966,emstr_003,2209,77728446,"%N070%%h300%Ah, you're %n0A%, 'White Sage'!",
 emstr_003:319010,emstr_003,2209,77728490,It's an honor to meet you!\K,
 emstr_003:319053,emstr_003,2209,77728533,%N070%%h300%I'll be in charge of your exam!,
@@ -4788,10 +4788,10 @@ emstr_003:320045,emstr_003,2209,77729525,the Easy course of the King Cup.\K,
 emstr_003:320080,emstr_003,2209,77729560,"%N070%%h300%Anyway, let's begin the exam.",
 emstr_003:320122,emstr_003,2209,77729602,"Good luck, all of you!\K",
 emstr_003:320272,emstr_003,2209,77729752,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(475,2)%%F(476,1)%\E",
-emstr_003:320367,emstr_003,2209,77729847,%N005%%l2050404%Eh? Now?,
+emstr_003:320367,emstr_003,2209,77729847,%N005%%l2050404%Eh? Now?,%N005%%l2050404%Eh? Sekarang?
 emstr_003:320392,emstr_003,2209,77729872,You're gonna take the exam now?\K,
-emstr_003:320426,emstr_003,2209,77729906,"%N005%%l2050301%Well, it's the rule, so I'll deal with it...",
-emstr_003:320487,emstr_003,2209,77729967,"Okay, I applied.\K",
+emstr_003:320426,emstr_003,2209,77729906,"%N005%%l2050301%Well, it's the rule, so I'll deal with it...","%N005%%l2050301%Yah, itu memang aturannya, jadi akan kuurus..."
+emstr_003:320487,emstr_003,2209,77729967,"Okay, I applied.\K","Baiklah, permohonannya sudah kuajukan.\K"
 emstr_003:320802,emstr_003,2209,77730282,%N005%%l2050803%...So that's what happened.\K,
 emstr_003:320848,emstr_003,2209,77730328,%N005%%l2050901%I was wondering why you wanted to take the exam at a time like,
 emstr_003:320927,emstr_003,2209,77730407,"this, but I understand now.\K",
