@@ -35,7 +35,7 @@ def main() -> int:
                                 "compression": info.compress_type, "header_hex": head.hex(),
                                 "sha256": data_hash}
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return 0 if result["zip_test"] == "passed" else 2
 
