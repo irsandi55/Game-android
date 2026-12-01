@@ -3081,106 +3081,106 @@ emstr_003:201932,emstr_003,2209,77611412,"%N001%%l2020402%Jonojo, Quadruler of t
 emstr_003:202000,emstr_003,2209,77611480,%N002%%l2031106%Things are becoming troublesome.\K,%N002%%l2031106%Situasinya mulai merepotkan.\K
 emstr_003:202051,emstr_003,2209,77611531,%N000%%l2010203%Are there any other people who can infiltrate the Dungeon?\K,%N000%%l2010203%Apakah ada orang lain yang bisa menyusup ke Dungeon?\K
 emstr_003:202128,emstr_003,2209,77611608,"%N012%%h300%Right now, there's Jonojo himself, and up to three companions.","%N012%%h300%Saat ini, hanya Jonojo sendiri dan maksimal tiga rekannya."
-emstr_003:202203,emstr_003,2209,77611683,That's what was said.\K,
-emstr_003:202243,emstr_003,2209,77611723,"%N001%%l2020600%There are many restrictions, including that they can't be there",
-emstr_003:202323,emstr_003,2209,77611803,"for long, but it's a fact that the Dungeon has been infiltrated.",
-emstr_003:202388,emstr_003,2209,77611868,We need to take some countermeasures.\K,
-emstr_003:202442,emstr_003,2209,77611922,%N001%%l2020203%And we have to figure out why the monsters are being collected...,
-emstr_003:202540,emstr_003,2209,77612020,%N001%%l2020204%Froot.,
-emstr_003:202563,emstr_003,2209,77612043,"Please get this info to each of the Heroes, via the Guild.\K",
-emstr_003:202638,emstr_003,2209,77612118,%N005%%l2050204%Of course!\K,
-emstr_003:202667,emstr_003,2209,77612147,%N000%%l2010002%Did he say anything else?\K,
-emstr_003:202723,emstr_003,2209,77612203,"%N012%%h300%I didn't hear it directly, but apparently Jonojo is planning ",
-emstr_003:202797,emstr_003,2209,77612277,"something, using remote towns in each area.",
-emstr_003:202844,emstr_003,2209,77612324,"%N012%%h300%Near here, Ulette in the Marley Territory is one of those towns.\K",
-emstr_003:202946,emstr_003,2209,77612426,%N000%%l2011106%(Ulette?,
-emstr_003:202971,emstr_003,2209,77612451,I've heard that name somewhere...)\K,
-emstr_003:203019,emstr_003,2209,77612499,%N001%%l2020003%How trustworthy is that info?\K,
-emstr_003:203067,emstr_003,2209,77612547,%N012%%h300%I used to buy and sell information for a living.,
-emstr_003:203128,emstr_003,2209,77612608,Of course it's a fact.\K,
-emstr_003:203165,emstr_003,2209,77612645,%N002%%l2030000%Then it would be a good idea to visit Ulette first of all.,
-emstr_003:203240,emstr_003,2209,77612720,We might be able to get more detailed info.\K,
-emstr_003:203306,emstr_003,2209,77612786,%N000%%l2010404%Eh?,
-emstr_003:203326,emstr_003,2209,77612806,"The remote town is a Human town, right?",
-emstr_003:203366,emstr_003,2209,77612846,How come the Overlord's Army can go in and out?\K,
-emstr_003:203430,emstr_003,2209,77612910,%N003%%l2040004%Remote towns are special places.,
-emstr_003:203479,emstr_003,2209,77612959,"They have their own rules that don't apply here, so 'Good' and 'Bad'",
-emstr_003:203548,emstr_003,2209,77613028,status doesn't matter.\K,
-emstr_003:203573,emstr_003,2209,77613053,"%N000%%l2011306%It's a run-down area, is it.",
-emstr_003:203618,emstr_003,2209,77613098,It certainly wouldn't be strange for a place like that to be connected,
-emstr_003:203689,emstr_003,2209,77613169,to the Overlord's Army.\K,
-emstr_003:203728,emstr_003,2209,77613208,"%N001%%l2020002%Okay then, the next destination is the Remote Town of Ulette.",
-emstr_003:203806,emstr_003,2209,77613286,"It's a special place, so first let's check with the carriage driver ",
-emstr_003:203875,emstr_003,2209,77613355,to see if he can take us there by carriage.\K,
-emstr_003:203983,emstr_003,2209,77613463,"%N005%%l2050000%Ah, I just remembered.",
-emstr_003:204022,emstr_003,2209,77613502,I need to give you five Guild Points before I forget.,
-emstr_003:204123,emstr_003,2209,77613603,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Guild Point x5 gained!\K,
-emstr_003:204195,emstr_003,2209,77613675,%N000%%l2010404%Oh? What did we do?\K,
-emstr_003:204233,emstr_003,2209,77613713,%N005%%l2050001%Lifesaving.,
-emstr_003:204261,emstr_003,2209,77613741,"You saved Angriff from the Overlord's Army, right?",
-emstr_003:204312,emstr_003,2209,77613792,That's eligible for an award.\K,
-emstr_003:204344,emstr_003,2209,77613824,%N005%%l2051104%You guys can't afford to waste even one point.,
-emstr_003:204407,emstr_003,2209,77613887,Make your declaration sooner next time.\K,
-emstr_003:204449,emstr_003,2209,77613929,%N001%%l2020501%Thank you.,
-emstr_003:204476,emstr_003,2209,77613956,Those points'll be useful.\K,
-emstr_003:204727,emstr_003,2209,77614207,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(435,2)%%F(436,1)%\E",
-emstr_003:205032,emstr_003,2209,77614512,"%N005%%l2050401%Ah, I heard!",
-emstr_003:205061,emstr_003,2209,77614541,"You captured Gilo, didn't you!",
-emstr_003:205117,emstr_003,2209,77614597,%N000%%l2010403%You know already?\K,
-emstr_003:205153,emstr_003,2209,77614633,"%N005%%l2050000%When a member of the Guild contributes to the arrest of a criminal,",
-emstr_003:205237,emstr_003,2209,77614717,there is a notice to award Guild Points.\K,
-emstr_003:205280,emstr_003,2209,77614760,%N005%%l2050001%Your performance this time is worth 10 points.,
-emstr_003:205343,emstr_003,2209,77614823,I'll add them.\K,
-emstr_003:205405,emstr_003,2209,77614885,%M201%%c(MSG_UP=1)%%N999%%h300%%G0%Guild Point x10 gained!\K,
-emstr_003:205496,emstr_003,2209,77614976,%N012%%h300%Wonderful!,
-emstr_003:205519,emstr_003,2209,77614999,Just what I'd expect from my %n0A%!\K,
-emstr_003:205572,emstr_003,2209,77615052,"%N000%%l2010909%No, I'm not yours.",
-emstr_003:205607,emstr_003,2209,77615087,But thanks.\K,
-emstr_003:205621,emstr_003,2209,77615101,%N002%%l2030003%Is Gilo in prison?\K,
-emstr_003:205668,emstr_003,2209,77615148,%N005%%l2050003%Yeah.,
-emstr_003:205690,emstr_003,2209,77615170,He'll be imprisoned until his moral status reaches 'Good'.,
-emstr_003:205752,emstr_003,2209,77615232,"%N000%%l2010006%There are things like jails here too, are there.\K",
-emstr_003:205844,emstr_003,2209,77615324,%N002%%l2030002%There are.,
-emstr_003:205871,emstr_003,2209,77615351,Captured criminals are all basically sent there.\K,
-emstr_003:205922,emstr_003,2209,77615402,"%N002%%l2030006%There's no specific term of imprisonment, and whether or not",
-emstr_003:205999,emstr_003,2209,77615479,a person is released is determined by their moral status.\K,
-emstr_003:206059,emstr_003,2209,77615539,"%N002%%l2030003%With Gilo's personality, he's sure to be locked up for quite some time.\K",
-emstr_003:206149,emstr_003,2209,77615629,"%N005%%l2051616%Even so, the fact that Gilo was captured means that you must be ",
-emstr_003:206230,emstr_003,2209,77615710,"the real Hero of the Mujika Territory, %n1A%...",
-emstr_003:206331,emstr_003,2209,77615811,"%N000%%l2011104%What's all that about, after all this time?",
-emstr_003:206391,emstr_003,2209,77615871,Was it just politeness when you said before that you believed that,
-emstr_003:206458,emstr_003,2209,77615938,she was the real Hero?\K,
-emstr_003:206497,emstr_003,2209,77615977,"%N005%%l2050404%No, it wasn't that!",
-emstr_003:206533,emstr_003,2209,77616013,I do believe her!\K,
-emstr_003:206571,emstr_003,2209,77616051,"%N005%%l2050703%But if it becomes obvious, there's a rule that support money needs",
-emstr_003:206654,emstr_003,2209,77616134,to be handed from the territory...,
-emstr_003:206689,emstr_003,2209,77616169,But there are still not so many funds...\K,
-emstr_003:206732,emstr_003,2209,77616212,%N001%%l2020105%*hehe* Don't worry about money.,
-emstr_003:206780,emstr_003,2209,77616260,We're still getting a lot of help even now.\K,
-emstr_003:206838,emstr_003,2209,77616318,%N005%%l2050909%It's very helpful to hear you say that.\K,
-emstr_003:206896,emstr_003,2209,77616376,"%N005%%l2050205%If the operations of the Arena get on track, we should be able to",
-emstr_003:206978,emstr_003,2209,77616458,offer you financial support. ,
-emstr_003:207008,emstr_003,2209,77616488,"Until then, I'll do my best in other ways!\K",
-emstr_003:207053,emstr_003,2209,77616533,"%N001%%l2020805%Yeah, thank you.\K",
-emstr_003:207102,emstr_003,2209,77616582,%N005%%l2050004%Ah.,
-emstr_003:207122,emstr_003,2209,77616602,"So, did you find out anything about Jonojo?\K",
-emstr_003:207168,emstr_003,2209,77616648,%N001%%l2020003%Yeah.,
-emstr_003:207190,emstr_003,2209,77616670,"With regard to that, you guys please lend us your wisdom.\K",
-emstr_003:207314,emstr_003,2209,77616794,%N005%%l2050310%Sneak... Sneak into the town of the Demons?,
-emstr_003:207374,emstr_003,2209,77616854,That's crazy!\K,
-emstr_003:207390,emstr_003,2209,77616870,"%N001%%l2020204%Even if it's crazy, there's no other option.",
-emstr_003:207451,emstr_003,2209,77616931,"Anything is okay, it doesn't matter.",
-emstr_003:207488,emstr_003,2209,77616968,Do you know of any Passives we might be able to use?\K,
-emstr_003:207593,emstr_003,2209,77617073,"%N000%%l2010002%...If there's something, Angriff, tell us.\K",
-emstr_003:207699,emstr_003,2209,77617179,%N012%%h300%Of course!\K,
-emstr_003:207724,emstr_003,2209,77617204,"%N012%%h300%First, 'Another Self'.",
-emstr_003:207759,emstr_003,2209,77617239,It's a Passive that temporarily reflects your imaginary self onto,
-emstr_003:207825,emstr_003,2209,77617305,your real self.\K,
-emstr_003:207843,emstr_003,2209,77617323,"%N012%%h300%Imagine yourself with the appearance of a Demon, and with 'Bad' ",
-emstr_003:207920,emstr_003,2209,77617400,"status, and people in that town will think of you as a friend, %n0A%!",
-emstr_003:207993,emstr_003,2209,77617473,%N012%%h300%And it would be perfect if the Passives activated by 'Soul Companion',
-emstr_003:208075,emstr_003,2209,77617555,were also reflected in the henchmen!\K,
-emstr_003:208131,emstr_003,2209,77617611,"%N003%%l2040202%By henchmen, do you mean us?",
+emstr_003:202203,emstr_003,2209,77611683,That's what was said.\K,Begitulah yang dikatakan.\K
+emstr_003:202243,emstr_003,2209,77611723,"%N001%%l2020600%There are many restrictions, including that they can't be there","%N001%%l2020600%Ada banyak batasan, termasuk larangan berada di sana "
+emstr_003:202323,emstr_003,2209,77611803,"for long, but it's a fact that the Dungeon has been infiltrated.","terlalu lama, tetapi faktanya Dungeon telah disusupi."
+emstr_003:202388,emstr_003,2209,77611868,We need to take some countermeasures.\K,Kita harus mengambil tindakan pencegahan.\K
+emstr_003:202442,emstr_003,2209,77611922,%N001%%l2020203%And we have to figure out why the monsters are being collected...,%N001%%l2020203%Kita juga harus mencari tahu alasan para monster dikumpulkan...
+emstr_003:202540,emstr_003,2209,77612020,%N001%%l2020204%Froot.,%N001%%l2020204%Froot.
+emstr_003:202563,emstr_003,2209,77612043,"Please get this info to each of the Heroes, via the Guild.\K",Sampaikan informasi ini kepada setiap Pahlawan melalui Guild.\K
+emstr_003:202638,emstr_003,2209,77612118,%N005%%l2050204%Of course!\K,%N005%%l2050204%Tentu saja!\K
+emstr_003:202667,emstr_003,2209,77612147,%N000%%l2010002%Did he say anything else?\K,%N000%%l2010002%Apa dia mengatakan hal lain?\K
+emstr_003:202723,emstr_003,2209,77612203,"%N012%%h300%I didn't hear it directly, but apparently Jonojo is planning ","%N012%%h300%Aku tidak mendengarnya secara langsung, tetapi kabarnya Jonojo sedang merencanakan "
+emstr_003:202797,emstr_003,2209,77612277,"something, using remote towns in each area.",sesuatu dengan memanfaatkan kota-kota terpencil di setiap wilayah.
+emstr_003:202844,emstr_003,2209,77612324,"%N012%%h300%Near here, Ulette in the Marley Territory is one of those towns.\K","%N012%%h300%Di sekitar sini, Ulette di Wilayah Marley adalah salah satu kota tersebut.\K"
+emstr_003:202946,emstr_003,2209,77612426,%N000%%l2011106%(Ulette?,%N000%%l2011106%(Ulette?
+emstr_003:202971,emstr_003,2209,77612451,I've heard that name somewhere...)\K,Sepertinya aku pernah mendengar nama itu... )\K
+emstr_003:203019,emstr_003,2209,77612499,%N001%%l2020003%How trustworthy is that info?\K,%N001%%l2020003%Seberapa bisa dipercaya informasi itu?\K
+emstr_003:203067,emstr_003,2209,77612547,%N012%%h300%I used to buy and sell information for a living.,%N012%%h300%Dulu pekerjaanku adalah membeli dan menjual informasi.
+emstr_003:203128,emstr_003,2209,77612608,Of course it's a fact.\K,Tentu saja itu fakta.\K
+emstr_003:203165,emstr_003,2209,77612645,%N002%%l2030000%Then it would be a good idea to visit Ulette first of all.,"%N002%%l2030000%Kalau begitu, sebaiknya kita mengunjungi Ulette lebih dulu."
+emstr_003:203240,emstr_003,2209,77612720,We might be able to get more detailed info.\K,Mungkin kita bisa mendapatkan informasi yang lebih terperinci.\K
+emstr_003:203306,emstr_003,2209,77612786,%N000%%l2010404%Eh?,%N000%%l2010404%Eh?
+emstr_003:203326,emstr_003,2209,77612806,"The remote town is a Human town, right?","Kota terpencil itu kota Manusia, kan?"
+emstr_003:203366,emstr_003,2209,77612846,How come the Overlord's Army can go in and out?\K,Bagaimana Pasukan Overlord bisa keluar masuk ke sana?\K
+emstr_003:203430,emstr_003,2209,77612910,%N003%%l2040004%Remote towns are special places.,%N003%%l2040004%Kota terpencil adalah tempat yang istimewa.
+emstr_003:203479,emstr_003,2209,77612959,"They have their own rules that don't apply here, so 'Good' and 'Bad'","Tempat itu punya aturan sendiri yang tidak berlaku di sini, jadi status 'Baik' dan 'Buruk'"
+emstr_003:203548,emstr_003,2209,77613028,status doesn't matter.\K,tidak berpengaruh.\K
+emstr_003:203573,emstr_003,2209,77613053,"%N000%%l2011306%It's a run-down area, is it.","%N000%%l2011306%Jadi, itu daerah yang sudah bobrok."
+emstr_003:203618,emstr_003,2209,77613098,It certainly wouldn't be strange for a place like that to be connected,Tidak aneh jika tempat seperti itu punya hubungan 
+emstr_003:203689,emstr_003,2209,77613169,to the Overlord's Army.\K,dengan Pasukan Overlord.\K
+emstr_003:203728,emstr_003,2209,77613208,"%N001%%l2020002%Okay then, the next destination is the Remote Town of Ulette.","%N001%%l2020002%Baiklah, tujuan kita berikutnya adalah Kota Terpencil Ulette."
+emstr_003:203806,emstr_003,2209,77613286,"It's a special place, so first let's check with the carriage driver ","Tempat itu istimewa, jadi pertama-tama kita tanyakan kepada kusir "
+emstr_003:203875,emstr_003,2209,77613355,to see if he can take us there by carriage.\K,apakah dia bisa mengantar kita ke sana dengan kereta.\K
+emstr_003:203983,emstr_003,2209,77613463,"%N005%%l2050000%Ah, I just remembered.","%N005%%l2050000%Ah, aku baru ingat."
+emstr_003:204022,emstr_003,2209,77613502,I need to give you five Guild Points before I forget.,Aku harus memberimu lima Poin Guild sebelum lupa.
+emstr_003:204123,emstr_003,2209,77613603,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Guild Point x5 gained!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Poin Guild x5 diperoleh!\K
+emstr_003:204195,emstr_003,2209,77613675,%N000%%l2010404%Oh? What did we do?\K,%N000%%l2010404%Oh? Apa yang sudah kita lakukan?\K
+emstr_003:204233,emstr_003,2209,77613713,%N005%%l2050001%Lifesaving.,%N005%%l2050001%Menyelamatkan nyawa.
+emstr_003:204261,emstr_003,2209,77613741,"You saved Angriff from the Overlord's Army, right?","Kamu menyelamatkan Angriff dari Pasukan Overlord, bukan?"
+emstr_003:204312,emstr_003,2209,77613792,That's eligible for an award.\K,Itu layak mendapat penghargaan.\K
+emstr_003:204344,emstr_003,2209,77613824,%N005%%l2051104%You guys can't afford to waste even one point.,%N005%%l2051104%Kalian tidak boleh menyia-nyiakan satu poin pun.
+emstr_003:204407,emstr_003,2209,77613887,Make your declaration sooner next time.\K,"Lain kali, segera ajukan pernyataan kalian.\K"
+emstr_003:204449,emstr_003,2209,77613929,%N001%%l2020501%Thank you.,%N001%%l2020501%Terima kasih.
+emstr_003:204476,emstr_003,2209,77613956,Those points'll be useful.\K,Poin itu akan sangat berguna.\K
+emstr_003:204727,emstr_003,2209,77614207,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(435,2)%%F(436,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(435,2)%%F(436,1)%\E"
+emstr_003:205032,emstr_003,2209,77614512,"%N005%%l2050401%Ah, I heard!","%N005%%l2050401%Ah, aku sudah dengar!"
+emstr_003:205061,emstr_003,2209,77614541,"You captured Gilo, didn't you!","Kamu berhasil menangkap Gilo, bukan!"
+emstr_003:205117,emstr_003,2209,77614597,%N000%%l2010403%You know already?\K,%N000%%l2010403%Kamu sudah tahu?\K
+emstr_003:205153,emstr_003,2209,77614633,"%N005%%l2050000%When a member of the Guild contributes to the arrest of a criminal,","%N005%%l2050000%Jika anggota Guild membantu penangkapan seorang penjahat,"
+emstr_003:205237,emstr_003,2209,77614717,there is a notice to award Guild Points.\K,akan ada pemberitahuan pemberian Poin Guild.\K
+emstr_003:205280,emstr_003,2209,77614760,%N005%%l2050001%Your performance this time is worth 10 points.,%N005%%l2050001%Kinerjamu kali ini pantas mendapat 10 poin.
+emstr_003:205343,emstr_003,2209,77614823,I'll add them.\K,Akan kutambahkan.\K
+emstr_003:205405,emstr_003,2209,77614885,%M201%%c(MSG_UP=1)%%N999%%h300%%G0%Guild Point x10 gained!\K,%M201%%c(MSG_UP=1)%%N999%%h300%%G0%Poin Guild x10 diperoleh!\K
+emstr_003:205496,emstr_003,2209,77614976,%N012%%h300%Wonderful!,%N012%%h300%Hebat!
+emstr_003:205519,emstr_003,2209,77614999,Just what I'd expect from my %n0A%!\K,Memang sesuai harapan dari %n0A% milikku!\K
+emstr_003:205572,emstr_003,2209,77615052,"%N000%%l2010909%No, I'm not yours.","%N000%%l2010909%Bukan, aku bukan milikmu."
+emstr_003:205607,emstr_003,2209,77615087,But thanks.\K,Tapi terima kasih.\K
+emstr_003:205621,emstr_003,2209,77615101,%N002%%l2030003%Is Gilo in prison?\K,%N002%%l2030003%Gilo dipenjara?\K
+emstr_003:205668,emstr_003,2209,77615148,%N005%%l2050003%Yeah.,%N005%%l2050003%Ya.
+emstr_003:205690,emstr_003,2209,77615170,He'll be imprisoned until his moral status reaches 'Good'.,Dia akan dipenjara sampai status moralnya mencapai 'Baik'.
+emstr_003:205752,emstr_003,2209,77615232,"%N000%%l2010006%There are things like jails here too, are there.\K",%N000%%l2010006%Ternyata di sini juga ada penjara.\K
+emstr_003:205844,emstr_003,2209,77615324,%N002%%l2030002%There are.,%N002%%l2030002%Benar.
+emstr_003:205871,emstr_003,2209,77615351,Captured criminals are all basically sent there.\K,"Pada dasarnya, semua penjahat yang tertangkap akan dikirim ke sana.\K"
+emstr_003:205922,emstr_003,2209,77615402,"%N002%%l2030006%There's no specific term of imprisonment, and whether or not",%N002%%l2030006%Tidak ada masa hukuman yang ditentukan. Pembebasan seseorang 
+emstr_003:205999,emstr_003,2209,77615479,a person is released is determined by their moral status.\K,bergantung pada status moralnya.\K
+emstr_003:206059,emstr_003,2209,77615539,"%N002%%l2030003%With Gilo's personality, he's sure to be locked up for quite some time.\K","%N002%%l2030003%Dengan sifat Gilo, dia pasti akan mendekam di sana cukup lama.\K"
+emstr_003:206149,emstr_003,2209,77615629,"%N005%%l2051616%Even so, the fact that Gilo was captured means that you must be ","%N005%%l2051616%Meski begitu, tertangkapnya Gilo berarti kamu pasti "
+emstr_003:206230,emstr_003,2209,77615710,"the real Hero of the Mujika Territory, %n1A%...","Pahlawan sejati Wilayah Mujika, %n1A%..."
+emstr_003:206331,emstr_003,2209,77615811,"%N000%%l2011104%What's all that about, after all this time?","%N000%%l2011104%Apa maksud ucapanmu itu, padahal sudah selama ini?"
+emstr_003:206391,emstr_003,2209,77615871,Was it just politeness when you said before that you believed that,Apa sebelumnya kamu hanya berbasa-basi saat mengatakan bahwa 
+emstr_003:206458,emstr_003,2209,77615938,she was the real Hero?\K,dia adalah Pahlawan yang sebenarnya?\K
+emstr_003:206497,emstr_003,2209,77615977,"%N005%%l2050404%No, it wasn't that!","%N005%%l2050404%Bukan, bukan begitu!"
+emstr_003:206533,emstr_003,2209,77616013,I do believe her!\K,Aku memang mempercayainya!\K
+emstr_003:206571,emstr_003,2209,77616051,"%N005%%l2050703%But if it becomes obvious, there's a rule that support money needs","%N005%%l2050703%Namun, jika hal itu sudah dipastikan, ada aturan bahwa dana bantuan "
+emstr_003:206654,emstr_003,2209,77616134,to be handed from the territory...,harus diberikan oleh wilayah...
+emstr_003:206689,emstr_003,2209,77616169,But there are still not so many funds...\K,Tetapi dana yang tersedia masih belum banyak...\K
+emstr_003:206732,emstr_003,2209,77616212,%N001%%l2020105%*hehe* Don't worry about money.,%N001%%l2020105%*hehe* Jangan pikirkan soal uang.
+emstr_003:206780,emstr_003,2209,77616260,We're still getting a lot of help even now.\K,Kami masih menerima banyak bantuan sampai sekarang.\K
+emstr_003:206838,emstr_003,2209,77616318,%N005%%l2050909%It's very helpful to hear you say that.\K,%N005%%l2050909%Aku lega mendengarnya.\K
+emstr_003:206896,emstr_003,2209,77616376,"%N005%%l2050205%If the operations of the Arena get on track, we should be able to","%N005%%l2050205%Jika pengelolaan Arena sudah berjalan lancar, kami seharusnya bisa "
+emstr_003:206978,emstr_003,2209,77616458,offer you financial support. ,memberimu dukungan dana. 
+emstr_003:207008,emstr_003,2209,77616488,"Until then, I'll do my best in other ways!\K","Sampai saat itu tiba, aku akan membantu dengan cara lain!\K"
+emstr_003:207053,emstr_003,2209,77616533,"%N001%%l2020805%Yeah, thank you.\K","%N001%%l2020805%Ya, terima kasih.\K"
+emstr_003:207102,emstr_003,2209,77616582,%N005%%l2050004%Ah.,%N005%%l2050004%Ah.
+emstr_003:207122,emstr_003,2209,77616602,"So, did you find out anything about Jonojo?\K","Jadi, apa kalian menemukan sesuatu tentang Jonojo?\K"
+emstr_003:207168,emstr_003,2209,77616648,%N001%%l2020003%Yeah.,%N001%%l2020003%Ya.
+emstr_003:207190,emstr_003,2209,77616670,"With regard to that, you guys please lend us your wisdom.\K","Untuk masalah itu, kami ingin meminta bantuan pemikiran kalian.\K"
+emstr_003:207314,emstr_003,2209,77616794,%N005%%l2050310%Sneak... Sneak into the town of the Demons?,%N005%%l2050310%Menyelinap... Menyelinap ke kota para Iblis?
+emstr_003:207374,emstr_003,2209,77616854,That's crazy!\K,Itu gila!\K
+emstr_003:207390,emstr_003,2209,77616870,"%N001%%l2020204%Even if it's crazy, there's no other option.","%N001%%l2020204%Meski terdengar gila, kita tidak punya pilihan lain."
+emstr_003:207451,emstr_003,2209,77616931,"Anything is okay, it doesn't matter.",Cara apa pun tidak masalah.
+emstr_003:207488,emstr_003,2209,77616968,Do you know of any Passives we might be able to use?\K,Apa kalian tahu skill Pasif yang bisa kita gunakan?\K
+emstr_003:207593,emstr_003,2209,77617073,"%N000%%l2010002%...If there's something, Angriff, tell us.\K","%N000%%l2010002%...Kalau ada sesuatu, Angriff, beri tahu kami.\K"
+emstr_003:207699,emstr_003,2209,77617179,%N012%%h300%Of course!\K,%N012%%h300%Tentu saja!\K
+emstr_003:207724,emstr_003,2209,77617204,"%N012%%h300%First, 'Another Self'.","%N012%%h300%Pertama, 'Diri yang Lain'."
+emstr_003:207759,emstr_003,2209,77617239,It's a Passive that temporarily reflects your imaginary self onto,Skill Pasif ini untuk sementara memproyeksikan sosok khayalanmu ke 
+emstr_003:207825,emstr_003,2209,77617305,your real self.\K,dalam dirimu yang sebenarnya.\K
+emstr_003:207843,emstr_003,2209,77617323,"%N012%%h300%Imagine yourself with the appearance of a Demon, and with 'Bad' ",%N012%%h300%Bayangkan dirimu berpenampilan seperti Iblis dan memiliki 
+emstr_003:207920,emstr_003,2209,77617400,"status, and people in that town will think of you as a friend, %n0A%!","status 'Buruk'. Orang-orang di kota itu akan menganggapmu teman, %n0A%!"
+emstr_003:207993,emstr_003,2209,77617473,%N012%%h300%And it would be perfect if the Passives activated by 'Soul Companion',%N012%%h300%Akan lebih sempurna jika skill Pasif yang diaktifkan oleh 'Pendamping Jiwa' 
+emstr_003:208075,emstr_003,2209,77617555,were also reflected in the henchmen!\K,juga tercermin pada para pengikut!\K
+emstr_003:208131,emstr_003,2209,77617611,"%N003%%l2040202%By henchmen, do you mean us?",%N003%%l2040202%Maksudmu para pengikut itu kami? 
 emstr_003:208176,emstr_003,2209,77617656,We're allies!\K,
 emstr_003:208320,emstr_003,2209,77617800,%N012%%h300%Are you saying you're not satisfied with being %n0A%'s henchmen?,
 emstr_003:208397,emstr_003,2209,77617877,"You're pretty arrogant, kid.\K",
