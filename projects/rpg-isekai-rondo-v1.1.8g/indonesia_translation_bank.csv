@@ -1620,109 +1620,109 @@ emstr_003:077886,emstr_003,2209,77487366,"%N000%%l2010203%When we first went to 
 emstr_003:077969,emstr_003,2209,77487449,Demon ghost.,hantu iblis.
 emstr_003:077982,emstr_003,2209,77487462,And it spoke to me...\K,Dan dia berbicara kepadaku...\K
 emstr_003:078006,emstr_003,2209,77487486,%N000%%l2010206%'I am one who desires the end of the everlasting battle.,"%N000%%l2010206%""Aku adalah sosok yang menginginkan berakhirnya pertarungan abadi."
-emstr_003:078079,emstr_003,2209,77487559,And I am one who seeks changes to the precepts of the world.'\K,
-emstr_003:078143,emstr_003,2209,77487623,"%N000%%l2010606%'If you wish for the same future, come to the Beginning Island.",
-emstr_003:078223,emstr_003,2209,77487703,I'll be there.'\K,
-emstr_003:078241,emstr_003,2209,77487721,"%N000%%l2010004%If I remember correctly, it said something like that.\K",
-emstr_003:078313,emstr_003,2209,77487793,%N001%%l2020403%The Beginning Island...\K,
-emstr_003:078369,emstr_003,2209,77487849,%N005%%l2050004%Do you have any ideas?\K,
-emstr_003:078423,emstr_003,2209,77487903,%N001%%l2020000%It's a different name for the island where %n0A% and I first met.\K,
-emstr_003:078578,emstr_003,2209,77488058,%N012%%h300%I've heard of that too.,
-emstr_003:078614,emstr_003,2209,77488094,"The origin is unclear, but it's in the sea off the Mujika Territory.\K",
-emstr_003:078699,emstr_003,2209,77488179,"%N003%%l2040304%From the beach here, you can't see any islands.",
-emstr_003:078763,emstr_003,2209,77488243,It must be very far out.\K,
-emstr_003:078802,emstr_003,2209,77488282,%N002%%l2031303%It would be reckless to go by boat if we don't know the accurate location.\K,
-emstr_003:078909,emstr_003,2209,77488389,%N005%%l2050000%How did you two go there?\K,
-emstr_003:078988,emstr_003,2209,77488468,%N000%%l2010706%...In a barrel.\K,
-emstr_003:079085,emstr_003,2209,77488565,%N001%%l2020003%I rode on the Spirit I had a contract with at the time...,
-emstr_003:079159,emstr_003,2209,77488639,"I lost the item I needed for summoning, though.",
-emstr_003:079207,emstr_003,2209,77488687,So we can't use the same method this time.\K,
-emstr_003:079268,emstr_003,2209,77488748,"%N000%%l2010401%In that case, how about we get the tortle that helped us when ",
-emstr_003:079347,emstr_003,2209,77488827,we escaped from the island to lend us a hand again?\K,
-emstr_003:079401,emstr_003,2209,77488881,"%N001%%l2020300%I haven't exchanged a contract with that tortle, so I don't think it'll",
-emstr_003:079489,emstr_003,2209,77488969,be possible...\K,
-emstr_003:079506,emstr_003,2209,77488986,"%N000%%l2010002%You won't know until you try, right?\K",
-emstr_003:079581,emstr_003,2209,77489061,%N001%%l2020101%...I understand. Let's give it a try.\K,
-emstr_003:079735,emstr_003,2209,77489215,"This is hardly the time, but I received a report from Kairen regarding ",
-emstr_003:079807,emstr_003,2209,77489287,the base of the Overlord's Army.\K,
-emstr_003:079842,emstr_003,2209,77489322,"%N005%%l2050505%You contributed to the rescue of Andalsite, so I will award 40 Guild",
-emstr_003:079927,emstr_003,2209,77489407,Points to %n4A%.,
-emstr_003:079992,emstr_003,2209,77489472,%M201%%c(MSG_UP=1)%%N999%%h300%%G0%Guild Point x40 gained!\K,
+emstr_003:078079,emstr_003,2209,77487559,And I am one who seeks changes to the precepts of the world.'\K,"Dan aku adalah sosok yang menginginkan perubahan pada tatanan dunia itu.""\K"
+emstr_003:078143,emstr_003,2209,77487623,"%N000%%l2010606%'If you wish for the same future, come to the Beginning Island.","%N000%%l2010606%""Jika kalian menginginkan masa depan yang sama, datanglah ke Pulau Awal."
+emstr_003:078223,emstr_003,2209,77487703,I'll be there.'\K,"Aku akan menunggu di sana.""\K"
+emstr_003:078241,emstr_003,2209,77487721,"%N000%%l2010004%If I remember correctly, it said something like that.\K","%N000%%l2010004%Kalau tidak salah ingat, kurang lebih seperti itu ucapannya.\K"
+emstr_003:078313,emstr_003,2209,77487793,%N001%%l2020403%The Beginning Island...\K,%N001%%l2020403%Pulau Awal...\K
+emstr_003:078369,emstr_003,2209,77487849,%N005%%l2050004%Do you have any ideas?\K,%N005%%l2050004%Apa kalian punya ide?\K
+emstr_003:078423,emstr_003,2209,77487903,%N001%%l2020000%It's a different name for the island where %n0A% and I first met.\K,%N001%%l2020000%Itu nama lain dari pulau tempat %n0A% dan aku pertama kali bertemu.\K
+emstr_003:078578,emstr_003,2209,77488058,%N012%%h300%I've heard of that too.,%N012%%h300%Aku juga pernah mendengarnya.
+emstr_003:078614,emstr_003,2209,77488094,"The origin is unclear, but it's in the sea off the Mujika Territory.\K","Asal-usul namanya tidak jelas, tetapi pulau itu berada di laut lepas Wilayah Mujika.\K"
+emstr_003:078699,emstr_003,2209,77488179,"%N003%%l2040304%From the beach here, you can't see any islands.","%N003%%l2040304%Dari pantai ini, tidak terlihat pulau mana pun."
+emstr_003:078763,emstr_003,2209,77488243,It must be very far out.\K,Pasti letaknya sangat jauh.\K
+emstr_003:078802,emstr_003,2209,77488282,%N002%%l2031303%It would be reckless to go by boat if we don't know the accurate location.\K,%N002%%l2031303%Pergi dengan perahu tanpa mengetahui lokasi tepatnya terlalu gegabah.\K
+emstr_003:078909,emstr_003,2209,77488389,%N005%%l2050000%How did you two go there?\K,%N005%%l2050000%Bagaimana kalian berdua bisa sampai ke sana?\K
+emstr_003:078988,emstr_003,2209,77488468,%N000%%l2010706%...In a barrel.\K,%N000%%l2010706%...Dengan tong.\K
+emstr_003:079085,emstr_003,2209,77488565,%N001%%l2020003%I rode on the Spirit I had a contract with at the time...,%N001%%l2020003%Dulu aku menumpang Roh yang telah membuat kontrak denganku...
+emstr_003:079159,emstr_003,2209,77488639,"I lost the item I needed for summoning, though.",Tetapi aku kehilangan benda yang diperlukan untuk memanggilnya.
+emstr_003:079207,emstr_003,2209,77488687,So we can't use the same method this time.\K,Jadi kali ini kita tidak bisa memakai cara yang sama.\K
+emstr_003:079268,emstr_003,2209,77488748,"%N000%%l2010401%In that case, how about we get the tortle that helped us when ","%N000%%l2010401%Kalau begitu, bagaimana kalau kita meminta tortle yang membantu kita saat "
+emstr_003:079347,emstr_003,2209,77488827,we escaped from the island to lend us a hand again?\K,melarikan diri dari pulau itu untuk membantu sekali lagi?\K
+emstr_003:079401,emstr_003,2209,77488881,"%N001%%l2020300%I haven't exchanged a contract with that tortle, so I don't think it'll","%N001%%l2020300%Aku belum membuat kontrak dengan tortle itu, jadi kurasa hal itu"
+emstr_003:079489,emstr_003,2209,77488969,be possible...\K,tidak mungkin...\K
+emstr_003:079506,emstr_003,2209,77488986,"%N000%%l2010002%You won't know until you try, right?\K","%N000%%l2010002%Kita tidak akan tahu sebelum mencobanya, kan?\K"
+emstr_003:079581,emstr_003,2209,77489061,%N001%%l2020101%...I understand. Let's give it a try.\K,%N001%%l2020101%...Baiklah. Mari kita coba.\K
+emstr_003:079735,emstr_003,2209,77489215,"This is hardly the time, but I received a report from Kairen regarding ","Ini memang bukan saat yang tepat, tetapi aku menerima laporan dari Kairen mengenai "
+emstr_003:079807,emstr_003,2209,77489287,the base of the Overlord's Army.\K,markas Tentara Overlord.\K
+emstr_003:079842,emstr_003,2209,77489322,"%N005%%l2050505%You contributed to the rescue of Andalsite, so I will award 40 Guild","%N005%%l2050505%Karena kalian turut membantu menyelamatkan Andalsite, aku akan memberikan 40 Poin Guild"
+emstr_003:079927,emstr_003,2209,77489407,Points to %n4A%.,kepada %n4A%.
+emstr_003:079992,emstr_003,2209,77489472,%M201%%c(MSG_UP=1)%%N999%%h300%%G0%Guild Point x40 gained!\K,%M201%%c(MSG_UP=1)%%N999%%h300%%G0%Mendapatkan 40 Poin Guild!\K
 emstr_003:080053,emstr_003,2209,77489533,%N001%%l2020001%Thank you.\K,%N001%%l2020001%Terima kasih.\K
-emstr_003:080147,emstr_003,2209,77489627,%N001%%l2020004%So let's pay a visit to Kokiriko Beach.\K,
-emstr_003:080426,emstr_003,2209,77489906,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(488,2)%%F(489,1)%\E",
-emstr_003:080955,emstr_003,2209,77490435,"%T(568,300,1,0,1,0,140)%That day...\K",
-emstr_003:081024,emstr_003,2209,77490504,"%T(568,280,1,0,1,0,240)%All those living in Facultas\K",
-emstr_003:081079,emstr_003,2209,77490559,"%T(568,324,1,0,1,60,180)%heard the voice of the deity.\K",
-emstr_003:081259,emstr_003,2209,77490739,"%T(568,290,1,0,1,0,180)%'The long battle is over!'\K",
-emstr_003:081361,emstr_003,2209,77490841,"%T(568,290,1,0,1,0,180)%'The day the Overlord is resurrected must never come again!'\K",
-emstr_003:082466,emstr_003,2209,77491946,%N005%%l2050101%Welcome back.\K,
-emstr_003:082498,emstr_003,2209,77491978,%N001%%l2020101%It's good to be back.\K,
-emstr_003:083074,emstr_003,2209,77492554,%N005%%l2050302%I don't believe it!,
-emstr_003:083110,emstr_003,2209,77492590,Why does it only start playing up at busy times!\K,
-emstr_003:083185,emstr_003,2209,77492665,"%N012%%h300%If you hit it without 'Repair Man', it'll break.\K",
-emstr_003:083264,emstr_003,2209,77492744,"%N005%%l2050202%In that case, I want you to take a look too, Angriff!\K",
-emstr_003:083352,emstr_003,2209,77492832,%N012%%h300%I'm busy polishing acrylic stands for %n0A%.\K,
-emstr_003:083709,emstr_003,2209,77493189,%N184%%h300%...Sorry for shocking you.,
-emstr_003:083876,emstr_003,2209,77493356,%N005%%l2050710%How far did you go in search of our parents?\K,
-emstr_003:083939,emstr_003,2209,77493419,%N184%%h300%...Sorry.,
-emstr_003:084016,emstr_003,2209,77493496,%N005%%l2050301%I'm gonna have you tell me all about everything.,
-emstr_003:084081,emstr_003,2209,77493561,"Of course, I'll be taking compensation for what you did wrong.\K",
-emstr_003:084146,emstr_003,2209,77493626,%N005%%l2050805%But first...\K,
-emstr_003:084201,emstr_003,2209,77493681,"%N005%%l2050501%Welcome back, brother!\K",
-emstr_003:084254,emstr_003,2209,77493734,"%N184%%h300%It's good to be back, Froot.\K",
+emstr_003:080147,emstr_003,2209,77489627,%N001%%l2020004%So let's pay a visit to Kokiriko Beach.\K,"%N001%%l2020004%Kalau begitu, mari kita kunjungi Pantai Kokiriko.\K"
+emstr_003:080426,emstr_003,2209,77489906,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(488,2)%%F(489,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(488,2)%%F(489,1)%\E"
+emstr_003:080955,emstr_003,2209,77490435,"%T(568,300,1,0,1,0,140)%That day...\K","%T(568,300,1,0,1,0,140)%Hari itu...\K"
+emstr_003:081024,emstr_003,2209,77490504,"%T(568,280,1,0,1,0,240)%All those living in Facultas\K","%T(568,280,1,0,1,0,240)%Semua penduduk Facultas\K"
+emstr_003:081079,emstr_003,2209,77490559,"%T(568,324,1,0,1,60,180)%heard the voice of the deity.\K","%T(568,324,1,0,1,60,180)%mendengar suara sang dewa.\K"
+emstr_003:081259,emstr_003,2209,77490739,"%T(568,290,1,0,1,0,180)%'The long battle is over!'\K","%T(568,290,1,0,1,0,180)%""Pertempuran panjang telah berakhir!""\K"
+emstr_003:081361,emstr_003,2209,77490841,"%T(568,290,1,0,1,0,180)%'The day the Overlord is resurrected must never come again!'\K","%T(568,290,1,0,1,0,180)%""Jangan sampai hari kebangkitan Overlord terjadi lagi!""\K"
+emstr_003:082466,emstr_003,2209,77491946,%N005%%l2050101%Welcome back.\K,%N005%%l2050101%Selamat datang kembali.\K
+emstr_003:082498,emstr_003,2209,77491978,%N001%%l2020101%It's good to be back.\K,%N001%%l2020101%Senang bisa kembali.\K
+emstr_003:083074,emstr_003,2209,77492554,%N005%%l2050302%I don't believe it!,%N005%%l2050302%Aku tidak percaya ini!
+emstr_003:083110,emstr_003,2209,77492590,Why does it only start playing up at busy times!\K,Kenapa masalahnya selalu muncul saat sedang sibuk!\K
+emstr_003:083185,emstr_003,2209,77492665,"%N012%%h300%If you hit it without 'Repair Man', it'll break.\K","%N012%%h300%Kalau kamu memukulnya tanpa ""Ahli Perbaikan"", benda itu akan rusak.\K"
+emstr_003:083264,emstr_003,2209,77492744,"%N005%%l2050202%In that case, I want you to take a look too, Angriff!\K","%N005%%l2050202%Kalau begitu, aku ingin kamu ikut memeriksanya juga, Angriff!\K"
+emstr_003:083352,emstr_003,2209,77492832,%N012%%h300%I'm busy polishing acrylic stands for %n0A%.\K,%N012%%h300%Aku sedang sibuk memoles stand akrilik untuk %n0A%.\K
+emstr_003:083709,emstr_003,2209,77493189,%N184%%h300%...Sorry for shocking you.,%N184%%h300%...Maaf sudah membuatmu terkejut.
+emstr_003:083876,emstr_003,2209,77493356,%N005%%l2050710%How far did you go in search of our parents?\K,%N005%%l2050710%Sejauh mana kamu pergi untuk mencari orang tua kami?\K
+emstr_003:083939,emstr_003,2209,77493419,%N184%%h300%...Sorry.,%N184%%h300%...Maaf.
+emstr_003:084016,emstr_003,2209,77493496,%N005%%l2050301%I'm gonna have you tell me all about everything.,%N005%%l2050301%Aku ingin kamu menceritakan semuanya secara terperinci.
+emstr_003:084081,emstr_003,2209,77493561,"Of course, I'll be taking compensation for what you did wrong.\K","Tentu saja, aku juga akan meminta ganti rugi atas kesalahan yang kamu lakukan.\K"
+emstr_003:084146,emstr_003,2209,77493626,%N005%%l2050805%But first...\K,%N005%%l2050805%Tapi pertama-tama...\K
+emstr_003:084201,emstr_003,2209,77493681,"%N005%%l2050501%Welcome back, brother!\K","%N005%%l2050501%Selamat datang kembali, Kakak!\K"
+emstr_003:084254,emstr_003,2209,77493734,"%N184%%h300%It's good to be back, Froot.\K","%N184%%h300%Senang bisa kembali, Froot.\K"
 emstr_003:084621,emstr_003,2209,77494101,%N999%%h300%%G0%*heave*,%N999%%h300%%G0%*terengah-engah*
 emstr_003:084645,emstr_003,2209,77494125,%G0%Take that!\K,%G0%Rasakan ini!\K
-emstr_003:084662,emstr_003,2209,77494142,%N999%%h300%%G0%*wooooo*,
-emstr_003:084725,emstr_003,2209,77494205,%N000%%l2010704%Mmmm... Morning...\K,
-emstr_003:084903,emstr_003,2209,77494383,"%N000%%l2010005%Okay, how about breakfast...\K",
-emstr_003:085142,emstr_003,2209,77494622,%N000%%l2010501%That was delicious!\K,
-emstr_003:085196,emstr_003,2209,77494676,%N003%%l2040501%I'd like steak for lunch today!\K,
-emstr_003:085258,emstr_003,2209,77494738,"%N002%%l2030301%Hey, hey.",
-emstr_003:085284,emstr_003,2209,77494764,You already talking about lunch?\K,
-emstr_003:085334,emstr_003,2209,77494814,"%N002%%l2031718%Okay, leave it to me.\K",
-emstr_003:085414,emstr_003,2209,77494894,%N000%%l2010805%(Work in moderation. Money in moderation. Rest in moderation.)\K,
-emstr_003:085495,emstr_003,2209,77494975,%N000%%l2010801%(Ahh... This is the perfect mellow life I've been wanting for so long...)\K,
-emstr_003:085603,emstr_003,2209,77495083,%N185%%h300%Hey.,
-emstr_003:085620,emstr_003,2209,77495100,Is this the %n4A% base?\K,
-emstr_003:085667,emstr_003,2209,77495147,%N001%%l2020800%It looks like it's time to go.\K,
-emstr_003:085748,emstr_003,2209,77495228,"%N001%%l2020001%Okay, let's work hard today!\K",
-emstr_003:086498,emstr_003,2209,77495978,%N001%%l2020000%Sorry to have kept you waiting. We're %n4A%.,
-emstr_003:086559,emstr_003,2209,77496039,What is it that you want?\K,
-emstr_003:086587,emstr_003,2209,77496067,"%N021%%h300%Actually, I was asked to deliver this.\K",
-emstr_003:086921,emstr_003,2209,77496401,"%N002%%l2030406%It's a projector, right?\K",
-emstr_003:087021,emstr_003,2209,77496501,%N000%%l2010001%It's a tool from the world of our previous lives. It's for viewing images.\K,
-emstr_003:087157,emstr_003,2209,77496637,%N000%%l2010004%But why did you give this to us?\K,
-emstr_003:087208,emstr_003,2209,77496688,%N021%%h300%I was asked to deliver it.,
-emstr_003:087247,emstr_003,2209,77496727,"The sender is unknown, but I don't think anyone would have the",
-emstr_003:087310,emstr_003,2209,77496790,courage to send strange things to %n4A%.\K,
-emstr_003:087353,emstr_003,2209,77496833,"%N021%%h300%It's a valuable antique made by a reincarnated person a long time ago,",
-emstr_003:087436,emstr_003,2209,77496916,using a Passive... I think.,
-emstr_003:087464,emstr_003,2209,77496944,"Anyway, I'll say goodbye here.\K",
-emstr_003:087791,emstr_003,2209,77497271,%N000%%l2010803%'Explosives Detection'.\K,
-emstr_003:087895,emstr_003,2209,77497375,%N000%%l2011306%...I don't think it's dangerous.\K,
-emstr_003:088383,emstr_003,2209,77497863,%N000%%l2010001%This seems to be a Passive that allows you to experience memories ,
-emstr_003:088466,emstr_003,2209,77497946,realistically by using a key item.\K,
-emstr_003:088516,emstr_003,2209,77497996,%N001%%l2020001%Perfect.,
-emstr_003:088541,emstr_003,2209,77498021,So let's use this projector thing.\K,
-emstr_003:088620,emstr_003,2209,77498100,%N999%%h300%%G0%You can watch the ending again by examining ,
-emstr_003:088681,emstr_003,2209,77498161,%G0%the projector.\K,
-emstr_003:088845,emstr_003,2209,77498325,%N003%%l2040402%What is it?\K,
-emstr_003:089780,emstr_003,2209,77499260,%N000%%l2010403%Was that Sero just now...?\K,
-emstr_003:090059,emstr_003,2209,77499539,%N001%%l2020404%Deity Sero!\K,
-emstr_003:090089,emstr_003,2209,77499569,%N000%%l2011102%What was all that just now?\K,
-emstr_003:090135,emstr_003,2209,77499615,%N007%%l2070005%Facultas is my world as well.,
-emstr_003:090181,emstr_003,2209,77499661,"So I have the right to enjoy it, don't I?\K",
-emstr_003:090225,emstr_003,2209,77499705,"%N007%%l2070001%In other words, you guys are test subjects for the new levels.\K",
-emstr_003:090734,emstr_003,2209,77500214,%N007%%l2070001%I've made it easier for your level to go up.,
-emstr_003:090795,emstr_003,2209,77500275,Use that to check whether you can get through the lowest level.\K,
-emstr_003:090900,emstr_003,2209,77500380,"%N007%%l2070000%Ah, I'm kind, you know.",
-emstr_003:090940,emstr_003,2209,77500420,I made it so that you can go directly to the first new level.\K,
-emstr_003:091019,emstr_003,2209,77500499,"%N007%%l2070800%And in the Overlord's Castle, I've left a space as my playground.",
-emstr_003:091101,emstr_003,2209,77500581,"As a special case, I'll let you guys play there too.\K",
-emstr_003:091156,emstr_003,2209,77500636,%N007%%l2070001%I overwrote the previous entrance with the gate for the Path to ,
-emstr_003:091237,emstr_003,2209,77500717,"the Deity's Realm, so when you go there, I'll use my power to fly ",
-emstr_003:091304,emstr_003,2209,77500784,you there.\K,
+emstr_003:084662,emstr_003,2209,77494142,%N999%%h300%%G0%*wooooo*,%N999%%h300%%G0%*huuuuaaaah*
+emstr_003:084725,emstr_003,2209,77494205,%N000%%l2010704%Mmmm... Morning...\K,%N000%%l2010704%Mmm... Pagi...\K
+emstr_003:084903,emstr_003,2209,77494383,"%N000%%l2010005%Okay, how about breakfast...\K","%N000%%l2010005%Baiklah, bagaimana kalau sarapan...\K"
+emstr_003:085142,emstr_003,2209,77494622,%N000%%l2010501%That was delicious!\K,%N000%%l2010501%Enak sekali!\K
+emstr_003:085196,emstr_003,2209,77494676,%N003%%l2040501%I'd like steak for lunch today!\K,%N003%%l2040501%Hari ini aku ingin makan steik untuk makan siang!\K
+emstr_003:085258,emstr_003,2209,77494738,"%N002%%l2030301%Hey, hey.","%N002%%l2030301%Hei, hei."
+emstr_003:085284,emstr_003,2209,77494764,You already talking about lunch?\K,Kamu sudah membicarakan makan siang?\K
+emstr_003:085334,emstr_003,2209,77494814,"%N002%%l2031718%Okay, leave it to me.\K","%N002%%l2031718%Baiklah, serahkan saja kepadaku.\K"
+emstr_003:085414,emstr_003,2209,77494894,%N000%%l2010805%(Work in moderation. Money in moderation. Rest in moderation.)\K,%N000%%l2010805%(Bekerja secukupnya. Mencari uang secukupnya. Beristirahat secukupnya.)\K
+emstr_003:085495,emstr_003,2209,77494975,%N000%%l2010801%(Ahh... This is the perfect mellow life I've been wanting for so long...)\K,%N000%%l2010801%(Ahh... Inilah kehidupan santai yang sejak lama kuinginkan...)\K
+emstr_003:085603,emstr_003,2209,77495083,%N185%%h300%Hey.,%N185%%h300%Hei.
+emstr_003:085620,emstr_003,2209,77495100,Is this the %n4A% base?\K,Apakah ini markas %n4A%?\K
+emstr_003:085667,emstr_003,2209,77495147,%N001%%l2020800%It looks like it's time to go.\K,%N001%%l2020800%Sepertinya sudah waktunya berangkat.\K
+emstr_003:085748,emstr_003,2209,77495228,"%N001%%l2020001%Okay, let's work hard today!\K","%N001%%l2020001%Baiklah, mari bekerja keras hari ini!\K"
+emstr_003:086498,emstr_003,2209,77495978,%N001%%l2020000%Sorry to have kept you waiting. We're %n4A%.,%N001%%l2020000%Maaf sudah membuatmu menunggu. Kami dari %n4A%.
+emstr_003:086559,emstr_003,2209,77496039,What is it that you want?\K,Ada keperluan apa?\K
+emstr_003:086587,emstr_003,2209,77496067,"%N021%%h300%Actually, I was asked to deliver this.\K","%N021%%h300%Sebenarnya, aku diminta mengantarkan benda ini.\K"
+emstr_003:086921,emstr_003,2209,77496401,"%N002%%l2030406%It's a projector, right?\K","%N002%%l2030406%Ini proyektor, bukan?\K"
+emstr_003:087021,emstr_003,2209,77496501,%N000%%l2010001%It's a tool from the world of our previous lives. It's for viewing images.\K,%N000%%l2010001%Ini alat dari dunia kehidupan kita sebelumnya. Fungsinya untuk menampilkan gambar.\K
+emstr_003:087157,emstr_003,2209,77496637,%N000%%l2010004%But why did you give this to us?\K,%N000%%l2010004%Tapi kenapa kamu memberikan ini kepada kami?\K
+emstr_003:087208,emstr_003,2209,77496688,%N021%%h300%I was asked to deliver it.,%N021%%h300%Aku hanya diminta untuk mengantarkannya.
+emstr_003:087247,emstr_003,2209,77496727,"The sender is unknown, but I don't think anyone would have the","Pengirimnya tidak diketahui, tetapi kurasa tidak ada yang berani"
+emstr_003:087310,emstr_003,2209,77496790,courage to send strange things to %n4A%.\K,mengirimkan benda aneh kepada %n4A%.\K
+emstr_003:087353,emstr_003,2209,77496833,"%N021%%h300%It's a valuable antique made by a reincarnated person a long time ago,","%N021%%h300%Ini benda antik berharga yang dibuat oleh seseorang yang bereinkarnasi sejak lama,"
+emstr_003:087436,emstr_003,2209,77496916,using a Passive... I think.,menggunakan sebuah skill Pasif... kurasa begitu.
+emstr_003:087464,emstr_003,2209,77496944,"Anyway, I'll say goodbye here.\K","Bagaimanapun, aku pamit dulu.\K"
+emstr_003:087791,emstr_003,2209,77497271,%N000%%l2010803%'Explosives Detection'.\K,"%N000%%l2010803%""Deteksi Bahan Peledak"".\K"
+emstr_003:087895,emstr_003,2209,77497375,%N000%%l2011306%...I don't think it's dangerous.\K,%N000%%l2011306%...Kurasa benda ini tidak berbahaya.\K
+emstr_003:088383,emstr_003,2209,77497863,%N000%%l2010001%This seems to be a Passive that allows you to experience memories ,%N000%%l2010001%Sepertinya ini skill Pasif yang memungkinkanmu mengalami kenangan 
+emstr_003:088466,emstr_003,2209,77497946,realistically by using a key item.\K,secara nyata dengan menggunakan item kunci.\K
+emstr_003:088516,emstr_003,2209,77497996,%N001%%l2020001%Perfect.,%N001%%l2020001%Bagus.
+emstr_003:088541,emstr_003,2209,77498021,So let's use this projector thing.\K,"Kalau begitu, mari gunakan alat proyektor ini.\K"
+emstr_003:088620,emstr_003,2209,77498100,%N999%%h300%%G0%You can watch the ending again by examining ,%N999%%h300%%G0%Kamu bisa menonton kembali akhir cerita dengan memeriksa 
+emstr_003:088681,emstr_003,2209,77498161,%G0%the projector.\K,%G0%proyektor itu.\K
+emstr_003:088845,emstr_003,2209,77498325,%N003%%l2040402%What is it?\K,%N003%%l2040402%Ada apa?\K
+emstr_003:089780,emstr_003,2209,77499260,%N000%%l2010403%Was that Sero just now...?\K,%N000%%l2010403%Tadi itu Sero...?\K
+emstr_003:090059,emstr_003,2209,77499539,%N001%%l2020404%Deity Sero!\K,%N001%%l2020404%Dewi Sero!\K
+emstr_003:090089,emstr_003,2209,77499569,%N000%%l2011102%What was all that just now?\K,%N000%%l2011102%Apa yang barusan terjadi?\K
+emstr_003:090135,emstr_003,2209,77499615,%N007%%l2070005%Facultas is my world as well.,%N007%%l2070005%Facultas juga merupakan duniaku.
+emstr_003:090181,emstr_003,2209,77499661,"So I have the right to enjoy it, don't I?\K","Jadi aku berhak menikmatinya, bukan?\K"
+emstr_003:090225,emstr_003,2209,77499705,"%N007%%l2070001%In other words, you guys are test subjects for the new levels.\K","%N007%%l2070001%Dengan kata lain, kalian adalah subjek uji coba untuk level-level baru.\K"
+emstr_003:090734,emstr_003,2209,77500214,%N007%%l2070001%I've made it easier for your level to go up.,%N007%%l2070001%Aku sudah mempermudah proses kenaikan level kalian.
+emstr_003:090795,emstr_003,2209,77500275,Use that to check whether you can get through the lowest level.\K,Gunakan itu untuk menguji apakah kalian bisa melewati lantai terendah.\K
+emstr_003:090900,emstr_003,2209,77500380,"%N007%%l2070000%Ah, I'm kind, you know.","%N007%%l2070000%Ah, aku ini baik hati, tahu."
+emstr_003:090940,emstr_003,2209,77500420,I made it so that you can go directly to the first new level.\K,Aku sudah membuat kalian bisa langsung pergi ke lantai baru pertama.\K
+emstr_003:091019,emstr_003,2209,77500499,"%N007%%l2070800%And in the Overlord's Castle, I've left a space as my playground.","%N007%%l2070800%Dan di Kastel Overlord, aku menyediakan sebuah tempat untuk bermain."
+emstr_003:091101,emstr_003,2209,77500581,"As a special case, I'll let you guys play there too.\K","Sebagai pengecualian, aku juga mengizinkan kalian bermain di sana.\K"
+emstr_003:091156,emstr_003,2209,77500636,%N007%%l2070001%I overwrote the previous entrance with the gate for the Path to ,%N007%%l2070001%Aku mengganti pintu masuk sebelumnya dengan gerbang menuju Jalan ke 
+emstr_003:091237,emstr_003,2209,77500717,"the Deity's Realm, so when you go there, I'll use my power to fly ","Wilayah Sang Dewa, jadi saat kalian ke sana, aku akan menggunakan kekuatanku untuk menerbangkan "
+emstr_003:091304,emstr_003,2209,77500784,you there.\K,kalian ke sana.\K
 emstr_003:091317,emstr_003,2209,77500797,"%N007%%l2070501%Okay, see you!\K",
 emstr_003:091408,emstr_003,2209,77500888,%N000%%l2010402%Hey! Sero!\K,
 emstr_003:091461,emstr_003,2209,77500941,%N000%%l2010706%He's such a selfish guy.\K,
@@ -5404,7 +5404,7 @@ emstr_003:375135,emstr_003,2209,77784615,I'll do the paperwork to cancel it.\K,
 emstr_003:375209,emstr_003,2209,77784689,"%N014%%h300%Hey, hey! Don't do anything without asking.\K",
 emstr_003:375462,emstr_003,2209,77784942,"%N007%%l2070000%It's a quest you took on, yeah?",
 emstr_003:375510,emstr_003,2209,77784990,Then take responsibility and carry it out to the end.\K,
-emstr_003:375586,emstr_003,2209,77785066,%N001%%l2020404%Deity Sero!\K,
+emstr_003:375586,emstr_003,2209,77785066,%N001%%l2020404%Deity Sero!\K,%N001%%l2020404%Dewi Sero!\K
 emstr_003:375635,emstr_003,2209,77785115,%N005%%l2050410%Deity Sero?\K,
 emstr_003:375684,emstr_003,2209,77785164,"%N000%%l2010704%...Actually, I had a feeling you'd be involved.\K",
 emstr_003:375763,emstr_003,2209,77785243,"%N000%%l2010000%Anyway, what is it this time?\K",
