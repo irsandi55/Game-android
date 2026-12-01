@@ -102,6 +102,7 @@ jobs:
         run: |
           PASS="$(openssl rand -hex 24)"
           echo "APK_KEY_PASS=$PASS" >> "$GITHUB_ENV"
+          export APK_KEY_PASS="$PASS"
           keytool -genkeypair -v \
             -keystore "$RUNNER_TEMP/isekai-rondo-temporary-signing.p12" \
             -storetype PKCS12 -alias isekai-temp \
