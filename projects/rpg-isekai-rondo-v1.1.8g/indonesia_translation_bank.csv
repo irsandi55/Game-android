@@ -2780,206 +2780,206 @@ emstr_003:176208,emstr_003,2209,77585688,and it'll be absolutely delicious!\K,da
 emstr_003:176261,emstr_003,2209,77585741,"%N000%%l2010903%No, you don't eat the whole shell.\K","%N000%%l2010903%Bukan, kulit telurnya tidak dimakan semuanya.\K"
 emstr_003:176330,emstr_003,2209,77585810,%N005%%l2050805%*hehe* This and that... I can't make up my mind.\K,%N005%%l2050805%*hehe* Ini dan itu... Aku jadi tidak bisa menentukan pilihan.\K
 emstr_003:176415,emstr_003,2209,77585895,"%N002%%l2030501%*haha* Well, take your time deciding.\K","%N002%%l2030501%*haha* Tidak apa-apa, pikirkan saja dulu.\K"
-emstr_003:176489,emstr_003,2209,77585969,%N005%%l2050404%Ah!,
-emstr_003:176509,emstr_003,2209,77585989,I completely forgot about work!\K,
-emstr_003:176604,emstr_003,2209,77586084,%N005%%l2050001%You've all reached Guild Rank D.,
-emstr_003:176653,emstr_003,2209,77586133,That means you can participate in daily missions from today.\K,
-emstr_003:176812,emstr_003,2209,77586292,%c(MSG_UP=1)%%N999%%h300%%G0%Daily Missions are monster suppression quests.,
-emstr_003:176888,emstr_003,2209,77586368,%G0%If you kill the specified number of enemies for a randomly selected ,
-emstr_003:176961,emstr_003,2209,77586441,"%G0%level/area, you can complete the mission.\K",
-emstr_003:177009,emstr_003,2209,77586489,%N999%%h300%%G0%Select the Daily tab on the Scenario screen to check ,
-emstr_003:177079,emstr_003,2209,77586559,%G0%the details of the content. The content is updated daily.\K,
-emstr_003:177143,emstr_003,2209,77586623,"%c(MSG_UP=1)%%N999%%h300%%G0%* Date updates are based on the actual time, not the in-game time.",
-emstr_003:177239,emstr_003,2209,77586719,%G0%* Data regarding mission awards gained is shared across,
-emstr_003:177299,emstr_003,2209,77586779,%G0%all saved data.\K,
-emstr_003:177349,emstr_003,2209,77586829,%N005%%l2050000%Awards are selectable.,
-emstr_003:177388,emstr_003,2209,77586868,You can choose from this list.\K,
-emstr_003:177433,emstr_003,2209,77586913,%N000%%l2011106%Hmmm... I'm not sure about any of them.,
-emstr_003:177489,emstr_003,2209,77586969,I guess that just getting rid of a money guzzler like that won't solve,
-emstr_003:177560,emstr_003,2209,77587040,the Guild's financial difficulties immediately.\K,
-emstr_003:177631,emstr_003,2209,77587111,"%N001%%l2020303%Guild Chief's Song, Guild Chief's Smile, Housekeeping by the Guild",
-emstr_003:177714,emstr_003,2209,77587194,Chief... Froot.,
-emstr_003:177730,emstr_003,2209,77587210,Are you still going through hardships like this?\K,
-emstr_003:177795,emstr_003,2209,77587275,%N005%%l2050704%I couldn't think of anything else...\K,
-emstr_003:177850,emstr_003,2209,77587330,"%N000%%l2010401%Ah, yeah. How about Magistones?\K",
-emstr_003:177914,emstr_003,2209,77587394,%N005%%l2050404%*ugh*,
-emstr_003:177936,emstr_003,2209,77587416,Do you want garbage like them?\K,
-emstr_003:177969,emstr_003,2209,77587449,%N000%%l2010302%Don't call them garbage so directly.,
-emstr_003:178022,emstr_003,2209,77587502,I can change them into something useful with a Passive of mine.\K,
-emstr_003:178088,emstr_003,2209,77587568,"%N005%%l2050704%You can pretty much do anything, can't you, %n0A%!\K",
-emstr_003:178157,emstr_003,2209,77587637,"%N005%%l2050001%But if that's okay with you, it'll be a help for me too.",
-emstr_003:178230,emstr_003,2209,77587710,"Okay, I'll set the award as Magistones.\K",
-emstr_003:178272,emstr_003,2209,77587752,"%N005%%l2050505%Ah, yeah.",
-emstr_003:178298,emstr_003,2209,77587778,"Since the number of residents in the town has increased, the area on ",
-emstr_003:178368,emstr_003,2209,77587848,the east side has been developed. You should go see it later.\K,
-emstr_003:178432,emstr_003,2209,77587912,"%N002%%l2030501%Wow, we'll look forward to that.\K",
-emstr_003:178504,emstr_003,2209,77587984,"%N000%%l2010403%Oh yeah, I forgot about it with the confusion after the raid, but ",
-emstr_003:178587,emstr_003,2209,77588067,what happened with the Arena?\K,
-emstr_003:178633,emstr_003,2209,77588113,%N005%%l2050501%Things are progressing smoothly!\K,
-emstr_003:178684,emstr_003,2209,77588164,%N005%%l2051401%The leftover Calamari Ore was used to make a new monster generation,
-emstr_003:178768,emstr_003,2209,77588248,"device at a low price, and the renovation of the venue is almost",
-emstr_003:178845,emstr_003,2209,77588325,"%N005%%l2050501%Once we find a good person to be in charge, we can resume operations!",
-emstr_003:178931,emstr_003,2209,77588411,"Once the job recruitment is over, it'll be perfect!\K",
-emstr_003:179023,emstr_003,2209,77588503,"%N002%%l2030406%Wow, did you make this leaflet, Froot?",
-emstr_003:179125,emstr_003,2209,77588605,%N001%%l2020206%The interview location is Inzad Cliffs...\K,
-emstr_003:179203,emstr_003,2209,77588683,%N005%%l2050801%*hehehe* What are you talking about?,
-emstr_003:179256,emstr_003,2209,77588736,"I definitely wrote it as 'Isozatt Space', a rental meeting room...",
-emstr_003:179340,emstr_003,2209,77588820,%N005%%l2050410%It says Inzad Cliffs!\K,
-emstr_003:179380,emstr_003,2209,77588860,%N000%%l2011102%You... You messed up big time.\K,
-emstr_003:179447,emstr_003,2209,77588927,%N005%%l2050302%No! It wasn't me!\K,
-emstr_003:179522,emstr_003,2209,77589002,%N005%%l2051510%It was this computer! The computer did it!\K,
-emstr_003:179599,emstr_003,2209,77589079,%N005%%l2051010%It's the trap of the auto-correct!\K,
-emstr_003:179652,emstr_003,2209,77589132,"%N000%%l2010006%Anyway, what are we gonna do?\K",
-emstr_003:179727,emstr_003,2209,77589207,%N005%%l2050707%*ugh* I'll take responsibility.,
-emstr_003:179775,emstr_003,2209,77589255,I'll try and negotiate with the Central Guild...\K,
-emstr_003:179908,emstr_003,2209,77589388,"%N002%%l2030305%Ah, I guess it can't be helped.\K",
-emstr_003:179972,emstr_003,2209,77589452,%N003%%l2040505%We'll go for you.\K,
-emstr_003:180022,emstr_003,2209,77589502,%N005%%l2050404%Is that okay?\K,
-emstr_003:180054,emstr_003,2209,77589534,"%N001%%l2020005%In any case, we need to complete it for a rank-up.",
-emstr_003:180121,emstr_003,2209,77589601,We'll head there as part of that.\K,
-emstr_003:180173,emstr_003,2209,77589653,%N005%%l2050904%I'm so grateful!\K,
-emstr_003:180251,emstr_003,2209,77589731,"%N000%%l2010001%Okay, so let's go see if there's anyone praiseworthy enough to have",
-emstr_003:180335,emstr_003,2209,77589815,gone to the Dungeon for an interview.\K,
-emstr_003:180561,emstr_003,2209,77590041,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(433,2)%%F(434,1)%\E",
-emstr_003:180849,emstr_003,2209,77590329,"%N005%%l2050401%Ah, I've been waiting for you guys.",
-emstr_003:180901,emstr_003,2209,77590381,There's something I wanna ask you.\K,
-emstr_003:180938,emstr_003,2209,77590418,%N001%%l2020003%What is it?\K,
-emstr_003:180968,emstr_003,2209,77590448,"%N005%%l2050004%This morning, I received a request for funding from the Hero",
-emstr_003:181045,emstr_003,2209,77590525,affiliated with Mujika.\K,
-emstr_003:181071,emstr_003,2209,77590551,%N005%%l2050706%But I can't afford it...\K,
-emstr_003:181114,emstr_003,2209,77590594,%N005%%l2050201%So I'd like to ask for your cooperation in raising funds.\K,
-emstr_003:181202,emstr_003,2209,77590682,%N000%%l2011102%What?,
-emstr_003:181224,emstr_003,2209,77590704,Why do we have to do something like that?\K,
-emstr_003:181282,emstr_003,2209,77590762,"%N003%%l2040204%Yeah, that's right!",
-emstr_003:181318,emstr_003,2209,77590798,Have him do something about it himself!\K,
-emstr_003:181382,emstr_003,2209,77590862,"%N002%%l2030006%It's that fake Hero, is it?",
-emstr_003:181426,emstr_003,2209,77590906,"If things go well, might we get a chance to meet him in person?\K",
-emstr_003:181514,emstr_003,2209,77590994,"%N001%%l2020000%That's right. We might be able to find out his identity, and why he's ",
-emstr_003:181601,emstr_003,2209,77591081,pretending to be a Hero.\K,
-emstr_003:181642,emstr_003,2209,77591122,"%N005%%l2050202%Hey, hey!",
-emstr_003:181668,emstr_003,2209,77591148,That's impolite to the Hero!\K,
-emstr_003:181699,emstr_003,2209,77591179,"%N005%%l2050206%And... If you're planning to do him harm, I'm not gonna keep quiet.",
-emstr_003:181783,emstr_003,2209,77591263,Territories have a duty to protect the Heroes.,
-emstr_003:181871,emstr_003,2209,77591351,%N001%%l2020006%We won't do anything that's disadvantageous to this territory.\K,
-emstr_003:181978,emstr_003,2209,77591458,%N001%%l2020804%I swear to the Deity Sero.\K,
-emstr_003:182042,emstr_003,2209,77591522,%N000%%l2010002%What are we gonna do?,
-emstr_003:182080,emstr_003,2209,77591560,"I don't feel like it myself, but you're our leader, %n1A%.\K",
-emstr_003:182157,emstr_003,2209,77591637,%N001%%l2020000%We'll cooperate.\K,
-emstr_003:182278,emstr_003,2209,77591758,"%N001%%l2020003%Anyway, what do we need to do?",
-emstr_003:182325,emstr_003,2209,77591805,"If we're talking about funding, I guess he's gonna be asking for ",
-emstr_003:182391,emstr_003,2209,77591871,a certain amount of money.\K,
-emstr_003:182420,emstr_003,2209,77591900,%N005%%l2050004%Yeah.,
-emstr_003:182442,emstr_003,2209,77591922,"Actually, I've consulted Representative Mitch, from Kentron, about",
-emstr_003:182509,emstr_003,2209,77591989,this matter. She's the Guild's adviser.\K,
-emstr_003:182551,emstr_003,2209,77592031,%N005%%l2050501%I'd like you guys to go and get the concrete details from her. ,
-emstr_003:182634,emstr_003,2209,77592114,%N005%%l2050005%Her house is west of the inn in Kentron.\K,
-emstr_003:182883,emstr_003,2209,77592363,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(419,2)%%F(420,1)%\E",
-emstr_003:183171,emstr_003,2209,77592651,%N005%%l2050001%Welcome back. How did it go?\K,
-emstr_003:183218,emstr_003,2209,77592698,%N001%%l2020001%We got a good idea.,
-emstr_003:183254,emstr_003,2209,77592734,"The documents should have arrived. Could you check, please?\K",
-emstr_003:183398,emstr_003,2209,77592878,"%N005%%l2050000%Ah, they've just arrived.\K",
-emstr_003:183456,emstr_003,2209,77592936,"%N005%%l2050006%Let me see... As I thought, an Arena...\K",
-emstr_003:183528,emstr_003,2209,77593008,%N005%%l2050404%Eh? Have the discussions progressed this far?\K,
-emstr_003:183592,emstr_003,2209,77593072,"%N002%%l2030905%Sorry. It was pretty close to the work I did in my previous life, so I",
-emstr_003:183679,emstr_003,2209,77593159,couldn't help discussing things.\K,
-emstr_003:183714,emstr_003,2209,77593194,"%N002%%l2030001%However, we put the proposal together with some very favorable ",
-emstr_003:183794,emstr_003,2209,77593274,conditions. What do you think?\K,
-emstr_003:183841,emstr_003,2209,77593321,%N005%%l2050401%There's nothing I wanna complain about at all!,
-emstr_003:183904,emstr_003,2209,77593384,We'll get to work right away.\K,
-emstr_003:183992,emstr_003,2209,77593472,"%N005%%l2050006%Ah, but there is just one problem.\K",
-emstr_003:184045,emstr_003,2209,77593525,%N005%%l2050306%The device to generate virtual monsters is broken...,
-emstr_003:184114,emstr_003,2209,77593594,That's gonna be pretty expensive.\K,
-emstr_003:184150,emstr_003,2209,77593630,"%N005%%l2050703%The living bodies of monsters can't be taken out of the Dungeon,",
-emstr_003:184231,emstr_003,2209,77593711,so a device is necessary...\K,
-emstr_003:184261,emstr_003,2209,77593741,"%N000%%l2010406%By the way, we heard from Mitch that there used to be an Arena here.",
-emstr_003:184346,emstr_003,2209,77593826,Why did it close?,
-emstr_003:184421,emstr_003,2209,77593901,%N005%%l2050303%The person in charge caused a problem...,
-emstr_003:184478,emstr_003,2209,77593958,It interfered with the running of the place.,
-emstr_003:184523,emstr_003,2209,77594003,So there was nothing that could be done...\K,
-emstr_003:184590,emstr_003,2209,77594070,"%N005%%l2050401%More importantly, I've come up with a good idea!",
-emstr_003:184655,emstr_003,2209,77594135,"If the device is broken, we'll just make a new one! Problem solved!\K",
-emstr_003:184750,emstr_003,2209,77594230,%N005%%l2050004%The place to get the material is...\K,
-emstr_003:184901,emstr_003,2209,77594381,"%N005%%l2050302%Ah, hey!",
-emstr_003:184926,emstr_003,2209,77594406,Why did the page just close on its own?\K,
-emstr_003:184968,emstr_003,2209,77594448,"%N000%%l2010301%Ah... If it's gonna take a while, shall we come back later?\K",
-emstr_003:185220,emstr_003,2209,77594700,%N005%%l2050410%Ah!,
-emstr_003:185240,emstr_003,2209,77594720,That's not the one I selected!\K,
-emstr_003:185479,emstr_003,2209,77594959,%N003%%l2040008%What are we gonna do?\K,
-emstr_003:185532,emstr_003,2209,77595012,%N001%%l2021303%Training... Or quests are the most efficient way to use our time.,
-emstr_003:185614,emstr_003,2209,77595094,We can take on quests at Kentron too.,
-emstr_003:186600,emstr_003,2209,77596080,%N080%%h300%*hahahaha*,
-emstr_003:186623,emstr_003,2209,77596103,"I am one of the Overlord's Army officers, a Quadruler of the Heavens!",
-emstr_003:186693,emstr_003,2209,77596173,I'm 'Passion Exploit' Ataruya!\K,
-emstr_003:186742,emstr_003,2209,77596222,%N080%%h300%Bring out the Hero!,
-emstr_003:186774,emstr_003,2209,77596254,Otherwise I'll kill everyone!\K,
-emstr_003:186838,emstr_003,2209,77596318,%N000%%l2011503%(What...? What is this...?)\K,
-emstr_003:186940,emstr_003,2209,77596420,%N001%%l2021403%I... I am the Hero...\K,
-emstr_003:187236,emstr_003,2209,77596716,%N080%%h300%There's no way a loser like you is a Hero.,
-emstr_003:187291,emstr_003,2209,77596771,You're irritating me... Do you want me to kill you?\K,
-emstr_003:187370,emstr_003,2209,77596850,%N000%%l2011503%(Stop that... Hey...)\K,
-emstr_003:187422,emstr_003,2209,77596902,%N000%%l2011510%(Stop that!)\K,
-emstr_003:188701,emstr_003,2209,77598181,%N000%%l2011510%Stop that stop that stop that stop that!\K,
-emstr_003:188982,emstr_003,2209,77598462,%N002%%l2031414%What's happening?\K,
-emstr_003:189089,emstr_003,2209,77598569,%N002%%l2031402%Don't go close! You'll get hit!\K,
-emstr_003:189994,emstr_003,2209,77599474,%N001%%l2021010%It's okay. It's okay.\K,
-emstr_003:190260,emstr_003,2209,77599740,%N001%%l2020302%Don't worry about me.,
-emstr_003:190298,emstr_003,2209,77599778,"More than that, what happened?\K",
-emstr_003:190513,emstr_003,2209,77599993,%N000%%l2010202%This town is gonna be... The Quadruler of the Heavens is coming!\K,
-emstr_003:190767,emstr_003,2209,77600247,%N005%%l2050403%This place is gonna be attacked by officers of the Overlord's Army...?,
-emstr_003:190876,emstr_003,2209,77600356,%N002%%l2030003%Do you know of the Quadruler of the Heavens?\K,
-emstr_003:190960,emstr_003,2209,77600440,%N003%%l2041104%My boss was called the section chief.,
-emstr_003:191014,emstr_003,2209,77600494,I've never heard of a Quadruler of the Heavens.\K,
-emstr_003:191064,emstr_003,2209,77600544,%N005%%l2051306%You're overthinking things... ,
-emstr_003:191111,emstr_003,2209,77600591,"Or more probably, there was a problem with the Passive.\K",
-emstr_003:191202,emstr_003,2209,77600682,%N005%%l2050003%It's only been two years since the Overlord's resurrection.,
-emstr_003:191278,emstr_003,2209,77600758,There's never been any example in the past of him starting to act ,
-emstr_003:191345,emstr_003,2209,77600825,so quickly.\K,
-emstr_003:191359,emstr_003,2209,77600839,%N001%%l2020200%It's just that there are no examples.,
-emstr_003:191413,emstr_003,2209,77600893,"Also, the power of Passives should not be taken lightly.\K",
-emstr_003:191512,emstr_003,2209,77600992,%N001%%l2020005%Let's think about countermeasures.,
-emstr_003:191563,emstr_003,2209,77601043,"If nothing happens, we can just laugh about it afterwards.\K",
-emstr_003:191638,emstr_003,2209,77601118,%N005%%l2050305%...I understand.,
-emstr_003:191671,emstr_003,2209,77601151,I'll gather everyone in the town.\K,
-emstr_003:191989,emstr_003,2209,77601469,"%N001%%l2020004%Based on what %n0A% saw... From the shape of the moon, the attack",
-emstr_003:192071,emstr_003,2209,77601551,will probably occur between three and six days from now.\K,
-emstr_003:192130,emstr_003,2209,77601610,%N001%%l2020002%We're open to any ideas about what we can do by then.,
-emstr_003:192200,emstr_003,2209,77601680,"All of you, please give us your opinions.\K",
-emstr_003:192258,emstr_003,2209,77601738,%N076%%h300%Evacuation is difficult.,
-emstr_003:192295,emstr_003,2209,77601775,The majority of people don't want to leave here.\K,
-emstr_003:192346,emstr_003,2209,77601826,"%N002%%l2030006%In that case, we need to intercept the attack.\K",
-emstr_003:192425,emstr_003,2209,77601905,%N054%%h300%The Dungeon is probably protected by the power of the Deity Sero.,
-emstr_003:192503,emstr_003,2209,77601983,I heard that Kentron is also safe because it benefits from that power.\K,
-emstr_003:192576,emstr_003,2209,77602056,%N054%%h300%Wouldn't it be possible to do something similar here?\K,
-emstr_003:192657,emstr_003,2209,77602137,%N001%%l2020002%The power of Passives is said to be second only to that of ,
-emstr_003:192733,emstr_003,2209,77602213,the Deity Sero in some cases.\K,
-emstr_003:192777,emstr_003,2209,77602257,"%N001%%l2020800%However, a Passive powerful enough to protect a town...?",
-emstr_003:192850,emstr_003,2209,77602330,I've never heard of anything like that.\K,
-emstr_003:192907,emstr_003,2209,77602387,%N018%%h300%Froot.,
-emstr_003:192926,emstr_003,2209,77602406,Can't we have the Hero lend a hand?\K,
-emstr_003:192976,emstr_003,2209,77602456,%N005%%l2050304%...The Hero is out of the town training almost all the time.,
-emstr_003:193053,emstr_003,2209,77602533,We haven't been told when he'll be back next.\K,
-emstr_003:193121,emstr_003,2209,77602601,%N016%%h300%At least if Figgot were here...\K,
-emstr_003:193180,emstr_003,2209,77602660,%N005%%l2050004%It's no use relying on people who aren't around.\K,
-emstr_003:193259,emstr_003,2209,77602739,"%N005%%l2050203%The only fighting strength we have in this town is you guys, %n0A%.",
-emstr_003:193343,emstr_003,2209,77602823,So even if only a little...\K,
-emstr_003:193373,emstr_003,2209,77602853,%N001%%l2020002%It's not just us.\K,
-emstr_003:193409,emstr_003,2209,77602889,%N001%%l2020000%'I wanna protect this town...',
-emstr_003:193456,emstr_003,2209,77602936,There must be many more people here who feel like that.\K,
-emstr_003:193528,emstr_003,2209,77603008,"%N001%%l2020202%In that case, all of them should join forces to stand up against ",
-emstr_003:193610,emstr_003,2209,77603090,the attack.\K,
-emstr_003:193645,emstr_003,2209,77603125,"%N005%%l2050310%Hey, that's completely unreasonable!\K",
-emstr_003:193722,emstr_003,2209,77603202,%N001%%l2020210%Even so!\K,
-emstr_003:193763,emstr_003,2209,77603243,"%N001%%l2020606%Even so, we still have to fight.\K",
-emstr_003:193814,emstr_003,2209,77603294,"%N001%%l2020202%We'll use anything we can, be it numbers or even unfair moves.",
-emstr_003:193893,emstr_003,2209,77603373,"Together, we'll overcome this crisis.\K",
-emstr_003:193984,emstr_003,2209,77603464,"%N076%%h300%It really depends on the numbers, but I have one idea.\K",
-emstr_003:194268,emstr_003,2209,77603748,%N076%%h300%This is a No More Passive Ring.,
-emstr_003:194312,emstr_003,2209,77603792,If you get hit by the ball that's fired by shaking it...\K,
-emstr_003:194579,emstr_003,2209,77604059,"%N000%%l2011106%I felt that for a moment, I couldn't use some of my Passives.\K",
-emstr_003:194673,emstr_003,2209,77604153,%N076%%h300%Yeah.,
-emstr_003:194691,emstr_003,2209,77604171,Those who are hit by this fall into that state.,
-emstr_003:194739,emstr_003,2209,77604219,"It only works on some Passives, though.\K",
-emstr_003:194781,emstr_003,2209,77604261,"%N000%%l2010004%It seems convenient, but it's not become common despite that?\K",
+emstr_003:176489,emstr_003,2209,77585969,%N005%%l2050404%Ah!,%N005%%l2050404%Ah!
+emstr_003:176509,emstr_003,2209,77585989,I completely forgot about work!\K,Aku benar-benar lupa soal pekerjaan!\K
+emstr_003:176604,emstr_003,2209,77586084,%N005%%l2050001%You've all reached Guild Rank D.,%N005%%l2050001%Sekarang kalian sudah mencapai Peringkat Guild D.
+emstr_003:176653,emstr_003,2209,77586133,That means you can participate in daily missions from today.\K,"Artinya, mulai hari ini kalian bisa mengikuti Misi Harian.\K"
+emstr_003:176812,emstr_003,2209,77586292,%c(MSG_UP=1)%%N999%%h300%%G0%Daily Missions are monster suppression quests.,%c(MSG_UP=1)%%N999%%h300%%G0%Misi Harian adalah quest untuk membasmi monster.
+emstr_003:176888,emstr_003,2209,77586368,%G0%If you kill the specified number of enemies for a randomly selected ,%G0%Kalian harus mengalahkan jumlah musuh tertentu di level/area yang dipilih secara acak
+emstr_003:176961,emstr_003,2209,77586441,"%G0%level/area, you can complete the mission.\K",%G0%untuk menyelesaikan misi tersebut.\K
+emstr_003:177009,emstr_003,2209,77586489,%N999%%h300%%G0%Select the Daily tab on the Scenario screen to check ,%N999%%h300%%G0%Pilih tab Harian pada layar Skenario untuk memeriksa
+emstr_003:177079,emstr_003,2209,77586559,%G0%the details of the content. The content is updated daily.\K,%G0%detail misinya. Isi misi diperbarui setiap hari.\K
+emstr_003:177143,emstr_003,2209,77586623,"%c(MSG_UP=1)%%N999%%h300%%G0%* Date updates are based on the actual time, not the in-game time.","%c(MSG_UP=1)%%N999%%h300%%G0%* Pergantian tanggal mengikuti waktu nyata, bukan waktu di dalam game."
+emstr_003:177239,emstr_003,2209,77586719,%G0%* Data regarding mission awards gained is shared across,%G0%* Data hadiah misi yang diperoleh dibagikan ke
+emstr_003:177299,emstr_003,2209,77586779,%G0%all saved data.\K,%G0%semua data penyimpanan.\K
+emstr_003:177349,emstr_003,2209,77586829,%N005%%l2050000%Awards are selectable.,%N005%%l2050000%Hadiah bisa dipilih.
+emstr_003:177388,emstr_003,2209,77586868,You can choose from this list.\K,Kalian dapat memilih dari daftar ini.\K
+emstr_003:177433,emstr_003,2209,77586913,%N000%%l2011106%Hmmm... I'm not sure about any of them.,%N000%%l2011106%Hmm... Tidak ada satu pun yang menarik bagiku.
+emstr_003:177489,emstr_003,2209,77586969,I guess that just getting rid of a money guzzler like that won't solve,Kurasa menyingkirkan penghambur uang seperti itu saja tidak akan langsung menyelesaikan
+emstr_003:177560,emstr_003,2209,77587040,the Guild's financial difficulties immediately.\K,masalah keuangan Guild.\K
+emstr_003:177631,emstr_003,2209,77587111,"%N001%%l2020303%Guild Chief's Song, Guild Chief's Smile, Housekeeping by the Guild","%N001%%l2020303%Lagu Ketua Guild, Senyum Ketua Guild, Urusan Rumah Tangga oleh Ketua Guild..."
+emstr_003:177714,emstr_003,2209,77587194,Chief... Froot.,Froot.
+emstr_003:177730,emstr_003,2209,77587210,Are you still going through hardships like this?\K,Apa kau masih harus bersusah payah seperti ini?\K
+emstr_003:177795,emstr_003,2209,77587275,%N005%%l2050704%I couldn't think of anything else...\K,%N005%%l2050704%Aku tidak terpikir hal lain...\K
+emstr_003:177850,emstr_003,2209,77587330,"%N000%%l2010401%Ah, yeah. How about Magistones?\K","%N000%%l2010401%Ah, ya. Bagaimana kalau Batu Magi?\K"
+emstr_003:177914,emstr_003,2209,77587394,%N005%%l2050404%*ugh*,%N005%%l2050404%*ugh*
+emstr_003:177936,emstr_003,2209,77587416,Do you want garbage like them?\K,Kau mau sampah seperti itu?\K
+emstr_003:177969,emstr_003,2209,77587449,%N000%%l2010302%Don't call them garbage so directly.,%N000%%l2010302%Jangan menyebutnya sampah begitu saja.
+emstr_003:178022,emstr_003,2209,77587502,I can change them into something useful with a Passive of mine.\K,Aku bisa mengubahnya menjadi sesuatu yang berguna dengan salah satu Skill Pasifku.\K
+emstr_003:178088,emstr_003,2209,77587568,"%N005%%l2050704%You can pretty much do anything, can't you, %n0A%!\K","%N005%%l2050704%Kau bisa melakukan hampir apa saja, ya, %n0A%!\K"
+emstr_003:178157,emstr_003,2209,77587637,"%N005%%l2050001%But if that's okay with you, it'll be a help for me too.","%N005%%l2050001%Namun, kalau kau tidak keberatan, ini juga akan sangat membantuku."
+emstr_003:178230,emstr_003,2209,77587710,"Okay, I'll set the award as Magistones.\K","Baiklah, hadiah akan kutetapkan sebagai Batu Magi.\K"
+emstr_003:178272,emstr_003,2209,77587752,"%N005%%l2050505%Ah, yeah.","%N005%%l2050505%Ah, ya."
+emstr_003:178298,emstr_003,2209,77587778,"Since the number of residents in the town has increased, the area on ","Karena jumlah penduduk kota meningkat, kawasan di"
+emstr_003:178368,emstr_003,2209,77587848,the east side has been developed. You should go see it later.\K,sebelah timur sudah dikembangkan. Nanti kalian harus melihatnya.\K
+emstr_003:178432,emstr_003,2209,77587912,"%N002%%l2030501%Wow, we'll look forward to that.\K","%N002%%l2030501%Wah, kami jadi tidak sabar melihatnya.\K"
+emstr_003:178504,emstr_003,2209,77587984,"%N000%%l2010403%Oh yeah, I forgot about it with the confusion after the raid, but ","%N000%%l2010403%Oh, ya. Karena sibuk setelah penyerbuan, aku sampai lupa, tetapi"
+emstr_003:178587,emstr_003,2209,77588067,what happened with the Arena?\K,bagaimana perkembangan Arena?\K
+emstr_003:178633,emstr_003,2209,77588113,%N005%%l2050501%Things are progressing smoothly!\K,%N005%%l2050501%Semuanya berjalan lancar!\K
+emstr_003:178684,emstr_003,2209,77588164,%N005%%l2051401%The leftover Calamari Ore was used to make a new monster generation,%N005%%l2051401%Sisa Bijih Calamari digunakan untuk membuat alat pembuat monster
+emstr_003:178768,emstr_003,2209,77588248,"device at a low price, and the renovation of the venue is almost","generasi baru dengan biaya murah, dan renovasi arena hampir"
+emstr_003:178845,emstr_003,2209,77588325,"%N005%%l2050501%Once we find a good person to be in charge, we can resume operations!","%N005%%l2050501%Begitu kami menemukan orang yang tepat untuk mengelolanya, operasional bisa dimulai lagi!"
+emstr_003:178931,emstr_003,2209,77588411,"Once the job recruitment is over, it'll be perfect!\K","Setelah perekrutan selesai, semuanya akan sempurna!\K"
+emstr_003:179023,emstr_003,2209,77588503,"%N002%%l2030406%Wow, did you make this leaflet, Froot?","%N002%%l2030406%Wah, Froot, kau yang membuat selebaran ini?"
+emstr_003:179125,emstr_003,2209,77588605,%N001%%l2020206%The interview location is Inzad Cliffs...\K,%N001%%l2020206%Lokasi wawancaranya di Tebing Inzad...\K
+emstr_003:179203,emstr_003,2209,77588683,%N005%%l2050801%*hehehe* What are you talking about?,%N005%%l2050801%*hehehe* Apa maksudmu?
+emstr_003:179256,emstr_003,2209,77588736,"I definitely wrote it as 'Isozatt Space', a rental meeting room...","Aku yakin sudah menulis 'Ruang Isozatt', ruang rapat sewaan..."
+emstr_003:179340,emstr_003,2209,77588820,%N005%%l2050410%It says Inzad Cliffs!\K,%N005%%l2050410%Di sini tertulis Tebing Inzad!\K
+emstr_003:179380,emstr_003,2209,77588860,%N000%%l2011102%You... You messed up big time.\K,%N000%%l2011102%Kau... Kau membuat kesalahan besar.\K
+emstr_003:179447,emstr_003,2209,77588927,%N005%%l2050302%No! It wasn't me!\K,%N005%%l2050302%Bukan! Bukan aku!\K
+emstr_003:179522,emstr_003,2209,77589002,%N005%%l2051510%It was this computer! The computer did it!\K,%N005%%l2051510%Ini ulah komputer! Komputernya yang melakukan itu!\K
+emstr_003:179599,emstr_003,2209,77589079,%N005%%l2051010%It's the trap of the auto-correct!\K,%N005%%l2051010%Ini jebakan fitur koreksi otomatis!\K
+emstr_003:179652,emstr_003,2209,77589132,"%N000%%l2010006%Anyway, what are we gonna do?\K","%N000%%l2010006%Bagaimanapun, apa yang akan kita lakukan?\K"
+emstr_003:179727,emstr_003,2209,77589207,%N005%%l2050707%*ugh* I'll take responsibility.,%N005%%l2050707%*ugh* Aku akan bertanggung jawab.
+emstr_003:179775,emstr_003,2209,77589255,I'll try and negotiate with the Central Guild...\K,Aku akan mencoba berunding dengan Guild Pusat...\K
+emstr_003:179908,emstr_003,2209,77589388,"%N002%%l2030305%Ah, I guess it can't be helped.\K","%N002%%l2030305%Ah, sepertinya memang tidak ada pilihan lain.\K"
+emstr_003:179972,emstr_003,2209,77589452,%N003%%l2040505%We'll go for you.\K,%N003%%l2040505%Biar kami saja yang pergi.\K
+emstr_003:180022,emstr_003,2209,77589502,%N005%%l2050404%Is that okay?\K,%N005%%l2050404%Apa tidak apa-apa?\K
+emstr_003:180054,emstr_003,2209,77589534,"%N001%%l2020005%In any case, we need to complete it for a rank-up.","%N001%%l2020005%Bagaimanapun, kita harus menyelesaikannya untuk naik peringkat."
+emstr_003:180121,emstr_003,2209,77589601,We'll head there as part of that.\K,Kita sekalian saja pergi ke sana.\K
+emstr_003:180173,emstr_003,2209,77589653,%N005%%l2050904%I'm so grateful!\K,%N005%%l2050904%Aku sangat berterima kasih!\K
+emstr_003:180251,emstr_003,2209,77589731,"%N000%%l2010001%Okay, so let's go see if there's anyone praiseworthy enough to have","%N000%%l2010001%Baiklah, mari kita lihat apakah ada orang yang cukup layak untuk dipuji karena telah"
+emstr_003:180335,emstr_003,2209,77589815,gone to the Dungeon for an interview.\K,pergi ke Dungeon untuk wawancara.\K
+emstr_003:180561,emstr_003,2209,77590041,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(433,2)%%F(434,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(433,2)%%F(434,1)%\E"
+emstr_003:180849,emstr_003,2209,77590329,"%N005%%l2050401%Ah, I've been waiting for you guys.","%N005%%l2050401%Ah, aku sudah menunggu kalian."
+emstr_003:180901,emstr_003,2209,77590381,There's something I wanna ask you.\K,Ada sesuatu yang ingin kuminta.\K
+emstr_003:180938,emstr_003,2209,77590418,%N001%%l2020003%What is it?\K,%N001%%l2020003%Apa itu?\K
+emstr_003:180968,emstr_003,2209,77590448,"%N005%%l2050004%This morning, I received a request for funding from the Hero","%N005%%l2050004%Pagi ini, aku menerima permintaan dana dari Pahlawan"
+emstr_003:181045,emstr_003,2209,77590525,affiliated with Mujika.\K,yang berafiliasi dengan Mujika.\K
+emstr_003:181071,emstr_003,2209,77590551,%N005%%l2050706%But I can't afford it...\K,"%N005%%l2050706%Namun, aku tidak punya cukup dana...\K"
+emstr_003:181114,emstr_003,2209,77590594,%N005%%l2050201%So I'd like to ask for your cooperation in raising funds.\K,"%N005%%l2050201%Jadi, aku ingin meminta bantuan kalian untuk mengumpulkan dana.\K"
+emstr_003:181202,emstr_003,2209,77590682,%N000%%l2011102%What?,%N000%%l2011102%Apa?
+emstr_003:181224,emstr_003,2209,77590704,Why do we have to do something like that?\K,Mengapa kita harus melakukan hal seperti itu?\K
+emstr_003:181282,emstr_003,2209,77590762,"%N003%%l2040204%Yeah, that's right!","%N003%%l2040204%Ya, benar!"
+emstr_003:181318,emstr_003,2209,77590798,Have him do something about it himself!\K,Suruh saja dia mengurusnya sendiri!\K
+emstr_003:181382,emstr_003,2209,77590862,"%N002%%l2030006%It's that fake Hero, is it?","%N002%%l2030006%Itu Pahlawan palsu, ya?"
+emstr_003:181426,emstr_003,2209,77590906,"If things go well, might we get a chance to meet him in person?\K","Kalau semuanya berjalan lancar, apa kita bisa bertemu langsung dengannya?\K"
+emstr_003:181514,emstr_003,2209,77590994,"%N001%%l2020000%That's right. We might be able to find out his identity, and why he's ",%N001%%l2020000%Benar. Kita mungkin bisa mengetahui identitasnya dan alasan dia
+emstr_003:181601,emstr_003,2209,77591081,pretending to be a Hero.\K,berpura-pura menjadi Pahlawan.\K
+emstr_003:181642,emstr_003,2209,77591122,"%N005%%l2050202%Hey, hey!","%N005%%l2050202%Hei, hei!"
+emstr_003:181668,emstr_003,2209,77591148,That's impolite to the Hero!\K,Jangan tidak sopan kepada Pahlawan!\K
+emstr_003:181699,emstr_003,2209,77591179,"%N005%%l2050206%And... If you're planning to do him harm, I'm not gonna keep quiet.","%N005%%l2050206%Dan... Kalau kalian berniat mencelakainya, aku tidak akan tinggal diam."
+emstr_003:181783,emstr_003,2209,77591263,Territories have a duty to protect the Heroes.,Wilayah-wilayah punya kewajiban untuk melindungi para Pahlawan.
+emstr_003:181871,emstr_003,2209,77591351,%N001%%l2020006%We won't do anything that's disadvantageous to this territory.\K,%N001%%l2020006%Kami tidak akan melakukan sesuatu yang merugikan wilayah ini.\K
+emstr_003:181978,emstr_003,2209,77591458,%N001%%l2020804%I swear to the Deity Sero.\K,%N001%%l2020804%Aku bersumpah atas nama Dewa Sero.\K
+emstr_003:182042,emstr_003,2209,77591522,%N000%%l2010002%What are we gonna do?,%N000%%l2010002%Apa yang akan kita lakukan?
+emstr_003:182080,emstr_003,2209,77591560,"I don't feel like it myself, but you're our leader, %n1A%.\K","Aku sendiri sebenarnya tidak ingin, tetapi kaulah pemimpin kami, %n1A%.\K"
+emstr_003:182157,emstr_003,2209,77591637,%N001%%l2020000%We'll cooperate.\K,%N001%%l2020000%Kami akan membantu.\K
+emstr_003:182278,emstr_003,2209,77591758,"%N001%%l2020003%Anyway, what do we need to do?","%N001%%l2020003%Bagaimanapun, apa yang harus kami lakukan?"
+emstr_003:182325,emstr_003,2209,77591805,"If we're talking about funding, I guess he's gonna be asking for ","Kalau membicarakan dana, kurasa dia akan meminta"
+emstr_003:182391,emstr_003,2209,77591871,a certain amount of money.\K,sejumlah uang tertentu.\K
+emstr_003:182420,emstr_003,2209,77591900,%N005%%l2050004%Yeah.,%N005%%l2050004%Benar.
+emstr_003:182442,emstr_003,2209,77591922,"Actually, I've consulted Representative Mitch, from Kentron, about","Sebenarnya, aku sudah berkonsultasi dengan Perwakilan Mitch dari Kentron mengenai"
+emstr_003:182509,emstr_003,2209,77591989,this matter. She's the Guild's adviser.\K,masalah ini. Dia adalah penasihat Guild.\K
+emstr_003:182551,emstr_003,2209,77592031,%N005%%l2050501%I'd like you guys to go and get the concrete details from her. ,%N005%%l2050501%Aku ingin kalian menemui dia untuk mendapatkan rincian yang pasti. 
+emstr_003:182634,emstr_003,2209,77592114,%N005%%l2050005%Her house is west of the inn in Kentron.\K,%N005%%l2050005%Rumahnya berada di sebelah barat penginapan di Kentron.\K
+emstr_003:182883,emstr_003,2209,77592363,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(419,2)%%F(420,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(419,2)%%F(420,1)%\E"
+emstr_003:183171,emstr_003,2209,77592651,%N005%%l2050001%Welcome back. How did it go?\K,%N005%%l2050001%Selamat datang kembali. Bagaimana hasilnya?\K
+emstr_003:183218,emstr_003,2209,77592698,%N001%%l2020001%We got a good idea.,%N001%%l2020001%Kami sudah mendapat gambaran yang jelas.
+emstr_003:183254,emstr_003,2209,77592734,"The documents should have arrived. Could you check, please?\K",Dokumen-dokumennya seharusnya sudah tiba. Bisa tolong periksa?\K
+emstr_003:183398,emstr_003,2209,77592878,"%N005%%l2050000%Ah, they've just arrived.\K","%N005%%l2050000%Ah, baru saja tiba.\K"
+emstr_003:183456,emstr_003,2209,77592936,"%N005%%l2050006%Let me see... As I thought, an Arena...\K","%N005%%l2050006%Mari kulihat... Seperti dugaanku, sebuah Arena...\K"
+emstr_003:183528,emstr_003,2209,77593008,%N005%%l2050404%Eh? Have the discussions progressed this far?\K,%N005%%l2050404%Eh? Pembahasannya sudah sejauh ini?\K
+emstr_003:183592,emstr_003,2209,77593072,"%N002%%l2030905%Sorry. It was pretty close to the work I did in my previous life, so I","%N002%%l2030905%Maaf. Pekerjaan itu mirip sekali dengan yang kulakukan di kehidupan sebelumnya, jadi aku"
+emstr_003:183679,emstr_003,2209,77593159,couldn't help discussing things.\K,tidak bisa menahan diri untuk ikut berdiskusi.\K
+emstr_003:183714,emstr_003,2209,77593194,"%N002%%l2030001%However, we put the proposal together with some very favorable ","%N002%%l2030001%Namun, kami sudah menyusun proposal dengan beberapa"
+emstr_003:183794,emstr_003,2209,77593274,conditions. What do you think?\K,ketentuan yang sangat menguntungkan. Bagaimana menurutmu?\K
+emstr_003:183841,emstr_003,2209,77593321,%N005%%l2050401%There's nothing I wanna complain about at all!,%N005%%l2050401%Aku sama sekali tidak punya keluhan!
+emstr_003:183904,emstr_003,2209,77593384,We'll get to work right away.\K,Kami akan segera mulai bekerja.\K
+emstr_003:183992,emstr_003,2209,77593472,"%N005%%l2050006%Ah, but there is just one problem.\K","%N005%%l2050006%Ah, tetapi ada satu masalah.\K"
+emstr_003:184045,emstr_003,2209,77593525,%N005%%l2050306%The device to generate virtual monsters is broken...,%N005%%l2050306%Alat untuk menghasilkan monster virtual rusak...
+emstr_003:184114,emstr_003,2209,77593594,That's gonna be pretty expensive.\K,Biaya perbaikannya cukup mahal.\K
+emstr_003:184150,emstr_003,2209,77593630,"%N005%%l2050703%The living bodies of monsters can't be taken out of the Dungeon,","%N005%%l2050703%Tubuh monster hidup tidak bisa dibawa keluar dari Dungeon,"
+emstr_003:184231,emstr_003,2209,77593711,so a device is necessary...\K,jadi kita membutuhkan alat khusus...\K
+emstr_003:184261,emstr_003,2209,77593741,"%N000%%l2010406%By the way, we heard from Mitch that there used to be an Arena here.","%N000%%l2010406%Ngomong-ngomong, Mitch bilang dahulu ada Arena di sini."
+emstr_003:184346,emstr_003,2209,77593826,Why did it close?,Mengapa Arena itu ditutup?
+emstr_003:184421,emstr_003,2209,77593901,%N005%%l2050303%The person in charge caused a problem...,%N005%%l2050303%Orang yang bertanggung jawab menimbulkan masalah...
+emstr_003:184478,emstr_003,2209,77593958,It interfered with the running of the place.,Hal itu mengganggu jalannya operasional.
+emstr_003:184523,emstr_003,2209,77594003,So there was nothing that could be done...\K,Jadi tidak ada yang bisa dilakukan...\K
+emstr_003:184590,emstr_003,2209,77594070,"%N005%%l2050401%More importantly, I've come up with a good idea!","%N005%%l2050401%Yang lebih penting, aku punya ide bagus!"
+emstr_003:184655,emstr_003,2209,77594135,"If the device is broken, we'll just make a new one! Problem solved!\K","Kalau alatnya rusak, kita buat saja yang baru! Masalah selesai!\K"
+emstr_003:184750,emstr_003,2209,77594230,%N005%%l2050004%The place to get the material is...\K,%N005%%l2050004%Tempat untuk mendapatkan bahannya adalah...\K
+emstr_003:184901,emstr_003,2209,77594381,"%N005%%l2050302%Ah, hey!","%N005%%l2050302%Ah, hei!"
+emstr_003:184926,emstr_003,2209,77594406,Why did the page just close on its own?\K,Kenapa halaman ini tiba-tiba tertutup sendiri?\K
+emstr_003:184968,emstr_003,2209,77594448,"%N000%%l2010301%Ah... If it's gonna take a while, shall we come back later?\K","%N000%%l2010301%Ah... Kalau masih lama, bagaimana kalau kita kembali nanti?\K"
+emstr_003:185220,emstr_003,2209,77594700,%N005%%l2050410%Ah!,%N005%%l2050410%Ah!
+emstr_003:185240,emstr_003,2209,77594720,That's not the one I selected!\K,Itu bukan yang kupilih!\K
+emstr_003:185479,emstr_003,2209,77594959,%N003%%l2040008%What are we gonna do?\K,%N003%%l2040008%Apa yang harus kita lakukan?\K
+emstr_003:185532,emstr_003,2209,77595012,%N001%%l2021303%Training... Or quests are the most efficient way to use our time.,%N001%%l2021303%Latihan... atau menyelesaikan quest adalah cara paling efisien untuk menggunakan waktu kita.
+emstr_003:185614,emstr_003,2209,77595094,We can take on quests at Kentron too.,Kita juga bisa mengambil quest di Kentron.
+emstr_003:186600,emstr_003,2209,77596080,%N080%%h300%*hahahaha*,%N080%%h300%*hahahaha*
+emstr_003:186623,emstr_003,2209,77596103,"I am one of the Overlord's Army officers, a Quadruler of the Heavens!","Aku adalah salah satu perwira Pasukan Overlord, Empat Penguasa Langit!"
+emstr_003:186693,emstr_003,2209,77596173,I'm 'Passion Exploit' Ataruya!\K,Aku Ataruya si 'Pemeras Gairah'!\K
+emstr_003:186742,emstr_003,2209,77596222,%N080%%h300%Bring out the Hero!,%N080%%h300%Keluarkan Pahlawannya!
+emstr_003:186774,emstr_003,2209,77596254,Otherwise I'll kill everyone!\K,"Kalau tidak, akan kubunuh kalian semua!\K"
+emstr_003:186838,emstr_003,2209,77596318,%N000%%l2011503%(What...? What is this...?)\K,%N000%%l2011503%(Apa...? Apa yang terjadi...?)\K
+emstr_003:186940,emstr_003,2209,77596420,%N001%%l2021403%I... I am the Hero...\K,%N001%%l2021403%A... Aku adalah Pahlawan...\K
+emstr_003:187236,emstr_003,2209,77596716,%N080%%h300%There's no way a loser like you is a Hero.,%N080%%h300%Tidak mungkin pecundang sepertimu adalah Pahlawan.
+emstr_003:187291,emstr_003,2209,77596771,You're irritating me... Do you want me to kill you?\K,Kau membuatku kesal... Apa kau ingin kubunuh?\K
+emstr_003:187370,emstr_003,2209,77596850,%N000%%l2011503%(Stop that... Hey...)\K,%N000%%l2011503%(Hentikan... Hei...)\K
+emstr_003:187422,emstr_003,2209,77596902,%N000%%l2011510%(Stop that!)\K,%N000%%l2011510%(Hentikan!)\K
+emstr_003:188701,emstr_003,2209,77598181,%N000%%l2011510%Stop that stop that stop that stop that!\K,"%N000%%l2011510%Hentikan, hentikan, hentikan, hentikan!\K"
+emstr_003:188982,emstr_003,2209,77598462,%N002%%l2031414%What's happening?\K,%N002%%l2031414%Apa yang terjadi?\K
+emstr_003:189089,emstr_003,2209,77598569,%N002%%l2031402%Don't go close! You'll get hit!\K,%N002%%l2031402%Jangan mendekat! Nanti kau terkena serangannya!\K
+emstr_003:189994,emstr_003,2209,77599474,%N001%%l2021010%It's okay. It's okay.\K,%N001%%l2021010%Tidak apa-apa. Tidak apa-apa.\K
+emstr_003:190260,emstr_003,2209,77599740,%N001%%l2020302%Don't worry about me.,%N001%%l2020302%Jangan khawatirkan aku.
+emstr_003:190298,emstr_003,2209,77599778,"More than that, what happened?\K","Yang lebih penting, apa yang terjadi?\K"
+emstr_003:190513,emstr_003,2209,77599993,%N000%%l2010202%This town is gonna be... The Quadruler of the Heavens is coming!\K,%N000%%l2010202%Kota ini akan... Salah satu Empat Penguasa Langit sedang datang!\K
+emstr_003:190767,emstr_003,2209,77600247,%N005%%l2050403%This place is gonna be attacked by officers of the Overlord's Army...?,%N005%%l2050403%Tempat ini akan diserang oleh para perwira Pasukan Overlord...?
+emstr_003:190876,emstr_003,2209,77600356,%N002%%l2030003%Do you know of the Quadruler of the Heavens?\K,%N002%%l2030003%Kau tahu tentang Empat Penguasa Langit?\K
+emstr_003:190960,emstr_003,2209,77600440,%N003%%l2041104%My boss was called the section chief.,%N003%%l2041104%Bosku dulu disebut kepala bagian.
+emstr_003:191014,emstr_003,2209,77600494,I've never heard of a Quadruler of the Heavens.\K,Aku belum pernah mendengar Empat Penguasa Langit.\K
+emstr_003:191064,emstr_003,2209,77600544,%N005%%l2051306%You're overthinking things... ,%N005%%l2051306%Kau terlalu memikirkannya... 
+emstr_003:191111,emstr_003,2209,77600591,"Or more probably, there was a problem with the Passive.\K",Atau mungkin ada masalah dengan Skill Pasif itu.\K
+emstr_003:191202,emstr_003,2209,77600682,%N005%%l2050003%It's only been two years since the Overlord's resurrection.,%N005%%l2050003%Baru dua tahun sejak Overlord bangkit kembali.
+emstr_003:191278,emstr_003,2209,77600758,There's never been any example in the past of him starting to act ,Sebelumnya tidak pernah ada kejadian ketika dia mulai bertindak
+emstr_003:191345,emstr_003,2209,77600825,so quickly.\K,secepat ini.\K
+emstr_003:191359,emstr_003,2209,77600839,%N001%%l2020200%It's just that there are no examples.,"%N001%%l2020200%Hanya saja, memang belum ada contoh sebelumnya."
+emstr_003:191413,emstr_003,2209,77600893,"Also, the power of Passives should not be taken lightly.\K","Selain itu, kekuatan Skill Pasif tidak boleh diremehkan.\K"
+emstr_003:191512,emstr_003,2209,77600992,%N001%%l2020005%Let's think about countermeasures.,%N001%%l2020005%Mari pikirkan langkah penanggulangannya.
+emstr_003:191563,emstr_003,2209,77601043,"If nothing happens, we can just laugh about it afterwards.\K","Kalau tidak terjadi apa-apa, nanti kita bisa menertawakannya.\K"
+emstr_003:191638,emstr_003,2209,77601118,%N005%%l2050305%...I understand.,%N005%%l2050305%...Aku mengerti.
+emstr_003:191671,emstr_003,2209,77601151,I'll gather everyone in the town.\K,Aku akan mengumpulkan semua penduduk kota.\K
+emstr_003:191989,emstr_003,2209,77601469,"%N001%%l2020004%Based on what %n0A% saw... From the shape of the moon, the attack","%N001%%l2020004%Berdasarkan pengamatan %n0A%... Dilihat dari bentuk bulan, serangan itu"
+emstr_003:192071,emstr_003,2209,77601551,will probably occur between three and six days from now.\K,kemungkinan terjadi dalam tiga sampai enam hari lagi.\K
+emstr_003:192130,emstr_003,2209,77601610,%N001%%l2020002%We're open to any ideas about what we can do by then.,%N001%%l2020002%Kami terbuka terhadap ide apa pun yang bisa dilakukan sebelum saat itu.
+emstr_003:192200,emstr_003,2209,77601680,"All of you, please give us your opinions.\K","Semuanya, silakan sampaikan pendapat kalian.\K"
+emstr_003:192258,emstr_003,2209,77601738,%N076%%h300%Evacuation is difficult.,%N076%%h300%Evakuasi akan sulit dilakukan.
+emstr_003:192295,emstr_003,2209,77601775,The majority of people don't want to leave here.\K,Sebagian besar penduduk tidak ingin meninggalkan tempat ini.\K
+emstr_003:192346,emstr_003,2209,77601826,"%N002%%l2030006%In that case, we need to intercept the attack.\K","%N002%%l2030006%Kalau begitu, kita harus mencegat serangan itu.\K"
+emstr_003:192425,emstr_003,2209,77601905,%N054%%h300%The Dungeon is probably protected by the power of the Deity Sero.,%N054%%h300%Dungeon mungkin dilindungi oleh kekuatan Dewa Sero.
+emstr_003:192503,emstr_003,2209,77601983,I heard that Kentron is also safe because it benefits from that power.\K,Aku dengar Kentron juga aman karena mendapat perlindungan kekuatan itu.\K
+emstr_003:192576,emstr_003,2209,77602056,%N054%%h300%Wouldn't it be possible to do something similar here?\K,%N054%%h300%Bukankah kita bisa melakukan hal serupa di sini?\K
+emstr_003:192657,emstr_003,2209,77602137,%N001%%l2020002%The power of Passives is said to be second only to that of ,"%N001%%l2020002%Dalam beberapa kasus, kekuatan Skill Pasif dikatakan hanya berada di bawah"
+emstr_003:192733,emstr_003,2209,77602213,the Deity Sero in some cases.\K,kekuatan Dewa Sero.\K
+emstr_003:192777,emstr_003,2209,77602257,"%N001%%l2020800%However, a Passive powerful enough to protect a town...?","%N001%%l2020800%Namun, Skill Pasif yang cukup kuat untuk melindungi sebuah kota...?"
+emstr_003:192850,emstr_003,2209,77602330,I've never heard of anything like that.\K,Aku belum pernah mendengar hal seperti itu.\K
+emstr_003:192907,emstr_003,2209,77602387,%N018%%h300%Froot.,%N018%%h300%Froot.
+emstr_003:192926,emstr_003,2209,77602406,Can't we have the Hero lend a hand?\K,Bisakah kita meminta bantuan Pahlawan?\K
+emstr_003:192976,emstr_003,2209,77602456,%N005%%l2050304%...The Hero is out of the town training almost all the time.,%N005%%l2050304%...Hampir setiap saat Pahlawan sedang berada di luar kota untuk berlatih.
+emstr_003:193053,emstr_003,2209,77602533,We haven't been told when he'll be back next.\K,Kami belum diberi tahu kapan dia akan kembali.\K
+emstr_003:193121,emstr_003,2209,77602601,%N016%%h300%At least if Figgot were here...\K,%N016%%h300%Setidaknya kalau Figgot ada di sini...\K
+emstr_003:193180,emstr_003,2209,77602660,%N005%%l2050004%It's no use relying on people who aren't around.\K,%N005%%l2050004%Tidak ada gunanya bergantung pada orang yang sedang tidak ada.\K
+emstr_003:193259,emstr_003,2209,77602739,"%N005%%l2050203%The only fighting strength we have in this town is you guys, %n0A%.","%N005%%l2050203%Satu-satunya kekuatan tempur yang dimiliki kota ini hanyalah kalian, %n0A%."
+emstr_003:193343,emstr_003,2209,77602823,So even if only a little...\K,"Jadi, walau hanya sedikit...\K"
+emstr_003:193373,emstr_003,2209,77602853,%N001%%l2020002%It's not just us.\K,%N001%%l2020002%Bukan hanya kami.\K
+emstr_003:193409,emstr_003,2209,77602889,%N001%%l2020000%'I wanna protect this town...',%N001%%l2020000%'Aku ingin melindungi kota ini...'
+emstr_003:193456,emstr_003,2209,77602936,There must be many more people here who feel like that.\K,Pasti ada banyak orang lain di sini yang merasakan hal serupa.\K
+emstr_003:193528,emstr_003,2209,77603008,"%N001%%l2020202%In that case, all of them should join forces to stand up against ","%N001%%l2020202%Kalau begitu, mereka semua harus bersatu untuk menghadapi"
+emstr_003:193610,emstr_003,2209,77603090,the attack.\K,serangan itu.\K
+emstr_003:193645,emstr_003,2209,77603125,"%N005%%l2050310%Hey, that's completely unreasonable!\K","%N005%%l2050310%Hei, itu benar-benar tidak masuk akal!\K"
+emstr_003:193722,emstr_003,2209,77603202,%N001%%l2020210%Even so!\K,%N001%%l2020210%Meski begitu!\K
+emstr_003:193763,emstr_003,2209,77603243,"%N001%%l2020606%Even so, we still have to fight.\K","%N001%%l2020606%Meski begitu, kita tetap harus bertarung.\K"
+emstr_003:193814,emstr_003,2209,77603294,"%N001%%l2020202%We'll use anything we can, be it numbers or even unfair moves.","%N001%%l2020202%Kita akan menggunakan segala cara, baik jumlah maupun taktik yang tidak adil."
+emstr_003:193893,emstr_003,2209,77603373,"Together, we'll overcome this crisis.\K","Bersama-sama, kita akan mengatasi krisis ini.\K"
+emstr_003:193984,emstr_003,2209,77603464,"%N076%%h300%It really depends on the numbers, but I have one idea.\K","%N076%%h300%Semuanya benar-benar bergantung pada jumlah orang, tetapi aku punya satu ide.\K"
+emstr_003:194268,emstr_003,2209,77603748,%N076%%h300%This is a No More Passive Ring.,%N076%%h300%Ini adalah Cincin Anti-Skill Pasif.
+emstr_003:194312,emstr_003,2209,77603792,If you get hit by the ball that's fired by shaking it...\K,Jika kalian terkena bola yang ditembakkan saat cincin ini diguncang...\K
+emstr_003:194579,emstr_003,2209,77604059,"%N000%%l2011106%I felt that for a moment, I couldn't use some of my Passives.\K",%N000%%l2011106%Tadi aku merasa tidak bisa menggunakan beberapa Skill Pasif untuk sesaat.\K
+emstr_003:194673,emstr_003,2209,77604153,%N076%%h300%Yeah.,%N076%%h300%Benar.
+emstr_003:194691,emstr_003,2209,77604171,Those who are hit by this fall into that state.,Orang yang terkena bola ini akan mengalami kondisi tersebut.
+emstr_003:194739,emstr_003,2209,77604219,"It only works on some Passives, though.\K","Namun, efeknya hanya berlaku pada beberapa Skill Pasif.\K"
+emstr_003:194781,emstr_003,2209,77604261,"%N000%%l2010004%It seems convenient, but it's not become common despite that?\K","%N000%%l2010004%Kelihatannya berguna, tetapi kenapa benda ini belum menjadi barang umum?\K"
 emstr_003:194877,emstr_003,2209,77604357,"%N076%%h300%As you saw, the firing speed is slow. It only lasts for two seconds, ",
 emstr_003:194959,emstr_003,2209,77604439,"and it's uneven and can only be used once. What's more, there are ",
 emstr_003:195026,emstr_003,2209,77604506,"only a few Passives that it works on, so it's difficult to use.\K",
@@ -3551,7 +3551,7 @@ emstr_003:233374,emstr_003,2209,77642854,%N001%%l2020202%Let's head to the base 
 emstr_003:233441,emstr_003,2209,77642921,Right now!\K,
 emstr_003:233471,emstr_003,2209,77642951,%N003%%l2040304%Calm down!,
 emstr_003:233498,emstr_003,2209,77642978,We still don't know the place!\K,
-emstr_003:233545,emstr_003,2209,77643025,%N001%%l2020210%Even so!\K,
+emstr_003:233545,emstr_003,2209,77643025,%N001%%l2020210%Even so!\K,%N001%%l2020210%Meski begitu!\K
 emstr_003:233584,emstr_003,2209,77643064,"%N000%%l2010210%Even you are a target, you know.\K",
 emstr_003:233704,emstr_003,2209,77643184,%N001%%l2020703%...Sorry. I was thoughtless.\K,
 emstr_003:233839,emstr_003,2209,77643319,%N001%%l2020203%Froot.,
@@ -5854,7 +5854,7 @@ emstr_004:039232,emstr_004,2285,79404904,%N010%%h300%Don't worry about it.\K,
 emstr_004:039268,emstr_004,2285,79404940,"%N010%%h300%Sooner or later things break, but memories never disappear.",
 emstr_004:039340,emstr_004,2285,79405012,"It's more important that you weren't injured, young lady.\K",
 emstr_004:039422,emstr_004,2285,79405094,%N001%%l2020003%Kairen...,
-emstr_004:039448,emstr_004,2285,79405120,There's something I wanna ask you.\K,
+emstr_004:039448,emstr_004,2285,79405120,There's something I wanna ask you.\K,Ada sesuatu yang ingin kuminta.\K
 emstr_004:039485,emstr_004,2285,79405157,"%N001%%l2020000%Are you the Hero who defeated the previous Overlord, Zavaye?",
 emstr_004:039562,emstr_004,2285,79405234,Are you that Kairen?\K,
 emstr_004:039585,emstr_004,2285,79405257,%N010%%h300%That was a long time ago.\K,
