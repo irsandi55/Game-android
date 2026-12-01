@@ -1,0 +1,105 @@
+name: Isekai Rondo Indonesian
+
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "Choose the processing task"
+        required: true
+        type: choice
+        options:
+          - prepare_bank
+          - audit_translations
+          - inspect_apk
+      apk_url:
+        description: "Optional HTTPS direct-download URL for the original APK (needed for inspect_apk)"
+        required: false
+        type: string
+      expansion_factor:
+        description: "Relocation slot expansion factor (UTF-8 byte capacity)"
+        required: true
+        default: "3"
+        type: string
+      min_slot_bytes:
+        description: "Minimum bytes reserved per text entry"
+        required: true
+        default: "64"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  process:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Prepare output directory
+        run: mkdir -p output
+
+      - name: Build relocation bank
+        if: ${{ inputs.task == 'prepare_bank' || inputs.task == 'audit_translations' }}
+        run: |
+          python tools/isekai_rondo/build_relocation_bank.py \
+            --input projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv \
+            --output-dir output \
+            --expansion-factor "${{ inputs.expansion_factor }}" \
+            --min-slot-bytes "${{ inputs.min_slot_bytes }}"
+
+      - name: Audit Indonesian translations
+        if: ${{ inputs.task == 'audit_translations' }}
+        run: |
+          python tools/isekai_rondo/validate_translation.py \
+            --input projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv \
+            --output-dir output
+
+      - name: Download original APK
+        if: ${{ inputs.task == 'inspect_apk' }}
+        env:
+          APK_URL: ${{ inputs.apk_url }}
+        run: |
+          test -n "$APK_URL" || { echo "apk_url is required for inspect_apk"; exit 2; }
+          case "$APK_URL" in https://*) ;; *) echo "Only HTTPS APK URLs are accepted"; exit 2;; esac
+          curl --fail --location --proto "=https" --proto-redir "=https" --retry 3 --output input.apk "$APK_URL"
+          python tools/isekai_rondo/inspect_apk.py --apk input.apk --output output/apk_inspection.json
+
+      - name: Include source bank and project notes
+        run: |
+          cp projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv output/
+          cp projects/rpg-isekai-rondo-v1.1.8g/README.md output/PROJECT_README.md
+          cat > output/BUILD_STATUS.txt <<'EOF'
+          This run produced localization analysis/relocation data only.
+          It did not patch the Unity runtime and did not produce an installable APK.
+          EOF
+
+      - name: Create ZIP
+        run: |
+          cd output
+          zip -qr ../isekai-rondo-relocation-work.zip .
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: isekai-rondo-relocation-work
+          path: isekai-rondo-relocation-work.zip
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Workflow summary
+        run: |
+          {
+            echo "## Isekai Rondo processing result"
+            echo ""
+            echo "- Task: \`${{ inputs.task }}\`"
+            echo "- Source text records: 14,939"
+            echo "- Artifact: \`isekai-rondo-relocation-work.zip\`"
+            echo "- This workflow does not yet create a translated APK; Unity runtime relinking is not implemented."
+          } >> "$GITHUB_STEP_SUMMARY"
