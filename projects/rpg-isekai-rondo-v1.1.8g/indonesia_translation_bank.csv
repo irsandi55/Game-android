@@ -2024,111 +2024,111 @@ emstr_003:116714,emstr_003,2209,77526194,%N001%%l2020302%So please...\K,"%N001%%
 emstr_003:116745,emstr_003,2209,77526225,%N000%%l2010706%(I'm sure that %n1A% really is worried about me.,%N000%%l2010706%(Aku yakin %n1A% benar-benar mengkhawatirkanku.
 emstr_003:116810,emstr_003,2209,77526290,She's gone that far for me.,Dia sudah melakukan sejauh itu demi diriku.
 emstr_003:116838,emstr_003,2209,77526318,I don't wanna just ignore her feelings.)\K,Aku tidak ingin mengabaikan perasaannya begitu saja.)\K
-emstr_003:116964,emstr_003,2209,77526444,"%N000%%l2010000%It's just a suggestion, but how about we help each other?",
-emstr_003:117041,emstr_003,2209,77526521,"%N000%%l2010004%No matter how much I have incredible power, we don't know if I'll be",
-emstr_003:117126,emstr_003,2209,77526606,"able to acquire ability appropriate for an ally of the Heroes, do we?",
-emstr_003:117196,emstr_003,2209,77526676,"After all, I'm new to this parallel universe.\K",
-emstr_003:117244,emstr_003,2209,77526724,"%N000%%l2010006%I'll help you with your job as a Hero, %n1A%.",
-emstr_003:117306,emstr_003,2209,77526786,You lend me a hand so I can make my living as a mercenary.\K,
-emstr_003:117367,emstr_003,2209,77526847,"%N000%%l2010000%In the process, if you find someone more suitable as an ally, or you",
-emstr_003:117452,emstr_003,2209,77526932,"become sure that I won't leak information, we can split up.\K",
-emstr_003:117514,emstr_003,2209,77526994,%N000%%l2010001%How about it?\K,
-emstr_003:117596,emstr_003,2209,77527076,%N001%%l2020005%I understand. Let's go with that.\K,
-emstr_003:117648,emstr_003,2209,77527128,"%N000%%l2010501%So, it's good to be working with you for the time being, partner.\K",
-emstr_003:117732,emstr_003,2209,77527212,"%N001%%l2020105%Yeah, it's good to have you on my side.\K",
-emstr_003:117831,emstr_003,2209,77527311,"%N001%%l2020004%As a Hero, I need to raise my Guild Rank as much as possible.",
-emstr_003:117909,emstr_003,2209,77527389,"You wanna raise your rank too, right?",
-emstr_003:117950,emstr_003,2209,77527430,%N000%%l2010001%Yeah.,
-emstr_003:117972,emstr_003,2209,77527452,"When I actually experience how tough things are, it might change,",
-emstr_003:118038,emstr_003,2209,77527518,"but with how I feel at the minute, I'd like to get to about D.\K",
+emstr_003:116964,emstr_003,2209,77526444,"%N000%%l2010000%It's just a suggestion, but how about we help each other?","%N000%%l2010000%Ini hanya usulan, bagaimana kalau kita saling membantu?"
+emstr_003:117041,emstr_003,2209,77526521,"%N000%%l2010004%No matter how much I have incredible power, we don't know if I'll be","%N000%%l2010004%Sehebat apa pun kekuatanku, kita belum tahu apakah aku bisa"
+emstr_003:117126,emstr_003,2209,77526606,"able to acquire ability appropriate for an ally of the Heroes, do we?",memperoleh kemampuan yang cocok untuk menjadi sekutu para Pahlawan.
+emstr_003:117196,emstr_003,2209,77526676,"After all, I'm new to this parallel universe.\K","Bagaimanapun, aku masih baru di alam semesta paralel ini.\K"
+emstr_003:117244,emstr_003,2209,77526724,"%N000%%l2010006%I'll help you with your job as a Hero, %n1A%.","%N000%%l2010006%Aku akan membantumu menjalankan tugas sebagai Pahlawan, %n1A%."
+emstr_003:117306,emstr_003,2209,77526786,You lend me a hand so I can make my living as a mercenary.\K,Kamu membantuku agar aku bisa mencari nafkah sebagai tentara bayaran.\K
+emstr_003:117367,emstr_003,2209,77526847,"%N000%%l2010000%In the process, if you find someone more suitable as an ally, or you","%N000%%l2010000%Dalam prosesnya, jika kamu menemukan seseorang yang lebih cocok menjadi sekutu, atau"
+emstr_003:117452,emstr_003,2209,77526932,"become sure that I won't leak information, we can split up.\K","kamu sudah yakin aku tidak akan membocorkan informasi, kita bisa berpisah.\K"
+emstr_003:117514,emstr_003,2209,77526994,%N000%%l2010001%How about it?\K,%N000%%l2010001%Bagaimana menurutmu?\K
+emstr_003:117596,emstr_003,2209,77527076,%N001%%l2020005%I understand. Let's go with that.\K,%N001%%l2020005%Aku mengerti. Kita lakukan seperti itu.\K
+emstr_003:117648,emstr_003,2209,77527128,"%N000%%l2010501%So, it's good to be working with you for the time being, partner.\K","%N000%%l2010501%Kalau begitu, untuk sementara ini senang bisa bekerja sama denganmu, rekan.\K"
+emstr_003:117732,emstr_003,2209,77527212,"%N001%%l2020105%Yeah, it's good to have you on my side.\K","%N001%%l2020105%Ya, senang kamu berada di pihakku.\K"
+emstr_003:117831,emstr_003,2209,77527311,"%N001%%l2020004%As a Hero, I need to raise my Guild Rank as much as possible.","%N001%%l2020004%Sebagai Pahlawan, aku harus menaikkan Peringkat Guild setinggi mungkin."
+emstr_003:117909,emstr_003,2209,77527389,"You wanna raise your rank too, right?","Kamu juga ingin menaikkan peringkatmu, bukan?"
+emstr_003:117950,emstr_003,2209,77527430,%N000%%l2010001%Yeah.,%N000%%l2010001%Ya.
+emstr_003:117972,emstr_003,2209,77527452,"When I actually experience how tough things are, it might change,","Saat benar-benar merasakan betapa sulitnya, mungkin pendapatku akan berubah,"
+emstr_003:118038,emstr_003,2209,77527518,"but with how I feel at the minute, I'd like to get to about D.\K","tetapi untuk sekarang, aku ingin mencapai sekitar peringkat D.\K"
 emstr_003:118103,emstr_003,2209,77527583,%N001%%l2020005%I understand.,%N001%%l2020005%Aku mengerti.
-emstr_003:118133,emstr_003,2209,77527613,"So first of all, let me tell you the basics of using the Dungeon.\K",
-emstr_003:118201,emstr_003,2209,77527681,"%N001%%l2020001%In this world, there's a Dungeon in only one location.",
-emstr_003:118272,emstr_003,2209,77527752,"Let's head to the Central Town of Kentron, where the entrance is.\K",
-emstr_003:118340,emstr_003,2209,77527820,%N001%%l2020000%Do you have a map?\K,
-emstr_003:118377,emstr_003,2209,77527857,%N000%%l2010901%I seem to have lost it when I was washed up on that island...\K,
-emstr_003:118457,emstr_003,2209,77527937,"%N001%%l2020008%In that case, I'll give you my spare.\K",
-emstr_003:118580,emstr_003,2209,77528060,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-emstr_003:118613,emstr_003,2209,77528093,%G0%%C7%World Map received!\K,
-emstr_003:118680,emstr_003,2209,77528160,"%N001%%l2020001%Anyway, let's set off.\K",
-emstr_003:118737,emstr_003,2209,77528217,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%You are now able to go to the Central Town of Kentron!\K,
+emstr_003:118133,emstr_003,2209,77527613,"So first of all, let me tell you the basics of using the Dungeon.\K","Pertama-tama, akan kujelaskan dasar-dasar penggunaan Dungeon.\K"
+emstr_003:118201,emstr_003,2209,77527681,"%N001%%l2020001%In this world, there's a Dungeon in only one location.","%N001%%l2020001%Di dunia ini, Dungeon hanya ada di satu tempat."
+emstr_003:118272,emstr_003,2209,77527752,"Let's head to the Central Town of Kentron, where the entrance is.\K","Mari kita menuju Kota Pusat Kentron, tempat pintu masuknya berada.\K"
+emstr_003:118340,emstr_003,2209,77527820,%N001%%l2020000%Do you have a map?\K,%N001%%l2020000%Apa kamu punya peta?\K
+emstr_003:118377,emstr_003,2209,77527857,%N000%%l2010901%I seem to have lost it when I was washed up on that island...\K,%N000%%l2010901%Sepertinya peta itu hilang saat aku terdampar di pulau tersebut...\K
+emstr_003:118457,emstr_003,2209,77527937,"%N001%%l2020008%In that case, I'll give you my spare.\K","%N001%%l2020008%Kalau begitu, akan kuberikan peta cadanganku.\K"
+emstr_003:118580,emstr_003,2209,77528060,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+emstr_003:118613,emstr_003,2209,77528093,%G0%%C7%World Map received!\K,%G0%%C7%Peta Dunia diterima!\K
+emstr_003:118680,emstr_003,2209,77528160,"%N001%%l2020001%Anyway, let's set off.\K","%N001%%l2020001%Pokoknya, ayo berangkat.\K"
+emstr_003:118737,emstr_003,2209,77528217,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%You are now able to go to the Central Town of Kentron!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Kamu sekarang bisa pergi ke Kota Pusat Kentron!\K
 emstr_003:118829,emstr_003,2209,77528309,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:118856,emstr_003,2209,77528336,%G0%You are now able to use the carriage!\K,
-emstr_003:118900,emstr_003,2209,77528380,%N999%%h300%%G0%You can move on the map by selecting 'Move' from the ,
-emstr_003:118970,emstr_003,2209,77528450,%G0%simple menu or going outside an exit from the map.\K,
-emstr_003:119211,emstr_003,2209,77528691,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(408,2)%%F(409,1)%\E",
-emstr_003:119445,emstr_003,2209,77528925,%N005%%l2050001%Welcome to the Kokiriko Guild.,
-emstr_003:119492,emstr_003,2209,77528972,What do you want today?\K,
-emstr_003:119518,emstr_003,2209,77528998,%N999%%h300%%G0%\P Take On a Quest \P,
-emstr_003:119556,emstr_003,2209,77529036,%G0%\P Report a Quest \P,
-emstr_003:119581,emstr_003,2209,77529061,%G0%\P Promotion Exam \P,
-emstr_003:119606,emstr_003,2209,77529086,%G0%\P I Wanna Talk \P\M4\U,
-emstr_003:119644,emstr_003,2209,77529124,%N005%%l2050001%Welcome to the Kokiriko Guild.,
-emstr_003:119691,emstr_003,2209,77529171,What do you want to do today?\K,
-emstr_003:119723,emstr_003,2209,77529203,%N999%%h300%%G0%\P Take On a Quest \P,
-emstr_003:119761,emstr_003,2209,77529241,%G0%\P Report a Quest \P,
-emstr_003:119786,emstr_003,2209,77529266,%G0%\P I Wanna Talk \P\M3\U1,
-emstr_003:119829,emstr_003,2209,77529309,"%N005%%l2050001%You wanna take on a quest, do you.",
-emstr_003:119880,emstr_003,2209,77529360,These are the quests that %n4A% can take on right now.\K,
-emstr_003:120015,emstr_003,2209,77529495,%N005%%l2050001%A quest report.,
-emstr_003:120047,emstr_003,2209,77529527,"Okay, no problem.%J('05e12b)%\K",
-emstr_003:120301,emstr_003,2209,77529781,"%N005%%l2050304%If you build up Guild Points to the required value, you can take the",
-emstr_003:120386,emstr_003,2209,77529866,Guild Rank promotion exam.\K,
-emstr_003:120415,emstr_003,2209,77529895,"%N005%%l2050000%By completing quests and defeating level bosses, you can build up",
-emstr_003:120497,emstr_003,2209,77529977,Guild Points.%J('0207fd)%\K,
-emstr_003:121282,emstr_003,2209,77530762,%N005%%l2050000%I'm inviting quests for Rank F.,
-emstr_003:121330,emstr_003,2209,77530810,I think I'll be able to introduce something in a little while.%J('0207fd)%\K,
-emstr_003:121417,emstr_003,2209,77530897,"%N005%%l2050001%If you complete the quest, you'll be able to get a large amount of",
-emstr_003:121500,emstr_003,2209,77530980,Guild Points.\K,
-emstr_003:121516,emstr_003,2209,77530996,"%N005%%l2051616%Also, continuing to defeat level bosses is another good way to earn",
-emstr_003:121632,emstr_003,2209,77531112,%N005%%l2050501%Aiming for Rank E is amazing!,
-emstr_003:121678,emstr_003,2209,77531158,Such promising newcomers to our Guild!%J('0207fd)%\K,
-emstr_003:121741,emstr_003,2209,77531221,"%N005%%l2050703%If you guys had said no to me, I'd have ended up living in the woods, ",
-emstr_003:121828,emstr_003,2209,77531308,just me and my grandfather.%J('0207fd)%\K,
-emstr_003:121880,emstr_003,2209,77531360,%N005%%l2050300%I'm sorry for asking you even to do something like this.,
-emstr_003:121956,emstr_003,2209,77531436,"%N005%%l2050703%But I really don't have money, and there's nothing else I can do...%J('0207fd)%\K",
-emstr_003:122090,emstr_003,2209,77531570,"%N005%%l2050501%Ah, it's nothing!%J('0207fd)%\K",
-emstr_003:122148,emstr_003,2209,77531628,%N005%%l2050201%I'll do my best to support you as a Hero group!\K,
-emstr_003:122214,emstr_003,2209,77531694,"%N005%%l2050900%I don't have any money, though...%J('0207fd)%\K",
-emstr_003:122288,emstr_003,2209,77531768,%N005%%l2050016%%n1A% didn't train this morning.,
-emstr_003:122337,emstr_003,2209,77531817,Was there something wrong?%J('0207fd)%\K,
-emstr_003:122388,emstr_003,2209,77531868,"%N005%%l2050005%%n1A%, did something good happen?",
-emstr_003:122438,emstr_003,2209,77531918,You look happy.%J('0207fd)%\K,
-emstr_003:122478,emstr_003,2209,77531958,"%N005%%l2050100%You're finally going to take the D-rank test, aren't you.",
-emstr_003:122552,emstr_003,2209,77532032,You guys will definitely pass!%J('0207fd)%\K,
-emstr_003:122607,emstr_003,2209,77532087,%N005%%l2050302%I hardly ever make mistakes like this.,
-emstr_003:122662,emstr_003,2209,77532142,It's true!%J('0207fd)%\K,
-emstr_003:122697,emstr_003,2209,77532177,"%N005%%l2050703%Day in day out, all he talks about is %n0A%, and %n0A% and...",
-emstr_003:122775,emstr_003,2209,77532255,I feel like I'm gonna go crazy...%J('0207fd)%\K,
-emstr_003:122864,emstr_003,2209,77532344,%N005%%l2050501%Ah!,
-emstr_003:122884,emstr_003,2209,77532364,Sorry. I was daydreaming.%J('0207fd)%\K,
-emstr_003:122934,emstr_003,2209,77532414,"%N005%%l2050307%My parents... To be honest, I don't know what to think.",
-emstr_003:123006,emstr_003,2209,77532486,"Of course, there's nothing better than them being alive.",
-emstr_003:123066,emstr_003,2209,77532546,%N005%%l2050900%I hope I can see my brother again.,
-emstr_003:123117,emstr_003,2209,77532597,"If I believe in it, I'm sure we'll be able to meet someday.%J('0207fd)%\K",
-emstr_003:123201,emstr_003,2209,77532681,"%N005%%l2050300%That's what's 'Cheat King' means, is it.",
-emstr_003:123258,emstr_003,2209,77532738,I thought it was a nice title with a cool sound... It's a pity.%J('0207fd)%\K,
-emstr_003:123346,emstr_003,2209,77532826,%N005%%l2050703%Some of the traps triggered by 'Realm of Traps' can cause instant death.,
-emstr_003:123435,emstr_003,2209,77532915,I'm glad Angriff stopped me.%J('0207fd)%\K,
-emstr_003:123488,emstr_003,2209,77532968,%N005%%l2050501%I'm planning to make goods for this Guild.,
-emstr_003:123547,emstr_003,2209,77533027,"If it goes well, it'll become a new source of income for the territory!%J('0207fd)%\K",
-emstr_003:123643,emstr_003,2209,77533123,%N005%%l2051510%What? What?,
-emstr_003:123671,emstr_003,2209,77533151,What's that giant?%J('0207fd)%\K,
-emstr_003:123714,emstr_003,2209,77533194,"%N005%%l2050206%I'm relying on you guys, %n4A%.%J('0207fd)%\K",
-emstr_003:123786,emstr_003,2209,77533266,%N005%%l2050200%You guys in %n4A% should be able to move up to Rank B in no time!%J('0207fd)%\K,
-emstr_003:123892,emstr_003,2209,77533372,"%N005%%l2050215%In order to concentrate on dealing with Ashura, normal Guild work",
-emstr_003:123974,emstr_003,2209,77533454,has been suspended.,
-emstr_003:123994,emstr_003,2209,77533474,We'll do our best to support you!%J('0207fd)%\K,
-emstr_003:124052,emstr_003,2209,77533532,"%N005%%l2050005%For normal parties it's a roundabout way, but you guys in %n4A% ",
-emstr_003:124133,emstr_003,2209,77533613,"achieve rank-ups quickly, so this is the best way to go.",
-emstr_003:124215,emstr_003,2209,77533695,%N005%%l2050315%We've not gained any useful info yet.,
-emstr_003:124269,emstr_003,2209,77533749,It looks like the key to locating the enemy base is gonna be the floppy,
-emstr_003:124371,emstr_003,2209,77533851,%N005%%l2051616%That thin board can hold so much information...,
-emstr_003:124435,emstr_003,2209,77533915,It's strange.%J('0207fd)%\K,
-emstr_003:124473,emstr_003,2209,77533953,"%N005%%l2050200%You're finally heading to the Overlord's hideout, yeah?",
-emstr_003:124545,emstr_003,2209,77534025,I'll be waiting for you. I believe that you can do it.%J('0207fd)%\K,
-emstr_003:124624,emstr_003,2209,77534104,%N005%%l2051116%Are there really ghosts?,
-emstr_003:124665,emstr_003,2209,77534145,"Ah, I'm not doubting you, %n0A%...%J('0207fd)%\K",
+emstr_003:118856,emstr_003,2209,77528336,%G0%You are now able to use the carriage!\K,%G0%Kamu sekarang bisa menggunakan kereta!\K
+emstr_003:118900,emstr_003,2209,77528380,%N999%%h300%%G0%You can move on the map by selecting 'Move' from the ,"%N999%%h300%%G0%Kamu bisa berpindah tempat di peta dengan memilih ""Bergerak"" dari "
+emstr_003:118970,emstr_003,2209,77528450,%G0%simple menu or going outside an exit from the map.\K,"%G0%menu sederhana, atau keluar melalui pintu keluar pada peta.\K"
+emstr_003:119211,emstr_003,2209,77528691,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(408,2)%%F(409,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(408,2)%%F(409,1)%\E"
+emstr_003:119445,emstr_003,2209,77528925,%N005%%l2050001%Welcome to the Kokiriko Guild.,%N005%%l2050001%Selamat datang di Guild Kokiriko.
+emstr_003:119492,emstr_003,2209,77528972,What do you want today?\K,Ada keperluan apa hari ini?\K
+emstr_003:119518,emstr_003,2209,77528998,%N999%%h300%%G0%\P Take On a Quest \P,%N999%%h300%%G0%\P Ambil Quest \P
+emstr_003:119556,emstr_003,2209,77529036,%G0%\P Report a Quest \P,%G0%\P Laporkan Quest \P
+emstr_003:119581,emstr_003,2209,77529061,%G0%\P Promotion Exam \P,%G0%\P Ujian Kenaikan Peringkat \P
+emstr_003:119606,emstr_003,2209,77529086,%G0%\P I Wanna Talk \P\M4\U,%G0%\P Aku Mau Bicara \P\M4\U
+emstr_003:119644,emstr_003,2209,77529124,%N005%%l2050001%Welcome to the Kokiriko Guild.,%N005%%l2050001%Selamat datang di Guild Kokiriko.
+emstr_003:119691,emstr_003,2209,77529171,What do you want to do today?\K,Apa yang ingin kamu lakukan hari ini?\K
+emstr_003:119723,emstr_003,2209,77529203,%N999%%h300%%G0%\P Take On a Quest \P,%N999%%h300%%G0%\P Ambil Quest \P
+emstr_003:119761,emstr_003,2209,77529241,%G0%\P Report a Quest \P,%G0%\P Laporkan Quest \P
+emstr_003:119786,emstr_003,2209,77529266,%G0%\P I Wanna Talk \P\M3\U1,%G0%\P Aku Mau Bicara \P\M3\U1
+emstr_003:119829,emstr_003,2209,77529309,"%N005%%l2050001%You wanna take on a quest, do you.","%N005%%l2050001%Kalian ingin mengambil quest, ya."
+emstr_003:119880,emstr_003,2209,77529360,These are the quests that %n4A% can take on right now.\K,Inilah quest yang bisa diambil %n4A% sekarang.\K
+emstr_003:120015,emstr_003,2209,77529495,%N005%%l2050001%A quest report.,%N005%%l2050001%Laporan quest.
+emstr_003:120047,emstr_003,2209,77529527,"Okay, no problem.%J('05e12b)%\K","Baik, tidak masalah.%J('05e12b)%\K"
+emstr_003:120301,emstr_003,2209,77529781,"%N005%%l2050304%If you build up Guild Points to the required value, you can take the","%N005%%l2050304%Jika Poin Guild sudah terkumpul hingga jumlah yang disyaratkan, kalian bisa mengikuti"
+emstr_003:120386,emstr_003,2209,77529866,Guild Rank promotion exam.\K,ujian kenaikan Peringkat Guild.\K
+emstr_003:120415,emstr_003,2209,77529895,"%N005%%l2050000%By completing quests and defeating level bosses, you can build up","%N005%%l2050000%Dengan menyelesaikan quest dan mengalahkan bos lantai, kalian bisa mengumpulkan"
+emstr_003:120497,emstr_003,2209,77529977,Guild Points.%J('0207fd)%\K,Poin Guild.%J('0207fd)%\K
+emstr_003:121282,emstr_003,2209,77530762,%N005%%l2050000%I'm inviting quests for Rank F.,%N005%%l2050000%Saat ini aku sedang membuka quest untuk peringkat F.
+emstr_003:121330,emstr_003,2209,77530810,I think I'll be able to introduce something in a little while.%J('0207fd)%\K,Kurasa sebentar lagi aku bisa menawarkan sesuatu.%J('0207fd)%\K
+emstr_003:121417,emstr_003,2209,77530897,"%N005%%l2050001%If you complete the quest, you'll be able to get a large amount of","%N005%%l2050001%Jika kalian menyelesaikan quest itu, kalian akan mendapatkan banyak"
+emstr_003:121500,emstr_003,2209,77530980,Guild Points.\K,Poin Guild.\K
+emstr_003:121516,emstr_003,2209,77530996,"%N005%%l2051616%Also, continuing to defeat level bosses is another good way to earn","%N005%%l2051616%Selain itu, terus mengalahkan bos lantai juga merupakan cara bagus untuk memperoleh"
+emstr_003:121632,emstr_003,2209,77531112,%N005%%l2050501%Aiming for Rank E is amazing!,%N005%%l2050501%Mengincar peringkat E itu luar biasa!
+emstr_003:121678,emstr_003,2209,77531158,Such promising newcomers to our Guild!%J('0207fd)%\K,Anggota baru Guild kita benar-benar menjanjikan!%J('0207fd)%\K
+emstr_003:121741,emstr_003,2209,77531221,"%N005%%l2050703%If you guys had said no to me, I'd have ended up living in the woods, ","%N005%%l2050703%Kalau kalian menolakku tadi, akhirnya aku hanya akan tinggal di hutan"
+emstr_003:121828,emstr_003,2209,77531308,just me and my grandfather.%J('0207fd)%\K,berdua saja dengan kakekku.%J('0207fd)%\K
+emstr_003:121880,emstr_003,2209,77531360,%N005%%l2050300%I'm sorry for asking you even to do something like this.,%N005%%l2050300%Maaf sudah meminta kalian melakukan hal seperti ini.
+emstr_003:121956,emstr_003,2209,77531436,"%N005%%l2050703%But I really don't have money, and there's nothing else I can do...%J('0207fd)%\K",%N005%%l2050703%Tapi aku benar-benar tidak punya uang dan tidak ada pilihan lain...%J('0207fd)%\K
+emstr_003:122090,emstr_003,2209,77531570,"%N005%%l2050501%Ah, it's nothing!%J('0207fd)%\K","%N005%%l2050501%Ah, tidak apa-apa!%J('0207fd)%\K"
+emstr_003:122148,emstr_003,2209,77531628,%N005%%l2050201%I'll do my best to support you as a Hero group!\K,%N005%%l2050201%Aku akan berusaha sebaik mungkin mendukung kelompok Pahlawan kalian!\K
+emstr_003:122214,emstr_003,2209,77531694,"%N005%%l2050900%I don't have any money, though...%J('0207fd)%\K",%N005%%l2050900%Meskipun aku tidak punya uang...%J('0207fd)%\K
+emstr_003:122288,emstr_003,2209,77531768,%N005%%l2050016%%n1A% didn't train this morning.,%N005%%l2050016%%n1A% tidak berlatih pagi ini.
+emstr_003:122337,emstr_003,2209,77531817,Was there something wrong?%J('0207fd)%\K,Apa terjadi sesuatu?%J('0207fd)%\K
+emstr_003:122388,emstr_003,2209,77531868,"%N005%%l2050005%%n1A%, did something good happen?","%N005%%l2050005%%n1A%, apa ada hal baik yang terjadi?"
+emstr_003:122438,emstr_003,2209,77531918,You look happy.%J('0207fd)%\K,Kamu terlihat senang.%J('0207fd)%\K
+emstr_003:122478,emstr_003,2209,77531958,"%N005%%l2050100%You're finally going to take the D-rank test, aren't you.","%N005%%l2050100%Akhirnya kalian akan mengikuti ujian peringkat D, ya."
+emstr_003:122552,emstr_003,2209,77532032,You guys will definitely pass!%J('0207fd)%\K,Kalian pasti lulus!%J('0207fd)%\K
+emstr_003:122607,emstr_003,2209,77532087,%N005%%l2050302%I hardly ever make mistakes like this.,%N005%%l2050302%Aku hampir tidak pernah membuat kesalahan seperti ini.
+emstr_003:122662,emstr_003,2209,77532142,It's true!%J('0207fd)%\K,Itu benar!%J('0207fd)%\K
+emstr_003:122697,emstr_003,2209,77532177,"%N005%%l2050703%Day in day out, all he talks about is %n0A%, and %n0A% and...","%N005%%l2050703%Setiap hari dia hanya membicarakan %n0A%, lalu %n0A% lagi..."
+emstr_003:122775,emstr_003,2209,77532255,I feel like I'm gonna go crazy...%J('0207fd)%\K,Rasanya aku bisa jadi gila...%J('0207fd)%\K
+emstr_003:122864,emstr_003,2209,77532344,%N005%%l2050501%Ah!,%N005%%l2050501%Ah!
+emstr_003:122884,emstr_003,2209,77532364,Sorry. I was daydreaming.%J('0207fd)%\K,Maaf. Aku tadi sedang melamun.%J('0207fd)%\K
+emstr_003:122934,emstr_003,2209,77532414,"%N005%%l2050307%My parents... To be honest, I don't know what to think.","%N005%%l2050307%Orang tuaku... Sejujurnya, aku tidak tahu harus berpikir bagaimana."
+emstr_003:123006,emstr_003,2209,77532486,"Of course, there's nothing better than them being alive.","Tentu saja, tidak ada yang lebih baik daripada mereka masih hidup."
+emstr_003:123066,emstr_003,2209,77532546,%N005%%l2050900%I hope I can see my brother again.,%N005%%l2050900%Aku berharap bisa bertemu kakakku lagi.
+emstr_003:123117,emstr_003,2209,77532597,"If I believe in it, I'm sure we'll be able to meet someday.%J('0207fd)%\K","Kalau aku terus percaya, aku yakin suatu hari kami akan bertemu.%J('0207fd)%\K"
+emstr_003:123201,emstr_003,2209,77532681,"%N005%%l2050300%That's what's 'Cheat King' means, is it.","%N005%%l2050300%Jadi, itulah maksud gelar ""Raja Curang""."
+emstr_003:123258,emstr_003,2209,77532738,I thought it was a nice title with a cool sound... It's a pity.%J('0207fd)%\K,Kupikir itu gelar bagus dengan bunyi yang keren... Sayang sekali.%J('0207fd)%\K
+emstr_003:123346,emstr_003,2209,77532826,%N005%%l2050703%Some of the traps triggered by 'Realm of Traps' can cause instant death.,"%N005%%l2050703%Beberapa perangkap yang diaktifkan oleh ""Wilayah Perangkap"" bisa menyebabkan kematian seketika."
+emstr_003:123435,emstr_003,2209,77532915,I'm glad Angriff stopped me.%J('0207fd)%\K,Syukurlah Angriff menghentikanku.%J('0207fd)%\K
+emstr_003:123488,emstr_003,2209,77532968,%N005%%l2050501%I'm planning to make goods for this Guild.,%N005%%l2050501%Aku berencana membuat barang-barang untuk Guild ini.
+emstr_003:123547,emstr_003,2209,77533027,"If it goes well, it'll become a new source of income for the territory!%J('0207fd)%\K","Kalau berhasil, ini bisa menjadi sumber pendapatan baru bagi Wilayah!%J('0207fd)%\K"
+emstr_003:123643,emstr_003,2209,77533123,%N005%%l2051510%What? What?,%N005%%l2051510%Apa? Apa?
+emstr_003:123671,emstr_003,2209,77533151,What's that giant?%J('0207fd)%\K,Raksasa apa itu?%J('0207fd)%\K
+emstr_003:123714,emstr_003,2209,77533194,"%N005%%l2050206%I'm relying on you guys, %n4A%.%J('0207fd)%\K","%N005%%l2050206%Aku mengandalkan kalian, %n4A%.%J('0207fd)%\K"
+emstr_003:123786,emstr_003,2209,77533266,%N005%%l2050200%You guys in %n4A% should be able to move up to Rank B in no time!%J('0207fd)%\K,%N005%%l2050200%Kelompok %n4A% pasti bisa naik ke peringkat B dalam waktu singkat!%J('0207fd)%\K
+emstr_003:123892,emstr_003,2209,77533372,"%N005%%l2050215%In order to concentrate on dealing with Ashura, normal Guild work","%N005%%l2050215%Untuk memusatkan perhatian pada penanganan Ashura, kegiatan Guild biasa"
+emstr_003:123974,emstr_003,2209,77533454,has been suspended.,telah dihentikan sementara.
+emstr_003:123994,emstr_003,2209,77533474,We'll do our best to support you!%J('0207fd)%\K,Kami akan berusaha sebaik mungkin mendukung kalian!%J('0207fd)%\K
+emstr_003:124052,emstr_003,2209,77533532,"%N005%%l2050005%For normal parties it's a roundabout way, but you guys in %n4A% ","%N005%%l2050005%Bagi kelompok biasa ini cara yang berputar-putar, tetapi kalian dari %n4A% "
+emstr_003:124133,emstr_003,2209,77533613,"achieve rank-ups quickly, so this is the best way to go.","bisa naik peringkat dengan cepat, jadi inilah cara terbaik."
+emstr_003:124215,emstr_003,2209,77533695,%N005%%l2050315%We've not gained any useful info yet.,%N005%%l2050315%Sejauh ini belum ada informasi berguna yang ditemukan.
+emstr_003:124269,emstr_003,2209,77533749,It looks like the key to locating the enemy base is gonna be the floppy,Sepertinya kunci untuk menemukan markas musuh adalah disket 
+emstr_003:124371,emstr_003,2209,77533851,%N005%%l2051616%That thin board can hold so much information...,%N005%%l2051616%Papan tipis itu ternyata bisa menyimpan begitu banyak informasi...
+emstr_003:124435,emstr_003,2209,77533915,It's strange.%J('0207fd)%\K,Aneh sekali.%J('0207fd)%\K
+emstr_003:124473,emstr_003,2209,77533953,"%N005%%l2050200%You're finally heading to the Overlord's hideout, yeah?","%N005%%l2050200%Kalian akhirnya menuju tempat persembunyian Overlord, ya?"
+emstr_003:124545,emstr_003,2209,77534025,I'll be waiting for you. I believe that you can do it.%J('0207fd)%\K,Aku akan menunggu kalian. Aku yakin kalian bisa melakukannya.%J('0207fd)%\K
+emstr_003:124624,emstr_003,2209,77534104,%N005%%l2051116%Are there really ghosts?,%N005%%l2051116%Apa benar-benar ada hantu?
+emstr_003:124665,emstr_003,2209,77534145,"Ah, I'm not doubting you, %n0A%...%J('0207fd)%\K","Ah, aku tidak meragukanmu, %n0A%...%J('0207fd)%\K"
 emstr_003:124724,emstr_003,2209,77534204,"%N005%%l2050501%When the exam starts, I'll secretly go to watch and cheer you on!%J('0207fd)%\K",
 emstr_003:124830,emstr_003,2209,77534310,%N005%%l2050000%It's because you can say 'Welcome back!' that you can say 'Have a nice,
 emstr_003:124926,emstr_003,2209,77534406,%N005%%l2050005%Have a nice day.,
@@ -2191,7 +2191,7 @@ emstr_003:129375,emstr_003,2209,77538855,"The examiner is gonna come tomorrow, s
 emstr_003:129463,emstr_003,2209,77538943,%N005%%l2050001%You can ask the examiner about the promotion exam.,
 emstr_003:129530,emstr_003,2209,77539010,Do your best!%J('0207fd)%\K,
 emstr_003:129665,emstr_003,2209,77539145,%N012%%h300%Welcome!,
-emstr_003:129686,emstr_003,2209,77539166,What do you want today?\K,
+emstr_003:129686,emstr_003,2209,77539166,What do you want today?\K,Ada keperluan apa hari ini?\K
 emstr_003:129712,emstr_003,2209,77539192,%N999%%h300%%G0%\P Attempt the Arena \P,
 emstr_003:129752,emstr_003,2209,77539232,%G0%\P What's the Arena? \P,
 emstr_003:129780,emstr_003,2209,77539260,%G0%\P I Wanna Talk \P\S2\M2\U,
@@ -4956,7 +4956,7 @@ emstr_003:334912,emstr_003,2209,77744392,It should be somewhere here in Kokiriko
 emstr_003:334960,emstr_003,2209,77744440,"%N105%%h300%It has no distinctive features, but it's a silver ring.",
 emstr_003:335028,emstr_003,2209,77744508,Please find it for me.\K,
 emstr_003:335238,emstr_003,2209,77744718,%N000%%l2010400%Oh! A silver ring.\K,
-emstr_003:335342,emstr_003,2209,77744822,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_003:335342,emstr_003,2209,77744822,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_003:335375,emstr_003,2209,77744855,%G0%%C7%Silver Ring picked up!\K,
 emstr_003:335442,emstr_003,2209,77744922,%N000%%l2010101%Let's go hand it over to Garand.\K,
 emstr_003:335972,emstr_003,2209,77745452,"%N000%%l2010501%Garand, is this the right ring?\K",
@@ -5042,7 +5042,7 @@ emstr_003:342422,emstr_003,2209,77751902,"%N119%%h300%I worked hard to make it, 
 emstr_003:342485,emstr_003,2209,77751965,"But I don't belong to the Guild, so I can't go that far.",
 emstr_003:342660,emstr_003,2209,77752140,%N119%%h300%Would you take it to him for me?\K,
 emstr_003:342722,emstr_003,2209,77752202,%N002%%l2030502%No problem at all!\K,
-emstr_003:342912,emstr_003,2209,77752392,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_003:342912,emstr_003,2209,77752392,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_003:342945,emstr_003,2209,77752425,%G0%%C7%Boxed Lunch received!\K,
 emstr_003:343029,emstr_003,2209,77752509,%N119%%h300%Thanks. My son's name is Coral.,
 emstr_003:343073,emstr_003,2209,77752553,He said he was going to Area 1 of Zircon Forest.\K,
@@ -5189,7 +5189,7 @@ emstr_003:354592,emstr_003,2209,77764072,"repairs, to tide the buildings over fo
 emstr_003:354690,emstr_003,2209,77764170,"%N143%%h300%Anyway, let me give you the tools you'll need.",
 emstr_003:354749,emstr_003,2209,77764229,I've marked the five areas to be repaired.,
 emstr_003:354792,emstr_003,2209,77764272,Please come and talk to me when the repairs are finished.\K,
-emstr_003:355031,emstr_003,2209,77764511,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_003:355031,emstr_003,2209,77764511,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_003:355064,emstr_003,2209,77764544,%G0%%C7%Repair Tools received!\K,
 emstr_003:355153,emstr_003,2209,77764633,"%N143%%h300%Anyway, please do your best!\K",
 emstr_003:355278,emstr_003,2209,77764758,%N000%%l2011600%The Cat Sucking Squad...\K,
@@ -5446,9 +5446,9 @@ emstr_003:379851,emstr_003,2209,77789331,"You've completed several quests at onc
 emstr_003:379905,emstr_003,2209,77789385,"Well done, %n4A%!\K",
 emstr_003:379935,emstr_003,2209,77789415,"%N005%%l2050005%Anyway, let me present you with Guild Coins and Guild Points as",
 emstr_003:380015,emstr_003,2209,77789495,your award.\K,
-emstr_003:380057,emstr_003,2209,77789537,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_003:380057,emstr_003,2209,77789537,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_003:380090,emstr_003,2209,77789570,%G0%Guild Coin x%n95% received!\K,
-emstr_003:380181,emstr_003,2209,77789661,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_003:380181,emstr_003,2209,77789661,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_003:380214,emstr_003,2209,77789694,%G0%Guild Point x%n95% gained!\K,
 emstr_003:380247,emstr_003,2209,77789727,"%N005%%l2051401%With this, your fame has risen again, %n4A%.",
 emstr_003:380308,emstr_003,2209,77789788,Good work.,
@@ -5960,8 +5960,8 @@ emstr_004:048708,emstr_004,2285,79414380,%N002%%l2030003%Let's just let her do w
 emstr_004:049133,emstr_004,2285,79414805,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(426,2)%%F(427,1)%\E",
 emstr_004:049818,emstr_004,2285,79415490,%N067%%h300%Welcome to the Kentron Guild.,
 emstr_004:049860,emstr_004,2285,79415532,What is it you want today?\K,
-emstr_004:049889,emstr_004,2285,79415561,%N999%%h300%%G0%\P Take On a Quest \P,
-emstr_004:049927,emstr_004,2285,79415599,%G0%\P Report a Quest \P,
+emstr_004:049889,emstr_004,2285,79415561,%N999%%h300%%G0%\P Take On a Quest \P,%N999%%h300%%G0%\P Ambil Quest \P
+emstr_004:049927,emstr_004,2285,79415599,%G0%\P Report a Quest \P,%G0%\P Laporkan Quest \P
 emstr_004:049952,emstr_004,2285,79415624,%G0%\P Small Talk \P\S2\M2\U,
 emstr_004:049988,emstr_004,2285,79415660,"%N067%%h300%You want to take on a quest, do you?",
 emstr_004:050037,emstr_004,2285,79415709,These are the quests that %n4A% can take on now.\K,
@@ -6644,7 +6644,7 @@ emstr_004:099524,emstr_004,2285,79465196,"%N114%%h300%However, as you can see, I
 emstr_004:099577,emstr_004,2285,79465249,I don't seem to be able to go and pick up the book I ordered.\K,
 emstr_004:099669,emstr_004,2285,79465341,"%N114%%h300%So, can you go and pick up the item from the book shop in the west",
 emstr_004:099748,emstr_004,2285,79465420,area of Kentron?\K,
-emstr_004:099907,emstr_004,2285,79465579,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_004:099907,emstr_004,2285,79465579,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_004:099940,emstr_004,2285,79465612,%G0%%C7%Exchange Order received!\K,
 emstr_004:100035,emstr_004,2285,79465707,%N114%%h300%Hand over this Exchange Order to the shop worker.\K,
 emstr_004:100131,emstr_004,2285,79465803,%N114%%h300%*ouch* Please don't let me down...\K,
@@ -6661,7 +6661,7 @@ emstr_004:101220,emstr_004,2285,79466892,"%N061%%h300%Come to think of it, he sa
 emstr_004:101305,emstr_004,2285,79466977,Of course. Please just wait a moment.\K,
 emstr_004:101480,emstr_004,2285,79467152,%N061%%h300%Sorry to have kept you waiting.,
 emstr_004:101524,emstr_004,2285,79467196,This is the book that Oyster ordered.\K,
-emstr_004:101774,emstr_004,2285,79467446,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_004:101774,emstr_004,2285,79467446,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_004:101807,emstr_004,2285,79467479,%G0%%C7%Great Fishing Man's Diary received!\K,
 emstr_004:101853,emstr_004,2285,79467525,%N000%%l2010101%Thank you.\K,
 emstr_004:102014,emstr_004,2285,79467686,"%N061%%h300%I'm still in good shape thanks to the training I did in the past, but",
@@ -6880,7 +6880,7 @@ emstr_004:118798,emstr_004,2285,79484470,at all.\K,
 emstr_004:118820,emstr_004,2285,79484492,"%N140%%h300%Therefore, I'd like you to go to Area 1 of the Holy Waters of Saxorun",
 emstr_004:118902,emstr_004,2285,79484574,"instead of me, %n0A%, and defeat two Bubble Wyverns.",
 emstr_004:119104,emstr_004,2285,79484776,%N140%%h300%This is the Catalog.\K,
-emstr_004:119192,emstr_004,2285,79484864,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_004:119192,emstr_004,2285,79484864,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_004:119225,emstr_004,2285,79484897,%G0%%C7%Monster Catalog received!\K,
 emstr_004:119323,emstr_004,2285,79484995,"%N140%%h300%If you can defeat two more, the spaces for the Bubble Wyverns will",
 emstr_004:119402,emstr_004,2285,79485074,be filled. Do your best.\K,
@@ -7021,9 +7021,9 @@ emstr_004:131443,emstr_004,2285,79497115,"%N067%%h300%...Yes, I've confirmed tha
 emstr_004:131486,emstr_004,2285,79497158,It looks like you completed multiple quests at once.,
 emstr_004:131539,emstr_004,2285,79497211,Just what I'd expect of the members of %n4A%!\K,
 emstr_004:131597,emstr_004,2285,79497269,%N067%%h300%So let me present you with Guild Coins and Guild Points as an,
-emstr_004:131708,emstr_004,2285,79497380,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_004:131708,emstr_004,2285,79497380,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_004:131741,emstr_004,2285,79497413,%G0%Guild Coin x%n95% received!\K,
-emstr_004:131832,emstr_004,2285,79497504,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_004:131832,emstr_004,2285,79497504,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_004:131865,emstr_004,2285,79497537,%G0%Guild Point x%n95% gained!\K,
 emstr_004:131898,emstr_004,2285,79497570,%N067%%h300%So the fame of %n4A% has increased again.,
 emstr_004:131952,emstr_004,2285,79497624,Thank you for your hard work.,
@@ -7396,7 +7396,7 @@ emstr_005:047450,emstr_005,2293,79736306,I'm gonna go show my friend again!,
 emstr_005:047502,emstr_005,2293,79736358,%N152%%h300%Thanks!,
 emstr_005:047522,emstr_005,2293,79736378,Let's meet again!\K,
 emstr_005:047859,emstr_005,2293,79736715,%N003%%l2040501%I'm glad she was pleased.\K,
-emstr_005:047903,emstr_005,2293,79736759,%N000%%l2010001%Yeah.,
+emstr_005:047903,emstr_005,2293,79736759,%N000%%l2010001%Yeah.,%N000%%l2010001%Ya.
 emstr_005:047925,emstr_005,2293,79736781,"I wondered how it would go, but I'm relieved it went well.\K",
 emstr_005:048157,emstr_005,2293,79737013,"%N000%%l2010101%Wow, it's so beautiful.\K",
 emstr_005:048199,emstr_005,2293,79737055,%N999%%l2010101%%G0%\P Hold It \P,
@@ -7994,7 +7994,7 @@ emstr_006:042964,emstr_006,2268,79119516,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%
 emstr_006:043082,emstr_006,2268,79119634,"%N140%%h300%They're registered correctly, it seems.",
 emstr_006:043134,emstr_006,2268,79119686,Thanks a lot.\K,
 emstr_006:043164,emstr_006,2268,79119716,"%N140%%h300%Ah, yeah. I wanted to give you this.\K",
-emstr_006:043392,emstr_006,2268,79119944,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_006:043392,emstr_006,2268,79119944,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_006:043425,emstr_006,2268,79119977,%G0%%C7%Sea Actor's Tooth received!\K,
 emstr_006:043492,emstr_006,2268,79120044,"%N000%%l2010404%Wow, can I really have it?\K",
 emstr_006:043537,emstr_006,2268,79120089,%N140%%h300%I can't seem to find a way to use it.,
@@ -9753,7 +9753,7 @@ emstr_010:057397,emstr_010,2521,85412893,"%N003%%l2040300%What do you think, %n0
 emstr_010:057508,emstr_010,2521,85413004,%N000%%l2011100%Hmmm...,
 emstr_010:057532,emstr_010,2521,85413028,There's no reaction from 'Explosives Detection'.\K,
 emstr_010:057626,emstr_010,2521,85413122,%N002%%l2030505%So we can collect it safely.\K,
-emstr_010:057737,emstr_010,2521,85413233,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_010:057737,emstr_010,2521,85413233,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_010:057770,emstr_010,2521,85413266,%G0%%C7%Potential Explosive gained!\K,
 emstr_010:057875,emstr_010,2521,85413371,"%N003%%l2040100%Okay, let's look for any other explosives!\K",
 emstr_010:058279,emstr_010,2521,85413775,%N002%%l2030404%Is this an explosive?\K,
@@ -9761,7 +9761,7 @@ emstr_010:058348,emstr_010,2521,85413844,"%N003%%l2040300%What do you think, %n0
 emstr_010:058459,emstr_010,2521,85413955,%N000%%l2011100%Hmmm...,
 emstr_010:058483,emstr_010,2521,85413979,There's no reaction from 'Explosives Detection'.\K,
 emstr_010:058577,emstr_010,2521,85414073,%N002%%l2030505%So we can collect it safely.\K,
-emstr_010:058688,emstr_010,2521,85414184,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_010:058688,emstr_010,2521,85414184,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_010:058721,emstr_010,2521,85414217,%G0%%C7%Potential Explosive gained!\K,
 emstr_010:058826,emstr_010,2521,85414322,"%N003%%l2040100%Okay, let's look for any other explosives!\K",
 emstr_010:059231,emstr_010,2521,85414727,%N002%%l2030404%Is this an explosive?\K,
@@ -9769,7 +9769,7 @@ emstr_010:059300,emstr_010,2521,85414796,"%N003%%l2040300%What do you think, %n0
 emstr_010:059411,emstr_010,2521,85414907,%N000%%l2011100%Hmmm...,
 emstr_010:059435,emstr_010,2521,85414931,There's no reaction from 'Explosives Detection'.\K,
 emstr_010:059529,emstr_010,2521,85415025,%N002%%l2030505%So we can collect it safely.\K,
-emstr_010:059640,emstr_010,2521,85415136,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_010:059640,emstr_010,2521,85415136,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_010:059673,emstr_010,2521,85415169,%G0%%C7%Potential Explosive gained!\K,
 emstr_010:059778,emstr_010,2521,85415274,"%N003%%l2040100%Okay, let's look for any other explosives!\K",
 emstr_010:059980,emstr_010,2521,85415476,%N000%%l2010000%There's an explosive here too.\K,
@@ -10121,7 +10121,7 @@ emstr_011:022239,emstr_011,2253,78642711,being quite so reticent.\K,
 emstr_011:022266,emstr_011,2253,78642738,%N000%%l2010905%*haha* Please don't be too harsh on me.\K,
 emstr_011:022395,emstr_011,2253,78642867,"%N001%%l2020001%Anyway, let's start preparing to get away from here.",
 emstr_011:022464,emstr_011,2253,78642936,"If we use your Passives, %n0A%, we should be able to get off this island.\K",
-emstr_011:022540,emstr_011,2253,78643012,%N000%%l2010001%Yeah.,
+emstr_011:022540,emstr_011,2253,78643012,%N000%%l2010001%Yeah.,%N000%%l2010001%Ya.
 emstr_011:022562,emstr_011,2253,78643034,Let's look for things we can use as material for the raft.\K,
 emstr_011:022682,emstr_011,2253,78643154,%c(MSG_UP=1)%%N999%%h300%%G0%%n1A% has rejoined the party!\K,
 emstr_011:022889,emstr_011,2253,78643361,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(405,2)%%F(406,1)%\E",
@@ -11043,7 +11043,7 @@ emstr_013:028740,emstr_013,2596,87200924,"%M095%%N000%%l2010001%Okay, we defeate
 emstr_013:028994,emstr_013,2596,87201178,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%%C7%Forest Leader's Horn%C0% gained!\K,
 emstr_013:029093,emstr_013,2596,87201277,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%%C7%Power Relic%C0% x2 obtained!\K,
 emstr_013:029207,emstr_013,2596,87201391,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Guild Point x6 gained!\K,
-emstr_013:029446,emstr_013,2596,87201630,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_013:029446,emstr_013,2596,87201630,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_013:029701,emstr_013,2596,87201885,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Guild Point x1 gained!\K,
 emstr_013:029868,emstr_013,2596,87202052,%c(MSG_UP=1)%%N999%%h300%%G0%You can't gain any more Guild Points on this level.,
 emstr_013:029949,emstr_013,2596,87202133,%G0%You can get more in the deeper levels.,
@@ -11620,7 +11620,7 @@ emstr_015:026877,emstr_015,2389,82300901,%G0%\P Don't Go On \P\S1\M2\U,
 emstr_015:026999,emstr_015,2389,82301023,%N000%%l2010000%Yeah. That's probably what Samon was talking about.,
 emstr_015:027067,emstr_015,2389,82301091,"Let's defeat it, and get the raw lumber.\K",
 emstr_015:027182,emstr_015,2389,82301206,%N015%%h300%*gnash* *gnash*\K,
-emstr_015:027675,emstr_015,2389,82301699,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_015:027675,emstr_015,2389,82301699,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_015:027708,emstr_015,2389,82301732,%G0%%C7%Soil Treant Wood gained!\K,
 emstr_015:027759,emstr_015,2389,82301783,"%N000%%l2010000%Okay, let's go take this to Samon!\K",
 emstr_015:028062,emstr_015,2389,82302086,%N002%%l2030000%Are you Coral?\K,
@@ -12856,7 +12856,7 @@ emstr_021:032158,emstr_021,2198,77288902,%N001%%l2020102%So let's defeat it and 
 emstr_021:032215,emstr_021,2198,77288959,Here goes!\K,
 emstr_021:032228,emstr_021,2198,77288972,%N015%%h300%*grrrrr* *gnash*\K,
 emstr_021:032561,emstr_021,2198,77289305,%N015%%h300%*grrrrr* *gnash*\K,
-emstr_021:032799,emstr_021,2198,77289543,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_021:032799,emstr_021,2198,77289543,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_021:032832,emstr_021,2198,77289576,%G0%%C7%Shiny Metal Material gained!\K,
 emstr_021:032910,emstr_021,2198,77289654,%N001%%l2020101%This is probably the metal material in the request.,
 emstr_021:032978,emstr_021,2198,77289722,"Okay, let's go back and deliver it to the client.\K",
@@ -13027,7 +13027,7 @@ emstr_022:022507,emstr_022,2545,86001251,%N999%%l2011300%%G0%\P Go On \P,
 emstr_022:022539,emstr_022,2545,86001283,%G0%\P Don't Go On \P\S1\M2\U,
 emstr_022:022773,emstr_022,2545,86001517,"%N001%%l2020210%Let's go, %n0A%!\K",
 emstr_022:023137,emstr_022,2545,86001881,%N015%%h300%*grrrrrr* *grrrrrr*\K,
-emstr_022:023418,emstr_022,2545,86002162,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_022:023418,emstr_022,2545,86002162,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_022:023451,emstr_022,2545,86002195,%G0%%C7%Fortune Horus Claw gained!\K,
 emstr_022:023499,emstr_022,2545,86002243,"%N000%%l2010000%Okay, let's go back.\K",
 emstr_022:023644,emstr_022,2545,86002388,"%N001%%l2021300%It's just a rumor, but I've heard this story before.\K",
@@ -13037,7 +13037,7 @@ emstr_022:023864,emstr_022,2545,86002608,%N001%%l2020202%There are many people i
 emstr_022:023935,emstr_022,2545,86002679,So I don't think that one amulet will be enough.\K,
 emstr_022:023998,emstr_022,2545,86002742,%N000%%l2011300%...You're right.\K,
 emstr_022:024046,emstr_022,2545,86002790,"%N000%%l2010110%Okay, let's give it a try!\K",
-emstr_022:024265,emstr_022,2545,86003009,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_022:024265,emstr_022,2545,86003009,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_022:024298,emstr_022,2545,86003042,%G0%%C7%Fortune Horus Claws increased to 20!\K,
 emstr_022:024360,emstr_022,2545,86003104,"%N001%%l2020005%Great job, %n0A%!\K",
 emstr_022:024396,emstr_022,2545,86003140,"%N000%%l2010105%Okay, let's go deliver them!\K",
@@ -14012,49 +14012,49 @@ emstr_029:004101,emstr_029,2443,83424685,"What I'd expect from you guys, %n4A%.\
 emstr_029:004141,emstr_029,2443,83424725,"%N010%%h300%Okay, I'll give you a present this time too.\K",
 emstr_029:004311,emstr_029,2443,83424895,"%N010%%h300%I used two-tenths of my power this time, and you beat me.",
 emstr_029:004381,emstr_029,2443,83424965,Here you are.\K,
-emstr_029:004436,emstr_029,2443,83425020,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_029:004436,emstr_029,2443,83425020,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_029:004469,emstr_029,2443,83425053,%G0%%C7%Hero-Stamp Consolation Medal received!\K,
 emstr_029:004518,emstr_029,2443,83425102,"%N010%%h300%When you own that, it has the effect of increasing the chance of",
 emstr_029:004595,emstr_029,2443,83425179,enemies dropping armor with high strength and special effect value.,
 emstr_029:004677,emstr_029,2443,83425261,%N010%%h300%Make good use of it.%J('003973)%\K,
-emstr_029:004775,emstr_029,2443,83425359,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_029:004775,emstr_029,2443,83425359,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_029:004808,emstr_029,2443,83425392,%G0%%Y1%Magistone x50 received!%J('003973)%\K,
-emstr_029:004882,emstr_029,2443,83425466,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_029:004882,emstr_029,2443,83425466,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_029:004915,emstr_029,2443,83425499,%G0%%Y1%Magistone x100 received!%J('003973)%\K,
 emstr_029:004972,emstr_029,2443,83425556,"%N010%%h300%I used four-tenths of my power this time, and you beat me.",
 emstr_029:005043,emstr_029,2443,83425627,Here you are.\K,
-emstr_029:005098,emstr_029,2443,83425682,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_029:005098,emstr_029,2443,83425682,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_029:005131,emstr_029,2443,83425715,%G0%%C7%Hero-Stamp Bronze Medal received!\K,
 emstr_029:005175,emstr_029,2443,83425759,"%N010%%h300%When you own that, it has the effect of increasing the chance of",
 emstr_029:005252,emstr_029,2443,83425836,enemies dropping weapons with high strength and special effect value.,
 emstr_029:005336,emstr_029,2443,83425920,%N010%%h300%Make good use of it.%J('003973)%\K,
-emstr_029:005435,emstr_029,2443,83426019,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_029:005435,emstr_029,2443,83426019,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_029:005468,emstr_029,2443,83426052,%G0%%Y1%Magistone x100 received!%J('003973)%\K,
-emstr_029:005543,emstr_029,2443,83426127,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_029:005543,emstr_029,2443,83426127,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_029:005576,emstr_029,2443,83426160,%G0%%Y1%Magistone x200 received!%J('003973)%\K,
 emstr_029:005633,emstr_029,2443,83426217,"%N010%%h300%I used seven-tenths of my power this time, and you beat me.",
 emstr_029:005705,emstr_029,2443,83426289,Here you are.\K,
-emstr_029:005760,emstr_029,2443,83426344,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_029:005760,emstr_029,2443,83426344,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_029:005793,emstr_029,2443,83426377,%G0%%C7%Hero-Stamp Silver Medal received!\K,
 emstr_029:005837,emstr_029,2443,83426421,"%N010%%h300%When you own that, it has the effect of quadrupling the number of",
 emstr_029:005915,emstr_029,2443,83426499,Magistones that can be obtained from Daily Missions.,
 emstr_029:005982,emstr_029,2443,83426566,%N010%%h300%Make good use of it.%J('003973)%\K,
-emstr_029:006081,emstr_029,2443,83426665,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_029:006081,emstr_029,2443,83426665,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_029:006114,emstr_029,2443,83426698,%G0%%Y1%Magistone x150 received!%J('003973)%\K,
-emstr_029:006189,emstr_029,2443,83426773,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_029:006189,emstr_029,2443,83426773,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_029:006222,emstr_029,2443,83426806,%G0%%Y1%Magistone x300 received!%J('003973)%\K,
 emstr_029:006279,emstr_029,2443,83426863,"%N010%%h300%I used all of my power this time, and you beat me.",
 emstr_029:006342,emstr_029,2443,83426926,Here you are.\K,
-emstr_029:006397,emstr_029,2443,83426981,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_029:006397,emstr_029,2443,83426981,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_029:006430,emstr_029,2443,83427014,%G0%%C7%Hero-Stamp Gold Medal received!\K,
 emstr_029:006496,emstr_029,2443,83427080,"%N010%%h300%When you own that, it has the effect of increasing the number of",
 emstr_029:006573,emstr_029,2443,83427157,Magistones that can be obtained after the end of battle to 10.,
 emstr_029:006661,emstr_029,2443,83427245,"%N010%%h300%When you own that, it has the effect of increasing the number of",
 emstr_029:006738,emstr_029,2443,83427322,Magistones that can be obtained after the end of battle to 100.,
 emstr_029:006826,emstr_029,2443,83427410,%N010%%h300%Make good use of it.%J('003973)%\K,
-emstr_029:006925,emstr_029,2443,83427509,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_029:006925,emstr_029,2443,83427509,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_029:006958,emstr_029,2443,83427542,%G0%%Y1%Magistone x300 received!%J('003973)%\K,
-emstr_029:007033,emstr_029,2443,83427617,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+emstr_029:007033,emstr_029,2443,83427617,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 emstr_029:007066,emstr_029,2443,83427650,%G0%%Y1%Magistone x600 received!%J('003973)%\K,
 emstr_029:007123,emstr_029,2443,83427707,%N010%%h300%I still have other presents.\K,
 emstr_029:007166,emstr_029,2443,83427750,%N010%%h300%The difficulty level... Is that what it's called?,
@@ -14625,7 +14625,7 @@ mstr_002:061816,mstr_002,2264,78974700,"%j(HDE=4,  5:'010fbd)%\K",
 mstr_002:065029,mstr_002,2264,78977913,"%j(HDE=3, 65:'011cba)%\K",
 mstr_002:072911,mstr_002,2264,78985795,%U(188)%%N999%%G0%%h300%%c(SH_MSG=1)%\P  \P,%U(188)%%N999%%G0%%h300%%c(SH_MSG=1)%\P  \P
 mstr_002:073018,mstr_002,2264,78985902,%G0%%h300%%c(SH_MSG=1)%\P  \P,%G0%%h300%%c(SH_MSG=1)%\P  \P
-mstr_003:111250,mstr_003,2575,86522550,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+mstr_003:111250,mstr_003,2575,86522550,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 mstr_003:111499,mstr_003,2575,86522799,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
 mstr_003:123342,mstr_003,2575,86534642,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
 mstr_003:123449,mstr_003,2575,86534749,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
@@ -14717,17 +14717,17 @@ mstr_003:307482,mstr_003,2575,86718782,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c
 mstr_003:307845,mstr_003,2575,86719145,"%j(HEQ=90, 3:'04dd99)%\K",
 mstr_003:307870,mstr_003,2575,86719170,"%j(HEQ=90, 8:'04de32)%\K",
 mstr_003:307895,mstr_003,2575,86719195,"%j(HEQ=90, 9:'04ecc9)%\K",
-mstr_003:309179,mstr_003,2575,86720479,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+mstr_003:309179,mstr_003,2575,86720479,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 mstr_003:310010,mstr_003,2575,86721310,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-mstr_003:316366,mstr_003,2575,86727666,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+mstr_003:316366,mstr_003,2575,86727666,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 mstr_003:325869,mstr_003,2575,86737169,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-mstr_003:327800,mstr_003,2575,86739100,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+mstr_003:327800,mstr_003,2575,86739100,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 mstr_003:333307,mstr_003,2575,86744607,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
 mstr_003:334124,mstr_003,2575,86745424,%M201%%N999%%h300%%G0%%c(MSG_UP=1)% ,
 mstr_003:336668,mstr_003,2575,86747968,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
 mstr_003:339627,mstr_003,2575,86750927,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-mstr_003:351280,mstr_003,2575,86762580,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_003:351410,mstr_003,2575,86762710,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+mstr_003:351280,mstr_003,2575,86762580,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_003:351410,mstr_003,2575,86762710,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 mstr_003:352906,mstr_003,2575,86764206,%U(188)%%N999%%G0%%h300%%c(SH_MSG=1)%\P  \P,%U(188)%%N999%%G0%%h300%%c(SH_MSG=1)%\P  \P
 mstr_003:353013,mstr_003,2575,86764313,%G0%%h300%%c(SH_MSG=1)%\P  \P,%G0%%h300%%c(SH_MSG=1)%\P  \P
 mstr_004:047392,mstr_004,2453,83767668,"%j(HDE=4,  5:'00d7df)%\K",
@@ -14773,13 +14773,13 @@ mstr_004:073492,mstr_004,2453,83793768,"%j(HDE=5,  5:'013ec0)%\K",
 mstr_004:074422,mstr_004,2453,83794698,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
 mstr_004:087882,mstr_004,2453,83808158,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
 mstr_004:089240,mstr_004,2453,83809516,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-mstr_004:091288,mstr_004,2453,83811564,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+mstr_004:091288,mstr_004,2453,83811564,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 mstr_004:092377,mstr_004,2453,83812653,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-mstr_004:093106,mstr_004,2453,83813382,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+mstr_004:093106,mstr_004,2453,83813382,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 mstr_004:093826,mstr_004,2453,83814102,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-mstr_004:109128,mstr_004,2453,83829404,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_004:120667,mstr_004,2453,83840943,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_004:120797,mstr_004,2453,83841073,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+mstr_004:109128,mstr_004,2453,83829404,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_004:120667,mstr_004,2453,83840943,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_004:120797,mstr_004,2453,83841073,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 mstr_004:122283,mstr_004,2453,83842559,%U(188)%%N999%%G0%%h300%%c(SH_MSG=1)%\P  \P,%U(188)%%N999%%G0%%h300%%c(SH_MSG=1)%\P  \P
 mstr_004:122390,mstr_004,2453,83842666,%G0%%h300%%c(SH_MSG=1)%\P  \P,%G0%%h300%%c(SH_MSG=1)%\P  \P
 mstr_005:013066,mstr_005,2613,87621134,"%T(180,240,1,0,1,60,320)%Ryuji Takumi\K",
@@ -14851,7 +14851,7 @@ mstr_006:028522,mstr_006,2374,81764398,"%j(HDE=5,  5:'008df9)%\K",
 mstr_006:035656,mstr_006,2374,81771532,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
 mstr_006:037565,mstr_006,2374,81773441,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
 mstr_006:038902,mstr_006,2374,81774778,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-mstr_006:039332,mstr_006,2374,81775208,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+mstr_006:039332,mstr_006,2374,81775208,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 mstr_006:041477,mstr_006,2374,81777353,%U(188)%%N999%%G0%%h300%%c(SH_MSG=1)%\P  \P,%U(188)%%N999%%G0%%h300%%c(SH_MSG=1)%\P  \P
 mstr_006:041584,mstr_006,2374,81777460,%G0%%h300%%c(SH_MSG=1)%\P  \P,%G0%%h300%%c(SH_MSG=1)%\P  \P
 mstr_007:012961,mstr_007,2570,86290725,"%j(HDE=5,  5:'0050db)%\K",
@@ -14881,42 +14881,42 @@ mstr_010:006746,mstr_010,2440,83331198,%c(MSG_UP=1)% ,%c(MSG_UP=1)%
 mstr_010:023250,mstr_010,2440,83347702,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
 mstr_010:033691,mstr_010,2440,83358143,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
 mstr_010:050507,mstr_010,2440,83374959,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-mstr_010:054901,mstr_010,2440,83379353,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_010:055827,mstr_010,2440,83380279,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_010:056754,mstr_010,2440,83381206,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+mstr_010:054901,mstr_010,2440,83379353,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_010:055827,mstr_010,2440,83380279,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_010:056754,mstr_010,2440,83381206,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 mstr_010:059560,mstr_010,2440,83384012,%N999%%h300%%G0%%c(MSG_UP=1)% ,
 mstr_011:010700,mstr_011,2337,80572544,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
 mstr_011:019285,mstr_011,2337,80581129,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
 mstr_012:002772,mstr_012,2259,78690952,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
 mstr_012:045678,mstr_012,2259,78733858,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-mstr_013:028168,mstr_013,2528,85683852,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+mstr_013:028168,mstr_013,2528,85683852,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 mstr_014:040992,mstr_014,2433,83274484,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
 mstr_014:041484,mstr_014,2433,83274976,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
 mstr_014:043294,mstr_014,2433,83276786,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-mstr_015:026588,mstr_015,2479,84373520,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+mstr_015:026588,mstr_015,2479,84373520,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 mstr_015:027867,mstr_015,2479,84374799,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
 mstr_015:028128,mstr_015,2479,84375060,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
 mstr_015:029683,mstr_015,2479,84376615,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
 mstr_016:038031,mstr_016,2271,79190595,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
 mstr_018:006972,mstr_018,2206,77361392,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-mstr_021:031717,mstr_021,2524,85521065,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_022:022625,mstr_022,2421,83063189,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_022:023446,mstr_022,2421,83064010,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+mstr_021:031717,mstr_021,2524,85521065,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_022:022625,mstr_022,2421,83063189,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_022:023446,mstr_022,2421,83064010,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 mstr_024:004795,mstr_024,2427,83156799,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
 mstr_025:015069,mstr_025,2553,86067521,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
 mstr_025:015811,mstr_025,2553,86068263,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-mstr_029:004372,mstr_029,2555,86095096,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_029:004672,mstr_029,2555,86095396,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_029:004782,mstr_029,2555,86095506,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_029:004991,mstr_029,2555,86095715,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_029:005290,mstr_029,2555,86096014,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_029:005402,mstr_029,2555,86096126,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_029:005611,mstr_029,2555,86096335,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_029:005898,mstr_029,2555,86096622,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_029:006010,mstr_029,2555,86096734,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_029:006219,mstr_029,2555,86096943,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_029:006651,mstr_029,2555,86097375,%M201%%N999%%h300%%c(MSG_UP=1)% ,
-mstr_029:006763,mstr_029,2555,86097487,%M201%%N999%%h300%%c(MSG_UP=1)% ,
+mstr_029:004372,mstr_029,2555,86095096,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_029:004672,mstr_029,2555,86095396,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_029:004782,mstr_029,2555,86095506,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_029:004991,mstr_029,2555,86095715,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_029:005290,mstr_029,2555,86096014,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_029:005402,mstr_029,2555,86096126,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_029:005611,mstr_029,2555,86096335,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_029:005898,mstr_029,2555,86096622,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_029:006010,mstr_029,2555,86096734,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_029:006219,mstr_029,2555,86096943,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_029:006651,mstr_029,2555,86097375,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
+mstr_029:006763,mstr_029,2555,86097487,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
 mstr_029:008298,mstr_029,2555,86099022,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
 mstr_030:028476,mstr_030,2192,77153648,%M110%%N999%%h300%%c(MSG_UP=1)% ,
 mstr_030:036791,mstr_030,2192,77161963,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
