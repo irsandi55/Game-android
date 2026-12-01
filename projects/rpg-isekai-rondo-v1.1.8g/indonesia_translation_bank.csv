@@ -1723,108 +1723,108 @@ emstr_003:091101,emstr_003,2209,77500581,"As a special case, I'll let you guys p
 emstr_003:091156,emstr_003,2209,77500636,%N007%%l2070001%I overwrote the previous entrance with the gate for the Path to ,%N007%%l2070001%Aku mengganti pintu masuk sebelumnya dengan gerbang menuju Jalan ke 
 emstr_003:091237,emstr_003,2209,77500717,"the Deity's Realm, so when you go there, I'll use my power to fly ","Wilayah Sang Dewa, jadi saat kalian ke sana, aku akan menggunakan kekuatanku untuk menerbangkan "
 emstr_003:091304,emstr_003,2209,77500784,you there.\K,kalian ke sana.\K
-emstr_003:091317,emstr_003,2209,77500797,"%N007%%l2070501%Okay, see you!\K",
-emstr_003:091408,emstr_003,2209,77500888,%N000%%l2010402%Hey! Sero!\K,
-emstr_003:091461,emstr_003,2209,77500941,%N000%%l2010706%He's such a selfish guy.\K,
-emstr_003:091591,emstr_003,2209,77501071,%N003%%l2040501%But it sounds fun!\K,
-emstr_003:091644,emstr_003,2209,77501124,%N002%%l2030001%We don't have any special plans.,
-emstr_003:091693,emstr_003,2209,77501173,How about we go see those new levels?\K,
-emstr_003:091808,emstr_003,2209,77501288,%N000%%l2010301%Yeah... I guess so.\K,
-emstr_003:091846,emstr_003,2209,77501326,%N001%%l2020201%So let's set off.,
-emstr_003:091880,emstr_003,2209,77501360,To the new levels!\K,
-emstr_003:092059,emstr_003,2209,77501539,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(495,2)%%F(496,1)%\E",
-emstr_003:092226,emstr_003,2209,77501706,%N048%%h300%Do you have some business with the Lord?\K,
-emstr_003:092281,emstr_003,2209,77501761,The Lord is recuperating.,
-emstr_003:092307,emstr_003,2209,77501787,His granddaughter is at the Guild. You should pay a visit there.\K,
-emstr_003:092497,emstr_003,2209,77501977,"%N076%%h300%Right now, I'm working and it's messy.",
-emstr_003:092548,emstr_003,2209,77502028,I can't let you inside.\K,
-emstr_003:092574,emstr_003,2209,77502054,"%N076%%h300%Once I've finished making the furniture, I can hand it over.",
-emstr_003:092647,emstr_003,2209,77502127,Wait to enjoy the inside until then.\K,
-emstr_003:092889,emstr_003,2209,77502369,"%N000%%l2010204%Okay, here goes...\K",
-emstr_003:092982,emstr_003,2209,77502462,%N000%%l2010803%'Another Self'... 'Soul Companion'.\K,
-emstr_003:093817,emstr_003,2209,77503297,%N000%%l2011501%*hehehe* Work until you die!\K,
-emstr_003:093916,emstr_003,2209,77503396,"%N001%%l2021501%Follow me, and I'll give you half the world!\K",
-emstr_003:094086,emstr_003,2209,77503566,%N005%%l2050402%How did Demons with 'Bad' status get here...?\K,
-emstr_003:094201,emstr_003,2209,77503681,"%N005%%l2050202%Yeah, we'll do what we planned!\K",
-emstr_003:094404,emstr_003,2209,77503884,%N012%%h300%Walking into the sanctuary of %n0A% and me with your dirty feet...,
-emstr_003:094483,emstr_003,2209,77503963,You'll regret that in your next life!,
-emstr_003:094521,emstr_003,2209,77504001,'Forcibly Locked Room'!\K,
-emstr_003:094657,emstr_003,2209,77504137,%N005%%l2050202%'Realm of Traps'!,
-emstr_003:094691,emstr_003,2209,77504171,All traps activated!\K,
-emstr_003:096426,emstr_003,2209,77505906,"%N000%%l2010204%Okay, here goes...\K",
-emstr_003:096480,emstr_003,2209,77505960,%N001%%l2020402%Please wait.\K,
-emstr_003:096541,emstr_003,2209,77506021,"%N001%%l2020200%Angriff will do anything for you, %n0A%.",
-emstr_003:096598,emstr_003,2209,77506078,"If he learns that a villain invaded the town while you were away,",
-emstr_003:096664,emstr_003,2209,77506144,there's no telling what he might do.\K,
-emstr_003:096703,emstr_003,2209,77506183,%N001%%l2020003%How about explaining the situation to Angriff?,
-emstr_003:096766,emstr_003,2209,77506246,"If we want proof of the effect, Froot alone is enough.\K",
-emstr_003:096863,emstr_003,2209,77506343,%N999%%l2011306%%G0%\P Try with Angriff and Froot (To Accident Insurance 20)\P,
-emstr_003:096942,emstr_003,2209,77506422,%G0%\P Try Just with Froot \P\M2\U,
-emstr_003:096984,emstr_003,2209,77506464,"%N000%%l2010500%Ah, it should be okay.\K",
-emstr_003:097025,emstr_003,2209,77506505,%N000%%l2010800%'Another Self'... 'Soul Companion'!%J('018916)%\K,
-emstr_003:097115,emstr_003,2209,77506595,"%N000%%l2010000%Yeah, that's right.",
-emstr_003:097151,emstr_003,2209,77506631,I'll tell him.\K,
-emstr_003:097508,emstr_003,2209,77506988,Did you call me?\K,
-emstr_003:097527,emstr_003,2209,77507007,%N000%%l2010003%Yeah. Actually...\K,
-emstr_003:097613,emstr_003,2209,77507093,%N000%%l2010001%...And that's about it.\K,
-emstr_003:097691,emstr_003,2209,77507171,%N012%%h300%Froot has mastered the Passive 'Realm of Traps'.,
-emstr_003:097752,emstr_003,2209,77507232,She'll use it if an emergency occurs in the Guild.,
-emstr_003:097803,emstr_003,2209,77507283,"If caught off guard, even you'll be seriously injured, %n0A%.\K",
-emstr_003:097867,emstr_003,2209,77507347,"%N000%%l2011101%Oh, oh... I was right to call you.\K",
-emstr_003:097936,emstr_003,2209,77507416,%N012%%h300%I'll be sure to stop her before she uses the Passive.,
-emstr_003:098002,emstr_003,2209,77507482,So don't worry. Do your experiment.\K,
-emstr_003:098040,emstr_003,2209,77507520,%N000%%l2010501%Thank you. Please do your best.\K,
-emstr_003:098152,emstr_003,2209,77507632,"%N000%%l2010002%Okay, let's get started.\K",
+emstr_003:091317,emstr_003,2209,77500797,"%N007%%l2070501%Okay, see you!\K","%N007%%l2070501%Baik, sampai jumpa!\K"
+emstr_003:091408,emstr_003,2209,77500888,%N000%%l2010402%Hey! Sero!\K,%N000%%l2010402%Hei! Sero!\K
+emstr_003:091461,emstr_003,2209,77500941,%N000%%l2010706%He's such a selfish guy.\K,%N000%%l2010706%Dia benar-benar egois.\K
+emstr_003:091591,emstr_003,2209,77501071,%N003%%l2040501%But it sounds fun!\K,%N003%%l2040501%Tapi kedengarannya menyenangkan!\K
+emstr_003:091644,emstr_003,2209,77501124,%N002%%l2030001%We don't have any special plans.,%N002%%l2030001%Kita tidak punya rencana khusus.
+emstr_003:091693,emstr_003,2209,77501173,How about we go see those new levels?\K,Bagaimana kalau kita melihat lantai-lantai baru itu?\K
+emstr_003:091808,emstr_003,2209,77501288,%N000%%l2010301%Yeah... I guess so.\K,%N000%%l2010301%Ya... kurasa begitu.\K
+emstr_003:091846,emstr_003,2209,77501326,%N001%%l2020201%So let's set off.,"%N001%%l2020201%Kalau begitu, ayo berangkat."
+emstr_003:091880,emstr_003,2209,77501360,To the new levels!\K,Menuju lantai-lantai baru!\K
+emstr_003:092059,emstr_003,2209,77501539,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(495,2)%%F(496,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(495,2)%%F(496,1)%\E"
+emstr_003:092226,emstr_003,2209,77501706,%N048%%h300%Do you have some business with the Lord?\K,%N048%%h300%Ada keperluan dengan Lord?\K
+emstr_003:092281,emstr_003,2209,77501761,The Lord is recuperating.,Saat ini Lord sedang memulihkan diri.
+emstr_003:092307,emstr_003,2209,77501787,His granddaughter is at the Guild. You should pay a visit there.\K,Cucunya berada di Guild. Sebaiknya kalian berkunjung ke sana.\K
+emstr_003:092497,emstr_003,2209,77501977,"%N076%%h300%Right now, I'm working and it's messy.",%N076%%h300%Sekarang aku sedang bekerja dan tempat ini berantakan.
+emstr_003:092548,emstr_003,2209,77502028,I can't let you inside.\K,Aku tidak bisa membiarkan kalian masuk.\K
+emstr_003:092574,emstr_003,2209,77502054,"%N076%%h300%Once I've finished making the furniture, I can hand it over.","%N076%%h300%Setelah selesai membuat perabotnya, aku bisa menyerahkannya."
+emstr_003:092647,emstr_003,2209,77502127,Wait to enjoy the inside until then.\K,"Sampai saat itu, bersabarlah untuk melihat bagian dalamnya.\K"
+emstr_003:092889,emstr_003,2209,77502369,"%N000%%l2010204%Okay, here goes...\K","%N000%%l2010204%Baiklah, ini dia...\K"
+emstr_003:092982,emstr_003,2209,77502462,%N000%%l2010803%'Another Self'... 'Soul Companion'.\K,"%N000%%l2010803%""Diri yang Lain""... ""Pendamping Jiwa"".\K"
+emstr_003:093817,emstr_003,2209,77503297,%N000%%l2011501%*hehehe* Work until you die!\K,%N000%%l2011501%*hehehe* Bekerjalah sampai mati!\K
+emstr_003:093916,emstr_003,2209,77503396,"%N001%%l2021501%Follow me, and I'll give you half the world!\K","%N001%%l2021501%Ikutlah denganku, dan separuh dunia akan kuberikan kepadamu!\K"
+emstr_003:094086,emstr_003,2209,77503566,%N005%%l2050402%How did Demons with 'Bad' status get here...?\K,"%N005%%l2050402%Bagaimana bisa para Iblis berstatus ""Buruk"" sampai ke sini...?\K"
+emstr_003:094201,emstr_003,2209,77503681,"%N005%%l2050202%Yeah, we'll do what we planned!\K","%N005%%l2050202%Ya, kita akan melakukan sesuai rencana!\K"
+emstr_003:094404,emstr_003,2209,77503884,%N012%%h300%Walking into the sanctuary of %n0A% and me with your dirty feet...,%N012%%h300%Berani-beraninya kalian menginjak tempat suci milikku dan %n0A% dengan kaki kotor...
+emstr_003:094483,emstr_003,2209,77503963,You'll regret that in your next life!,Kalian akan menyesalinya di kehidupan berikutnya!
+emstr_003:094521,emstr_003,2209,77504001,'Forcibly Locked Room'!\K,"""Ruang Terkunci Paksa""!\K"
+emstr_003:094657,emstr_003,2209,77504137,%N005%%l2050202%'Realm of Traps'!,"%N005%%l2050202%""Wilayah Perangkap""!"
+emstr_003:094691,emstr_003,2209,77504171,All traps activated!\K,Semua perangkap diaktifkan!\K
+emstr_003:096426,emstr_003,2209,77505906,"%N000%%l2010204%Okay, here goes...\K","%N000%%l2010204%Baiklah, ini dia...\K"
+emstr_003:096480,emstr_003,2209,77505960,%N001%%l2020402%Please wait.\K,%N001%%l2020402%Tunggu sebentar.\K
+emstr_003:096541,emstr_003,2209,77506021,"%N001%%l2020200%Angriff will do anything for you, %n0A%.",%N001%%l2020200%Angriff akan melakukan apa pun demi %n0A%.
+emstr_003:096598,emstr_003,2209,77506078,"If he learns that a villain invaded the town while you were away,","Jika dia tahu ada penjahat yang menyusup ke kota saat kamu pergi,"
+emstr_003:096664,emstr_003,2209,77506144,there's no telling what he might do.\K,kita tidak tahu apa yang mungkin dilakukannya.\K
+emstr_003:096703,emstr_003,2209,77506183,%N001%%l2020003%How about explaining the situation to Angriff?,%N001%%l2020003%Bagaimana kalau kita menjelaskan situasinya kepada Angriff?
+emstr_003:096766,emstr_003,2209,77506246,"If we want proof of the effect, Froot alone is enough.\K","Kalau kita ingin membuktikan efeknya, Froot saja sudah cukup.\K"
+emstr_003:096863,emstr_003,2209,77506343,%N999%%l2011306%%G0%\P Try with Angriff and Froot (To Accident Insurance 20)\P,%N999%%l2011306%%G0%\P Coba bersama Angriff dan Froot (Asuransi Kecelakaan 20)\P
+emstr_003:096942,emstr_003,2209,77506422,%G0%\P Try Just with Froot \P\M2\U,%G0%\P Coba hanya bersama Froot \P\M2\U
+emstr_003:096984,emstr_003,2209,77506464,"%N000%%l2010500%Ah, it should be okay.\K","%N000%%l2010500%Ah, sepertinya tidak masalah.\K"
+emstr_003:097025,emstr_003,2209,77506505,%N000%%l2010800%'Another Self'... 'Soul Companion'!%J('018916)%\K,"%N000%%l2010800%""Diri yang Lain""... ""Pendamping Jiwa""!%J('018916)%\K"
+emstr_003:097115,emstr_003,2209,77506595,"%N000%%l2010000%Yeah, that's right.","%N000%%l2010000%Ya, benar."
+emstr_003:097151,emstr_003,2209,77506631,I'll tell him.\K,Akan kusampaikan kepadanya.\K
+emstr_003:097508,emstr_003,2209,77506988,Did you call me?\K,Apa kamu memanggilku?\K
+emstr_003:097527,emstr_003,2209,77507007,%N000%%l2010003%Yeah. Actually...\K,%N000%%l2010003%Ya. Sebenarnya...\K
+emstr_003:097613,emstr_003,2209,77507093,%N000%%l2010001%...And that's about it.\K,%N000%%l2010001%...Begitulah ceritanya.\K
+emstr_003:097691,emstr_003,2209,77507171,%N012%%h300%Froot has mastered the Passive 'Realm of Traps'.,"%N012%%h300%Froot telah menguasai skill Pasif ""Wilayah Perangkap""."
+emstr_003:097752,emstr_003,2209,77507232,She'll use it if an emergency occurs in the Guild.,Dia akan menggunakannya jika terjadi keadaan darurat di Guild.
+emstr_003:097803,emstr_003,2209,77507283,"If caught off guard, even you'll be seriously injured, %n0A%.\K","Jika lengah, bahkan kamu bisa terluka parah, %n0A%.\K"
+emstr_003:097867,emstr_003,2209,77507347,"%N000%%l2011101%Oh, oh... I was right to call you.\K","%N000%%l2011101%Oh, oh... Ternyata benar aku memanggilmu.\K"
+emstr_003:097936,emstr_003,2209,77507416,%N012%%h300%I'll be sure to stop her before she uses the Passive.,%N012%%h300%Aku pasti akan menghentikannya sebelum dia menggunakan skill Pasif itu.
+emstr_003:098002,emstr_003,2209,77507482,So don't worry. Do your experiment.\K,Jadi jangan khawatir. Lanjutkan percobaanmu.\K
+emstr_003:098040,emstr_003,2209,77507520,%N000%%l2010501%Thank you. Please do your best.\K,%N000%%l2010501%Terima kasih. Tolong lakukan yang terbaik.\K
+emstr_003:098152,emstr_003,2209,77507632,"%N000%%l2010002%Okay, let's get started.\K","%N000%%l2010002%Baiklah, mari kita mulai.\K"
 emstr_003:098251,emstr_003,2209,77507731,%N000%%l2010602%'Another Self'... 'Soul Companion'!\K,%N000%%l2010602%“Diri Lain”... “Pendamping Jiwa”!\K
-emstr_003:099038,emstr_003,2209,77508518,%M001%%N000%%l2011501%*hehehe* Work until you die!\K,
-emstr_003:099091,emstr_003,2209,77508571,%N001%%l2021501%Follow me and I'll give you half the world!\K,
-emstr_003:099153,emstr_003,2209,77508633,%M122%%N005%%l2050404%How did Demons with 'Bad' status get this far?\K,
-emstr_003:099224,emstr_003,2209,77508704,%N005%%l2050202%Realm of...\K,
-emstr_003:099318,emstr_003,2209,77508798,%N005%%l2050210%Why did you stop me?\K,
-emstr_003:099423,emstr_003,2209,77508903,%N000%%l2011701%For that reason.,
-emstr_003:099456,emstr_003,2209,77508936,We were able to confirm the effect fully.\K,
-emstr_003:099516,emstr_003,2209,77508996,"%N012%%h300%It was perfect! As I expected of you, %n0A%!\K",
-emstr_003:099595,emstr_003,2209,77509075,%N005%%l2050402%...Ah!,
-emstr_003:099618,emstr_003,2209,77509098,Was that 'Another Self' and 'Soul Companion'?\K,
-emstr_003:099666,emstr_003,2209,77509146,%N005%%l2050304%The moral status I saw with my Appraising Passive was 'Bad' too.,
-emstr_003:099747,emstr_003,2209,77509227,They're scary Passives...\K,
-emstr_003:099775,emstr_003,2209,77509255,"%N000%%l2010006%Yeah. If you used them incorrectly, you could commit as many crimes ",
-emstr_003:099860,emstr_003,2209,77509340,as you wanted.\K,
-emstr_003:099877,emstr_003,2209,77509357,"%N005%%l2050500%*hehehe* You guys wouldn't do that, though.\K",
-emstr_003:099939,emstr_003,2209,77509419,%N005%%l2050301%But now you can infiltrate the town of the Demons.,
-emstr_003:100006,emstr_003,2209,77509486,Take care when heading there.\K,
-emstr_003:100038,emstr_003,2209,77509518,"%N012%%h300%If you feel that you're in danger, turn back immediately.\K",
-emstr_003:100110,emstr_003,2209,77509590,"%N000%%l2010001%Yeah. Okay, we'll be off.\K",
-emstr_003:100154,emstr_003,2209,77509634,%N003%%l2040001%So let's go and ask the carriage driver!\K,
-emstr_003:100400,emstr_003,2209,77509880,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(448,2)%%F(449,1)%\E",
-emstr_003:100642,emstr_003,2209,77510122,%N055%%l2051401%Welcome to the Mujika Territory Guild! *jump*\K,
-emstr_003:100761,emstr_003,2209,77510241,"%N000%%l2010403%Hey, hey... Are there beast people in this world?\K",
-emstr_003:100858,emstr_003,2209,77510338,"%N001%%l2020003%No, just Humans and Demons.",
-emstr_003:100902,emstr_003,2209,77510382,Which means...\K,
-emstr_003:100937,emstr_003,2209,77510417,%N001%%l2020205%It must be a curse.\K,
-emstr_003:100989,emstr_003,2209,77510469,%N055%%l2050202%Why do you seem a little happy? *jump*\K,
-emstr_003:101046,emstr_003,2209,77510526,%N055%%l2051401%This is just a costume!,
-emstr_003:101086,emstr_003,2209,77510566,They're just fake ears! *jump*\K,
-emstr_003:101175,emstr_003,2209,77510655,"%N055%%l2050401%Anyway, more importantly!",
-emstr_003:101217,emstr_003,2209,77510697,"Are you wanting to become members of the Guild, perhaps? *jump*\K",
-emstr_003:101283,emstr_003,2209,77510763,%N000%%l2010300%I did intend to... But I'm gonna think about it.\K,
-emstr_003:101451,emstr_003,2209,77510931,"%N055%%l2050501%Actually, I have an Appraising Passive!",
-emstr_003:101507,emstr_003,2209,77510987,"If you join now, I will appraise you for a special price for the next",
-emstr_003:101577,emstr_003,2209,77511057,"year, and once only for free!\K",
-emstr_003:101631,emstr_003,2209,77511111,%N000%%l2010404%What's an Appraising Passive?\K,
-emstr_003:101695,emstr_003,2209,77511175,"%N001%%l2020000%It's a high-level Passive that can identify others' Passives, and allows",
-emstr_003:101784,emstr_003,2209,77511264,them to be learnt.\K,
-emstr_003:101805,emstr_003,2209,77511285,"%N001%%l2020003%To learn Passives it's necessary to appraise them, but since there",
-emstr_003:101888,emstr_003,2209,77511368,"are few people who can appraise, payment of money is customary.\K",
-emstr_003:101954,emstr_003,2209,77511434,"%N000%%l2010300%So that stone monument was an exception then, was it.",
-emstr_003:102024,emstr_003,2209,77511504,It seems I can do something like that with 'Absolute Almighty'.,
-emstr_003:102088,emstr_003,2209,77511568,So I don't really need her offer.\K,
-emstr_003:102138,emstr_003,2209,77511618,%N055%%l2050410%What the...!\K,
-emstr_003:102183,emstr_003,2209,77511663,"%N055%%l2050401%In... In that case, a house! I'll provide a house for you!\K",
-emstr_003:102279,emstr_003,2209,77511759,%N055%%l2050501%A base for you just one minute's walk from the Guild!,
-emstr_003:102349,emstr_003,2209,77511829,"You're gonna decide right away to become a member, aren't you! ",
-emstr_003:102413,emstr_003,2209,77511893,Aren't you? *jump*\K,
-emstr_003:102434,emstr_003,2209,77511914,%N000%%l2011104%There's something strange about you being that desperate.,
+emstr_003:099038,emstr_003,2209,77508518,%M001%%N000%%l2011501%*hehehe* Work until you die!\K,%M001%%N000%%l2011501%*hehehe* Bekerjalah sampai mati!\K
+emstr_003:099091,emstr_003,2209,77508571,%N001%%l2021501%Follow me and I'll give you half the world!\K,%N001%%l2021501%Ikutlah denganku dan separuh dunia akan kuberikan kepadamu!\K
+emstr_003:099153,emstr_003,2209,77508633,%M122%%N005%%l2050404%How did Demons with 'Bad' status get this far?\K,"%M122%%N005%%l2050404%Bagaimana bisa para Iblis berstatus ""Buruk"" sampai sejauh ini?\K"
+emstr_003:099224,emstr_003,2209,77508704,%N005%%l2050202%Realm of...\K,%N005%%l2050202%Wilayah...\K
+emstr_003:099318,emstr_003,2209,77508798,%N005%%l2050210%Why did you stop me?\K,%N005%%l2050210%Kenapa kamu menghentikanku?\K
+emstr_003:099423,emstr_003,2209,77508903,%N000%%l2011701%For that reason.,%N000%%l2011701%Itulah alasannya.
+emstr_003:099456,emstr_003,2209,77508936,We were able to confirm the effect fully.\K,Kita sudah berhasil memastikan efeknya sepenuhnya.\K
+emstr_003:099516,emstr_003,2209,77508996,"%N012%%h300%It was perfect! As I expected of you, %n0A%!\K","%N012%%h300%Sempurna! Memang sudah kuduga kamu bisa, %n0A%!\K"
+emstr_003:099595,emstr_003,2209,77509075,%N005%%l2050402%...Ah!,%N005%%l2050402%...Ah!
+emstr_003:099618,emstr_003,2209,77509098,Was that 'Another Self' and 'Soul Companion'?\K,"Itu tadi ""Diri yang Lain"" dan ""Pendamping Jiwa""?\K"
+emstr_003:099666,emstr_003,2209,77509146,%N005%%l2050304%The moral status I saw with my Appraising Passive was 'Bad' too.,"%N005%%l2050304%Status moral yang kulihat dengan skill Pasif Penilaian juga ""Buruk""."
+emstr_003:099747,emstr_003,2209,77509227,They're scary Passives...\K,Skill Pasif itu mengerikan...\K
+emstr_003:099775,emstr_003,2209,77509255,"%N000%%l2010006%Yeah. If you used them incorrectly, you could commit as many crimes ","%N000%%l2010006%Ya. Jika digunakan secara keliru, kalian bisa melakukan berbagai kejahatan "
+emstr_003:099860,emstr_003,2209,77509340,as you wanted.\K,sesuka hati.\K
+emstr_003:099877,emstr_003,2209,77509357,"%N005%%l2050500%*hehehe* You guys wouldn't do that, though.\K","%N005%%l2050500%*hehehe* Tapi kalian tidak akan melakukan hal seperti itu, kan?\K"
+emstr_003:099939,emstr_003,2209,77509419,%N005%%l2050301%But now you can infiltrate the town of the Demons.,%N005%%l2050301%Namun sekarang kalian bisa menyusup ke kota para Iblis.
+emstr_003:100006,emstr_003,2209,77509486,Take care when heading there.\K,Berhati-hatilah saat pergi ke sana.\K
+emstr_003:100038,emstr_003,2209,77509518,"%N012%%h300%If you feel that you're in danger, turn back immediately.\K","%N012%%h300%Jika merasa berada dalam bahaya, segera mundur.\K"
+emstr_003:100110,emstr_003,2209,77509590,"%N000%%l2010001%Yeah. Okay, we'll be off.\K","%N000%%l2010001%Ya. Baiklah, kami berangkat.\K"
+emstr_003:100154,emstr_003,2209,77509634,%N003%%l2040001%So let's go and ask the carriage driver!\K,"%N003%%l2040001%Kalau begitu, ayo tanyakan kepada kusir kereta!\K"
+emstr_003:100400,emstr_003,2209,77509880,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(448,2)%%F(449,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(448,2)%%F(449,1)%\E"
+emstr_003:100642,emstr_003,2209,77510122,%N055%%l2051401%Welcome to the Mujika Territory Guild! *jump*\K,%N055%%l2051401%Selamat datang di Guild Wilayah Mujika! *lompat*\K
+emstr_003:100761,emstr_003,2209,77510241,"%N000%%l2010403%Hey, hey... Are there beast people in this world?\K","%N000%%l2010403%Hei, hei... Apa di dunia ini ada manusia binatang?\K"
+emstr_003:100858,emstr_003,2209,77510338,"%N001%%l2020003%No, just Humans and Demons.","%N001%%l2020003%Tidak, hanya Manusia dan Iblis."
+emstr_003:100902,emstr_003,2209,77510382,Which means...\K,Artinya...\K
+emstr_003:100937,emstr_003,2209,77510417,%N001%%l2020205%It must be a curse.\K,%N001%%l2020205%Pasti ini kutukan.\K
+emstr_003:100989,emstr_003,2209,77510469,%N055%%l2050202%Why do you seem a little happy? *jump*\K,%N055%%l2050202%Kenapa kamu terlihat agak senang? *lompat*\K
+emstr_003:101046,emstr_003,2209,77510526,%N055%%l2051401%This is just a costume!,%N055%%l2051401%Ini hanya kostum!
+emstr_003:101086,emstr_003,2209,77510566,They're just fake ears! *jump*\K,Telinganya palsu! *lompat*\K
+emstr_003:101175,emstr_003,2209,77510655,"%N055%%l2050401%Anyway, more importantly!","%N055%%l2050401%Pokoknya, yang lebih penting!"
+emstr_003:101217,emstr_003,2209,77510697,"Are you wanting to become members of the Guild, perhaps? *jump*\K",Apa kalian ingin menjadi anggota Guild? *lompat*\K
+emstr_003:101283,emstr_003,2209,77510763,%N000%%l2010300%I did intend to... But I'm gonna think about it.\K,%N000%%l2010300%Awalnya memang berniat... tapi aku akan memikirkannya lagi.\K
+emstr_003:101451,emstr_003,2209,77510931,"%N055%%l2050501%Actually, I have an Appraising Passive!","%N055%%l2050501%Sebenarnya, aku punya skill Pasif Penilaian!"
+emstr_003:101507,emstr_003,2209,77510987,"If you join now, I will appraise you for a special price for the next","Kalau kalian bergabung sekarang, selama setahun ke depan aku akan menilai kalian dengan"
+emstr_003:101577,emstr_003,2209,77511057,"year, and once only for free!\K","harga khusus, dan sekali ini saja gratis!\K"
+emstr_003:101631,emstr_003,2209,77511111,%N000%%l2010404%What's an Appraising Passive?\K,%N000%%l2010404%Apa itu skill Pasif Penilaian?\K
+emstr_003:101695,emstr_003,2209,77511175,"%N001%%l2020000%It's a high-level Passive that can identify others' Passives, and allows",%N001%%l2020000%Itu skill Pasif tingkat tinggi yang bisa mengenali skill Pasif orang lain dan memungkinkan
+emstr_003:101784,emstr_003,2209,77511264,them to be learnt.\K,mereka mempelajarinya.\K
+emstr_003:101805,emstr_003,2209,77511285,"%N001%%l2020003%To learn Passives it's necessary to appraise them, but since there","%N001%%l2020003%Untuk mempelajari skill Pasif, kita perlu menilainya terlebih dahulu. Namun, karena"
+emstr_003:101888,emstr_003,2209,77511368,"are few people who can appraise, payment of money is customary.\K","hanya sedikit orang yang bisa melakukan penilaian, biasanya jasa mereka dibayar.\K"
+emstr_003:101954,emstr_003,2209,77511434,"%N000%%l2010300%So that stone monument was an exception then, was it.","%N000%%l2010300%Jadi monumen batu itu merupakan pengecualian, begitu."
+emstr_003:102024,emstr_003,2209,77511504,It seems I can do something like that with 'Absolute Almighty'.,"Sepertinya aku bisa melakukan hal serupa dengan ""Kemahakuasaan Mutlak""."
+emstr_003:102088,emstr_003,2209,77511568,So I don't really need her offer.\K,"Jadi, aku tidak terlalu membutuhkan tawarannya.\K"
+emstr_003:102138,emstr_003,2209,77511618,%N055%%l2050410%What the...!\K,%N055%%l2050410%Apa-apaan...!\K
+emstr_003:102183,emstr_003,2209,77511663,"%N055%%l2050401%In... In that case, a house! I'll provide a house for you!\K","%N055%%l2050401%K-kalau begitu, sebuah rumah! Aku akan menyediakan rumah untuk kalian!\K"
+emstr_003:102279,emstr_003,2209,77511759,%N055%%l2050501%A base for you just one minute's walk from the Guild!,"%N055%%l2050501%Markas untuk kalian, hanya satu menit berjalan kaki dari Guild!"
+emstr_003:102349,emstr_003,2209,77511829,"You're gonna decide right away to become a member, aren't you! ","Kalian pasti langsung memutuskan untuk menjadi anggota sekarang, kan! "
+emstr_003:102413,emstr_003,2209,77511893,Aren't you? *jump*\K,"Benar, kan? *lompat*\K"
+emstr_003:102434,emstr_003,2209,77511914,%N000%%l2011104%There's something strange about you being that desperate.,%N000%%l2011104%Ada yang aneh dengan caramu begitu mati-matian.
 emstr_003:102508,emstr_003,2209,77511988,Is there something you're hiding?\K,
 emstr_003:102559,emstr_003,2209,77512039,%N055%%l2051004%Of course not!,
 emstr_003:102590,emstr_003,2209,77512070,I really have a problem!\K,
@@ -3511,7 +3511,7 @@ emstr_003:230840,emstr_003,2209,77640320,%N000%%l2010206%'Overwork' can only be 
 emstr_003:230925,emstr_003,2209,77640405,"%N000%%l2010202%He's gonna change those conditions, and control every living thing",
 emstr_003:231008,emstr_003,2209,77640488,in Facultas.\K,
 emstr_003:231023,emstr_003,2209,77640503,%N000%%l2010206%That's the plan of the Overlord. The Circle Project.\K,
-emstr_003:231108,emstr_003,2209,77640588,%N001%%l2020402%Please wait.\K,
+emstr_003:231108,emstr_003,2209,77640588,%N001%%l2020402%Please wait.\K,%N001%%l2020402%Tunggu sebentar.\K
 emstr_003:231139,emstr_003,2209,77640619,"%N001%%l2020003%It's true that by combining Passives, it's possible to extract more",
 emstr_003:231223,emstr_003,2209,77640703,power than they originally possess.\K,
 emstr_003:231261,emstr_003,2209,77640741,%N001%%l2020202%But to change the trigger conditions...,
@@ -3620,8 +3620,8 @@ emstr_003:239831,emstr_003,2209,77649311,"%j(HDE=4, 35:'03cb5c)%\K",
 emstr_003:239856,emstr_003,2209,77649336,"%j(HDE=4,  5:'03cad4)%\K",
 emstr_003:239906,emstr_003,2209,77649386,"%j(HDE=3,  5:'03c9ed)%\K",
 emstr_003:239981,emstr_003,2209,77649461,"%j(HDE=2, 40:'03c8af)%\K",
-emstr_003:240056,emstr_003,2209,77649536,%N048%%h300%Do you have some business with the Lord?\K,
-emstr_003:240111,emstr_003,2209,77649591,The Lord is recuperating.,
+emstr_003:240056,emstr_003,2209,77649536,%N048%%h300%Do you have some business with the Lord?\K,%N048%%h300%Ada keperluan dengan Lord?\K
+emstr_003:240111,emstr_003,2209,77649591,The Lord is recuperating.,Saat ini Lord sedang memulihkan diri.
 emstr_003:240137,emstr_003,2209,77649617,His granddaughter is at the Guild. You should pay a visit there.\E,
 emstr_003:240215,emstr_003,2209,77649695,%N048%%h300%The Lord is in the separate building.,
 emstr_003:240265,emstr_003,2209,77649745,Please do not be rude.\E,
