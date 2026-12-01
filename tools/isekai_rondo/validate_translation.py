@@ -51,7 +51,7 @@ def main() -> int:
               "missing_translations": total-translated, "issues": len(issues),
               "passed": not issues, "allow_empty": args.allow_empty}
     (args.output_dir / "translation_audit.json").write_text(
-        json.dumps({"summary": report, "details": issues}, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        json.dumps({"summary": report, "details": issues}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False, indent=2))
     if issues and not (args.allow_empty and all(x["issue"] == "missing_translation" for x in issues)):
         return 2
