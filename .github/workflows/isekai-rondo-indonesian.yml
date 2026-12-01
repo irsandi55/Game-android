@@ -51,7 +51,7 @@ jobs:
         run: mkdir -p output
 
       - name: Build separate relocation bank
-        if: ${{ inputs.task == 'prepare_bank' || inputs.task == 'audit_translations' }}
+        if: ${{ inputs.task == 'prepare_bank' || inputs.task == 'audit_translations' || inputs.task == 'rebuild_apk' }}
         run: |
           python tools/isekai_rondo/build_relocation_bank.py \
             --input projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv \
