@@ -1,0 +1,71 @@
+name: Isekai Rondo Tooling CI
+
+on:
+  pull_request:
+    paths:
+      - "tools/isekai_rondo/**"
+      - ".github/workflows/isekai-rondo-*.yml"
+      - "projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv"
+  push:
+    branches: [main]
+    paths:
+      - "tools/isekai_rondo/**"
+      - ".github/workflows/isekai-rondo-*.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-tools:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install LZ4 dependency
+        run: python -m pip install --disable-pip-version-check lz4
+
+      - name: Compile Python tools
+        run: python -m compileall -q tools/isekai_rondo
+
+      - name: Smoke-test relocation bank using extracted source CSV
+        run: |
+          python tools/isekai_rondo/build_relocation_bank.py \
+            --input projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv \
+            --output-dir /tmp/isekai-relocation-ci \
+            --expansion-factor 3 \
+            --min-slot-bytes 64
+          test -s /tmp/isekai-relocation-ci/relocation_bank.bin
+          test -s /tmp/isekai-relocation-ci/relocation_map.csv
+          test -s /tmp/isekai-relocation-ci/relocation_bank_report.json
+
+      - name: Smoke-test token audit with representative control codes
+        run: |
+          python - <<'PY'
+          import csv
+          from pathlib import Path
+          p = Path("/tmp/isekai-token-audit.csv")
+          row = {
+              "id": "emstr_000:000001",
+              "asset": "emstr_000",
+              "path_id": "2276",
+              "resource_global_offset": "79245853",
+              "original": r"%N101%%h300%Hello there!\\K",
+              "translation": r"%N101%%h300%Halo!\\K",
+          }
+          with p.open("w", encoding="utf-8", newline="") as f:
+              w = csv.DictWriter(f, fieldnames=row.keys())
+              w.writeheader()
+              w.writerow(row)
+          PY
+          python tools/isekai_rondo/validate_translation.py \
+            --input /tmp/isekai-token-audit.csv \
+            --output-dir /tmp/isekai-token-audit
+          test -s /tmp/isekai-token-audit/translation_audit.json
+
+      - name: Check APK rewriter CLI imports
+        run: python tools/isekai_rondo/rebuild_unity_apk.py --help

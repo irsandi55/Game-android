@@ -4,24 +4,25 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "Choose the processing task"
+        description: "Choose processing stage"
         required: true
         type: choice
         options:
           - prepare_bank
           - audit_translations
           - inspect_apk
+          - rebuild_apk
       apk_url:
-        description: "Optional HTTPS direct-download URL for the original APK (needed for inspect_apk)"
+        description: "HTTPS direct-download URL for original APK (required for inspect_apk/rebuild_apk)"
         required: false
         type: string
       expansion_factor:
-        description: "Relocation slot expansion factor (UTF-8 byte capacity)"
+        description: "Relocation slot expansion factor"
         required: true
         default: "3"
         type: string
       min_slot_bytes:
-        description: "Minimum bytes reserved per text entry"
+        description: "Minimum bytes reserved in the separate working relocation bank"
         required: true
         default: "64"
         type: string
@@ -32,7 +33,7 @@ permissions:
 jobs:
   process:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 360
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -42,11 +43,15 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Install binary processing dependency
+        if: ${{ inputs.task == 'prepare_bank' || inputs.task == 'audit_translations' || inputs.task == 'rebuild_apk' }}
+        run: python -m pip install --disable-pip-version-check lz4
+
       - name: Prepare output directory
         run: mkdir -p output
 
-      - name: Build relocation bank
-        if: ${{ inputs.task == 'prepare_bank' || inputs.task == 'audit_translations' }}
+      - name: Build separate relocation bank
+        if: ${{ inputs.task == 'prepare_bank' || inputs.task == 'audit_translations' || inputs.task == 'rebuild_apk' }}
         run: |
           python tools/isekai_rondo/build_relocation_bank.py \
             --input projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv \
@@ -55,41 +60,87 @@ jobs:
             --min-slot-bytes "${{ inputs.min_slot_bytes }}"
 
       - name: Audit Indonesian translations
-        if: ${{ inputs.task == 'audit_translations' }}
+        if: ${{ inputs.task == 'audit_translations' || inputs.task == 'rebuild_apk' }}
         run: |
           python tools/isekai_rondo/validate_translation.py \
             --input projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv \
             --output-dir output
 
       - name: Download original APK
-        if: ${{ inputs.task == 'inspect_apk' }}
+        if: ${{ inputs.task == 'inspect_apk' || inputs.task == 'rebuild_apk' }}
         env:
           APK_URL: ${{ inputs.apk_url }}
         run: |
-          test -n "$APK_URL" || { echo "apk_url is required for inspect_apk"; exit 2; }
+          test -n "$APK_URL" || { echo "apk_url is required"; exit 2; }
           case "$APK_URL" in https://*) ;; *) echo "Only HTTPS APK URLs are accepted"; exit 2;; esac
           curl --fail --location --proto "=https" --proto-redir "=https" --retry 3 --output input.apk "$APK_URL"
-          python tools/isekai_rondo/inspect_apk.py --apk input.apk --output output/apk_inspection.json
 
-      - name: Include source bank and project notes
+      - name: Inspect original APK
+        if: ${{ inputs.task == 'inspect_apk' }}
+        run: python tools/isekai_rondo/inspect_apk.py --apk input.apk --output output/apk_inspection.json
+
+      - name: Rebuild Unity TextAssets and APK container
+        if: ${{ inputs.task == 'rebuild_apk' }}
+        run: |
+          python tools/isekai_rondo/rebuild_unity_apk.py \
+            --apk input.apk \
+            --csv projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv \
+            --output output/translated-unsigned.apk
+
+      - name: Set up Android SDK
+        if: ${{ inputs.task == 'rebuild_apk' }}
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android build tools
+        if: ${{ inputs.task == 'rebuild_apk' }}
+        run: |
+          yes | sdkmanager --licenses
+          sdkmanager "build-tools;35.0.0"
+
+      - name: Align and sign APK
+        if: ${{ inputs.task == 'rebuild_apk' }}
+        run: |
+          PASS="$(openssl rand -hex 24)"
+          echo "APK_KEY_PASS=$PASS" >> "$GITHUB_ENV"
+          export APK_KEY_PASS="$PASS"
+          keytool -genkeypair -v \
+            -keystore "$RUNNER_TEMP/isekai-rondo-temporary-signing.p12" \
+            -storetype PKCS12 -alias isekai-temp \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -dname "CN=Isekai Rondo Indonesian Localization" \
+            -storepass "$PASS" -keypass "$PASS"
+          "$ANDROID_HOME/build-tools/35.0.0/zipalign" -f -p 4 \
+            output/translated-unsigned.apk output/translated-aligned.apk
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" sign \
+            --ks "$RUNNER_TEMP/isekai-rondo-temporary-signing.p12" \
+            --ks-key-alias isekai-temp \
+            --ks-pass env:APK_KEY_PASS --key-pass env:APK_KEY_PASS \
+            --out output/RPG-Isekai-Rondo-v1.1.8g-ID.apk \
+            output/translated-aligned.apk
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose \
+            output/RPG-Isekai-Rondo-v1.1.8g-ID.apk
+
+      - name: Include source bank and build notes
         run: |
           cp projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv output/
           cp projects/rpg-isekai-rondo-v1.1.8g/README.md output/PROJECT_README.md
           cat > output/BUILD_STATUS.txt <<'EOF'
-          This run produced localization analysis/relocation data only.
-          It did not patch the Unity runtime and did not produce an installable APK.
+          A successful rebuild_apk job creates a signed APK.
+          The signing certificate is temporary for this workflow run; uninstall an
+          earlier build signed with a different key before installing this APK.
+          The Unity text-script jump/reference semantics still require in-game testing.
           EOF
 
-      - name: Create ZIP
+      - name: Create ZIP package
         run: |
           cd output
-          zip -qr ../isekai-rondo-relocation-work.zip .
+          zip -qr ../isekai-rondo-indonesia-output.zip .
 
-      - name: Upload artifact
+      - name: Upload ZIP artifact
         uses: actions/upload-artifact@v4
         with:
-          name: isekai-rondo-relocation-work
-          path: isekai-rondo-relocation-work.zip
+          name: isekai-rondo-indonesia-output
+          path: isekai-rondo-indonesia-output.zip
           if-no-files-found: error
           retention-days: 30
 
@@ -99,7 +150,12 @@ jobs:
             echo "## Isekai Rondo processing result"
             echo ""
             echo "- Task: \`${{ inputs.task }}\`"
-            echo "- Source text records: 14,939"
-            echo "- Artifact: \`isekai-rondo-relocation-work.zip\`"
-            echo "- This workflow does not yet create a translated APK; Unity runtime relinking is not implemented."
+            echo "- Text bank: 14,939 source rows"
+            if [ "${{ inputs.task }}" = "rebuild_apk" ]; then
+              echo "- APK: signed and verified by apksigner"
+              echo "- Note: a temporary signing key was generated for this run"
+              echo "- Runtime: text-script branch behavior still requires device testing"
+            else
+              echo "- Output: analysis/relocation package; no translated APK was built"
+            fi
           } >> "$GITHUB_STEP_SUMMARY"
