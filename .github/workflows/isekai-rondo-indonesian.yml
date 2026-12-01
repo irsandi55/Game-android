@@ -46,25 +46,25 @@ jobs:
         run: mkdir -p output
 
       - name: Build relocation bank
-        if: \${{ inputs.task == 'prepare_bank' || inputs.task == 'audit_translations' }}
+        if: ${{ inputs.task == 'prepare_bank' || inputs.task == 'audit_translations' }}
         run: |
           python tools/isekai_rondo/build_relocation_bank.py \
             --input projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv \
             --output-dir output \
-            --expansion-factor "\${{ inputs.expansion_factor }}" \
-            --min-slot-bytes "\${{ inputs.min_slot_bytes }}"
+            --expansion-factor "${{ inputs.expansion_factor }}" \
+            --min-slot-bytes "${{ inputs.min_slot_bytes }}"
 
       - name: Audit Indonesian translations
-        if: \${{ inputs.task == 'audit_translations' }}
+        if: ${{ inputs.task == 'audit_translations' }}
         run: |
           python tools/isekai_rondo/validate_translation.py \
             --input projects/rpg-isekai-rondo-v1.1.8g/source_text_bank.csv \
             --output-dir output
 
       - name: Download original APK
-        if: \${{ inputs.task == 'inspect_apk' }}
+        if: ${{ inputs.task == 'inspect_apk' }}
         env:
-          APK_URL: \${{ inputs.apk_url }}
+          APK_URL: ${{ inputs.apk_url }}
         run: |
           test -n "$APK_URL" || { echo "apk_url is required for inspect_apk"; exit 2; }
           case "$APK_URL" in https://*) ;; *) echo "Only HTTPS APK URLs are accepted"; exit 2;; esac
@@ -98,7 +98,7 @@ jobs:
           {
             echo "## Isekai Rondo processing result"
             echo ""
-            echo "- Task: \`\${{ inputs.task }}\`"
+            echo "- Task: \`${{ inputs.task }}\`"
             echo "- Source text records: 14,939"
             echo "- Artifact: \`isekai-rondo-relocation-work.zip\`"
             echo "- This workflow does not yet create a translated APK; Unity runtime relinking is not implemented."
