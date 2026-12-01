@@ -4,9 +4,9 @@ from __future__ import annotations
 import argparse, collections, csv, json, re
 from pathlib import Path
 
-PERCENT_TOKEN = re.compile(r"%[^%\\r\\n]*%")
-BACKSLASH_TOKEN = re.compile(r"\\\\[A-Za-z]")
-BRACE_TOKEN = re.compile(r"\\{[A-Za-z0-9_:. -]+\\}")
+PERCENT_TOKEN = re.compile(r"%[^%\r\n]*%")
+BACKSLASH_TOKEN = re.compile(r"\\[A-Za-z]")
+BRACE_TOKEN = re.compile(r"\{[A-Za-z0-9_:. -]+\}")
 
 def tokens(value: str) -> collections.Counter[str]:
     found = PERCENT_TOKEN.findall(value)
