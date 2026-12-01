@@ -81,7 +81,7 @@ def main() -> int:
             if len(translated) >= capacity:
                 raise ValueError("Translation exceeds allocated slot; increase expansion factor")
             out.write(translated)
-            out.write(b"\\0" * (capacity - len(translated)))
+            out.write(b"\0" * (capacity - len(translated)))
 
     map_path = args.output_dir / "relocation_map.csv"
     fields = ["id", "asset", "source_offset", "new_bank_offset", "slot_capacity", "source_utf8_bytes", "translation_utf8_bytes", "translated"]
