@@ -3846,66 +3846,66 @@ emstr_003:252637,emstr_003,2209,77662117,"It's quiet and relaxed, isn't it.","Te
 emstr_003:252671,emstr_003,2209,77662151,Maybe I should move here...\E,Mungkin aku harus pindah ke sini...\E
 emstr_003:252712,emstr_003,2209,77662192,"%N024%%h300%I've only just come to this town, but I'm gonna cooperate too.","%N024%%h300%Aku baru saja datang ke kota ini, tetapi aku juga akan ikut membantu."
 emstr_003:252787,emstr_003,2209,77662267,You do your best too.,Kamu juga berusahalah.
-emstr_003:252823,emstr_003,2209,77662303,"%N024%%h300%If the Hero, who's supposed to protect the town, is like that,",
-emstr_003:252898,emstr_003,2209,77662378,everyone will be dissatisfied.,
-emstr_003:252929,emstr_003,2209,77662409,I'm sure it wasn't a mistake to expel him from the Guild.\E,
-emstr_003:253000,emstr_003,2209,77662480,"%N024%%h300%You got to Rank D, didn't you. People are talking about you.",
-emstr_003:253073,emstr_003,2209,77662553,"Keep working hard, to get to an even higher level.\E",
-emstr_003:253137,emstr_003,2209,77662617,"%N024%%h300%I thought I'd help out at the Arena if they were short of people,",
-emstr_003:253215,emstr_003,2209,77662695,but that doesn't seem necessary.,
-emstr_003:253262,emstr_003,2209,77662742,"%N024%%h300%You got Rank C, didn't you.",
-emstr_003:253302,emstr_003,2209,77662782,It's amazing how quickly you reached that without being dishonest.\E,
-emstr_003:253382,emstr_003,2209,77662862,%N024%%h300%I'm sure everyone in Facultas feels uneasy about this.,
-emstr_003:253449,emstr_003,2209,77662929,It's such an unprecedented event.\K,
-emstr_003:253485,emstr_003,2209,77662965,"%N024%%h300%Me too, of course.\E",
-emstr_003:253529,emstr_003,2209,77663009,"%N024%%h300%Thanks to your efforts, we've opened a new bookshop.",
-emstr_003:253594,emstr_003,2209,77663074,Please visit us sometime soon.\E,
-emstr_003:253638,emstr_003,2209,77663118,%N024%%h300%I'm looking for Froot right now.,
-emstr_003:253683,emstr_003,2209,77663163,"If you can think of where she might be, you guys look for her too.\E",
-emstr_003:253763,emstr_003,2209,77663243,"%N024%%h300%Oh, you found Froot, right?",
-emstr_003:253803,emstr_003,2209,77663283,I wouldn't have been able to find her on my own.,
-emstr_003:253852,emstr_003,2209,77663332,I'm glad you guys were here.\E,
-emstr_003:253894,emstr_003,2209,77663374,%N024%%h300%Please come back without losing anyone. Promise.\E,
-emstr_003:253968,emstr_003,2209,77663448,%N024%%h300%A way to get to that castle...,
-emstr_003:254011,emstr_003,2209,77663491,There's sure to be some way.\E,
-emstr_003:254053,emstr_003,2209,77663533,%N024%%h300%A battle with the Overlord... This is the end...\E,
-emstr_003:254296,emstr_003,2209,77663776,"%j(HDE=2, 40:'03ff70)%\K",
-emstr_003:254321,emstr_003,2209,77663801,%N081%%h300%*mumble* *mumble*\K,
-emstr_003:254353,emstr_003,2209,77663833,"%N081%%h300%Hi, Froot.",
-emstr_003:254376,emstr_003,2209,77663856,"It's time for food, is it?\E",
-emstr_003:254416,emstr_003,2209,77663896,%N081%%h300%*mumble* *mumble*,
-emstr_003:254446,emstr_003,2209,77663926,"%N081%%h300%Oh, where did Figgot go?\E",
-emstr_003:254496,emstr_003,2209,77663976,%N081%%h300%*mumble* *mumble*\K,
-emstr_003:254528,emstr_003,2209,77664008,%N081%%h300%Oboe and Keina haven't been around lately. ,
-emstr_003:254584,emstr_003,2209,77664064,Where have they gone?\E,
-emstr_003:254724,emstr_003,2209,77664204,"%N081%%h300%...Oh, welcome.",
-emstr_003:254752,emstr_003,2209,77664232,Are you guests?\E,
-emstr_003:254781,emstr_003,2209,77664261,%N081%%h300%...It feels like the world is gonna change greatly...\E,
-emstr_003:254860,emstr_003,2209,77664340,%N081%%h300%I heard that it was thanks to you that Figgot came back.,
-emstr_003:254929,emstr_003,2209,77664409,"Thanks, thanks.",
-emstr_003:254953,emstr_003,2209,77664433,"%j(HDE=5,  5:'0405ed)%\K",
-emstr_003:255003,emstr_003,2209,77664483,"%j(HDE=4, 80:'0404ef)%\K",
-emstr_003:255153,emstr_003,2209,77664633,"%N021%%h300%I thought that the only thing here was the Arena, but actually, this is",
-emstr_003:255237,emstr_003,2209,77664717,"a pretty nice town, isn't it.\E",
-emstr_003:255280,emstr_003,2209,77664760,%N021%%h300%Have you tried the Arena?,
-emstr_003:255318,emstr_003,2209,77664798,"If you haven't done so yet, you should definitely give it a try.",
-emstr_003:255383,emstr_003,2209,77664863,I think you should be able to get a good result.\E,
-emstr_003:255445,emstr_003,2209,77664925,"%N021%%h300%If that giant takes part in the Arena, how far will it be able to go?",
-emstr_003:255541,emstr_003,2209,77665021,"%N021%%h300%You defeated that giant, right?",
-emstr_003:255585,emstr_003,2209,77665065,Isn't this the time to aim high in the Arena?\E,
-emstr_003:255644,emstr_003,2209,77665124,%N021%%h300%What...?,
-emstr_003:255665,emstr_003,2209,77665145,The Arena can't be used...?\E,
-emstr_003:255706,emstr_003,2209,77665186,%N021%%h300%Shouldn't the Arena have resumed operation by now?,
-emstr_003:255769,emstr_003,2209,77665249,Why don't you show your face there once?\E,
-emstr_003:255823,emstr_003,2209,77665303,%N021%%h300%The experience you gain in the Arena will definitely be of use in your,
-emstr_003:255906,emstr_003,2209,77665386,fight against the Overlord.\E,
-emstr_003:255947,emstr_003,2209,77665427,%N021%%h300%You can find a way to get to that castle.,
-emstr_003:256001,emstr_003,2209,77665481,Use the power you gained overcoming difficulties in the Arena.\E,
-emstr_003:256077,emstr_003,2209,77665557,%N021%%h300%Hmmm... I don't have any more advice for you.,
-emstr_003:256135,emstr_003,2209,77665615,"If I had to say something, it would be to tell you to keep going to ",
-emstr_003:256204,emstr_003,2209,77665684,the Arena.\E,
-emstr_003:256372,emstr_003,2209,77665852,%N057%%h300%I came here because I heard that there's an Arena in this town.,
-emstr_003:256448,emstr_003,2209,77665928,I can find out what my ability is really like.\E,
+emstr_003:252823,emstr_003,2209,77662303,"%N024%%h300%If the Hero, who's supposed to protect the town, is like that,","%N024%%h300%Kalau Pahlawan yang seharusnya melindungi kota justru seperti itu,"
+emstr_003:252898,emstr_003,2209,77662378,everyone will be dissatisfied.,semua orang pasti kecewa.
+emstr_003:252929,emstr_003,2209,77662409,I'm sure it wasn't a mistake to expel him from the Guild.\E,Aku yakin mengusirnya dari Guild bukanlah keputusan yang salah.\E
+emstr_003:253000,emstr_003,2209,77662480,"%N024%%h300%You got to Rank D, didn't you. People are talking about you.","%N024%%h300%Kalian sudah mencapai Peringkat D, ya. Banyak orang membicarakan kalian."
+emstr_003:253073,emstr_003,2209,77662553,"Keep working hard, to get to an even higher level.\E",Teruslah berusaha agar bisa mencapai peringkat yang lebih tinggi.\E
+emstr_003:253137,emstr_003,2209,77662617,"%N024%%h300%I thought I'd help out at the Arena if they were short of people,","%N024%%h300%Awalnya aku ingin membantu di Arena kalau kekurangan orang,"
+emstr_003:253215,emstr_003,2209,77662695,but that doesn't seem necessary.,tetapi sepertinya tidak diperlukan.
+emstr_003:253262,emstr_003,2209,77662742,"%N024%%h300%You got Rank C, didn't you.","%N024%%h300%Kalian sudah mencapai Peringkat C, ya."
+emstr_003:253302,emstr_003,2209,77662782,It's amazing how quickly you reached that without being dishonest.\E,Hebat sekali kalian bisa mencapainya secepat itu tanpa berbuat curang.\E
+emstr_003:253382,emstr_003,2209,77662862,%N024%%h300%I'm sure everyone in Facultas feels uneasy about this.,%N024%%h300%Kurasa semua orang di Facultas merasa gelisah karena kejadian ini.
+emstr_003:253449,emstr_003,2209,77662929,It's such an unprecedented event.\K,Peristiwa seperti ini belum pernah terjadi sebelumnya.\K
+emstr_003:253485,emstr_003,2209,77662965,"%N024%%h300%Me too, of course.\E","%N024%%h300%Aku juga, tentu saja.\E"
+emstr_003:253529,emstr_003,2209,77663009,"%N024%%h300%Thanks to your efforts, we've opened a new bookshop.","%N024%%h300%Berkat usaha kalian, toko buku baru berhasil dibuka."
+emstr_003:253594,emstr_003,2209,77663074,Please visit us sometime soon.\E,Silakan mampir kapan-kapan.\E
+emstr_003:253638,emstr_003,2209,77663118,%N024%%h300%I'm looking for Froot right now.,%N024%%h300%Aku sedang mencari Froot sekarang.
+emstr_003:253683,emstr_003,2209,77663163,"If you can think of where she might be, you guys look for her too.\E","Kalau kalian punya ide di mana dia berada, tolong bantu mencarinya juga.\E"
+emstr_003:253763,emstr_003,2209,77663243,"%N024%%h300%Oh, you found Froot, right?","%N024%%h300%Oh, kalian sudah menemukan Froot, ya?"
+emstr_003:253803,emstr_003,2209,77663283,I wouldn't have been able to find her on my own.,Aku tidak akan bisa menemukannya sendirian.
+emstr_003:253852,emstr_003,2209,77663332,I'm glad you guys were here.\E,Syukurlah kalian ada di sini.\E
+emstr_003:253894,emstr_003,2209,77663374,%N024%%h300%Please come back without losing anyone. Promise.\E,"%N024%%h300%Tolong kembali tanpa kehilangan siapa pun. Janji, ya.\E"
+emstr_003:253968,emstr_003,2209,77663448,%N024%%h300%A way to get to that castle...,%N024%%h300%Jalan menuju kastil itu...
+emstr_003:254011,emstr_003,2209,77663491,There's sure to be some way.\E,Pasti ada cara untuk mencapainya.\E
+emstr_003:254053,emstr_003,2209,77663533,%N024%%h300%A battle with the Overlord... This is the end...\E,%N024%%h300%Pertempuran melawan Overlord... Ini akhir dari segalanya...\E
+emstr_003:254296,emstr_003,2209,77663776,"%j(HDE=2, 40:'03ff70)%\K","%j(HDE=2, 40:'03ff70)%\K"
+emstr_003:254321,emstr_003,2209,77663801,%N081%%h300%*mumble* *mumble*\K,%N081%%h300%*gumam* *gumam*\K
+emstr_003:254353,emstr_003,2209,77663833,"%N081%%h300%Hi, Froot.","%N081%%h300%Hai, Froot."
+emstr_003:254376,emstr_003,2209,77663856,"It's time for food, is it?\E","Sudah waktunya makan, ya?\E"
+emstr_003:254416,emstr_003,2209,77663896,%N081%%h300%*mumble* *mumble*,%N081%%h300%*gumam* *gumam*
+emstr_003:254446,emstr_003,2209,77663926,"%N081%%h300%Oh, where did Figgot go?\E","%N081%%h300%Oh, ke mana Figgot pergi?\E"
+emstr_003:254496,emstr_003,2209,77663976,%N081%%h300%*mumble* *mumble*\K,%N081%%h300%*gumam* *gumam*\K
+emstr_003:254528,emstr_003,2209,77664008,%N081%%h300%Oboe and Keina haven't been around lately. ,%N081%%h300%Oboe dan Keina sudah lama tidak terlihat. 
+emstr_003:254584,emstr_003,2209,77664064,Where have they gone?\E,Ke mana mereka pergi?\E
+emstr_003:254724,emstr_003,2209,77664204,"%N081%%h300%...Oh, welcome.","%N081%%h300%...Oh, selamat datang."
+emstr_003:254752,emstr_003,2209,77664232,Are you guests?\E,Kalian tamu?\E
+emstr_003:254781,emstr_003,2209,77664261,%N081%%h300%...It feels like the world is gonna change greatly...\E,%N081%%h300%...Rasanya dunia akan segera mengalami perubahan besar...\E
+emstr_003:254860,emstr_003,2209,77664340,%N081%%h300%I heard that it was thanks to you that Figgot came back.,%N081%%h300%Aku dengar Figgot kembali berkat kalian.
+emstr_003:254929,emstr_003,2209,77664409,"Thanks, thanks.","Terima kasih, terima kasih."
+emstr_003:254953,emstr_003,2209,77664433,"%j(HDE=5,  5:'0405ed)%\K","%j(HDE=5,  5:'0405ed)%\K"
+emstr_003:255003,emstr_003,2209,77664483,"%j(HDE=4, 80:'0404ef)%\K","%j(HDE=4, 80:'0404ef)%\K"
+emstr_003:255153,emstr_003,2209,77664633,"%N021%%h300%I thought that the only thing here was the Arena, but actually, this is","%N021%%h300%Awalnya kukira hanya ada Arena di sini, tetapi ternyata kota ini"
+emstr_003:255237,emstr_003,2209,77664717,"a pretty nice town, isn't it.\E","cukup menyenangkan, ya.\E"
+emstr_003:255280,emstr_003,2209,77664760,%N021%%h300%Have you tried the Arena?,%N021%%h300%Kalian sudah mencoba Arena?
+emstr_003:255318,emstr_003,2209,77664798,"If you haven't done so yet, you should definitely give it a try.","Kalau belum, kalian harus mencobanya."
+emstr_003:255383,emstr_003,2209,77664863,I think you should be able to get a good result.\E,Kurasa kalian bisa mendapatkan hasil yang bagus.\E
+emstr_003:255445,emstr_003,2209,77664925,"%N021%%h300%If that giant takes part in the Arena, how far will it be able to go?","%N021%%h300%Kalau raksasa itu ikut bertanding di Arena, sejauh apa dia bisa melaju?"
+emstr_003:255541,emstr_003,2209,77665021,"%N021%%h300%You defeated that giant, right?","%N021%%h300%Kalian sudah mengalahkan raksasa itu, kan?"
+emstr_003:255585,emstr_003,2209,77665065,Isn't this the time to aim high in the Arena?\E,"Sekarang saatnya mengejar prestasi lebih tinggi di Arena, bukan?\E"
+emstr_003:255644,emstr_003,2209,77665124,%N021%%h300%What...?,%N021%%h300%Apa...?
+emstr_003:255665,emstr_003,2209,77665145,The Arena can't be used...?\E,Arena tidak bisa digunakan...?\E
+emstr_003:255706,emstr_003,2209,77665186,%N021%%h300%Shouldn't the Arena have resumed operation by now?,%N021%%h300%Bukankah Arena seharusnya sudah beroperasi kembali?
+emstr_003:255769,emstr_003,2209,77665249,Why don't you show your face there once?\E,Kenapa kalian tidak mampir ke sana?\E
+emstr_003:255823,emstr_003,2209,77665303,%N021%%h300%The experience you gain in the Arena will definitely be of use in your,%N021%%h300%Pengalaman yang kalian dapatkan di Arena pasti akan berguna dalam
+emstr_003:255906,emstr_003,2209,77665386,fight against the Overlord.\E,pertarungan melawan Overlord.\E
+emstr_003:255947,emstr_003,2209,77665427,%N021%%h300%You can find a way to get to that castle.,%N021%%h300%Pasti ada cara untuk mencapai kastil itu.
+emstr_003:256001,emstr_003,2209,77665481,Use the power you gained overcoming difficulties in the Arena.\E,Gunakan kekuatan yang kalian peroleh setelah melewati berbagai tantangan di Arena.\E
+emstr_003:256077,emstr_003,2209,77665557,%N021%%h300%Hmmm... I don't have any more advice for you.,%N021%%h300%Hmm... Aku sudah tidak punya saran lagi.
+emstr_003:256135,emstr_003,2209,77665615,"If I had to say something, it would be to tell you to keep going to ","Kalau harus menyampaikan sesuatu, teruslah datang ke "
+emstr_003:256204,emstr_003,2209,77665684,the Arena.\E,Arena.\E
+emstr_003:256372,emstr_003,2209,77665852,%N057%%h300%I came here because I heard that there's an Arena in this town.,%N057%%h300%Aku datang ke sini karena mendengar ada Arena di kota ini.
+emstr_003:256448,emstr_003,2209,77665928,I can find out what my ability is really like.\E,Di sini aku bisa mengetahui kemampuan asliku.\E
 emstr_003:256508,emstr_003,2209,77665988,"%N057%%h300%In order to surpass your rank, I'm measuring my strength in the Arena.",
 emstr_003:256605,emstr_003,2209,77666085,%N057%%h300%Was there a mountain like that...?\K,
 emstr_003:256654,emstr_003,2209,77666134,%N057%%h300%*whew* I got too excited at the Arena.,
