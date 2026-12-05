@@ -3422,66 +3422,66 @@ emstr_003:223988,emstr_003,2209,77633468,%N005%%l2051104%...Nothing's happening.
 emstr_003:224046,emstr_003,2209,77633526,%N003%%l2040404%Is it broken?\K,%N003%%l2040404%Apa rusak?\K
 emstr_003:224094,emstr_003,2209,77633574,%N005%%l2050402%What?,%N005%%l2050402%Apa?
 emstr_003:224116,emstr_003,2209,77633596,Can just doing that break it?\K,Apa hanya dengan begitu benda ini bisa rusak?\K
-emstr_003:224161,emstr_003,2209,77633641,"%N002%%l2030303%No, I don't think it's that...\K",
-emstr_003:224224,emstr_003,2209,77633704,"%N002%%l2030002%Can you take a look with a Passive, %n0A%?\K",
-emstr_003:224518,emstr_003,2209,77633998,%N000%%l2010802%'Repair Man'!\K,
-emstr_003:224562,emstr_003,2209,77634042,%N000%%l2011306%Hmmm... Hmmm...\K,
-emstr_003:224608,emstr_003,2209,77634088,%N000%%l2010004%Erm... This part seems to be the problem.\K,
-emstr_003:224668,emstr_003,2209,77634148,"%N001%%l2020003%The red, white and yellow lines...?",
-emstr_003:224720,emstr_003,2209,77634200,I don't remember seeing anything like that at the Item Shop...\K,
-emstr_003:224801,emstr_003,2209,77634281,%N012%%h300%I'll answer this.\K,
-emstr_003:224861,emstr_003,2209,77634341,%N012%%h300%That's a Tricolor Tentacle.,
-emstr_003:224901,emstr_003,2209,77634381,"It's material that can be obtained from Aragosta, a butterfly-type",
-emstr_003:224968,emstr_003,2209,77634448,special monster in Area 3 of Seagal Ruins.\K,
-emstr_003:225013,emstr_003,2209,77634493,%N002%%l2030403%Seagal Ruins... So that means...\K,
-emstr_003:225064,emstr_003,2209,77634544,%N012%%h300%It's a level that you can't enter unless you're Rank A.\K,
-emstr_003:225145,emstr_003,2209,77634625,"%N000%%l2010302%In other words, a promotion exam again?",
-emstr_003:225201,emstr_003,2209,77634681,Even at this time...\K,
-emstr_003:225240,emstr_003,2209,77634720,"%N001%%l2020003%But right now, it's the most effective course of action.\K",
-emstr_003:225315,emstr_003,2209,77634795,%N000%%l2010706%I guess we're just gonna have to do it...\K,
-emstr_003:225403,emstr_003,2209,77634883,"%N003%%l2041001%In Ashura, we defeated three of the Quadrulers of the Heavens!",
-emstr_003:225482,emstr_003,2209,77634962,It'll be easy for us!\K,
-emstr_003:225612,emstr_003,2209,77635092,"%N002%%l2030001%Yeah, that's right.",
-emstr_003:225648,emstr_003,2209,77635128,But don't let your guard down.\K,
-emstr_003:225698,emstr_003,2209,77635178,%N003%%l2040201%Of course not!\K,
-emstr_003:225745,emstr_003,2209,77635225,"%N000%%l2011606%(The Quadrulers of the Heavens, eh...)\K",
-emstr_003:225802,emstr_003,2209,77635282,"%N000%%l2010806%(Gondera, a Quadruler of the Heavens we haven't come across yet,",
-emstr_003:225883,emstr_003,2209,77635363,"is Figgot, Froot's brother.",
-emstr_003:225911,emstr_003,2209,77635391,Froot doesn't know yet even that he's become a Demon.)\K,
-emstr_003:225978,emstr_003,2209,77635458,"%N000%%l2010006%(Even if she finds out that that's what's happened to her brother, ",
-emstr_003:226062,emstr_003,2209,77635542,she'll probably still want to see him again...)\K,
-emstr_003:226126,emstr_003,2209,77635606,"%N000%%l2010003%...Hey, Froot.\K",
-emstr_003:226175,emstr_003,2209,77635655,%N005%%l2050404%What is it?\K,
-emstr_003:226244,emstr_003,2209,77635724,Let's try and get this rank-up.\K,
-emstr_003:226311,emstr_003,2209,77635791,"%N000%%l2010003%(Ah, yeah...",
-emstr_003:226340,emstr_003,2209,77635820,We might end up defeating her brother...,
-emstr_003:226381,emstr_003,2209,77635861,We can't tell her anything right now.)\K,
-emstr_003:226443,emstr_003,2209,77635923,"%N000%%l2010901%No, it's nothing. I just called your name.\K",
-emstr_003:226530,emstr_003,2209,77636010,%N005%%l2050304%What for? Cut it out...\K,
-emstr_003:226586,emstr_003,2209,77636066,%N012%%h300%%n0A%! Call my name too!\K,
-emstr_003:226636,emstr_003,2209,77636116,"%N000%%l2010802%Yeah, yeah, okay. Angriff.\K",
-emstr_003:226747,emstr_003,2209,77636227,"%N000%%l2010501%Angriff, Angriff, Angriff.\K",
-emstr_003:227125,emstr_003,2209,77636605,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(474,2)%%F(475,1)%\E",
-emstr_003:227394,emstr_003,2209,77636874,"%N005%%l2050101%Ah, I've been waiting.\K",
-emstr_003:227435,emstr_003,2209,77636915,%N005%%l2050501%Thank you once again for rescuing me from Gilo.,
-emstr_003:227499,emstr_003,2209,77636979,It's thanks to you that I can work at the Guild again!\K,
-emstr_003:227556,emstr_003,2209,77637036,%N005%%l2051401%And I wanna recognize your achievements.,
-emstr_003:227613,emstr_003,2209,77637093,I award %n4A% 40 Guild Points.\K,
-emstr_003:227691,emstr_003,2209,77637171,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Guild Point x40 gained!\K,
-emstr_003:227764,emstr_003,2209,77637244,"%N003%%l2040004%Come to think of it, Gilo was a Human right to the end, wasn't he.\K",
-emstr_003:227861,emstr_003,2209,77637341,%N001%%l2020006%He was.,
-emstr_003:227885,emstr_003,2209,77637365,"After he'd committed so many crimes, I think he could easily have",
-emstr_003:227951,emstr_003,2209,77637431,become a Demon at any time.\K,
-emstr_003:227997,emstr_003,2209,77637477,%N012%%h300%It's connected to jobs.\K,
-emstr_003:228076,emstr_003,2209,77637556,%N012%%h300%I heard from Froot that Gilo's job is Conman.,
-emstr_003:228134,emstr_003,2209,77637614,"In the extreme, Conmen can learn Passives that are able to fool",
-emstr_003:228198,emstr_003,2209,77637678,even themselves.\K,
-emstr_003:228217,emstr_003,2209,77637697,"%N012%%h300%Most of them become Demons before that happens, but I guess that",
-emstr_003:228294,emstr_003,2209,77637774,shows how good he was as a Conman.\K,
-emstr_003:228331,emstr_003,2209,77637811,"%N000%%l2010306%...If he loses his life with that, it's pointless.",
-emstr_003:228398,emstr_003,2209,77637878,"Without a life, there's nothing you can do...\K",
-emstr_003:228545,emstr_003,2209,77638025,"%N002%%l2030002%Anyway, let's leave that to one side.",
-emstr_003:228599,emstr_003,2209,77638079,"Will you lend us the computer, Froot?\K",
+emstr_003:224161,emstr_003,2209,77633641,"%N002%%l2030303%No, I don't think it's that...\K","%N002%%l2030303%Bukan, kurasa bukan begitu...\K"
+emstr_003:224224,emstr_003,2209,77633704,"%N002%%l2030002%Can you take a look with a Passive, %n0A%?\K","%N002%%l2030002%Bisa kamu periksa dengan skill Pasif, %n0A%?\K"
+emstr_003:224518,emstr_003,2209,77633998,%N000%%l2010802%'Repair Man'!\K,%N000%%l2010802%'Tukang Reparasi'!\K
+emstr_003:224562,emstr_003,2209,77634042,%N000%%l2011306%Hmmm... Hmmm...\K,%N000%%l2011306%Hmm... Hmm...\K
+emstr_003:224608,emstr_003,2209,77634088,%N000%%l2010004%Erm... This part seems to be the problem.\K,%N000%%l2010004%Eh... Sepertinya bagian inilah masalahnya.\K
+emstr_003:224668,emstr_003,2209,77634148,"%N001%%l2020003%The red, white and yellow lines...?","%N001%%l2020003%Garis merah, putih, dan kuning... maksudnya?"
+emstr_003:224720,emstr_003,2209,77634200,I don't remember seeing anything like that at the Item Shop...\K,Aku tidak ingat pernah melihat benda seperti itu di Toko Barang...\K
+emstr_003:224801,emstr_003,2209,77634281,%N012%%h300%I'll answer this.\K,%N012%%h300%Biar aku yang menjawab.\K
+emstr_003:224861,emstr_003,2209,77634341,%N012%%h300%That's a Tricolor Tentacle.,%N012%%h300%Itu adalah Tentakel Tiga Warna.
+emstr_003:224901,emstr_003,2209,77634381,"It's material that can be obtained from Aragosta, a butterfly-type","Bahan ini bisa diperoleh dari Aragosta, monster khusus jenis kupu-kupu"
+emstr_003:224968,emstr_003,2209,77634448,special monster in Area 3 of Seagal Ruins.\K,di Area 3 Reruntuhan Seagal.\K
+emstr_003:225013,emstr_003,2209,77634493,%N002%%l2030403%Seagal Ruins... So that means...\K,%N002%%l2030403%Reruntuhan Seagal... Jadi maksudnya...\K
+emstr_003:225064,emstr_003,2209,77634544,%N012%%h300%It's a level that you can't enter unless you're Rank A.\K,%N012%%h300%Itu area yang hanya bisa dimasuki setelah mencapai Peringkat A.\K
+emstr_003:225145,emstr_003,2209,77634625,"%N000%%l2010302%In other words, a promotion exam again?","%N000%%l2010302%Dengan kata lain, ujian kenaikan peringkat lagi?"
+emstr_003:225201,emstr_003,2209,77634681,Even at this time...\K,Di saat seperti ini pun...\K
+emstr_003:225240,emstr_003,2209,77634720,"%N001%%l2020003%But right now, it's the most effective course of action.\K","%N001%%l2020003%Tapi untuk saat ini, itulah langkah yang paling efektif.\K"
+emstr_003:225315,emstr_003,2209,77634795,%N000%%l2010706%I guess we're just gonna have to do it...\K,%N000%%l2010706%Sepertinya kita memang harus melakukannya...\K
+emstr_003:225403,emstr_003,2209,77634883,"%N003%%l2041001%In Ashura, we defeated three of the Quadrulers of the Heavens!","%N003%%l2041001%Di Ashura, kita sudah mengalahkan tiga dari Empat Penguasa Langit!"
+emstr_003:225482,emstr_003,2209,77634962,It'll be easy for us!\K,Ini pasti mudah bagi kita!\K
+emstr_003:225612,emstr_003,2209,77635092,"%N002%%l2030001%Yeah, that's right.","%N002%%l2030001%Ya, benar juga."
+emstr_003:225648,emstr_003,2209,77635128,But don't let your guard down.\K,Tapi jangan lengah.\K
+emstr_003:225698,emstr_003,2209,77635178,%N003%%l2040201%Of course not!\K,%N003%%l2040201%Tentu saja tidak!\K
+emstr_003:225745,emstr_003,2209,77635225,"%N000%%l2011606%(The Quadrulers of the Heavens, eh...)\K","%N000%%l2011606%(Empat Penguasa Langit, ya...)\K"
+emstr_003:225802,emstr_003,2209,77635282,"%N000%%l2010806%(Gondera, a Quadruler of the Heavens we haven't come across yet,","%N000%%l2010806%(Gondera, salah satu Penguasa Keempat Langit yang belum pernah kita temui,"
+emstr_003:225883,emstr_003,2209,77635363,"is Figgot, Froot's brother.","adalah Figgot, kakak laki-laki Froot."
+emstr_003:225911,emstr_003,2209,77635391,Froot doesn't know yet even that he's become a Demon.)\K,Froot bahkan belum tahu bahwa kakaknya sudah menjadi Iblis.)\K
+emstr_003:225978,emstr_003,2209,77635458,"%N000%%l2010006%(Even if she finds out that that's what's happened to her brother, ","%N000%%l2010006%(Kalaupun dia tahu apa yang terjadi pada kakaknya, "
+emstr_003:226062,emstr_003,2209,77635542,she'll probably still want to see him again...)\K,dia mungkin tetap ingin bertemu dengannya...)\K
+emstr_003:226126,emstr_003,2209,77635606,"%N000%%l2010003%...Hey, Froot.\K","%N000%%l2010003%...Hei, Froot.\K"
+emstr_003:226175,emstr_003,2209,77635655,%N005%%l2050404%What is it?\K,%N005%%l2050404%Ada apa?\K
+emstr_003:226244,emstr_003,2209,77635724,Let's try and get this rank-up.\K,Ayo kita coba naik peringkat.\K
+emstr_003:226311,emstr_003,2209,77635791,"%N000%%l2010003%(Ah, yeah...","%N000%%l2010003%(Ah, benar..."
+emstr_003:226340,emstr_003,2209,77635820,We might end up defeating her brother...,Bisa jadi kita malah harus mengalahkan kakaknya...
+emstr_003:226381,emstr_003,2209,77635861,We can't tell her anything right now.)\K,Kita belum bisa memberitahunya sekarang.)\K
+emstr_003:226443,emstr_003,2209,77635923,"%N000%%l2010901%No, it's nothing. I just called your name.\K","%N000%%l2010901%Tidak, bukan apa-apa. Aku hanya memanggil namamu.\K"
+emstr_003:226530,emstr_003,2209,77636010,%N005%%l2050304%What for? Cut it out...\K,%N005%%l2050304%Untuk apa? Sudahlah...\K
+emstr_003:226586,emstr_003,2209,77636066,%N012%%h300%%n0A%! Call my name too!\K,%N012%%h300%%n0A%! Panggil namaku juga!\K
+emstr_003:226636,emstr_003,2209,77636116,"%N000%%l2010802%Yeah, yeah, okay. Angriff.\K","%N000%%l2010802%Ya, ya, baiklah. Angriff.\K"
+emstr_003:226747,emstr_003,2209,77636227,"%N000%%l2010501%Angriff, Angriff, Angriff.\K","%N000%%l2010501%Angriff, Angriff, Angriff.\K"
+emstr_003:227125,emstr_003,2209,77636605,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(474,2)%%F(475,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(474,2)%%F(475,1)%\E"
+emstr_003:227394,emstr_003,2209,77636874,"%N005%%l2050101%Ah, I've been waiting.\K","%N005%%l2050101%Ah, akhirnya kamu datang.\K"
+emstr_003:227435,emstr_003,2209,77636915,%N005%%l2050501%Thank you once again for rescuing me from Gilo.,%N005%%l2050501%Terima kasih sekali lagi karena sudah menyelamatkanku dari Gilo.
+emstr_003:227499,emstr_003,2209,77636979,It's thanks to you that I can work at the Guild again!\K,"Berkat kalian, aku bisa bekerja lagi di Guild!\K"
+emstr_003:227556,emstr_003,2209,77637036,%N005%%l2051401%And I wanna recognize your achievements.,%N005%%l2051401%Aku juga ingin memberi penghargaan atas pencapaian kalian.
+emstr_003:227613,emstr_003,2209,77637093,I award %n4A% 40 Guild Points.\K,Aku memberikan 40 Poin Guild kepada %n4A%.\K
+emstr_003:227691,emstr_003,2209,77637171,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Guild Point x40 gained!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Poin Guild x40 diperoleh!\K
+emstr_003:227764,emstr_003,2209,77637244,"%N003%%l2040004%Come to think of it, Gilo was a Human right to the end, wasn't he.\K","%N003%%l2040004%Kalau dipikir-pikir, Gilo tetap manusia sampai akhir, ya.\K"
+emstr_003:227861,emstr_003,2209,77637341,%N001%%l2020006%He was.,%N001%%l2020006%Benar.
+emstr_003:227885,emstr_003,2209,77637365,"After he'd committed so many crimes, I think he could easily have","Setelah melakukan begitu banyak kejahatan, seharusnya dia bisa saja"
+emstr_003:227951,emstr_003,2209,77637431,become a Demon at any time.\K,berubah menjadi Iblis kapan pun.\K
+emstr_003:227997,emstr_003,2209,77637477,%N012%%h300%It's connected to jobs.\K,%N012%%h300%Ini berkaitan dengan profesi.\K
+emstr_003:228076,emstr_003,2209,77637556,%N012%%h300%I heard from Froot that Gilo's job is Conman.,%N012%%h300%Aku dengar dari Froot bahwa profesi Gilo adalah Penipu.
+emstr_003:228134,emstr_003,2209,77637614,"In the extreme, Conmen can learn Passives that are able to fool","Dalam tingkat tertinggi, Penipu bisa mempelajari skill Pasif yang mampu menipu"
+emstr_003:228198,emstr_003,2209,77637678,even themselves.\K,bahkan diri mereka sendiri.\K
+emstr_003:228217,emstr_003,2209,77637697,"%N012%%h300%Most of them become Demons before that happens, but I guess that","%N012%%h300%Kebanyakan dari mereka sudah menjadi Iblis sebelum mencapai tahap itu, tapi"
+emstr_003:228294,emstr_003,2209,77637774,shows how good he was as a Conman.\K,itu menunjukkan betapa hebatnya dia sebagai Penipu.\K
+emstr_003:228331,emstr_003,2209,77637811,"%N000%%l2010306%...If he loses his life with that, it's pointless.","%N000%%l2010306%...Kalau dia sampai kehilangan nyawanya, semuanya jadi sia-sia."
+emstr_003:228398,emstr_003,2209,77637878,"Without a life, there's nothing you can do...\K","Tanpa nyawa, tidak ada yang bisa dilakukan...\K"
+emstr_003:228545,emstr_003,2209,77638025,"%N002%%l2030002%Anyway, let's leave that to one side.","%N002%%l2030002%Bagaimanapun, mari kita kesampingkan dulu hal itu."
+emstr_003:228599,emstr_003,2209,77638079,"Will you lend us the computer, Froot?\K","Froot, boleh kami menggunakan komputermu?\K"
 emstr_003:228653,emstr_003,2209,77638133,"%N005%%l2050001%Ah, yeah. Of course.\K",
 emstr_003:228735,emstr_003,2209,77638215,"%N001%%l2020000%Do your stuff, %n0A%.\K",
 emstr_003:228775,emstr_003,2209,77638255,%N000%%l2010001%No problem.\K,
