@@ -4516,66 +4516,66 @@ emstr_003:301761,emstr_003,2209,77711241,%N021%%h300%Hmmm... I recently moved he
 emstr_003:301804,emstr_003,2209,77711284,Nice to meet you.\E,Senang bertemu denganmu.\E
 emstr_003:301835,emstr_003,2209,77711315,"%N021%%h300%Hmmm... You're going to the front, are you. I'm looking forward to you guys ","%N021%%h300%Hmm... Kalian akan menuju garis depan, ya. Aku menantikan kalian "
 emstr_003:301924,emstr_003,2209,77711404,"returning home safely, and to us enjoying the victory together.\E",kembali dengan selamat agar kita bisa merayakan kemenangan bersama.\E
-emstr_003:302001,emstr_003,2209,77711481,%N021%%h300%Hmmm... I don't think it's possible to shoot fire to such a height.,
-emstr_003:302095,emstr_003,2209,77711575,%N021%%h300%Hmmm... Heroes.,
-emstr_003:302123,emstr_003,2209,77711603,Let's gain the victory together.\E,
-emstr_003:302163,emstr_003,2209,77711643,"%j(HDE=5,  5:'04bc1e)%\K",
-emstr_003:302213,emstr_003,2209,77711693,"%j(HDE=4, 80:'04bb71)%\K",
-emstr_003:302238,emstr_003,2209,77711718,"%j(HDE=4, 46:'04bb24)%\K",
-emstr_003:302263,emstr_003,2209,77711743,"%j(HDE=4, 35:'04bac2)%\K",
-emstr_003:302288,emstr_003,2209,77711768,%N026%%h300%Nice to meet you...,
-emstr_003:302320,emstr_003,2209,77711800,I'm... Erm... I'm a fan of yours...!\E,
-emstr_003:302370,emstr_003,2209,77711850,%N026%%h300%Where's the girl with the bunny ears?,
-emstr_003:302420,emstr_003,2209,77711900,I was gonna invite her to play...!\E,
-emstr_003:302468,emstr_003,2209,77711948,%N026%%h300%Erm... Erm...,
-emstr_003:302494,emstr_003,2209,77711974,The girl with the bunny ears is back!\E,
-emstr_003:302545,emstr_003,2209,77712025,"%N026%%h300%Be sure to defeat the Overlord, won't you!\E",
-emstr_003:302613,emstr_003,2209,77712093,%N026%%h300%Are you going to that castle? I'll be rooting for you!,
-emstr_003:302680,emstr_003,2209,77712160,"I'm your fan, after all!\E",
-emstr_003:302718,emstr_003,2209,77712198,%N026%%h300%I became a fan of your party!,
-emstr_003:302760,emstr_003,2209,77712240,"As my mom says, I'm a fan of all of you!\E",
-emstr_003:302808,emstr_003,2209,77712288,"%j(HDE=5,  5:'04bdef)%\K",
-emstr_003:302858,emstr_003,2209,77712338,"%j(HDE=4, 80:'04bd24)%\K",
-emstr_003:302883,emstr_003,2209,77712363,"%N020%%h300%Oh, you have cute faces.",
-emstr_003:302920,emstr_003,2209,77712400,Would you like to have tea with me after this?\E,
-emstr_003:302980,emstr_003,2209,77712460,%N020%%h300%I'd like to have tea with you after you defeat the Overlord.,
-emstr_003:303053,emstr_003,2209,77712533,So please be sure to come back.\E,
-emstr_003:303098,emstr_003,2209,77712578,%N020%%h300%I wonder if it would be elegant to have tea in that castle.\E,
-emstr_003:303183,emstr_003,2209,77712663,"%N020%%h300%Oh, you do have cute faces, don't you!",
-emstr_003:303234,emstr_003,2209,77712714,I bought some new tea. Would you like to join me?\E,
-emstr_003:303296,emstr_003,2209,77712776,%N999%%h300%%c(MSG_UP=1)%%G0%- Kokiriko Breezes Restaurant -,
-emstr_003:303357,emstr_003,2209,77712837,%G0%Today's lunch: 1500 Gold,
-emstr_003:303386,emstr_003,2209,77712866,%G0%Today's recommendation: 1850 Gold\E,
-emstr_003:303543,emstr_003,2209,77713023,%G0%Restaurant Use Allowed\E,
-emstr_003:303627,emstr_003,2209,77713107,%N160%%h300%I was evacuated from the town.,
-emstr_003:303670,emstr_003,2209,77713150,I'll be staying here for a while.\E,
-emstr_003:303717,emstr_003,2209,77713197,"%N160%%h300%Earlier, the carriage driver seemed relieved.",
-emstr_003:303775,emstr_003,2209,77713255,Was he able to escape from some sort of crisis?\E,
-emstr_003:303836,emstr_003,2209,77713316,"%N160%%h300%Is the Overlord there, maybe?\E",
-emstr_003:303910,emstr_003,2209,77713390,%N160%%h300%My house got trampled down...,
-emstr_003:303952,emstr_003,2209,77713432,I'll be here for a while.\E,
-emstr_003:303991,emstr_003,2209,77713471,%N160%%h300%My village seems to be safe now.,
-emstr_003:304036,emstr_003,2209,77713516,I'm thinking of going back soon.\E,
-emstr_003:304126,emstr_003,2209,77713606,%N160%%h300%The Guild Chief of this town is so cute.,
-emstr_003:304179,emstr_003,2209,77713659,Aren't those false ears the best?\E,
-emstr_003:304226,emstr_003,2209,77713706,%N160%%h300%I heard from the Guild Chief.,
-emstr_003:304268,emstr_003,2209,77713748,Please do your best for us evacuees.\E,
-emstr_003:304318,emstr_003,2209,77713798,%N160%%h300%I'm sure there must be a way to get to that castle.,
-emstr_003:304382,emstr_003,2209,77713862,But I can't think of one.\E,
-emstr_003:304415,emstr_003,2209,77713895,%N160%%h300%I wanna play with the kids in Kokiriko Town.,
-emstr_003:304472,emstr_003,2209,77713952,But can I talk to them...?\E,
-emstr_003:304506,emstr_003,2209,77713986,%N160%%h300%I never thought I'd meet %n4A% at the place where I was,
-emstr_003:304574,emstr_003,2209,77714054,evacuated to...\E,
-emstr_003:304597,emstr_003,2209,77714077,%N160%%h300%*sigh* A tourist said something to me...,
-emstr_003:304650,emstr_003,2209,77714130,I feel a bit inferior...\E,
-emstr_003:304707,emstr_003,2209,77714187,%N160%%h300%Thank you for avenging the town!,
-emstr_003:304752,emstr_003,2209,77714232,"Little by little, we'll rebuild the town.\E",
-emstr_003:304807,emstr_003,2209,77714287,%N160%%h300%It looks like I'll be able to return to the village soon.,
-emstr_003:304877,emstr_003,2209,77714357,"Really, that day is finally here.\E",
-emstr_003:304943,emstr_003,2209,77714423,"%N160%%h300%This town was quiet until a while ago, wasn't it?",
-emstr_003:305005,emstr_003,2209,77714485,Now it's flourishing like this... It's amazing.\E,
-emstr_003:305066,emstr_003,2209,77714546,%N160%%h300%Even we can't lose.,
-emstr_003:305098,emstr_003,2209,77714578,We have no choice but to do our best for the sake of the town.\E,
+emstr_003:302001,emstr_003,2209,77711481,%N021%%h300%Hmmm... I don't think it's possible to shoot fire to such a height.,%N021%%h300%Hmm... Kurasa mustahil menembakkan api setinggi itu.
+emstr_003:302095,emstr_003,2209,77711575,%N021%%h300%Hmmm... Heroes.,%N021%%h300%Hmm... Para Pahlawan.
+emstr_003:302123,emstr_003,2209,77711603,Let's gain the victory together.\E,Mari raih kemenangan bersama.\E
+emstr_003:302163,emstr_003,2209,77711643,"%j(HDE=5,  5:'04bc1e)%\K","%j(HDE=5,  5:'04bc1e)%\K"
+emstr_003:302213,emstr_003,2209,77711693,"%j(HDE=4, 80:'04bb71)%\K","%j(HDE=4, 80:'04bb71)%\K"
+emstr_003:302238,emstr_003,2209,77711718,"%j(HDE=4, 46:'04bb24)%\K","%j(HDE=4, 46:'04bb24)%\K"
+emstr_003:302263,emstr_003,2209,77711743,"%j(HDE=4, 35:'04bac2)%\K","%j(HDE=4, 35:'04bac2)%\K"
+emstr_003:302288,emstr_003,2209,77711768,%N026%%h300%Nice to meet you...,%N026%%h300%Senang bertemu denganmu...
+emstr_003:302320,emstr_003,2209,77711800,I'm... Erm... I'm a fan of yours...!\E,Aku... Eh... Aku penggemar kalian...!\E
+emstr_003:302370,emstr_003,2209,77711850,%N026%%h300%Where's the girl with the bunny ears?,%N026%%h300%Di mana gadis bertelinga kelinci itu?
+emstr_003:302420,emstr_003,2209,77711900,I was gonna invite her to play...!\E,Aku tadi ingin mengajaknya bermain...!\E
+emstr_003:302468,emstr_003,2209,77711948,%N026%%h300%Erm... Erm...,%N026%%h300%Eh... Eh...
+emstr_003:302494,emstr_003,2209,77711974,The girl with the bunny ears is back!\E,Gadis bertelinga kelinci itu sudah kembali!\E
+emstr_003:302545,emstr_003,2209,77712025,"%N026%%h300%Be sure to defeat the Overlord, won't you!\E","%N026%%h300%Kalahkan Overlord, ya! Kami mendukung kalian!\E"
+emstr_003:302613,emstr_003,2209,77712093,%N026%%h300%Are you going to that castle? I'll be rooting for you!,%N026%%h300%Kalian akan pergi ke kastil itu? Aku akan menyemangati kalian!
+emstr_003:302680,emstr_003,2209,77712160,"I'm your fan, after all!\E","Bagaimanapun, aku penggemar kalian!\E"
+emstr_003:302718,emstr_003,2209,77712198,%N026%%h300%I became a fan of your party!,%N026%%h300%Aku sudah menjadi penggemar kelompok kalian!
+emstr_003:302760,emstr_003,2209,77712240,"As my mom says, I'm a fan of all of you!\E","Seperti kata ibuku, aku penggemar kalian semua!\E"
+emstr_003:302808,emstr_003,2209,77712288,"%j(HDE=5,  5:'04bdef)%\K","%j(HDE=5,  5:'04bdef)%\K"
+emstr_003:302858,emstr_003,2209,77712338,"%j(HDE=4, 80:'04bd24)%\K","%j(HDE=4, 80:'04bd24)%\K"
+emstr_003:302883,emstr_003,2209,77712363,"%N020%%h300%Oh, you have cute faces.","%N020%%h300%Oh, wajah kalian manis sekali."
+emstr_003:302920,emstr_003,2209,77712400,Would you like to have tea with me after this?\E,Maukah kalian minum teh bersamaku setelah ini?\E
+emstr_003:302980,emstr_003,2209,77712460,%N020%%h300%I'd like to have tea with you after you defeat the Overlord.,%N020%%h300%Aku ingin minum teh bersama kalian setelah kalian mengalahkan Overlord.
+emstr_003:303053,emstr_003,2209,77712533,So please be sure to come back.\E,"Jadi, pastikan kalian kembali.\E"
+emstr_003:303098,emstr_003,2209,77712578,%N020%%h300%I wonder if it would be elegant to have tea in that castle.\E,%N020%%h300%Kira-kira elegan tidak kalau kita minum teh di kastil itu?\E
+emstr_003:303183,emstr_003,2209,77712663,"%N020%%h300%Oh, you do have cute faces, don't you!","%N020%%h300%Oh, wajah kalian memang manis sekali!"
+emstr_003:303234,emstr_003,2209,77712714,I bought some new tea. Would you like to join me?\E,Aku baru membeli teh baru. Maukah kalian bergabung denganku?\E
+emstr_003:303296,emstr_003,2209,77712776,%N999%%h300%%c(MSG_UP=1)%%G0%- Kokiriko Breezes Restaurant -,%N999%%h300%%c(MSG_UP=1)%%G0%- Restoran Semilir Kokiriko -
+emstr_003:303357,emstr_003,2209,77712837,%G0%Today's lunch: 1500 Gold,%G0%Menu makan siang hari ini: 1500 Gold
+emstr_003:303386,emstr_003,2209,77712866,%G0%Today's recommendation: 1850 Gold\E,%G0%Rekomendasi hari ini: 1850 Gold\E
+emstr_003:303543,emstr_003,2209,77713023,%G0%Restaurant Use Allowed\E,%G0%Restoran Boleh Digunakan\E
+emstr_003:303627,emstr_003,2209,77713107,%N160%%h300%I was evacuated from the town.,%N160%%h300%Aku dievakuasi dari kota asalku.
+emstr_003:303670,emstr_003,2209,77713150,I'll be staying here for a while.\E,Aku akan tinggal di sini untuk sementara waktu.\E
+emstr_003:303717,emstr_003,2209,77713197,"%N160%%h300%Earlier, the carriage driver seemed relieved.","%N160%%h300%Tadi, pengemudi kereta tampak lega."
+emstr_003:303775,emstr_003,2209,77713255,Was he able to escape from some sort of crisis?\E,Apa dia berhasil lolos dari suatu krisis?\E
+emstr_003:303836,emstr_003,2209,77713316,"%N160%%h300%Is the Overlord there, maybe?\E",%N160%%h300%Mungkinkah Overlord ada di sana?\E
+emstr_003:303910,emstr_003,2209,77713390,%N160%%h300%My house got trampled down...,%N160%%h300%Rumahku hancur terinjak...
+emstr_003:303952,emstr_003,2209,77713432,I'll be here for a while.\E,Aku akan tinggal di sini untuk sementara waktu.\E
+emstr_003:303991,emstr_003,2209,77713471,%N160%%h300%My village seems to be safe now.,%N160%%h300%Sepertinya desaku sekarang sudah aman.
+emstr_003:304036,emstr_003,2209,77713516,I'm thinking of going back soon.\E,Aku berencana segera pulang.\E
+emstr_003:304126,emstr_003,2209,77713606,%N160%%h300%The Guild Chief of this town is so cute.,%N160%%h300%Ketua Guild di kota ini sangat imut.
+emstr_003:304179,emstr_003,2209,77713659,Aren't those false ears the best?\E,"Telinga palsunya itu keren sekali, bukan?\E"
+emstr_003:304226,emstr_003,2209,77713706,%N160%%h300%I heard from the Guild Chief.,%N160%%h300%Aku mendengar kabarnya dari Ketua Guild.
+emstr_003:304268,emstr_003,2209,77713748,Please do your best for us evacuees.\E,Tolong berjuang demi kami para pengungsi.\E
+emstr_003:304318,emstr_003,2209,77713798,%N160%%h300%I'm sure there must be a way to get to that castle.,%N160%%h300%Pasti ada cara untuk mencapai kastil itu.
+emstr_003:304382,emstr_003,2209,77713862,But I can't think of one.\E,"Namun, aku tidak bisa memikirkannya.\E"
+emstr_003:304415,emstr_003,2209,77713895,%N160%%h300%I wanna play with the kids in Kokiriko Town.,%N160%%h300%Aku ingin bermain bersama anak-anak di Kota Kokiriko.
+emstr_003:304472,emstr_003,2209,77713952,But can I talk to them...?\E,"Tapi, apa aku boleh mengajak mereka bicara...?\E"
+emstr_003:304506,emstr_003,2209,77713986,%N160%%h300%I never thought I'd meet %n4A% at the place where I was,%N160%%h300%Aku tidak pernah menyangka akan bertemu %n4A% di tempat
+emstr_003:304574,emstr_003,2209,77714054,evacuated to...\E,pengungsian ini...\E
+emstr_003:304597,emstr_003,2209,77714077,%N160%%h300%*sigh* A tourist said something to me...,%N160%%h300%*hela napas* Seorang wisatawan mengatakan sesuatu kepadaku...
+emstr_003:304650,emstr_003,2209,77714130,I feel a bit inferior...\E,Aku jadi merasa sedikit rendah diri...\E
+emstr_003:304707,emstr_003,2209,77714187,%N160%%h300%Thank you for avenging the town!,%N160%%h300%Terima kasih sudah membalas dendam demi kota kami!
+emstr_003:304752,emstr_003,2209,77714232,"Little by little, we'll rebuild the town.\E","Sedikit demi sedikit, kami akan membangun kembali kota ini.\E"
+emstr_003:304807,emstr_003,2209,77714287,%N160%%h300%It looks like I'll be able to return to the village soon.,%N160%%h300%Sepertinya aku akan segera bisa kembali ke desa.
+emstr_003:304877,emstr_003,2209,77714357,"Really, that day is finally here.\E","Akhirnya, hari itu benar-benar tiba.\E"
+emstr_003:304943,emstr_003,2209,77714423,"%N160%%h300%This town was quiet until a while ago, wasn't it?","%N160%%h300%Beberapa waktu lalu, kota ini masih begitu tenang, bukan?"
+emstr_003:305005,emstr_003,2209,77714485,Now it's flourishing like this... It's amazing.\E,Sekarang menjadi seramai ini... Luar biasa.\E
+emstr_003:305066,emstr_003,2209,77714546,%N160%%h300%Even we can't lose.,%N160%%h300%Bahkan kami pun tidak boleh kalah.
+emstr_003:305098,emstr_003,2209,77714578,We have no choice but to do our best for the sake of the town.\E,Kami harus berusaha sebaik mungkin demi kota ini.\E
 emstr_003:305193,emstr_003,2209,77714673,%N160%%h300%Did you guys defeat that giant?,
 emstr_003:305237,emstr_003,2209,77714717,Thank you so much!\E,
 emstr_003:305269,emstr_003,2209,77714749,%N160%%h300%I'm sure you guys'll be able to defeat the Overlord!\E,
