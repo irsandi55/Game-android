@@ -4211,66 +4211,66 @@ emstr_003:278221,emstr_003,2209,77687701,"%N002%%l2030006%Oh, nothing more than 
 emstr_003:278276,emstr_003,2209,77687756,%N001%%l2020800%I don't think he's gonna become our enemy...\K,%N001%%l2020800%Kurasa dia tidak akan menjadi musuh kita...\K
 emstr_003:278352,emstr_003,2209,77687832,%N003%%l2040505%You can feel safe!\K,%N003%%l2040505%Tenang saja! Kami akan menjagamu!\K
 emstr_003:278414,emstr_003,2209,77687894,%N000%%l2010302%I can't feel safe even one millimeter!\K,%N000%%l2010302%Aku sama sekali tidak merasa tenang!\K
-emstr_003:278659,emstr_003,2209,77688139,"%N005%%l2050904%I'm late, I'm late!\K",
-emstr_003:278976,emstr_003,2209,77688456,"%N000%%l2011102%Come on, what are you doing?\K",
-emstr_003:279175,emstr_003,2209,77688655,%N005%%l2050704%Uh... Sorry for the inconvenience.\K,
-emstr_003:279309,emstr_003,2209,77688789,"%N000%%l2010004%(This is a family photo... No, it must be a drawing.",
-emstr_003:279378,emstr_003,2209,77688858,"They don't have photos here, so this must be what they do.)\K",
-emstr_003:279472,emstr_003,2209,77688952,"%N000%%l2010406%(A small Froot, and her parents.",
-emstr_003:279521,emstr_003,2209,77689001,And next to Froot is...)\K,
-emstr_003:279594,emstr_003,2209,77689074,"%N000%%l2010404%Ah, sorry.\K",
-emstr_003:279684,emstr_003,2209,77689164,"%N000%%l2010003%Hey, Froot.",
-emstr_003:279712,emstr_003,2209,77689192,Can't you have your family help you with the territory and Guild work?\K,
-emstr_003:279785,emstr_003,2209,77689265,%N005%%l2050706%...It's difficult.\K,
-emstr_003:279822,emstr_003,2209,77689302,"%N005%%l2050700%My grandmother is dead, and my grandfather isn't in a condition",
-emstr_003:279902,emstr_003,2209,77689382,to work.,
-emstr_003:279911,emstr_003,2209,77689391,My parents and my brother too... They're not here.\K,
-emstr_003:279964,emstr_003,2209,77689444,%N000%%l2010300%...I see.,
-emstr_003:279990,emstr_003,2209,77689470,(It seems better not to ask any more.)\K,
-emstr_003:280145,emstr_003,2209,77689625,"%N005%%l2050000%Anyway, excuse me.\K",
-emstr_003:280396,emstr_003,2209,77689876,"%N001%%l2020001%Shall we go too? If everything's gone as planned, the carriage  ",
-emstr_003:280477,emstr_003,2209,77689957,should have been strengthened.\K,
-emstr_003:280910,emstr_003,2209,77690390,%N002%%l2030000%How did it go?\K,
-emstr_003:280943,emstr_003,2209,77690423,%N049%%h300%Everything's ready!,
-emstr_003:280975,emstr_003,2209,77690455,"We can head to Ulette any time, no problem.\K",
-emstr_003:281035,emstr_003,2209,77690515,%N049%%h300%And look at this!\K,
-emstr_003:281263,emstr_003,2209,77690743,%N001%%l2020402%Wow... It's...!\K,
-emstr_003:281421,emstr_003,2209,77690901,%N003%%l2040401%It's really fast!\K,
-emstr_003:281484,emstr_003,2209,77690964,"%N000%%l2010701%(So, what's the point of having a horse now?)\K",
-emstr_003:281780,emstr_003,2209,77691260,"%N049%%h300%As you can see, I was able to achieve tremendous speed!\K",
-emstr_003:281864,emstr_003,2209,77691344,%N049%%h300%This'll easily sell as the fastest carriage in the world!,
-emstr_003:281934,emstr_003,2209,77691414,I can't thank you guys enough!\K,
-emstr_003:281979,emstr_003,2209,77691459,"%N000%%l2010901%Well, if you're happy, we're happy too.\K",
-emstr_003:282037,emstr_003,2209,77691517,%N000%%l2010706%(But how it looked when it was floating...,
-emstr_003:282096,emstr_003,2209,77691576,It was just like a hovercraft.)\K,
-emstr_003:282149,emstr_003,2209,77691629,%N000%%l2011616%(A hovercraft.,
-emstr_003:282215,emstr_003,2209,77691695,%N000%%l2010501%Kraft the Flying Horse... What a name.\K,
-emstr_003:282289,emstr_003,2209,77691769,%N001%%l2020401%Kraft the Flying Horse! That's a good name!\K,
-emstr_003:282412,emstr_003,2209,77691892,"%N049%%h300%Okay, from today you're 'Kraft the Flying Horse', my favorite carriage!",
-emstr_003:282496,emstr_003,2209,77691976,Let's deliver the world's fastest speed together!\K,
-emstr_003:282608,emstr_003,2209,77692088,%N000%%l2010302%(Somehow it looks like it hates it.,
-emstr_003:282705,emstr_003,2209,77692185,"%N001%%l2020201%Okay, let's ride on Kraft the Flying Horse!",
-emstr_003:282765,emstr_003,2209,77692245,To the Remote Town of Ulette!\K,
-emstr_003:282799,emstr_003,2209,77692279,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%You are now able to go to the Remote Town of Ulette!\K,
-emstr_003:283069,emstr_003,2209,77692549,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(438,2)%%F(439,1)%\E",
-emstr_003:283498,emstr_003,2209,77692978,"%N049%%h300%Hi, you guys.",
-emstr_003:283524,emstr_003,2209,77693004,Where to today?\K,
-emstr_003:283542,emstr_003,2209,77693022,%N001%%l2020000%We wanna go to the town in the Realm of the Demons.,
-emstr_003:283610,emstr_003,2209,77693090,Can we ask you to take us?\K,
-emstr_003:283639,emstr_003,2209,77693119,%N049%%h300%That's another...\K,
-emstr_003:283671,emstr_003,2209,77693151,%N002%%l2030000%We have a map with the route shown on it.,
-emstr_003:283729,emstr_003,2209,77693209,Can you get there with this?\K,
-emstr_003:283782,emstr_003,2209,77693262,"%N049%%h300%If you've done all that, I can't say no.",
-emstr_003:283843,emstr_003,2209,77693323,%N049%%h300%But the destination is just the destination.,
-emstr_003:283900,emstr_003,2209,77693380,"Can you give me some time to confirm the route, to see if I can take ",
-emstr_003:283970,emstr_003,2209,77693450,you there safely?\K,
-emstr_003:283990,emstr_003,2209,77693470,%N001%%l2020000%That's fine.,
-emstr_003:284019,emstr_003,2209,77693499,Thanks very much.\K,
-emstr_003:284196,emstr_003,2209,77693676,"%N002%%l2030000%Okay, what are we gonna do?\K",
-emstr_003:284242,emstr_003,2209,77693722,"%N000%%l2010000%Training and earning Guild Points are good, but...",
-emstr_003:284309,emstr_003,2209,77693789,Shall I give it a try?\K,
-emstr_003:284477,emstr_003,2209,77693957,%N000%%l2010002%'Future Movie'!\K,
-emstr_003:284972,emstr_003,2209,77694452,"%N049%%h300%Ah, you guys... Sorry.",
+emstr_003:278659,emstr_003,2209,77688139,"%N005%%l2050904%I'm late, I'm late!\K",%N005%%l2050904%Aku terlambat! Aku terlambat!\K
+emstr_003:278976,emstr_003,2209,77688456,"%N000%%l2011102%Come on, what are you doing?\K","%N000%%l2011102%Ayo, sedang apa kamu?\K"
+emstr_003:279175,emstr_003,2209,77688655,%N005%%l2050704%Uh... Sorry for the inconvenience.\K,%N005%%l2050704%Eh... Maaf sudah merepotkan.\K
+emstr_003:279309,emstr_003,2209,77688789,"%N000%%l2010004%(This is a family photo... No, it must be a drawing.","%N000%%l2010004%(Ini foto keluarga... Bukan, pasti ini gambar lukisan."
+emstr_003:279378,emstr_003,2209,77688858,"They don't have photos here, so this must be what they do.)\K","Mereka tidak punya foto di sini, jadi mungkin beginilah caranya.)\K"
+emstr_003:279472,emstr_003,2209,77688952,"%N000%%l2010406%(A small Froot, and her parents.","%N000%%l2010406%(Froot kecil, bersama orang tuanya."
+emstr_003:279521,emstr_003,2209,77689001,And next to Froot is...)\K,Dan yang berada di sebelah Froot adalah...)\K
+emstr_003:279594,emstr_003,2209,77689074,"%N000%%l2010404%Ah, sorry.\K","%N000%%l2010404%Ah, maaf.\K"
+emstr_003:279684,emstr_003,2209,77689164,"%N000%%l2010003%Hey, Froot.","%N000%%l2010003%Hei, Froot."
+emstr_003:279712,emstr_003,2209,77689192,Can't you have your family help you with the territory and Guild work?\K,Tidak bisakah keluargamu membantu mengurus wilayah dan pekerjaan Guild?\K
+emstr_003:279785,emstr_003,2209,77689265,%N005%%l2050706%...It's difficult.\K,%N005%%l2050706%...Sulit dilakukan.\K
+emstr_003:279822,emstr_003,2209,77689302,"%N005%%l2050700%My grandmother is dead, and my grandfather isn't in a condition","%N005%%l2050700%Nenekku sudah meninggal, sedangkan kakekku tidak dalam kondisi"
+emstr_003:279902,emstr_003,2209,77689382,to work.,yang memungkinkan untuk bekerja.
+emstr_003:279911,emstr_003,2209,77689391,My parents and my brother too... They're not here.\K,Orang tua dan kakakku juga... Mereka tidak ada di sini.\K
+emstr_003:279964,emstr_003,2209,77689444,%N000%%l2010300%...I see.,"%N000%%l2010300%...Begitu, ya."
+emstr_003:279990,emstr_003,2209,77689470,(It seems better not to ask any more.)\K,(Sepertinya lebih baik aku tidak bertanya lebih jauh.)\K
+emstr_003:280145,emstr_003,2209,77689625,"%N005%%l2050000%Anyway, excuse me.\K","%N005%%l2050000%Kalau begitu, permisi.\K"
+emstr_003:280396,emstr_003,2209,77689876,"%N001%%l2020001%Shall we go too? If everything's gone as planned, the carriage  ","%N001%%l2020001%Bagaimana kalau kita berangkat juga? Kalau semuanya berjalan sesuai rencana, keretanya  "
+emstr_003:280477,emstr_003,2209,77689957,should have been strengthened.\K,seharusnya sudah diperkuat.\K
+emstr_003:280910,emstr_003,2209,77690390,%N002%%l2030000%How did it go?\K,%N002%%l2030000%Bagaimana hasilnya?\K
+emstr_003:280943,emstr_003,2209,77690423,%N049%%h300%Everything's ready!,%N049%%h300%Semuanya sudah siap!
+emstr_003:280975,emstr_003,2209,77690455,"We can head to Ulette any time, no problem.\K",Kita bisa berangkat ke Ulette kapan saja.\K
+emstr_003:281035,emstr_003,2209,77690515,%N049%%h300%And look at this!\K,%N049%%h300%Dan lihat ini!\K
+emstr_003:281263,emstr_003,2209,77690743,%N001%%l2020402%Wow... It's...!\K,%N001%%l2020402%Wah... Ini...!\K
+emstr_003:281421,emstr_003,2209,77690901,%N003%%l2040401%It's really fast!\K,%N003%%l2040401%Cepat sekali!\K
+emstr_003:281484,emstr_003,2209,77690964,"%N000%%l2010701%(So, what's the point of having a horse now?)\K","%N000%%l2010701%(Lalu, untuk apa kita masih membutuhkan kuda?)\K"
+emstr_003:281780,emstr_003,2209,77691260,"%N049%%h300%As you can see, I was able to achieve tremendous speed!\K","%N049%%h300%Seperti yang kalian lihat, aku berhasil membuatnya melaju dengan kecepatan luar biasa!\K"
+emstr_003:281864,emstr_003,2209,77691344,%N049%%h300%This'll easily sell as the fastest carriage in the world!,%N049%%h300%Kereta ini pasti bisa dijual sebagai kereta tercepat di dunia!
+emstr_003:281934,emstr_003,2209,77691414,I can't thank you guys enough!\K,Aku tidak tahu bagaimana harus berterima kasih kepada kalian!\K
+emstr_003:281979,emstr_003,2209,77691459,"%N000%%l2010901%Well, if you're happy, we're happy too.\K","%N000%%l2010901%Kalau kamu senang, kami juga ikut senang.\K"
+emstr_003:282037,emstr_003,2209,77691517,%N000%%l2010706%(But how it looked when it was floating...,%N000%%l2010706%(Tapi saat melayang tadi...
+emstr_003:282096,emstr_003,2209,77691576,It was just like a hovercraft.)\K,Bentuknya benar-benar seperti kendaraan hovercraft.)\K
+emstr_003:282149,emstr_003,2209,77691629,%N000%%l2011616%(A hovercraft.,%N000%%l2011616%(Hovercraft.
+emstr_003:282215,emstr_003,2209,77691695,%N000%%l2010501%Kraft the Flying Horse... What a name.\K,%N000%%l2010501%Kraft si Kuda Terbang... Nama yang unik.\K
+emstr_003:282289,emstr_003,2209,77691769,%N001%%l2020401%Kraft the Flying Horse! That's a good name!\K,%N001%%l2020401%Kraft si Kuda Terbang! Nama yang bagus!\K
+emstr_003:282412,emstr_003,2209,77691892,"%N049%%h300%Okay, from today you're 'Kraft the Flying Horse', my favorite carriage!","%N049%%h300%Baiklah, mulai hari ini namamu 'Kraft si Kuda Terbang', kereta kesayanganku!"
+emstr_003:282496,emstr_003,2209,77691976,Let's deliver the world's fastest speed together!\K,Mari kita pecahkan rekor kecepatan dunia bersama!\K
+emstr_003:282608,emstr_003,2209,77692088,%N000%%l2010302%(Somehow it looks like it hates it.,%N000%%l2010302%(Sepertinya dia tidak menyukainya.)
+emstr_003:282705,emstr_003,2209,77692185,"%N001%%l2020201%Okay, let's ride on Kraft the Flying Horse!","%N001%%l2020201%Baiklah, ayo naik Kraft si Kuda Terbang!"
+emstr_003:282765,emstr_003,2209,77692245,To the Remote Town of Ulette!\K,Kita menuju Kota Terpencil Ulette!\K
+emstr_003:282799,emstr_003,2209,77692279,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%You are now able to go to the Remote Town of Ulette!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Kalian sekarang bisa pergi ke Kota Terpencil Ulette!\K
+emstr_003:283069,emstr_003,2209,77692549,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(438,2)%%F(439,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(438,2)%%F(439,1)%\E"
+emstr_003:283498,emstr_003,2209,77692978,"%N049%%h300%Hi, you guys.","%N049%%h300%Halo, kalian."
+emstr_003:283524,emstr_003,2209,77693004,Where to today?\K,Hari ini mau ke mana?\K
+emstr_003:283542,emstr_003,2209,77693022,%N001%%l2020000%We wanna go to the town in the Realm of the Demons.,%N001%%l2020000%Kami ingin pergi ke kota di Negeri Para Iblis.
+emstr_003:283610,emstr_003,2209,77693090,Can we ask you to take us?\K,Bisakah kamu mengantar kami ke sana?\K
+emstr_003:283639,emstr_003,2209,77693119,%N049%%h300%That's another...\K,%N049%%h300%Tempat itu juga...\K
+emstr_003:283671,emstr_003,2209,77693151,%N002%%l2030000%We have a map with the route shown on it.,%N002%%l2030000%Kami punya peta yang menunjukkan rutenya.
+emstr_003:283729,emstr_003,2209,77693209,Can you get there with this?\K,Bisakah kamu sampai ke sana dengan peta ini?\K
+emstr_003:283782,emstr_003,2209,77693262,"%N049%%h300%If you've done all that, I can't say no.","%N049%%h300%Kalau kalian sudah menyiapkan semuanya, aku tidak bisa menolak."
+emstr_003:283843,emstr_003,2209,77693323,%N049%%h300%But the destination is just the destination.,"%N049%%h300%Namun, tujuan itu cukup jauh."
+emstr_003:283900,emstr_003,2209,77693380,"Can you give me some time to confirm the route, to see if I can take ",Beri aku waktu untuk memastikan rutenya dan memeriksa apakah aku bisa mengantar 
+emstr_003:283970,emstr_003,2209,77693450,you there safely?\K,kalian dengan selamat.\K
+emstr_003:283990,emstr_003,2209,77693470,%N001%%l2020000%That's fine.,%N001%%l2020000%Tidak masalah.
+emstr_003:284019,emstr_003,2209,77693499,Thanks very much.\K,Terima kasih banyak.\K
+emstr_003:284196,emstr_003,2209,77693676,"%N002%%l2030000%Okay, what are we gonna do?\K","%N002%%l2030000%Baiklah, apa yang akan kita lakukan?\K"
+emstr_003:284242,emstr_003,2209,77693722,"%N000%%l2010000%Training and earning Guild Points are good, but...","%N000%%l2010000%Berlatih dan mengumpulkan Poin Guild memang bagus, tetapi..."
+emstr_003:284309,emstr_003,2209,77693789,Shall I give it a try?\K,Bagaimana kalau kucoba?\K
+emstr_003:284477,emstr_003,2209,77693957,%N000%%l2010002%'Future Movie'!\K,%N000%%l2010002%'Film Masa Depan'!\K
+emstr_003:284972,emstr_003,2209,77694452,"%N049%%h300%Ah, you guys... Sorry.","%N049%%h300%Ah, kalian... Maaf."
 emstr_003:285007,emstr_003,2209,77694487,I can't take on your request.\K,
 emstr_003:285039,emstr_003,2209,77694519,%N001%%l2020004%Please tell us the reason.\K,
 emstr_003:285104,emstr_003,2209,77694584,"%N049%%h300%I went as far as the entrance to the Realm of the Demons, but as soon ",
