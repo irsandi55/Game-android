@@ -4331,71 +4331,71 @@ emstr_003:288584,emstr_003,2209,77698064,"%N005%%l2050704%Even though you're hea
 emstr_003:288660,emstr_003,2209,77698140,there's zero tension...\K,tetapi suasananya sama sekali tidak tegang...\K
 emstr_003:288706,emstr_003,2209,77698186,"%N005%%l2050401%Oh, I almost forgot.","%N005%%l2050401%Oh, hampir saja aku lupa."
 emstr_003:288743,emstr_003,2209,77698223,"Thanks to the reopening of the Arena, the territory's finances have","Berkat Arena yang dibuka kembali, keuangan wilayah ini telah"
-emstr_003:288811,emstr_003,2209,77698291,become a little less stretched.\K,
-emstr_003:288864,emstr_003,2209,77698344,"%N005%%l2050501%Therefore, I'll give you a little as a support fund for the Hero",
-emstr_003:288945,emstr_003,2209,77698425,party.,
-emstr_003:288952,emstr_003,2209,77698432,"Use it carefully.%i(4,019,1)%\K",
-emstr_003:289099,emstr_003,2209,77698579,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%%C7%Wallet with Support Money received!\K,
+emstr_003:288811,emstr_003,2209,77698291,become a little less stretched.\K,menjadi sedikit lebih longgar.\K
+emstr_003:288864,emstr_003,2209,77698344,"%N005%%l2050501%Therefore, I'll give you a little as a support fund for the Hero","%N005%%l2050501%Karena itu, aku akan memberikan sedikit uang bantuan untuk kelompok Pahlawan"
+emstr_003:288945,emstr_003,2209,77698425,party.,kalian.
+emstr_003:288952,emstr_003,2209,77698432,"Use it carefully.%i(4,019,1)%\K","Gunakan dengan bijak.%i(4,019,1)%\K"
+emstr_003:289099,emstr_003,2209,77698579,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%%C7%Wallet with Support Money received!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%%C7%Dompet berisi Uang Bantuan diterima!\K
 emstr_003:289176,emstr_003,2209,77698656,%N001%%l2020001%Thank you.\K,%N001%%l2020001%Terima kasih.\K
-emstr_003:289223,emstr_003,2209,77698703,%N000%%l2010401%Is this a rabbit design? It's cute.\K,
-emstr_003:289317,emstr_003,2209,77698797,"%N005%%l2050505%Actually, the designer made me the motif because I'm the Guild Chief!",
-emstr_003:289423,emstr_003,2209,77698903,"%N000%%l2011105%If you look closely, it's not actually cute at all.\K",
-emstr_003:289585,emstr_003,2209,77699065,"%N002%%l2030001%Anyway, let's not waste any time. How about we head to Ulette?\K",
-emstr_003:289680,emstr_003,2209,77699160,%N003%%l2041001%Let's go!\K,
-emstr_003:289799,emstr_003,2209,77699279,%N005%%l2051010%Just a minute! What did you mean by that?\K,
-emstr_003:289897,emstr_003,2209,77699377,%N005%%l2050602%I've had enough!\K,
-emstr_003:290285,emstr_003,2209,77699765,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(453,2)%%F(454,1)%\E",
-emstr_003:290607,emstr_003,2209,77700087,%N049%%h300%I heard all about everything.,
-emstr_003:290649,emstr_003,2209,77700129,"First, we'll head towards Toccata Village, which is closer to Ashura.",
-emstr_003:290719,emstr_003,2209,77700199,Are you prepared for battle?\K,
+emstr_003:289223,emstr_003,2209,77698703,%N000%%l2010401%Is this a rabbit design? It's cute.\K,%N000%%l2010401%Apa ini bergambar kelinci? Lucu sekali.\K
+emstr_003:289317,emstr_003,2209,77698797,"%N005%%l2050505%Actually, the designer made me the motif because I'm the Guild Chief!","%N005%%l2050505%Sebenarnya, perancangnya menjadikanku sebagai model karena aku Ketua Guild!"
+emstr_003:289423,emstr_003,2209,77698903,"%N000%%l2011105%If you look closely, it's not actually cute at all.\K","%N000%%l2011105%Kalau diperhatikan, ternyata tidak terlalu lucu.\K"
+emstr_003:289585,emstr_003,2209,77699065,"%N002%%l2030001%Anyway, let's not waste any time. How about we head to Ulette?\K","%N002%%l2030001%Bagaimanapun, jangan buang waktu lagi. Bagaimana kalau kita pergi ke Ulette?\K"
+emstr_003:289680,emstr_003,2209,77699160,%N003%%l2041001%Let's go!\K,%N003%%l2041001%Ayo pergi!\K
+emstr_003:289799,emstr_003,2209,77699279,%N005%%l2051010%Just a minute! What did you mean by that?\K,%N005%%l2051010%Tunggu sebentar! Apa maksud ucapanmu tadi?\K
+emstr_003:289897,emstr_003,2209,77699377,%N005%%l2050602%I've had enough!\K,%N005%%l2050602%Aku sudah muak!\K
+emstr_003:290285,emstr_003,2209,77699765,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(453,2)%%F(454,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(453,2)%%F(454,1)%\E"
+emstr_003:290607,emstr_003,2209,77700087,%N049%%h300%I heard all about everything.,%N049%%h300%Aku sudah mendengar semuanya.
+emstr_003:290649,emstr_003,2209,77700129,"First, we'll head towards Toccata Village, which is closer to Ashura.","Pertama, kita akan menuju Desa Toccata, yang lebih dekat dengan Ashura."
+emstr_003:290719,emstr_003,2209,77700199,Are you prepared for battle?\K,Apa kalian sudah siap bertempur?\K
 emstr_003:290750,emstr_003,2209,77700230,%N999%%h300%%G0%\P Get On the Carriage \P,%N999%%h300%%G0%\P Naik Kereta \P
-emstr_003:290792,emstr_003,2209,77700272,%G0%\P Don't Get On \P\S1\M1\U,
-emstr_003:290830,emstr_003,2209,77700310,%N049%%h300%I see.,
-emstr_003:290849,emstr_003,2209,77700329,"Please come and tell me any time, once you're prepared.\K",
-emstr_003:290937,emstr_003,2209,77700417,%N049%%h300%So let's set off! Get on!\K,
-emstr_003:291358,emstr_003,2209,77700838,"%N049%%h300%Okay, let's head in the direction of Aria Town.",
-emstr_003:291418,emstr_003,2209,77700898,Are you prepared for battle?\K,
+emstr_003:290792,emstr_003,2209,77700272,%G0%\P Don't Get On \P\S1\M1\U,%G0%\P Jangan Naik \P\S1\M1\U
+emstr_003:290830,emstr_003,2209,77700310,%N049%%h300%I see.,"%N049%%h300%Begitu, ya."
+emstr_003:290849,emstr_003,2209,77700329,"Please come and tell me any time, once you're prepared.\K",Datang dan beri tahu aku kapan saja setelah kalian siap.\K
+emstr_003:290937,emstr_003,2209,77700417,%N049%%h300%So let's set off! Get on!\K,"%N049%%h300%Kalau begitu, kita berangkat! Silakan naik!\K"
+emstr_003:291358,emstr_003,2209,77700838,"%N049%%h300%Okay, let's head in the direction of Aria Town.","%N049%%h300%Baiklah, kita menuju Kota Aria."
+emstr_003:291418,emstr_003,2209,77700898,Are you prepared for battle?\K,Apa kalian sudah siap bertempur?\K
 emstr_003:291449,emstr_003,2209,77700929,%N999%%h300%%G0%\P Get On the Carriage \P,%N999%%h300%%G0%\P Naik Kereta \P
-emstr_003:291491,emstr_003,2209,77700971,%G0%\P Don't Get On \P\S1\M1\U,
-emstr_003:291529,emstr_003,2209,77701009,%N049%%h300%Understood.,
-emstr_003:291553,emstr_003,2209,77701033,"Please let me know when you're ready, any time.\K",
-emstr_003:291633,emstr_003,2209,77701113,%N049%%h300%So let's set off! Get on!\K,
-emstr_003:292060,emstr_003,2209,77701540,%N175%%h300%The carriage is ready!\K,
+emstr_003:291491,emstr_003,2209,77700971,%G0%\P Don't Get On \P\S1\M1\U,%G0%\P Jangan Naik \P\S1\M1\U
+emstr_003:291529,emstr_003,2209,77701009,%N049%%h300%Understood.,%N049%%h300%Dimengerti.
+emstr_003:291553,emstr_003,2209,77701033,"Please let me know when you're ready, any time.\K",Beri tahu aku kapan saja kalau kalian sudah siap.\K
+emstr_003:291633,emstr_003,2209,77701113,%N049%%h300%So let's set off! Get on!\K,"%N049%%h300%Kalau begitu, kita berangkat! Silakan naik!\K"
+emstr_003:292060,emstr_003,2209,77701540,%N175%%h300%The carriage is ready!\K,%N175%%h300%Kereta sudah siap!\K
 emstr_003:292097,emstr_003,2209,77701577,%N999%%h300%%G0%\P Get On the Carriage \P,%N999%%h300%%G0%\P Naik Kereta \P
 emstr_003:292139,emstr_003,2209,77701619,%G0%\P I Wanna Talk \P\S1\M1\U,%G0%\P Aku Mau Bicara \P\S1\M1\U
-emstr_003:292177,emstr_003,2209,77701657,%N175%%h300%Understood!,
-emstr_003:292201,emstr_003,2209,77701681,Get on the carriage and wait.\K,
-emstr_003:292347,emstr_003,2209,77701827,%N175%%h300%I'm confident about driving the carriage.,
-emstr_003:292401,emstr_003,2209,77701881,Leave things to me!%J('0495d2)%\K,
-emstr_003:292445,emstr_003,2209,77701925,%N175%%h300%Of course I can't take you to a place like that.,
-emstr_003:292506,emstr_003,2209,77701986,But there's sure to be a way to get there!%J('0495d2)%\K,
-emstr_003:292573,emstr_003,2209,77702053,%N175%%h300%I see... It's not possible to go to that castle by carriage.,
-emstr_003:292646,emstr_003,2209,77702126,"Just about the only thing I can do is pray, but I'm sure that you guys",
-emstr_003:292717,emstr_003,2209,77702197,will be okay!%J('0495d2)%\K,
-emstr_003:292755,emstr_003,2209,77702235,%N175%%h300%*donk* I got a bit stronger after being trained by Figgot.,
-emstr_003:292829,emstr_003,2209,77702309,"%N175%%h300%Let's go to the Dungeon together soon, you guys!%J('0495d2)%\K",
-emstr_003:293176,emstr_003,2209,77702656,"%N175%%h300%To the base of the Overlord's Army, right?\K",
-emstr_003:293233,emstr_003,2209,77702713,%N999%%h300%%G0%\P Go to the Overlord's Army Base \P,
-emstr_003:293286,emstr_003,2209,77702766,%G0%\P Don't Go to the Base \P\S1\M1\U,
-emstr_003:293332,emstr_003,2209,77702812,%N175%%h300%Come and talk to me when your preparations are complete.\K,
-emstr_003:293433,emstr_003,2209,77702913,"%N175%%h300%Okay, get on the carriage!\K",
-emstr_003:293597,emstr_003,2209,77703077,"%j(HDE=2, 20:'049aae)%\K",
-emstr_003:293672,emstr_003,2209,77703152,"%N021%%h300%It's been a long time since anyone has lived in this building,",
-emstr_003:293747,emstr_003,2209,77703227,"so we have to knock it down, but this territory is poor...\E",
-emstr_003:293819,emstr_003,2209,77703299,"%N021%%h300%If a great party joins the Guild here, and the whole place becomes ",
-emstr_003:293899,emstr_003,2209,77703379,"full of energy, I think we should be okay...",
-emstr_003:293944,emstr_003,2209,77703424,"But even so, the awards...\E",
-emstr_003:293984,emstr_003,2209,77703464,%N021%%h300%They say there's a woodworking shop opened...,
-emstr_003:294042,emstr_003,2209,77703522,"If we can make a name for ourselves in Facultas, maybe our territory",
-emstr_003:294111,emstr_003,2209,77703591,won't be so poor in the future...\E,
-emstr_003:294158,emstr_003,2209,77703638,%N021%%h300%I heard from the woodworking shop owner.,
-emstr_003:294211,emstr_003,2209,77703691,Will the defense tactics really work?\E,
-emstr_003:294262,emstr_003,2209,77703742,"%N021%%h300%Because we were giving money to that Hero, this territory has",
-emstr_003:294336,emstr_003,2209,77703816,become poor...\E,
-emstr_003:294433,emstr_003,2209,77703913,"%j(HDE=4,  5:'049cdb)%\K",
-emstr_003:294483,emstr_003,2209,77703963,"%N024%%h300%There are holes in this house, but if we ask the owner of the",
-emstr_003:294557,emstr_003,2209,77704037,"woodworking shop, maybe he'll repair it for me...\E",
-emstr_003:294620,emstr_003,2209,77704100,"%N024%%h300%If that's also something made by the Deity Sero, what's it used for?",
+emstr_003:292177,emstr_003,2209,77701657,%N175%%h300%Understood!,%N175%%h300%Dimengerti!
+emstr_003:292201,emstr_003,2209,77701681,Get on the carriage and wait.\K,Silakan naik kereta dan tunggu.\K
+emstr_003:292347,emstr_003,2209,77701827,%N175%%h300%I'm confident about driving the carriage.,%N175%%h300%Aku percaya diri dalam mengemudikan kereta.
+emstr_003:292401,emstr_003,2209,77701881,Leave things to me!%J('0495d2)%\K,Serahkan semuanya kepadaku!%J('0495d2)%\K
+emstr_003:292445,emstr_003,2209,77701925,%N175%%h300%Of course I can't take you to a place like that.,%N175%%h300%Tentu saja aku tidak bisa mengantar kalian ke tempat seperti itu.
+emstr_003:292506,emstr_003,2209,77701986,But there's sure to be a way to get there!%J('0495d2)%\K,"Namun, pasti ada cara untuk sampai ke sana!%J('0495d2)%\K"
+emstr_003:292573,emstr_003,2209,77702053,%N175%%h300%I see... It's not possible to go to that castle by carriage.,"%N175%%h300%Begitu, ya... Kereta tidak bisa mencapai kastil itu."
+emstr_003:292646,emstr_003,2209,77702126,"Just about the only thing I can do is pray, but I'm sure that you guys","Yang bisa kulakukan hanya berdoa, tetapi aku yakin kalian"
+emstr_003:292717,emstr_003,2209,77702197,will be okay!%J('0495d2)%\K,akan baik-baik saja!%J('0495d2)%\K
+emstr_003:292755,emstr_003,2209,77702235,%N175%%h300%*donk* I got a bit stronger after being trained by Figgot.,"%N175%%h300%*dong* Setelah dilatih Figgot, kekuatanku sedikit meningkat."
+emstr_003:292829,emstr_003,2209,77702309,"%N175%%h300%Let's go to the Dungeon together soon, you guys!%J('0495d2)%\K","%N175%%h300%Suatu saat nanti, ayo pergi ke Dungeon bersama!%J('0495d2)%\K"
+emstr_003:293176,emstr_003,2209,77702656,"%N175%%h300%To the base of the Overlord's Army, right?\K","%N175%%h300%Kalian ingin pergi ke markas pasukan Overlord, kan?\K"
+emstr_003:293233,emstr_003,2209,77702713,%N999%%h300%%G0%\P Go to the Overlord's Army Base \P,%N999%%h300%%G0%\P Pergi ke Markas Pasukan Overlord \P
+emstr_003:293286,emstr_003,2209,77702766,%G0%\P Don't Go to the Base \P\S1\M1\U,%G0%\P Jangan Pergi ke Markas \P\S1\M1\U
+emstr_003:293332,emstr_003,2209,77702812,%N175%%h300%Come and talk to me when your preparations are complete.\K,%N175%%h300%Bicaralah denganku setelah persiapan kalian selesai.\K
+emstr_003:293433,emstr_003,2209,77702913,"%N175%%h300%Okay, get on the carriage!\K","%N175%%h300%Baiklah, silakan naik kereta!\K"
+emstr_003:293597,emstr_003,2209,77703077,"%j(HDE=2, 20:'049aae)%\K","%j(HDE=2, 20:'049aae)%\K"
+emstr_003:293672,emstr_003,2209,77703152,"%N021%%h300%It's been a long time since anyone has lived in this building,","%N021%%h300%Sudah lama tidak ada yang tinggal di bangunan ini,"
+emstr_003:293747,emstr_003,2209,77703227,"so we have to knock it down, but this territory is poor...\E","jadi kita harus merobohkannya. Namun, wilayah ini sedang kekurangan dana...\E"
+emstr_003:293819,emstr_003,2209,77703299,"%N021%%h300%If a great party joins the Guild here, and the whole place becomes ",%N021%%h300%Kalau kelompok yang hebat bergabung dengan Guild di sini dan seluruh tempat ini menjadi 
+emstr_003:293899,emstr_003,2209,77703379,"full of energy, I think we should be okay...","lebih ramai, kurasa keadaan akan membaik..."
+emstr_003:293944,emstr_003,2209,77703424,"But even so, the awards...\E","Namun, soal hadiah itu...\E"
+emstr_003:293984,emstr_003,2209,77703464,%N021%%h300%They say there's a woodworking shop opened...,%N021%%h300%Katanya sebuah bengkel kayu telah dibuka...
+emstr_003:294042,emstr_003,2209,77703522,"If we can make a name for ourselves in Facultas, maybe our territory","Kalau kita bisa dikenal di seluruh Facultas, mungkin wilayah kita"
+emstr_003:294111,emstr_003,2209,77703591,won't be so poor in the future...\E,tidak akan semiskin sekarang...\E
+emstr_003:294158,emstr_003,2209,77703638,%N021%%h300%I heard from the woodworking shop owner.,%N021%%h300%Aku mendengar kabarnya dari pemilik bengkel kayu.
+emstr_003:294211,emstr_003,2209,77703691,Will the defense tactics really work?\E,Apa taktik pertahanan itu benar-benar akan berhasil?\E
+emstr_003:294262,emstr_003,2209,77703742,"%N021%%h300%Because we were giving money to that Hero, this territory has","%N021%%h300%Karena kita terus memberikan uang kepada Pahlawan itu, wilayah ini"
+emstr_003:294336,emstr_003,2209,77703816,become poor...\E,jadi miskin...\E
+emstr_003:294433,emstr_003,2209,77703913,"%j(HDE=4,  5:'049cdb)%\K","%j(HDE=4,  5:'049cdb)%\K"
+emstr_003:294483,emstr_003,2209,77703963,"%N024%%h300%There are holes in this house, but if we ask the owner of the",%N024%%h300%Ada beberapa bagian rumah ini yang berlubang. Kalau kita meminta pemilik
+emstr_003:294557,emstr_003,2209,77704037,"woodworking shop, maybe he'll repair it for me...\E","bengkel kayu memperbaikinya, mungkin dia mau...\E"
+emstr_003:294620,emstr_003,2209,77704100,"%N024%%h300%If that's also something made by the Deity Sero, what's it used for?","%N024%%h300%Kalau itu juga ciptaan Dewa Sero, untuk apa benda itu digunakan?"
 emstr_003:294715,emstr_003,2209,77704195,"%N024%%h300%You guys defeated that monster, didn't you?",
 emstr_003:294771,emstr_003,2209,77704251,"As I'd expect from you, Heroes! Great!\E",
 emstr_003:294823,emstr_003,2209,77704303,%N024%%h300%You guys defeated the giant.,
