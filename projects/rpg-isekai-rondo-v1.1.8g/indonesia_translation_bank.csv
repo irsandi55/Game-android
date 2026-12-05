@@ -4027,67 +4027,67 @@ emstr_003:264460,emstr_003,2209,77673940,I was working in the Overlord's Army un
 emstr_003:264530,emstr_003,2209,77674010,"%N003%%l2040303%But for that one year, I was the lowest of the low...\K","%N003%%l2040303%Namun, selama satu tahun itu, aku diperlakukan sangat buruk...\K"
 emstr_003:264616,emstr_003,2209,77674096,%N003%%l2040404%Ah!,%N003%%l2040404%Ah!
 emstr_003:264636,emstr_003,2209,77674116,"Come to think of it, they were trying to get everyone to learn some ","Kalau dipikir-pikir, mereka berusaha membuat semua orang mempelajari beberapa "
-emstr_003:264705,emstr_003,2209,77674185,kind of Passive!\K,
-emstr_003:264724,emstr_003,2209,77674204,%N003%%l2040004%That's about all I remember.\K,
-emstr_003:264771,emstr_003,2209,77674251,%M095%%N001%%l2020005%This is the first time I've heard that information.,
-emstr_003:264845,emstr_003,2209,77674325,Thank you for sharing your valuable story.\K,
-emstr_003:264907,emstr_003,2209,77674387,"%N003%%l2040205%If you're planning something against the Overlord's Army, I'll help you!",
-emstr_003:264996,emstr_003,2209,77674476,I've always wanted to get my own back!\K,
-emstr_003:265060,emstr_003,2209,77674540,%N002%%l2030803%I don't want my sister to get involved with them anymore.,
-emstr_003:265156,emstr_003,2209,77674636,%N002%%l2030206%We have to get even with them.\K,
-emstr_003:265255,emstr_003,2209,77674735,%N001%%l2020003%My real job is Hero.\K,
-emstr_003:265317,emstr_003,2209,77674797,%N003%%l2040404%Eh? Is that true?\K,
-emstr_003:265364,emstr_003,2209,77674844,%N000%%l2010003%It's true. That's what my Passive shows too.\K,
-emstr_003:265441,emstr_003,2209,77674921,%N005%%l2051102%That joke again?,
-emstr_003:265474,emstr_003,2209,77674954,There's already a Hero in this territory.\K,
-emstr_003:265557,emstr_003,2209,77675037,%N005%%l2050804%One Hero in each territory.,
-emstr_003:265601,emstr_003,2209,77675081,That's one of the precepts of the world.\K,
-emstr_003:265644,emstr_003,2209,77675124,"%N005%%l2050006%Well, I do sometimes wish that the Hero was someone as serious ",
-emstr_003:265724,emstr_003,2209,77675204,"as you, %n1A%.",
-emstr_003:265769,emstr_003,2209,77675249,%N005%%l2050305%That was a slip of the tongue.,
-emstr_003:265816,emstr_003,2209,77675296,I'll make some fresh tea.\K,
-emstr_003:265916,emstr_003,2209,77675396,%N001%%l2020003%It's customary for Heroes to reveal their identity only to the ,
-emstr_003:265996,emstr_003,2209,77675476,"Guild in their own territory, and ask for their cooperation.\K",
-emstr_003:266059,emstr_003,2209,77675539,%N001%%l2020800%That's why I think the Guild Chief is being deceived by a fake,
-emstr_003:266160,emstr_003,2209,77675640,"%N001%%l2020305%I can't prove it, though...\K",
-emstr_003:266232,emstr_003,2209,77675712,%N003%%l2040201%We believe you.\K,
-emstr_003:266266,emstr_003,2209,77675746,%N002%%l2030201%There's no change to our willingness to cooperate.,
-emstr_003:266333,emstr_003,2209,77675813,"Please add us to the party, to defeat the Overlord.\K",
+emstr_003:264705,emstr_003,2209,77674185,kind of Passive!\K,jenis skill Pasif!\K
+emstr_003:264724,emstr_003,2209,77674204,%N003%%l2040004%That's about all I remember.\K,%N003%%l2040004%Hanya itu yang kuingat.\K
+emstr_003:264771,emstr_003,2209,77674251,%M095%%N001%%l2020005%This is the first time I've heard that information.,%M095%%N001%%l2020005%Baru kali ini aku mendengar informasi itu.
+emstr_003:264845,emstr_003,2209,77674325,Thank you for sharing your valuable story.\K,Terima kasih sudah membagikan kisah berhargamu.\K
+emstr_003:264907,emstr_003,2209,77674387,"%N003%%l2040205%If you're planning something against the Overlord's Army, I'll help you!","%N003%%l2040205%Kalau kalian punya rencana melawan pasukan Overlord, aku akan membantu!"
+emstr_003:264996,emstr_003,2209,77674476,I've always wanted to get my own back!\K,Aku sudah lama ingin membalas perlakuan mereka!\K
+emstr_003:265060,emstr_003,2209,77674540,%N002%%l2030803%I don't want my sister to get involved with them anymore.,%N002%%l2030803%Aku tidak ingin adikku terlibat dengan mereka lagi.
+emstr_003:265156,emstr_003,2209,77674636,%N002%%l2030206%We have to get even with them.\K,%N002%%l2030206%Kita harus membuat mereka membayar perbuatannya.\K
+emstr_003:265255,emstr_003,2209,77674735,%N001%%l2020003%My real job is Hero.\K,%N001%%l2020003%Pekerjaan asliku adalah Pahlawan.\K
+emstr_003:265317,emstr_003,2209,77674797,%N003%%l2040404%Eh? Is that true?\K,%N003%%l2040404%Eh? Benarkah?\K
+emstr_003:265364,emstr_003,2209,77674844,%N000%%l2010003%It's true. That's what my Passive shows too.\K,%N000%%l2010003%Benar. Skill Pasifku juga menunjukkan hal itu.\K
+emstr_003:265441,emstr_003,2209,77674921,%N005%%l2051102%That joke again?,%N005%%l2051102%Lelucon itu lagi?
+emstr_003:265474,emstr_003,2209,77674954,There's already a Hero in this territory.\K,Sudah ada Pahlawan di wilayah ini.\K
+emstr_003:265557,emstr_003,2209,77675037,%N005%%l2050804%One Hero in each territory.,%N005%%l2050804%Satu Pahlawan di setiap wilayah.
+emstr_003:265601,emstr_003,2209,77675081,That's one of the precepts of the world.\K,Itu salah satu aturan dunia ini.\K
+emstr_003:265644,emstr_003,2209,77675124,"%N005%%l2050006%Well, I do sometimes wish that the Hero was someone as serious ","%N005%%l2050006%Yah, terkadang aku berharap Pahlawan di sini adalah orang yang lebih serius "
+emstr_003:265724,emstr_003,2209,77675204,"as you, %n1A%.","seperti dirimu, %n1A%."
+emstr_003:265769,emstr_003,2209,77675249,%N005%%l2050305%That was a slip of the tongue.,%N005%%l2050305%Itu hanya keceplosan.
+emstr_003:265816,emstr_003,2209,77675296,I'll make some fresh tea.\K,Aku akan membuatkan teh segar.\K
+emstr_003:265916,emstr_003,2209,77675396,%N001%%l2020003%It's customary for Heroes to reveal their identity only to the ,"%N001%%l2020003%Biasanya, Pahlawan hanya mengungkapkan identitasnya kepada "
+emstr_003:265996,emstr_003,2209,77675476,"Guild in their own territory, and ask for their cooperation.\K","Guild di wilayahnya sendiri, lalu meminta kerja sama mereka.\K"
+emstr_003:266059,emstr_003,2209,77675539,%N001%%l2020800%That's why I think the Guild Chief is being deceived by a fake,"%N001%%l2020800%Karena itu, menurutku Ketua Guild telah ditipu oleh seseorang yang menyamar sebagai Pahlawan."
+emstr_003:266160,emstr_003,2209,77675640,"%N001%%l2020305%I can't prove it, though...\K","%N001%%l2020305%Namun, aku tidak bisa membuktikannya...\K"
+emstr_003:266232,emstr_003,2209,77675712,%N003%%l2040201%We believe you.\K,%N003%%l2040201%Kami percaya padamu.\K
+emstr_003:266266,emstr_003,2209,77675746,%N002%%l2030201%There's no change to our willingness to cooperate.,%N002%%l2030201%Keinginan kami untuk bekerja sama tidak berubah.
+emstr_003:266333,emstr_003,2209,77675813,"Please add us to the party, to defeat the Overlord.\K",Tolong masukkan kami ke dalam kelompok untuk mengalahkan Overlord.\K
 emstr_003:266413,emstr_003,2209,77675893,%N001%%l2020501%Thank you.,%N001%%l2020501%Terima kasih.
-emstr_003:266440,emstr_003,2209,77675920,I'm looking forward to working with you.\K,
-emstr_003:266496,emstr_003,2209,77675976,"%N002%%l2030101%You too, %n0A%!\K",
-emstr_003:266593,emstr_003,2209,77676073,%N001%%l2020800%%n0A% just lent us a hand.,
-emstr_003:266636,emstr_003,2209,77676116,He won't join the party from now on.\K,
-emstr_003:266730,emstr_003,2209,77676210,%N003%%l2040404%Eh! Is that true?\K,
-emstr_003:266779,emstr_003,2209,77676259,"%N001%%l2020803%I apologize, %n0A%.",
-emstr_003:266815,emstr_003,2209,77676295,I took your extraordinary desire for a mellow life lightly.,
-emstr_003:266878,emstr_003,2209,77676358,"%N001%%l2020000%In this world that you've been reborn into, you should enjoy your",
-emstr_003:266960,emstr_003,2209,77676440,happiness in a place free from conflict.\K,
-emstr_003:267003,emstr_003,2209,77676483,%N001%%l2020001%I'm gonna make a full-scale move to subdue the Overlord.,
-emstr_003:267076,emstr_003,2209,77676556,"So from now on, please watch over me, as a friend.\K",
-emstr_003:267381,emstr_003,2209,77676861,%N000%%l2010401%Yeah! My room!,
-emstr_003:267412,emstr_003,2209,77676892,It's great to have my own room!\K,
-emstr_003:267457,emstr_003,2209,77676937,"%N000%%l2010501%I'm gonna keep making my living as a mercenary, and aim for that",
-emstr_003:267538,emstr_003,2209,77677018,mellow life!\K,
-emstr_003:267604,emstr_003,2209,77677084,"%N000%%l2010303%(But %n1A% and the others are gonna be continuing to fight, ",
-emstr_003:267681,emstr_003,2209,77677161,in places I don't even know...)\K,
-emstr_003:267764,emstr_003,2209,77677244,%N002%%l2030003%Can I have a minute?\K,
-emstr_003:267869,emstr_003,2209,77677349,"%N002%%l2030801%I said I'm happy now, but I do have one regret.",
-emstr_003:267936,emstr_003,2209,77677416,"%N002%%l2030301%Shortly before I died in my previous life, I received a package from",
-emstr_003:268021,emstr_003,2209,77677501,"my parents. I was gonna send a thank you letter, but I was so busy ",
-emstr_003:268089,emstr_003,2209,77677569,"that I put it off, and then I got into the accident...\K",
-emstr_003:268162,emstr_003,2209,77677642,%N002%%l2030706%It's really only a small thing.,
-emstr_003:268210,emstr_003,2209,77677690,But it's always remained in a corner of my heart.\K,
-emstr_003:268274,emstr_003,2209,77677754,"%N002%%l2030006%That's why in this world, I try as much as possible to make choices",
-emstr_003:268358,emstr_003,2209,77677838,that I won't regret.\K,
-emstr_003:268381,emstr_003,2209,77677861,%N000%%l2010003%Why are you talking about that?\K,
-emstr_003:268431,emstr_003,2209,77677911,"%N002%%l2030301%Maybe because you seem unsure, %n0A%.\K",
-emstr_003:268505,emstr_003,2209,77677985,%N002%%l2030105%That's all there is to say.,
-emstr_003:268549,emstr_003,2209,77678029,Good night.\K,
-emstr_003:268632,emstr_003,2209,77678112,%N000%%l2010803%Choices I won't regret...\K,
-emstr_003:269152,emstr_003,2209,77678632,"%M000%%N000%%l2010803%%n1A%, you told me that I should enjoy my happiness in a place",
-emstr_003:269237,emstr_003,2209,77678717,free from conflict.,
-emstr_003:269272,emstr_003,2209,77678752,%N000%%l2010202%But I can't live in peace knowing my friends are fighting so close by.,
+emstr_003:266440,emstr_003,2209,77675920,I'm looking forward to working with you.\K,Kami menantikan kerja sama denganmu.\K
+emstr_003:266496,emstr_003,2209,77675976,"%N002%%l2030101%You too, %n0A%!\K","%N002%%l2030101%Kamu juga, %n0A%!\K"
+emstr_003:266593,emstr_003,2209,77676073,%N001%%l2020800%%n0A% just lent us a hand.,%N001%%l2020800%%n0A% baru saja membantu kami.
+emstr_003:266636,emstr_003,2209,77676116,He won't join the party from now on.\K,"Mulai sekarang, dia tidak akan bergabung dengan kelompok.\K"
+emstr_003:266730,emstr_003,2209,77676210,%N003%%l2040404%Eh! Is that true?\K,%N003%%l2040404%Eh! Benarkah?\K
+emstr_003:266779,emstr_003,2209,77676259,"%N001%%l2020803%I apologize, %n0A%.","%N001%%l2020803%Maafkan aku, %n0A%."
+emstr_003:266815,emstr_003,2209,77676295,I took your extraordinary desire for a mellow life lightly.,Aku menganggap remeh keinginanmu yang luar biasa untuk hidup santai.
+emstr_003:266878,emstr_003,2209,77676358,"%N001%%l2020000%In this world that you've been reborn into, you should enjoy your","%N001%%l2020000%Di dunia tempat kamu terlahir kembali ini, sebaiknya kamu menikmati"
+emstr_003:266960,emstr_003,2209,77676440,happiness in a place free from conflict.\K,"kebahagiaanmu di tempat yang damai, jauh dari konflik.\K"
+emstr_003:267003,emstr_003,2209,77676483,%N001%%l2020001%I'm gonna make a full-scale move to subdue the Overlord.,%N001%%l2020001%Aku akan mengerahkan seluruh kekuatan untuk menaklukkan Overlord.
+emstr_003:267076,emstr_003,2209,77676556,"So from now on, please watch over me, as a friend.\K","Mulai sekarang, awasilah aku sebagai seorang teman.\K"
+emstr_003:267381,emstr_003,2209,77676861,%N000%%l2010401%Yeah! My room!,%N000%%l2010401%Ya! Kamarku sendiri!
+emstr_003:267412,emstr_003,2209,77676892,It's great to have my own room!\K,Senang sekali punya kamar sendiri!\K
+emstr_003:267457,emstr_003,2209,77676937,"%N000%%l2010501%I'm gonna keep making my living as a mercenary, and aim for that",%N000%%l2010501%Aku akan terus mencari nafkah sebagai tentara bayaran dan mengejar
+emstr_003:267538,emstr_003,2209,77677018,mellow life!\K,kehidupan santai yang kuimpikan!\K
+emstr_003:267604,emstr_003,2209,77677084,"%N000%%l2010303%(But %n1A% and the others are gonna be continuing to fight, ",%N000%%l2010303%(Tapi %n1A% dan yang lainnya akan terus bertarung
+emstr_003:267681,emstr_003,2209,77677161,in places I don't even know...)\K,di tempat-tempat yang bahkan tidak kuketahui...)\K
+emstr_003:267764,emstr_003,2209,77677244,%N002%%l2030003%Can I have a minute?\K,%N002%%l2030003%Boleh bicara sebentar?\K
+emstr_003:267869,emstr_003,2209,77677349,"%N002%%l2030801%I said I'm happy now, but I do have one regret.","%N002%%l2030801%Aku bilang sekarang bahagia, tetapi masih ada satu penyesalan."
+emstr_003:267936,emstr_003,2209,77677416,"%N002%%l2030301%Shortly before I died in my previous life, I received a package from","%N002%%l2030301%Sesaat sebelum aku meninggal di kehidupan sebelumnya, aku menerima paket dari"
+emstr_003:268021,emstr_003,2209,77677501,"my parents. I was gonna send a thank you letter, but I was so busy ","orang tuaku. Aku ingin mengirim surat ucapan terima kasih, tetapi terlalu sibuk "
+emstr_003:268089,emstr_003,2209,77677569,"that I put it off, and then I got into the accident...\K",hingga terus menundanya. Lalu kecelakaan itu terjadi...\K
+emstr_003:268162,emstr_003,2209,77677642,%N002%%l2030706%It's really only a small thing.,%N002%%l2030706%Sebenarnya itu hanya hal kecil.
+emstr_003:268210,emstr_003,2209,77677690,But it's always remained in a corner of my heart.\K,"Namun, hal itu selalu tersimpan di sudut hatiku.\K"
+emstr_003:268274,emstr_003,2209,77677754,"%N002%%l2030006%That's why in this world, I try as much as possible to make choices","%N002%%l2030006%Karena itu, di dunia ini aku berusaha sebisa mungkin memilih"
+emstr_003:268358,emstr_003,2209,77677838,that I won't regret.\K,hal-hal yang tidak akan kusesali.\K
+emstr_003:268381,emstr_003,2209,77677861,%N000%%l2010003%Why are you talking about that?\K,%N000%%l2010003%Kenapa kamu menceritakan hal itu?\K
+emstr_003:268431,emstr_003,2209,77677911,"%N002%%l2030301%Maybe because you seem unsure, %n0A%.\K","%N002%%l2030301%Mungkin karena kamu terlihat bimbang, %n0A%.\K"
+emstr_003:268505,emstr_003,2209,77677985,%N002%%l2030105%That's all there is to say.,%N002%%l2030105%Hanya itu yang ingin kukatakan.
+emstr_003:268549,emstr_003,2209,77678029,Good night.\K,Selamat malam.\K
+emstr_003:268632,emstr_003,2209,77678112,%N000%%l2010803%Choices I won't regret...\K,%N000%%l2010803%Pilihan yang tidak akan kusesali...\K
+emstr_003:269152,emstr_003,2209,77678632,"%M000%%N000%%l2010803%%n1A%, you told me that I should enjoy my happiness in a place","%M000%%N000%%l2010803%%n1A%, kamu bilang aku harus menikmati kebahagiaanku di tempat"
+emstr_003:269237,emstr_003,2209,77678717,free from conflict.,yang jauh dari konflik.
+emstr_003:269272,emstr_003,2209,77678752,%N000%%l2010202%But I can't live in peace knowing my friends are fighting so close by.,"%N000%%l2010202%Namun, aku tidak bisa hidup tenang saat teman-temanku bertarung begitu dekat."
 emstr_003:269362,emstr_003,2209,77678842,"%N000%%l2010806%I'll end up living with regrets for a long time, wondering why I",
 emstr_003:269443,emstr_003,2209,77678923,couldn't take the first step back then.,
 emstr_003:269483,emstr_003,2209,77678963,That's what I realized.\K,
