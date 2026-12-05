@@ -4912,77 +4912,77 @@ emstr_003:331230,emstr_003,2209,77740710,*mumble* *mumble*\K,*gumam* *gumam*\K
 emstr_003:331360,emstr_003,2209,77740840,%N000%%h300%*sob* My hair... My hair...\K,%N000%%h300%*terisak* Rambutku... Rambutku...\K
 emstr_003:331417,emstr_003,2209,77740897,%N003%%l2040315%Sorry.,%N003%%l2040315%Maaf.
 emstr_003:331440,emstr_003,2209,77740920,I just couldn't stop...\K,Aku benar-benar tidak bisa berhenti...\K
-emstr_003:331524,emstr_003,2209,77741004,%N003%%l2040204%But it's okay!,
-emstr_003:331555,emstr_003,2209,77741035,I'm sure it'll grow back fluffy again!\K,
-emstr_003:331611,emstr_003,2209,77741091,"%N003%%l2040501%When it does, please let me eat it again!\K",
-emstr_003:331953,emstr_003,2209,77741433,"%N000%%l2010000%This is Froot's bed, isn't it.",
-emstr_003:332000,emstr_003,2209,77741480,"Okay, then...\K",
+emstr_003:331524,emstr_003,2209,77741004,%N003%%l2040204%But it's okay!,%N003%%l2040204%Tapi tidak apa-apa!
+emstr_003:331555,emstr_003,2209,77741035,I'm sure it'll grow back fluffy again!\K,Aku yakin rambutmu akan tumbuh kembali dan menjadi lebat!\K
+emstr_003:331611,emstr_003,2209,77741091,"%N003%%l2040501%When it does, please let me eat it again!\K","%N003%%l2040501%Kalau sudah tumbuh, izinkan aku memakannya lagi!\K"
+emstr_003:331953,emstr_003,2209,77741433,"%N000%%l2010000%This is Froot's bed, isn't it.","%N000%%l2010000%Ini tempat tidur Froot, kan?"
+emstr_003:332000,emstr_003,2209,77741480,"Okay, then...\K",Baiklah kalau begitu...\K
 emstr_003:332016,emstr_003,2209,77741496,%N999%%l2010000%%G0%\P Take a Break \P,%N999%%l2010000%%G0%\P Istirahat \P
-emstr_003:332055,emstr_003,2209,77741535,%G0%\P Don't Take a Break \P\M2\U,
-emstr_003:332100,emstr_003,2209,77741580,"%N000%%l2010000%This is Froot's bed, isn't it.",
-emstr_003:332147,emstr_003,2209,77741627,"Okay, then...\K",
-emstr_003:332163,emstr_003,2209,77741643,%N999%%l2010000%%G0%\P Take a Break (To Accident Insurance 09)\P,
-emstr_003:332228,emstr_003,2209,77741708,%G0%\P Don't Take a Break \P\M2\U1,
+emstr_003:332055,emstr_003,2209,77741535,%G0%\P Don't Take a Break \P\M2\U,%G0%\P Jangan Istirahat \P\M2\U
+emstr_003:332100,emstr_003,2209,77741580,"%N000%%l2010000%This is Froot's bed, isn't it.","%N000%%l2010000%Ini tempat tidur Froot, kan?"
+emstr_003:332147,emstr_003,2209,77741627,"Okay, then...\K",Baiklah kalau begitu...\K
+emstr_003:332163,emstr_003,2209,77741643,%N999%%l2010000%%G0%\P Take a Break (To Accident Insurance 09)\P,%N999%%l2010000%%G0%\P Istirahat (Menuju Asuransi Kecelakaan 09) \P
+emstr_003:332228,emstr_003,2209,77741708,%G0%\P Don't Take a Break \P\M2\U1,%G0%\P Jangan Istirahat \P\M2\U1
 emstr_003:332445,emstr_003,2209,77741925,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:332472,emstr_003,2209,77741952,%G0%*rumble* *rumble*\K,
-emstr_003:332508,emstr_003,2209,77741988,%N000%%l2010808%(What is it...? There's something moving under the mattress...)\K,
-emstr_003:332590,emstr_003,2209,77742070,"%N000%%l2010805%(Does it have a massage function, perhaps?",
-emstr_003:332649,emstr_003,2209,77742129,What I'd expect of the Lord's daughter...,
-emstr_003:332754,emstr_003,2209,77742234,%N000%%l2010701%(Wow... Wonderful...,
-emstr_003:332829,emstr_003,2209,77742309,%N000%%l2010705%(It feels so good...)\K,
+emstr_003:332472,emstr_003,2209,77741952,%G0%*rumble* *rumble*\K,%G0%*gemuruh* *gemuruh*\K
+emstr_003:332508,emstr_003,2209,77741988,%N000%%l2010808%(What is it...? There's something moving under the mattress...)\K,%N000%%l2010808%(Apa itu...? Ada sesuatu yang bergerak di bawah kasur...)\K
+emstr_003:332590,emstr_003,2209,77742070,"%N000%%l2010805%(Does it have a massage function, perhaps?",%N000%%l2010805%(Jangan-jangan ini punya fitur pijat?
+emstr_003:332649,emstr_003,2209,77742129,What I'd expect of the Lord's daughter...,"Pantas saja, putri Tuan Wilayah memang hebat...)"
+emstr_003:332754,emstr_003,2209,77742234,%N000%%l2010701%(Wow... Wonderful...,%N000%%l2010701%(Wah... Luar biasa...
+emstr_003:332829,emstr_003,2209,77742309,%N000%%l2010705%(It feels so good...)\K,%N000%%l2010705%(Nyaman sekali...)\K
 emstr_003:332919,emstr_003,2209,77742399,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:332946,emstr_003,2209,77742426,%G0%*rumble* *rumble* *rumble*\K,
+emstr_003:332946,emstr_003,2209,77742426,%G0%*rumble* *rumble* *rumble*\K,%G0%*gemuruh* *gemuruh* *gemuruh*\K
 emstr_003:333007,emstr_003,2209,77742487,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:333034,emstr_003,2209,77742514,%G0%*thump* *thump* *thump* \K,
-emstr_003:333075,emstr_003,2209,77742555,%N000%%l2010606%(*ouch* Can't you adjust the power?)\K,
+emstr_003:333034,emstr_003,2209,77742514,%G0%*thump* *thump* *thump* \K,%G0%*gedebuk* *gedebuk* *gedebuk* \K
+emstr_003:333075,emstr_003,2209,77742555,%N000%%l2010606%(*ouch* Can't you adjust the power?)\K,%N000%%l2010606%(*aduh* Bisakah kekuatannya diatur?)\K
 emstr_003:333130,emstr_003,2209,77742610,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:333157,emstr_003,2209,77742637,%G0%*thump* *thump* *thump* \K,
-emstr_003:333204,emstr_003,2209,77742684,%N000%%l2010414%*ouch*,
-emstr_003:333227,emstr_003,2209,77742707,That hurts!\K,
+emstr_003:333157,emstr_003,2209,77742637,%G0%*thump* *thump* *thump* \K,%G0%*gedebuk* *gedebuk* *gedebuk* \K
+emstr_003:333204,emstr_003,2209,77742684,%N000%%l2010414%*ouch*,%N000%%l2010414%*aduh*
+emstr_003:333227,emstr_003,2209,77742707,That hurts!\K,Sakit!\K
 emstr_003:333241,emstr_003,2209,77742721,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:333268,emstr_003,2209,77742748,%G0%*pound* *pound* *pound* *pound* \K,
-emstr_003:333318,emstr_003,2209,77742798,%N000%%l2011010%That really hurts!\K,
+emstr_003:333268,emstr_003,2209,77742748,%G0%*pound* *pound* *pound* *pound* \K,%G0%*hantam* *hantam* *hantam* *hantam* \K
+emstr_003:333318,emstr_003,2209,77742798,%N000%%l2011010%That really hurts!\K,%N000%%l2011010%Sakit sekali!\K
 emstr_003:333355,emstr_003,2209,77742835,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:333415,emstr_003,2209,77742895,%N000%%l2011014%*ouch* *ouch* *ouch*\K,
+emstr_003:333415,emstr_003,2209,77742895,%N000%%l2011014%*ouch* *ouch* *ouch*\K,%N000%%l2011014%*aduh* *aduh* *aduh*\K
 emstr_003:333454,emstr_003,2209,77742934,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:333510,emstr_003,2209,77742990,%N000%%l2011010%*ouch* *ouch* *ouch* *ouch* \K,
+emstr_003:333510,emstr_003,2209,77742990,%N000%%l2011010%*ouch* *ouch* *ouch* *ouch* \K,%N000%%l2011010%*aduh* *aduh* *aduh* *aduh* \K
 emstr_003:333557,emstr_003,2209,77743037,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:333632,emstr_003,2209,77743112,%N000%%l2011510%*ouch* *ouch* *ouch* *ouch* *ouch* *ouch*\K,
-emstr_003:334227,emstr_003,2209,77743707,%N005%%l2050000%Oh? You're giving up?,
-emstr_003:334265,emstr_003,2209,77743745,So please do your best next time.\K,
-emstr_003:334334,emstr_003,2209,77743814,%N005%%l2050000%I've processed your acceptance.,
-emstr_003:334382,emstr_003,2209,77743862,Please do your best.\K,
-emstr_003:334502,emstr_003,2209,77743982,%N005%%l2050000%I've processed your acceptance.,
-emstr_003:334550,emstr_003,2209,77744030,Please do your best.\K,
-emstr_003:334801,emstr_003,2209,77744281,"%N105%%h300%You're the kids who took on my request, are you.\K",
-emstr_003:334864,emstr_003,2209,77744344,%N105%%h300%The ring I lost is really precious.,
-emstr_003:334912,emstr_003,2209,77744392,It should be somewhere here in Kokiriko Town.\K,
-emstr_003:334960,emstr_003,2209,77744440,"%N105%%h300%It has no distinctive features, but it's a silver ring.",
-emstr_003:335028,emstr_003,2209,77744508,Please find it for me.\K,
-emstr_003:335238,emstr_003,2209,77744718,%N000%%l2010400%Oh! A silver ring.\K,
+emstr_003:333632,emstr_003,2209,77743112,%N000%%l2011510%*ouch* *ouch* *ouch* *ouch* *ouch* *ouch*\K,%N000%%l2011510%*aduh* *aduh* *aduh* *aduh* *aduh* *aduh*\K
+emstr_003:334227,emstr_003,2209,77743707,%N005%%l2050000%Oh? You're giving up?,%N005%%l2050000%Oh? Kalian menyerah?
+emstr_003:334265,emstr_003,2209,77743745,So please do your best next time.\K,"Kalau begitu, berusahalah lebih baik lain kali.\K"
+emstr_003:334334,emstr_003,2209,77743814,%N005%%l2050000%I've processed your acceptance.,%N005%%l2050000%Penerimaan kalian sudah kuproses.
+emstr_003:334382,emstr_003,2209,77743862,Please do your best.\K,Semoga berhasil.\K
+emstr_003:334502,emstr_003,2209,77743982,%N005%%l2050000%I've processed your acceptance.,%N005%%l2050000%Penerimaan kalian sudah kuproses.
+emstr_003:334550,emstr_003,2209,77744030,Please do your best.\K,Semoga berhasil.\K
+emstr_003:334801,emstr_003,2209,77744281,"%N105%%h300%You're the kids who took on my request, are you.\K","%N105%%h300%Kalian anak-anak yang menerima permintaanku, ya?\K"
+emstr_003:334864,emstr_003,2209,77744344,%N105%%h300%The ring I lost is really precious.,%N105%%h300%Cincin yang hilang itu sangat berharga bagiku.
+emstr_003:334912,emstr_003,2209,77744392,It should be somewhere here in Kokiriko Town.\K,Seharusnya ada di suatu tempat di Kota Kokiriko.\K
+emstr_003:334960,emstr_003,2209,77744440,"%N105%%h300%It has no distinctive features, but it's a silver ring.","%N105%%h300%Cincinnya tidak memiliki ciri khusus, tetapi terbuat dari perak."
+emstr_003:335028,emstr_003,2209,77744508,Please find it for me.\K,Tolong temukan cincin itu untukku.\K
+emstr_003:335238,emstr_003,2209,77744718,%N000%%l2010400%Oh! A silver ring.\K,%N000%%l2010400%Oh! Cincin perak.\K
 emstr_003:335342,emstr_003,2209,77744822,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:335375,emstr_003,2209,77744855,%G0%%C7%Silver Ring picked up!\K,
-emstr_003:335442,emstr_003,2209,77744922,%N000%%l2010101%Let's go hand it over to Garand.\K,
-emstr_003:335972,emstr_003,2209,77745452,"%N000%%l2010501%Garand, is this the right ring?\K",
+emstr_003:335375,emstr_003,2209,77744855,%G0%%C7%Silver Ring picked up!\K,%G0%%C7%Cincin Perak ditemukan!\K
+emstr_003:335442,emstr_003,2209,77744922,%N000%%l2010101%Let's go hand it over to Garand.\K,%N000%%l2010101%Ayo kita serahkan kepada Garand.\K
+emstr_003:335972,emstr_003,2209,77745452,"%N000%%l2010501%Garand, is this the right ring?\K","%N000%%l2010501%Garand, apakah ini cincin yang kamu maksud?\K"
 emstr_003:336182,emstr_003,2209,77745662,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:336209,emstr_003,2209,77745689,%G0%%C7%Silver Ring handed over!\K,
-emstr_003:336283,emstr_003,2209,77745763,%N105%%h300%This is it...,
-emstr_003:336309,emstr_003,2209,77745789,The precious ring I'm gonna give to my daughter...\K,
-emstr_003:336393,emstr_003,2209,77745873,%N105%%h300%I can never thank you enough.,
-emstr_003:336435,emstr_003,2209,77745915,I really am so grateful.\K,
-emstr_003:336462,emstr_003,2209,77745942,%N000%%l2010205%I'm glad we found it.\K,
-emstr_003:336542,emstr_003,2209,77746022,"%N105%%h300%Ah, I know! Will you tell me your party name?\K",
-emstr_003:336667,emstr_003,2209,77746147,"%N105%%h300%Ah, I see, I see.",
-emstr_003:336697,emstr_003,2209,77746177,I'll tell my friends that %n4A% do good work!,
-emstr_003:336746,emstr_003,2209,77746226,%N000%%l2010001%Thank you.,
-emstr_003:336773,emstr_003,2209,77746253,"Anyway, we'll say goodbye here.\K",
-emstr_003:336807,emstr_003,2209,77746287,%M202%%N999%%h300%%G0%You completed the quest 'Searching for a Lost Ring'.,
-emstr_003:336882,emstr_003,2209,77746362,%G0%You can collect the award at the Guild where you took on the quest.\K,
-emstr_003:337024,emstr_003,2209,77746504,"%N999%%h300%%c(MSG_UP=1)%%G0%When you complete a quest, the button in",
-emstr_003:337125,emstr_003,2209,77746605,%G0%will change to 'Move to Guild'.\K,
-emstr_003:337163,emstr_003,2209,77746643,"%N999%%h300%%G0%For quests where this button is displayed, if you make a report ",
-emstr_003:337244,emstr_003,2209,77746724,"%G0%at the Guild where you took on the quest, you can receive the award.\K",
-emstr_003:337319,emstr_003,2209,77746799,"%N999%%h300%%G0%Report your quest achievements,",
+emstr_003:336209,emstr_003,2209,77745689,%G0%%C7%Silver Ring handed over!\K,%G0%%C7%Cincin Perak diserahkan!\K
+emstr_003:336283,emstr_003,2209,77745763,%N105%%h300%This is it...,%N105%%h300%Ini dia...
+emstr_003:336309,emstr_003,2209,77745789,The precious ring I'm gonna give to my daughter...\K,Cincin berharga yang akan kuberikan kepada putriku...\K
+emstr_003:336393,emstr_003,2209,77745873,%N105%%h300%I can never thank you enough.,%N105%%h300%Aku tidak tahu bagaimana harus berterima kasih kepada kalian.
+emstr_003:336435,emstr_003,2209,77745915,I really am so grateful.\K,Aku benar-benar sangat berterima kasih.\K
+emstr_003:336462,emstr_003,2209,77745942,%N000%%l2010205%I'm glad we found it.\K,%N000%%l2010205%Aku senang kita berhasil menemukannya.\K
+emstr_003:336542,emstr_003,2209,77746022,"%N105%%h300%Ah, I know! Will you tell me your party name?\K","%N105%%h300%Ah, aku punya ide! Maukah kalian memberitahuku nama kelompok kalian?\K"
+emstr_003:336667,emstr_003,2209,77746147,"%N105%%h300%Ah, I see, I see.","%N105%%h300%Ah, begitu, begitu."
+emstr_003:336697,emstr_003,2209,77746177,I'll tell my friends that %n4A% do good work!,Akan kuberitahu teman-temanku bahwa %n4A% selalu bekerja dengan baik!
+emstr_003:336746,emstr_003,2209,77746226,%N000%%l2010001%Thank you.,%N000%%l2010001%Terima kasih.
+emstr_003:336773,emstr_003,2209,77746253,"Anyway, we'll say goodbye here.\K","Bagaimanapun, sampai di sini dulu. Sampai jumpa.\K"
+emstr_003:336807,emstr_003,2209,77746287,%M202%%N999%%h300%%G0%You completed the quest 'Searching for a Lost Ring'.,%M202%%N999%%h300%%G0%Quest 'Mencari Cincin yang Hilang' selesai.
+emstr_003:336882,emstr_003,2209,77746362,%G0%You can collect the award at the Guild where you took on the quest.\K,%G0%Kalian bisa mengambil hadiahnya di Guild tempat kalian menerima quest ini.\K
+emstr_003:337024,emstr_003,2209,77746504,"%N999%%h300%%c(MSG_UP=1)%%G0%When you complete a quest, the button in","%N999%%h300%%c(MSG_UP=1)%%G0%Setelah menyelesaikan quest, tombol pada"
+emstr_003:337125,emstr_003,2209,77746605,%G0%will change to 'Move to Guild'.\K,%G0%akan berubah menjadi 'Pergi ke Guild'.\K
+emstr_003:337163,emstr_003,2209,77746643,"%N999%%h300%%G0%For quests where this button is displayed, if you make a report ","%N999%%h300%%G0%Untuk quest yang menampilkan tombol ini, jika kalian melapor"
+emstr_003:337244,emstr_003,2209,77746724,"%G0%at the Guild where you took on the quest, you can receive the award.\K","%G0%ke Guild tempat menerima quest, kalian bisa mengambil hadiahnya.\K"
+emstr_003:337319,emstr_003,2209,77746799,"%N999%%h300%%G0%Report your quest achievements,","%N999%%h300%%G0%Laporkan hasil penyelesaian quest kalian,"
 emstr_003:337367,emstr_003,2209,77746847,%G0%and gain Guild Points and Guild Coins.\K,
 emstr_003:337568,emstr_003,2209,77747048,"%N105%%h300%This is a ring that has been passed down from parent to child, ",
 emstr_003:337644,emstr_003,2209,77747124,as an item that attracts happiness.\E,
