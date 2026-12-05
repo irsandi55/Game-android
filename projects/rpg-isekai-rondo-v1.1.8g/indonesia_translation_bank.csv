@@ -5163,68 +5163,68 @@ emstr_003:352148,emstr_003,2209,77761628,%N139%%h300%Eh... Not yet...?\K,%N139%%
 emstr_003:352180,emstr_003,2209,77761660,%N139%%h300%I need five Blue Treant Leaves to be able to graduate from being,%N139%%h300%Aku membutuhkan lima Daun Treant Biru agar bisa lulus dari status
 emstr_003:352257,emstr_003,2209,77761737,an apprentice Alchemist.\K,Asisten Alkemis.\K
 emstr_003:352284,emstr_003,2209,77761764,"%N139%%h300%Blue Treants show up in Area 1 of Toona Sanctuary, apparently.",%N139%%h300%Katanya Treant Biru muncul di Area 1 Kuil Toona.
-emstr_003:352359,emstr_003,2209,77761839,Please do your best.,
-emstr_003:352485,emstr_003,2209,77761965,%N002%%l2030101%Sorry we kept you waiting. The Blue Treant Leaves.\K,
+emstr_003:352359,emstr_003,2209,77761839,Please do your best.,Semoga berhasil.
+emstr_003:352485,emstr_003,2209,77761965,%N002%%l2030101%Sorry we kept you waiting. The Blue Treant Leaves.\K,%N002%%l2030101%Maaf sudah membuatmu menunggu. Ini Daun Treant Biru.\K
 emstr_003:352836,emstr_003,2209,77762316,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:352863,emstr_003,2209,77762343,%G0%%C7%Blue Treant Leaf x5 handed over!\K,
-emstr_003:352963,emstr_003,2209,77762443,%N139%%h300%Thank you!,
-emstr_003:352986,emstr_003,2209,77762466,So now I can make the potion that'll let me graduate from being ,
-emstr_003:353051,emstr_003,2209,77762531,an apprentice Alchemist!\K,
-emstr_003:353090,emstr_003,2209,77762570,%N001%%l2020005%Good luck.\K,
-emstr_003:353156,emstr_003,2209,77762636,%M202%%N999%%h300%%G0%You completed the quest 'Apprentice Graduation'.,
-emstr_003:353227,emstr_003,2209,77762707,%G0%You can collect the award at the Guild where you took on the quest.\K,
-emstr_003:353436,emstr_003,2209,77762916,%N139%%h300%My teacher is the person who introduced alchemy to Facultas.,
-emstr_003:353509,emstr_003,2209,77762989,"I wanna become a great Alchemist like my teacher quickly, and help",
-emstr_003:353576,emstr_003,2209,77763056,to spread alchemy.\E,
-emstr_003:353607,emstr_003,2209,77763087,%N005%%l2050000%I've processed your acceptance.,
-emstr_003:353655,emstr_003,2209,77763135,Please do your best.\K,
-emstr_003:353857,emstr_003,2209,77763337,"%N143%%h300%I never thought you guys would take on my request, %n4A%!",
-emstr_003:353927,emstr_003,2209,77763407,Thank you for doing that when you're so busy!,
-emstr_003:353973,emstr_003,2209,77763453,Please don't let me down!\K,
-emstr_003:354013,emstr_003,2209,77763493,%N000%%l2010000%We'll try not to.\K,
-emstr_003:354049,emstr_003,2209,77763529,"%N002%%l2030001%The content of the request is building repairs in Kokiriko Town, yeah?\K",
-emstr_003:354153,emstr_003,2209,77763633,%N143%%h300%That's right.,
-emstr_003:354179,emstr_003,2209,77763659,"The Cat Sucking Squad, which I lead, is mainly engaged in solving",
-emstr_003:354245,emstr_003,2209,77763725,problems of the residents of the Mujika Territory.\K,
-emstr_003:354323,emstr_003,2209,77763803,"%N143%%h300%The request this time was one of them, but since we've received so",
-emstr_003:354402,emstr_003,2209,77763882,"many urgent requests, we didn't have enough people.",
-emstr_003:354454,emstr_003,2209,77763934,That's why we've asked for your support.\K,
-emstr_003:354509,emstr_003,2209,77763989,"%N143%%h300%However, you guys aren't professionals, so please help with emergency ",
-emstr_003:354592,emstr_003,2209,77764072,"repairs, to tide the buildings over for a short period of time.\K",
-emstr_003:354690,emstr_003,2209,77764170,"%N143%%h300%Anyway, let me give you the tools you'll need.",
-emstr_003:354749,emstr_003,2209,77764229,I've marked the five areas to be repaired.,
-emstr_003:354792,emstr_003,2209,77764272,Please come and talk to me when the repairs are finished.\K,
+emstr_003:352863,emstr_003,2209,77762343,%G0%%C7%Blue Treant Leaf x5 handed over!\K,%G0%%C7%Daun Treant Biru x5 diserahkan!\K
+emstr_003:352963,emstr_003,2209,77762443,%N139%%h300%Thank you!,%N139%%h300%Terima kasih!
+emstr_003:352986,emstr_003,2209,77762466,So now I can make the potion that'll let me graduate from being ,Sekarang aku bisa membuat ramuan yang akan membantuku lulus dari status
+emstr_003:353051,emstr_003,2209,77762531,an apprentice Alchemist!\K,Asisten Alkemis!\K
+emstr_003:353090,emstr_003,2209,77762570,%N001%%l2020005%Good luck.\K,%N001%%l2020005%Semoga berhasil.\K
+emstr_003:353156,emstr_003,2209,77762636,%M202%%N999%%h300%%G0%You completed the quest 'Apprentice Graduation'.,%M202%%N999%%h300%%G0%Quest 'Kelulusan Asisten Alkemis' selesai.
+emstr_003:353227,emstr_003,2209,77762707,%G0%You can collect the award at the Guild where you took on the quest.\K,%G0%Kalian bisa mengambil hadiahnya di Guild tempat kalian menerima quest.\K
+emstr_003:353436,emstr_003,2209,77762916,%N139%%h300%My teacher is the person who introduced alchemy to Facultas.,%N139%%h300%Guruku adalah orang yang memperkenalkan alkimia ke Facultas.
+emstr_003:353509,emstr_003,2209,77762989,"I wanna become a great Alchemist like my teacher quickly, and help",Aku ingin segera menjadi Alkemis hebat seperti guruku dan membantu
+emstr_003:353576,emstr_003,2209,77763056,to spread alchemy.\E,menyebarkan ilmu alkimia.\E
+emstr_003:353607,emstr_003,2209,77763087,%N005%%l2050000%I've processed your acceptance.,%N005%%l2050000%Penerimaan kalian sudah kuproses.
+emstr_003:353655,emstr_003,2209,77763135,Please do your best.\K,Semoga berhasil.\K
+emstr_003:353857,emstr_003,2209,77763337,"%N143%%h300%I never thought you guys would take on my request, %n4A%!","%N143%%h300%Aku tidak menyangka kalian akan menerima permintaanku, %n4A%!"
+emstr_003:353927,emstr_003,2209,77763407,Thank you for doing that when you're so busy!,Terima kasih sudah membantu meski kalian sedang sibuk!
+emstr_003:353973,emstr_003,2209,77763453,Please don't let me down!\K,Jangan mengecewakanku!\K
+emstr_003:354013,emstr_003,2209,77763493,%N000%%l2010000%We'll try not to.\K,%N000%%l2010000%Kami akan berusaha.\K
+emstr_003:354049,emstr_003,2209,77763529,"%N002%%l2030001%The content of the request is building repairs in Kokiriko Town, yeah?\K","%N002%%l2030001%Isi permintaannya adalah memperbaiki bangunan di Kota Kokiriko, kan?\K"
+emstr_003:354153,emstr_003,2209,77763633,%N143%%h300%That's right.,%N143%%h300%Benar.
+emstr_003:354179,emstr_003,2209,77763659,"The Cat Sucking Squad, which I lead, is mainly engaged in solving",Pasukan Penyayang Kucing yang kupimpin terutama bertugas menyelesaikan
+emstr_003:354245,emstr_003,2209,77763725,problems of the residents of the Mujika Territory.\K,berbagai masalah penduduk Wilayah Mujika.\K
+emstr_003:354323,emstr_003,2209,77763803,"%N143%%h300%The request this time was one of them, but since we've received so","%N143%%h300%Permintaan kali ini salah satunya, tetapi karena kami menerima begitu"
+emstr_003:354402,emstr_003,2209,77763882,"many urgent requests, we didn't have enough people.","banyak permintaan mendesak, jumlah anggota kami tidak mencukupi."
+emstr_003:354454,emstr_003,2209,77763934,That's why we've asked for your support.\K,"Karena itu, kami meminta bantuan kalian.\K"
+emstr_003:354509,emstr_003,2209,77763989,"%N143%%h300%However, you guys aren't professionals, so please help with emergency ","%N143%%h300%Namun, kalian bukan tenaga profesional, jadi tolong lakukan perbaikan darurat"
+emstr_003:354592,emstr_003,2209,77764072,"repairs, to tide the buildings over for a short period of time.\K",agar bangunan-bangunan itu bisa bertahan untuk sementara waktu.\K
+emstr_003:354690,emstr_003,2209,77764170,"%N143%%h300%Anyway, let me give you the tools you'll need.","%N143%%h300%Bagaimanapun, akan kuberikan alat-alat yang kalian butuhkan."
+emstr_003:354749,emstr_003,2209,77764229,I've marked the five areas to be repaired.,Aku sudah menandai lima lokasi yang perlu diperbaiki.
+emstr_003:354792,emstr_003,2209,77764272,Please come and talk to me when the repairs are finished.\K,Silakan temui aku setelah semua perbaikan selesai.\K
 emstr_003:355031,emstr_003,2209,77764511,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:355064,emstr_003,2209,77764544,%G0%%C7%Repair Tools received!\K,
-emstr_003:355153,emstr_003,2209,77764633,"%N143%%h300%Anyway, please do your best!\K",
-emstr_003:355278,emstr_003,2209,77764758,%N000%%l2011600%The Cat Sucking Squad...\K,
-emstr_003:355340,emstr_003,2209,77764820,%N002%%l2030909%I guess they like cats.\K,
-emstr_003:355382,emstr_003,2209,77764862,%N000%%l2010000%Are there cats in Facultas too? I've never seen any.\K,
-emstr_003:355468,emstr_003,2209,77764948,"%N002%%l2030001%Yeah. They have a few more legs than on Earth, though.\K",
-emstr_003:355564,emstr_003,2209,77765044,%N000%%l2010700%...I've never had a pet cat.,
-emstr_003:355609,emstr_003,2209,77765089,"I often saw the word 'cat sucking' on the internet, but are cats really",
-emstr_003:355681,emstr_003,2209,77765161,something you'd wanna suck that much?\K,
-emstr_003:355742,emstr_003,2209,77765222,%N002%%l2030000%I've never had a pet either.\K,
-emstr_003:355799,emstr_003,2209,77765279,%N002%%l2030100%But my friend sucked a cat every day.,
-emstr_003:355853,emstr_003,2209,77765333,I'm sure there's a charm that only those who have a cat are able to ,
-emstr_003:355976,emstr_003,2209,77765456,"%N000%%l2010101%Anyway, we should get moving.\K",
-emstr_003:356249,emstr_003,2209,77765729,%N143%%h300%Have you finished the repair work?\K,
-emstr_003:356298,emstr_003,2209,77765778,"%N143%%h300%Oh, it looks like you're still part-way through.\K",
-emstr_003:356361,emstr_003,2209,77765841,%N143%%h300%There are five buildings I'd like you to repair.,
-emstr_003:356422,emstr_003,2209,77765902,"I've marked them, so please check the marks.\K",
-emstr_003:356667,emstr_003,2209,77766147,"%N000%%l2010000%We need to repair this place, right.\K",
-emstr_003:356995,emstr_003,2209,77766475,%N000%%l2011304%*whew* That was easy enough.\K,
-emstr_003:357093,emstr_003,2209,77766573,"%N002%%l2030001%Okay, let's head to the next place we need to repair!\K",
-emstr_003:357358,emstr_003,2209,77766838,"%N000%%l2010000%We need to repair this place, right.\K",
-emstr_003:357687,emstr_003,2209,77767167,%N000%%l2011304%*whew* That was easy enough.\K,
-emstr_003:357785,emstr_003,2209,77767265,"%N002%%l2030001%Okay, let's head to the next place we need to repair!\K",
-emstr_003:358050,emstr_003,2209,77767530,"%N000%%l2010000%We need to repair this place, right.\K",
-emstr_003:358380,emstr_003,2209,77767860,%N000%%l2011304%*whew* That was easy enough.\K,
-emstr_003:358478,emstr_003,2209,77767958,"%N002%%l2030001%Okay, let's head to the next place we need to repair!\K",
-emstr_003:358743,emstr_003,2209,77768223,"%N000%%l2010000%We need to repair this place, right.\K",
-emstr_003:359071,emstr_003,2209,77768551,%N000%%l2011304%*whew* That was easy enough.\K,
-emstr_003:359169,emstr_003,2209,77768649,"%N002%%l2030001%Okay, let's head to the next place we need to repair!\K",
-emstr_003:359450,emstr_003,2209,77768930,"%N000%%l2010000%We need to repair this place, right.\K",
+emstr_003:355064,emstr_003,2209,77764544,%G0%%C7%Repair Tools received!\K,%G0%%C7%Peralatan Perbaikan diterima!\K
+emstr_003:355153,emstr_003,2209,77764633,"%N143%%h300%Anyway, please do your best!\K","%N143%%h300%Bagaimanapun, semoga berhasil!\K"
+emstr_003:355278,emstr_003,2209,77764758,%N000%%l2011600%The Cat Sucking Squad...\K,%N000%%l2011600%Pasukan Penyayang Kucing...\K
+emstr_003:355340,emstr_003,2209,77764820,%N002%%l2030909%I guess they like cats.\K,%N002%%l2030909%Kurasa mereka memang suka kucing.\K
+emstr_003:355382,emstr_003,2209,77764862,%N000%%l2010000%Are there cats in Facultas too? I've never seen any.\K,%N000%%l2010000%Apa di Facultas juga ada kucing? Aku belum pernah melihatnya.\K
+emstr_003:355468,emstr_003,2209,77764948,"%N002%%l2030001%Yeah. They have a few more legs than on Earth, though.\K","%N002%%l2030001%Ada. Namun, kaki mereka sedikit lebih banyak daripada kucing di Bumi.\K"
+emstr_003:355564,emstr_003,2209,77765044,%N000%%l2010700%...I've never had a pet cat.,%N000%%l2010700%...Aku belum pernah memelihara kucing.
+emstr_003:355609,emstr_003,2209,77765089,"I often saw the word 'cat sucking' on the internet, but are cats really","Aku sering melihat istilah 'penggemar kucing' di internet, tetapi apakah kucing memang"
+emstr_003:355681,emstr_003,2209,77765161,something you'd wanna suck that much?\K,hewan yang begitu disukai sampai orang ingin mengelusnya setiap saat?\K
+emstr_003:355742,emstr_003,2209,77765222,%N002%%l2030000%I've never had a pet either.\K,%N002%%l2030000%Aku juga belum pernah memelihara hewan.\K
+emstr_003:355799,emstr_003,2209,77765279,%N002%%l2030100%But my friend sucked a cat every day.,"%N002%%l2030100%Namun, temanku mengelus kucing setiap hari."
+emstr_003:355853,emstr_003,2209,77765333,I'm sure there's a charm that only those who have a cat are able to ,Kurasa ada pesona yang hanya bisa dipahami oleh orang yang memelihara kucing.
+emstr_003:355976,emstr_003,2209,77765456,"%N000%%l2010101%Anyway, we should get moving.\K","%N000%%l2010101%Bagaimanapun, kita harus segera berangkat.\K"
+emstr_003:356249,emstr_003,2209,77765729,%N143%%h300%Have you finished the repair work?\K,%N143%%h300%Apakah pekerjaan perbaikannya sudah selesai?\K
+emstr_003:356298,emstr_003,2209,77765778,"%N143%%h300%Oh, it looks like you're still part-way through.\K","%N143%%h300%Oh, sepertinya kalian masih mengerjakan sebagian.\K"
+emstr_003:356361,emstr_003,2209,77765841,%N143%%h300%There are five buildings I'd like you to repair.,%N143%%h300%Ada lima bangunan yang ingin kuperbaiki.
+emstr_003:356422,emstr_003,2209,77765902,"I've marked them, so please check the marks.\K","Aku sudah menandainya, jadi silakan periksa tanda-tandanya.\K"
+emstr_003:356667,emstr_003,2209,77766147,"%N000%%l2010000%We need to repair this place, right.\K","%N000%%l2010000%Kita perlu memperbaiki tempat ini, kan?\K"
+emstr_003:356995,emstr_003,2209,77766475,%N000%%l2011304%*whew* That was easy enough.\K,%N000%%l2011304%*huft* Ternyata cukup mudah.\K
+emstr_003:357093,emstr_003,2209,77766573,"%N002%%l2030001%Okay, let's head to the next place we need to repair!\K","%N002%%l2030001%Baiklah, ayo ke tempat berikutnya yang perlu diperbaiki!\K"
+emstr_003:357358,emstr_003,2209,77766838,"%N000%%l2010000%We need to repair this place, right.\K","%N000%%l2010000%Kita perlu memperbaiki tempat ini, kan?\K"
+emstr_003:357687,emstr_003,2209,77767167,%N000%%l2011304%*whew* That was easy enough.\K,%N000%%l2011304%*huft* Ternyata cukup mudah.\K
+emstr_003:357785,emstr_003,2209,77767265,"%N002%%l2030001%Okay, let's head to the next place we need to repair!\K","%N002%%l2030001%Baiklah, ayo ke tempat berikutnya yang perlu diperbaiki!\K"
+emstr_003:358050,emstr_003,2209,77767530,"%N000%%l2010000%We need to repair this place, right.\K","%N000%%l2010000%Kita perlu memperbaiki tempat ini, kan?\K"
+emstr_003:358380,emstr_003,2209,77767860,%N000%%l2011304%*whew* That was easy enough.\K,%N000%%l2011304%*huft* Ternyata cukup mudah.\K
+emstr_003:358478,emstr_003,2209,77767958,"%N002%%l2030001%Okay, let's head to the next place we need to repair!\K","%N002%%l2030001%Baiklah, ayo ke tempat berikutnya yang perlu diperbaiki!\K"
+emstr_003:358743,emstr_003,2209,77768223,"%N000%%l2010000%We need to repair this place, right.\K","%N000%%l2010000%Kita perlu memperbaiki tempat ini, kan?\K"
+emstr_003:359071,emstr_003,2209,77768551,%N000%%l2011304%*whew* That was easy enough.\K,%N000%%l2011304%*huft* Ternyata cukup mudah.\K
+emstr_003:359169,emstr_003,2209,77768649,"%N002%%l2030001%Okay, let's head to the next place we need to repair!\K","%N002%%l2030001%Baiklah, ayo ke tempat berikutnya yang perlu diperbaiki!\K"
+emstr_003:359450,emstr_003,2209,77768930,"%N000%%l2010000%We need to repair this place, right.\K","%N000%%l2010000%Kita perlu memperbaiki tempat ini, kan?\K"
 emstr_003:359779,emstr_003,2209,77769259,%N000%%l2011304%*whew* That was easy enough.\K,
 emstr_003:359877,emstr_003,2209,77769357,"%N002%%l2030000%Okay, let's head to the next place we need to repair!\K",
 emstr_003:360053,emstr_003,2209,77769533,%N002%%l2030101%That's everything.,
