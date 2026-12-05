@@ -3963,7 +3963,7 @@ emstr_003:259623,emstr_003,2209,77669103,"%N076%%h300%You're back, are you.",
 emstr_003:259657,emstr_003,2209,77669137,Did you find all the materials?\K,
 emstr_003:259691,emstr_003,2209,77669171,"%N000%%l2010001%Yeah, please use these.%I(4,013,2)%%I(4,014,3)%\K",
 emstr_003:259808,emstr_003,2209,77669288,%c(MSG_UP=1)%%N999%%h300%%G0%%C7%Malcart Wood%C0% x2 & %C7%Rent Fruit%C0% x3 handed over.\K,
-emstr_003:259929,emstr_003,2209,77669409,%N076%%h300%Okay.,
+emstr_003:259929,emstr_003,2209,77669409,%N076%%h300%Okay.,%N076%%h300%Baik.
 emstr_003:259947,emstr_003,2209,77669427,I'll get to work right away.\K,
 emstr_003:260437,emstr_003,2209,77669917,"%N005%%l2050401%You're back, are you.\K",
 emstr_003:260477,emstr_003,2209,77669957,%N005%%l2050501%The owner of the fruit and vegetable store shared some ingredients ,
@@ -4053,7 +4053,7 @@ emstr_003:266160,emstr_003,2209,77675640,"%N001%%l2020305%I can't prove it, thou
 emstr_003:266232,emstr_003,2209,77675712,%N003%%l2040201%We believe you.\K,
 emstr_003:266266,emstr_003,2209,77675746,%N002%%l2030201%There's no change to our willingness to cooperate.,
 emstr_003:266333,emstr_003,2209,77675813,"Please add us to the party, to defeat the Overlord.\K",
-emstr_003:266413,emstr_003,2209,77675893,%N001%%l2020501%Thank you.,
+emstr_003:266413,emstr_003,2209,77675893,%N001%%l2020501%Thank you.,%N001%%l2020501%Terima kasih.
 emstr_003:266440,emstr_003,2209,77675920,I'm looking forward to working with you.\K,
 emstr_003:266496,emstr_003,2209,77675976,"%N002%%l2030101%You too, %n0A%!\K",
 emstr_003:266593,emstr_003,2209,77676073,%N001%%l2020800%%n0A% just lent us a hand.,
@@ -4187,7 +4187,7 @@ emstr_003:276367,emstr_003,2209,77685847,"%N000%%l2010001%If you use that well, 
 emstr_003:276454,emstr_003,2209,77685934,"If you don't mind, please give it a try.\K",
 emstr_003:276497,emstr_003,2209,77685977,%N049%%h300%The Giocoso head...?,
 emstr_003:276530,emstr_003,2209,77686010,"Well, if you guys say so, I'll ask the contractors.",
-emstr_003:276999,emstr_003,2209,77686479,"%N012%%h300%Good morning, %n0A%.",
+emstr_003:276999,emstr_003,2209,77686479,"%N012%%h300%Good morning, %n0A%.","%N012%%h300%Selamat pagi, %n0A%."
 emstr_003:277032,emstr_003,2209,77686512,It looks like you slept well last night.\K,
 emstr_003:277221,emstr_003,2209,77686701,%N000%%l2010402%Hey! What are you doing?\K,
 emstr_003:277264,emstr_003,2209,77686744,%N012%%h300%I will protect your sound sleep.\K,
@@ -5734,7 +5734,7 @@ emstr_004:028867,emstr_004,2285,79394539,"%N148%%h300%They switched to tactics t
 emstr_004:028945,emstr_004,2285,79394617,Order and the Whale Gang are fighting inside!,
 emstr_004:029008,emstr_004,2285,79394680,"%N148%%h300%We're now attracting the fighters outside Ashura, so that they don't",
 emstr_004:029089,emstr_004,2285,79394761,go back inside!\K,
-emstr_004:029107,emstr_004,2285,79394779,%N001%%l2020002%I understand.,
+emstr_004:029107,emstr_004,2285,79394779,%N001%%l2020002%I understand.,%N001%%l2020002%Aku mengerti.
 emstr_004:029137,emstr_004,2285,79394809,We'll head there straightaway!\K,
 emstr_004:029284,emstr_004,2285,79394956,%N001%%l2020202%We're gonna get inside Ashura!,
 emstr_004:029331,emstr_004,2285,79395003,Let's go!\K,Mari pergi!\K
@@ -8095,11 +8095,11 @@ emstr_007:006053,emstr_007,2387,82231773,"%N128%%h300%Former Humans who came her
 emstr_007:006130,emstr_007,2387,82231850,"heir to a mayor or a wealthy man, and they spent a ridiculous amount ",
 emstr_007:006200,emstr_007,2387,82231920,of money to become Demons.\K,
 emstr_007:006271,emstr_007,2387,82231991,"%N131%%h300%Her father, Oboe, and her mother, Keina, used most of the money ",
-emstr_007:006348,emstr_007,2387,82232068,"in the territory, and then ran off five years ago!\K",
+emstr_007:006348,emstr_007,2387,82232068,"in the territory, and then ran off five years ago!\K",lalu melarikan diri lima tahun lalu!\K
 emstr_007:006401,emstr_007,2387,82232121,%N098%%h300%My parents used to work here as the Guild Chief and his assistant.,
 emstr_007:006483,emstr_007,2387,82232203,"%N098%%h300%But when embezzlement was discovered five years ago, they took",
-emstr_007:006558,emstr_007,2387,82232278,the leftover money and disappeared somewhere.,
-emstr_007:006604,emstr_007,2387,82232324,That's the reason for the financial difficulties here.\K,
+emstr_007:006558,emstr_007,2387,82232278,the leftover money and disappeared somewhere.,sisa uangnya lalu menghilang entah ke mana.
+emstr_007:006604,emstr_007,2387,82232324,That's the reason for the financial difficulties here.\K,Itulah penyebab kesulitan keuangan di tempat ini.\K
 emstr_007:006703,emstr_007,2387,82232423,%N129%%h300%Those two people went downhill and disappeared from the town,
 emstr_007:006776,emstr_007,2387,82232496,"before we knew it, but their son is really something.",
 emstr_007:006847,emstr_007,2387,82232567,"%N129%%h300%Since joining the Overlord's Army, he's made great strides in his career,",
@@ -9116,7 +9116,7 @@ emstr_009:016451,emstr_009,2458,83896779,%N000%%l2010204%That's why you can only
 emstr_009:016554,emstr_009,2458,83896882,"%N000%%l2010606%You always act like you know everything, don't you!\K",
 emstr_009:016624,emstr_009,2458,83896952,"%N000%%l2010210%If you can only repeat things, don't do anything ever again!\K",
 emstr_009:016717,emstr_009,2458,83897045,%N007%%l2070202%Shut up!\K,
-emstr_009:016987,emstr_009,2458,83897315,%N000%%l2010403%This is...\K,
+emstr_009:016987,emstr_009,2458,83897315,%N000%%l2010403%This is...\K,%N000%%l2010403%Ini...\K
 emstr_009:017030,emstr_009,2458,83897358,%N007%%l2070202%Shut up! Shut up! Shut up!\K,
 emstr_009:017327,emstr_009,2458,83897655,%N007%%l2071503%There's no point in even speaking to you.\K,
 emstr_009:017387,emstr_009,2458,83897715,"%N007%%l2071501%If I just deal with you, everything will be finished.\K",
@@ -10021,7 +10021,7 @@ emstr_011:013826,emstr_011,2253,78634298,"%N000%%l2010300%Ah, I'm sorry.",
 emstr_011:013857,emstr_011,2253,78634329,I know you told me to wait...\K,
 emstr_011:013889,emstr_011,2253,78634361,"%N001%%l2020000%That's not a problem, but...\K",
 emstr_011:013950,emstr_011,2253,78634422,"%N000%%l2010003%Is that what you were talking about, %n1A%?\K",
-emstr_011:014031,emstr_011,2253,78634503,%N001%%l2020003%Yeah.,
+emstr_011:014031,emstr_011,2253,78634503,%N001%%l2020003%Yeah.,%N001%%l2020003%Ya.
 emstr_011:014053,emstr_011,2253,78634525,"This is the Deity's Monument, brought forth by the Deity Sero for",
 emstr_011:014119,emstr_011,2253,78634591,the former Heroes.\K,
 emstr_011:014140,emstr_011,2253,78634612,%N001%%l2020000%This is what's inscribed on the monument.,
@@ -12651,7 +12651,7 @@ emstr_021:002615,emstr_021,2198,77259359,"%N079%%h300%Okay, time for you to meet
 emstr_021:003201,emstr_021,2198,77259945,"%N001%%l2020000%Do it please, %n0A%.\K",
 emstr_021:003389,emstr_021,2198,77260133,%N000%%l2010202%'Future Movie'!\K,%N000%%l2010202%“Tayangan Masa Depan”!\K
 emstr_021:003459,emstr_021,2198,77260203,%N000%%l2010003%It's the same as I saw in the town.\K,
-emstr_021:003513,emstr_021,2198,77260257,%N001%%l2020002%I understand.,
+emstr_021:003513,emstr_021,2198,77260257,%N001%%l2020002%I understand.,%N001%%l2020002%Aku mengerti.
 emstr_021:003543,emstr_021,2198,77260287,Let's head deeper in.\K,
 emstr_021:003855,emstr_021,2198,77260599,%N002%%l2031306%'We will come back to life again and again...',
 emstr_021:003918,emstr_021,2198,77260662,"It's fine if that's just a provocation, but it worries me a bit.\K",
@@ -14231,7 +14231,7 @@ emstr_030:007834,emstr_030,2322,80283730,%M175%%N193%%h300%You were unsuccessful
 emstr_030:007875,emstr_030,2322,80283771,Train some more! *bleat*\K,
 emstr_030:008232,emstr_030,2322,80284128,%N002%%l2030004%Weren't those guys just now 'Swift Sword'?,
 emstr_030:008291,emstr_030,2322,80284187,They cooperated in the thing with Ashura.\K,
-emstr_030:008335,emstr_030,2322,80284231,%N001%%l2020003%Yeah.,
+emstr_030:008335,emstr_030,2322,80284231,%N001%%l2020003%Yeah.,%N001%%l2020003%Ya.
 emstr_030:008357,emstr_030,2322,80284253,"So they're here too, aren't they.\K",
 emstr_030:008441,emstr_030,2322,80284337,%N193%%h300%Next party!,
 emstr_030:008465,emstr_030,2322,80284361,Come forward! *bleat*\K,
