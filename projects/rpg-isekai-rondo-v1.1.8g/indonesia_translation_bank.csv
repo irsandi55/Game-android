@@ -3362,66 +3362,66 @@ emstr_003:220062,emstr_003,2209,77629542,"%N005%%l2050501%First, the Guild Point
 emstr_003:220103,emstr_003,2209,77629583,You have been awarded 120 points.\K,Kalian menerima 120 poin.\K
 emstr_003:220185,emstr_003,2209,77629665,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Guild Point x120 gained!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Poin Guild x120 diperoleh!\K
 emstr_003:220247,emstr_003,2209,77629727,%N005%%l2051305%And your titles...\K,%N005%%l2051305%Lalu gelar kalian...\K
-emstr_003:220298,emstr_003,2209,77629778,"%N005%%l2050205%%n0A%, you're 'White Sage'.\K",
-emstr_003:220358,emstr_003,2209,77629838,"%N005%%l2051301%%n2A%, you're 'Finest Farmer'.\K",
-emstr_003:220421,emstr_003,2209,77629901,"%N005%%l2050505%And %n3A%, you're 'Naughty Stomach'.\K",
-emstr_003:220476,emstr_003,2209,77629956,%N005%%l2050000%That's all.,
-emstr_003:220504,emstr_003,2209,77629984,"%n1A%, you're 'White Light', as before.\K",
-emstr_003:220546,emstr_003,2209,77630026,%N000%%l2010701%So I finally get to leave 'Cheat King' behind. I'm glad...,
-emstr_003:220621,emstr_003,2209,77630101,"My new title, 'White Sage', is simple and cool!\K",
-emstr_003:220689,emstr_003,2209,77630169,"%N002%%l2030501%'Naughty Stomach', eh.",
-emstr_003:220728,emstr_003,2209,77630208,"It suits you, %n3A%!\K",
-emstr_003:220773,emstr_003,2209,77630253,"%N003%%l2040501%Your title suits you too, Drowt! ",
-emstr_003:220823,emstr_003,2209,77630303,"'Finest Farmer' is perfect for you, and it's really cool!\K",
-emstr_003:220908,emstr_003,2209,77630388,%N001%%l2020001%We all have cool titles that suit us now.,
-emstr_003:220966,emstr_003,2209,77630446,There's a good sense of unity.\K,
-emstr_003:221025,emstr_003,2209,77630505,%N001%%l2020004%Did the fact that I'm a Hero become widely known because of the,
-emstr_003:221105,emstr_003,2209,77630585,situation with Ashura too?\K,
-emstr_003:221156,emstr_003,2209,77630636,%N005%%l2050301%That's right.,
-emstr_003:221186,emstr_003,2209,77630666,"With that much success, it's inevitable that rumors spread.\K",
-emstr_003:221248,emstr_003,2209,77630728,"%N001%%l2020000%I heard that even in the battles in the past, when the time came, ",
-emstr_003:221331,emstr_003,2209,77630811,everyone would shout out the Heroes' names in the hope of victory.\K,
-emstr_003:221400,emstr_003,2209,77630880,%N001%%l2020606%Our final and greatest aim...\K,
-emstr_003:221448,emstr_003,2209,77630928,%N001%%l2020204%The decisive battle with the Overlord is coming close.\K,
-emstr_003:221521,emstr_003,2209,77631001,"%N001%%l2020200%...That's what it is, right?\K",
-emstr_003:221568,emstr_003,2209,77631048,%N005%%l2050206%It is indeed.\K,
-emstr_003:221600,emstr_003,2209,77631080,%N005%%l2050203%I hear that Red Order has already identified the base of the Overlord's,
-emstr_003:221688,emstr_003,2209,77631168,"Army, and is heading for the decisive battle.\K",
-emstr_003:221736,emstr_003,2209,77631216,%N001%%l2020206%Understood.,
-emstr_003:221764,emstr_003,2209,77631244,We'll follow up as soon as we're ready.,
-emstr_003:221804,emstr_003,2209,77631284,Where's the base?\K,
-emstr_003:221844,emstr_003,2209,77631324,%N005%%l2050706%Actually... I don't know.\K,
-emstr_003:221902,emstr_003,2209,77631382,%N001%%l2020403%You don't know?,
-emstr_003:221934,emstr_003,2209,77631414,Surely the Ruby Territory isn't hiding info?\K,
-emstr_003:221981,emstr_003,2209,77631461,"%N005%%l2050304%No, it's not that.",
-emstr_003:222016,emstr_003,2209,77631496,It seems that the Hero in the Ruby Territory refused to provide info,
-emstr_003:222085,emstr_003,2209,77631565,because it would interfere with the battle...\K,
-emstr_003:222133,emstr_003,2209,77631613,%N005%%l2051103%It seems that he went off without leaving info about the enemy base ,
-emstr_003:222218,emstr_003,2209,77631698,"even in his own territory's Guild, perhaps because he thought it would ",
-emstr_003:222290,emstr_003,2209,77631770,be transmitted to other territories via the Guild.\K,
-emstr_003:222343,emstr_003,2209,77631823,%N000%%l2010206%Even now... What does he think he's doing?\K,
-emstr_003:222404,emstr_003,2209,77631884,%N003%%l2041304%There's not even a fragment of cooperation!\K,
-emstr_003:222488,emstr_003,2209,77631968,%N005%%l2050000%I asked the Guild of the Ruby Territory to send me the action record,
-emstr_003:222573,emstr_003,2209,77632053,"of Red Order, as much as they can disclose.\K",
-emstr_003:222619,emstr_003,2209,77632099,"%N005%%l2050706%I'll try to find some info from there, but I don't think I can expect ",
-emstr_003:222714,emstr_003,2209,77632194,"%N005%%l2050002%Therefore, I'd like you guys to act to find out the location of the enemy ",
-emstr_003:222868,emstr_003,2209,77632348,"%N000%%l2010000%Ah, yeah. I completely forgot about it in the turmoil with Ashura, but",
-emstr_003:222955,emstr_003,2209,77632435,"at the barracks of the Overlord's Army, we got info on things other ",
-emstr_003:223024,emstr_003,2209,77632504,than Ashura.\K,
-emstr_003:223039,emstr_003,2209,77632519,%N000%%l2010004%Will you try putting this into the computer?\K,
-emstr_003:223217,emstr_003,2209,77632697,%N005%%l2050404%What... What's this?,
-emstr_003:223254,emstr_003,2209,77632734,It looks like a thin piece of wood... But it's not made of wood.\K,
-emstr_003:223321,emstr_003,2209,77632801,%N002%%l2030005%It's called a floppy disk.,
-emstr_003:223364,emstr_003,2209,77632844,It's a device for storing computer data.\K,
-emstr_003:223407,emstr_003,2209,77632887,%N005%%l2050016%Oh...,
-emstr_003:223429,emstr_003,2209,77632909,"It's sorta like a toy, isn't it.\K",
-emstr_003:223480,emstr_003,2209,77632960,%c(MSG_UP=1)%%N999%%h300%%G0%*swish* *swish*\K,
-emstr_003:223541,emstr_003,2209,77633021,%N002%%l2031510%No! Stop that! Don't open and close that part!\K,
-emstr_003:223938,emstr_003,2209,77633418,%N002%%l2030003%You put it in here.\K,
-emstr_003:223988,emstr_003,2209,77633468,%N005%%l2051104%...Nothing's happening...\K,
-emstr_003:224046,emstr_003,2209,77633526,%N003%%l2040404%Is it broken?\K,
-emstr_003:224094,emstr_003,2209,77633574,%N005%%l2050402%What?,
-emstr_003:224116,emstr_003,2209,77633596,Can just doing that break it?\K,
+emstr_003:220298,emstr_003,2209,77629778,"%N005%%l2050205%%n0A%, you're 'White Sage'.\K","%N005%%l2050205%%n0A%, gelarmu adalah 'Sage Putih'.\K"
+emstr_003:220358,emstr_003,2209,77629838,"%N005%%l2051301%%n2A%, you're 'Finest Farmer'.\K","%N005%%l2051301%%n2A%, gelarmu adalah 'Petani Terbaik'.\K"
+emstr_003:220421,emstr_003,2209,77629901,"%N005%%l2050505%And %n3A%, you're 'Naughty Stomach'.\K","%N005%%l2050505%Dan %n3A%, gelarmu adalah 'Perut Nakal'.\K"
+emstr_003:220476,emstr_003,2209,77629956,%N005%%l2050000%That's all.,%N005%%l2050000%Itu saja.
+emstr_003:220504,emstr_003,2209,77629984,"%n1A%, you're 'White Light', as before.\K","%n1A%, gelarmu tetap 'Cahaya Putih', seperti sebelumnya.\K"
+emstr_003:220546,emstr_003,2209,77630026,%N000%%l2010701%So I finally get to leave 'Cheat King' behind. I'm glad...,%N000%%l2010701%Akhirnya aku bisa meninggalkan gelar 'Raja Curang'. Syukurlah...
+emstr_003:220621,emstr_003,2209,77630101,"My new title, 'White Sage', is simple and cool!\K","Gelar baruku, 'Sage Putih', sederhana dan keren!\K"
+emstr_003:220689,emstr_003,2209,77630169,"%N002%%l2030501%'Naughty Stomach', eh.","%N002%%l2030501%'Perut Nakal', ya."
+emstr_003:220728,emstr_003,2209,77630208,"It suits you, %n3A%!\K","Gelar itu cocok untukmu, %n3A%!\K"
+emstr_003:220773,emstr_003,2209,77630253,"%N003%%l2040501%Your title suits you too, Drowt! ","%N003%%l2040501%Gelar itu juga cocok untukmu, Drowt! "
+emstr_003:220823,emstr_003,2209,77630303,"'Finest Farmer' is perfect for you, and it's really cool!\K","'Petani Terbaik' sangat cocok untukmu, dan terdengar keren!\K"
+emstr_003:220908,emstr_003,2209,77630388,%N001%%l2020001%We all have cool titles that suit us now.,%N001%%l2020001%Sekarang kita semua punya gelar keren yang cocok dengan diri kita masing-masing.
+emstr_003:220966,emstr_003,2209,77630446,There's a good sense of unity.\K,Rasanya kita jadi semakin kompak.\K
+emstr_003:221025,emstr_003,2209,77630505,%N001%%l2020004%Did the fact that I'm a Hero become widely known because of the,%N001%%l2020004%Apa kabar tentang diriku sebagai Pahlawan menyebar luas karena peristiwa
+emstr_003:221105,emstr_003,2209,77630585,situation with Ashura too?\K,Ashura itu juga?\K
+emstr_003:221156,emstr_003,2209,77630636,%N005%%l2050301%That's right.,%N005%%l2050301%Benar.
+emstr_003:221186,emstr_003,2209,77630666,"With that much success, it's inevitable that rumors spread.\K","Dengan pencapaian sebesar itu, wajar jika kabar tentang kita menyebar.\K"
+emstr_003:221248,emstr_003,2209,77630728,"%N001%%l2020000%I heard that even in the battles in the past, when the time came, ","%N001%%l2020000%Aku dengar, dalam pertempuran masa lalu pun, saat waktunya tiba, "
+emstr_003:221331,emstr_003,2209,77630811,everyone would shout out the Heroes' names in the hope of victory.\K,semua orang akan meneriakkan nama para Pahlawan demi meraih kemenangan.\K
+emstr_003:221400,emstr_003,2209,77630880,%N001%%l2020606%Our final and greatest aim...\K,%N001%%l2020606%Tujuan akhir kita yang paling besar...\K
+emstr_003:221448,emstr_003,2209,77630928,%N001%%l2020204%The decisive battle with the Overlord is coming close.\K,%N001%%l2020204%Pertempuran penentuan melawan Overlord semakin dekat.\K
+emstr_003:221521,emstr_003,2209,77631001,"%N001%%l2020200%...That's what it is, right?\K","%N001%%l2020200%...Begitulah, kan?\K"
+emstr_003:221568,emstr_003,2209,77631048,%N005%%l2050206%It is indeed.\K,%N005%%l2050206%Memang benar.\K
+emstr_003:221600,emstr_003,2209,77631080,%N005%%l2050203%I hear that Red Order has already identified the base of the Overlord's,%N005%%l2050203%Kabarnya Ordo Merah sudah menemukan markas pasukan Overlord
+emstr_003:221688,emstr_003,2209,77631168,"Army, and is heading for the decisive battle.\K",dan sedang menuju ke sana untuk pertempuran penentuan.\K
+emstr_003:221736,emstr_003,2209,77631216,%N001%%l2020206%Understood.,%N001%%l2020206%Mengerti.
+emstr_003:221764,emstr_003,2209,77631244,We'll follow up as soon as we're ready.,Kami akan menyusul begitu semuanya siap.
+emstr_003:221804,emstr_003,2209,77631284,Where's the base?\K,Di mana markasnya?\K
+emstr_003:221844,emstr_003,2209,77631324,%N005%%l2050706%Actually... I don't know.\K,%N005%%l2050706%Sebenarnya... aku tidak tahu.\K
+emstr_003:221902,emstr_003,2209,77631382,%N001%%l2020403%You don't know?,%N001%%l2020403%Kamu tidak tahu?
+emstr_003:221934,emstr_003,2209,77631414,Surely the Ruby Territory isn't hiding info?\K,Apa Wilayah Ruby sengaja menyembunyikan informasi?\K
+emstr_003:221981,emstr_003,2209,77631461,"%N005%%l2050304%No, it's not that.",%N005%%l2050304%Bukan begitu.
+emstr_003:222016,emstr_003,2209,77631496,It seems that the Hero in the Ruby Territory refused to provide info,Sepertinya Pahlawan dari Wilayah Ruby menolak memberikan informasi
+emstr_003:222085,emstr_003,2209,77631565,because it would interfere with the battle...\K,karena hal itu bisa mengganggu jalannya pertempuran...\K
+emstr_003:222133,emstr_003,2209,77631613,%N005%%l2051103%It seems that he went off without leaving info about the enemy base ,%N005%%l2051103%Sepertinya dia pergi tanpa meninggalkan informasi tentang markas musuh 
+emstr_003:222218,emstr_003,2209,77631698,"even in his own territory's Guild, perhaps because he thought it would ","bahkan kepada Guild di wilayahnya sendiri, mungkin karena dia pikir informasi itu bisa "
+emstr_003:222290,emstr_003,2209,77631770,be transmitted to other territories via the Guild.\K,diteruskan ke wilayah lain melalui Guild.\K
+emstr_003:222343,emstr_003,2209,77631823,%N000%%l2010206%Even now... What does he think he's doing?\K,%N000%%l2010206%Bahkan sekarang... Apa sebenarnya yang dia pikirkan?\K
+emstr_003:222404,emstr_003,2209,77631884,%N003%%l2041304%There's not even a fragment of cooperation!\K,%N003%%l2041304%Dia sama sekali tidak mau bekerja sama!\K
+emstr_003:222488,emstr_003,2209,77631968,%N005%%l2050000%I asked the Guild of the Ruby Territory to send me the action record,%N005%%l2050000%Aku sudah meminta Guild Wilayah Ruby mengirimkan catatan aktivitas
+emstr_003:222573,emstr_003,2209,77632053,"of Red Order, as much as they can disclose.\K","Ordo Merah, sejauh yang boleh mereka ungkapkan.\K"
+emstr_003:222619,emstr_003,2209,77632099,"%N005%%l2050706%I'll try to find some info from there, but I don't think I can expect ","%N005%%l2050706%Aku akan mencoba mencari informasi dari sana, tetapi kurasa kita tidak bisa berharap banyak."
+emstr_003:222714,emstr_003,2209,77632194,"%N005%%l2050002%Therefore, I'd like you guys to act to find out the location of the enemy ","%N005%%l2050002%Karena itu, aku ingin kalian mencari tahu lokasi markas musuh "
+emstr_003:222868,emstr_003,2209,77632348,"%N000%%l2010000%Ah, yeah. I completely forgot about it in the turmoil with Ashura, but","%N000%%l2010000%Ah, benar. Aku benar-benar melupakannya karena kekacauan saat menghadapi Ashura, tetapi"
+emstr_003:222955,emstr_003,2209,77632435,"at the barracks of the Overlord's Army, we got info on things other ","di barak pasukan Overlord, kita mendapatkan informasi tentang hal lain "
+emstr_003:223024,emstr_003,2209,77632504,than Ashura.\K,selain Ashura.\K
+emstr_003:223039,emstr_003,2209,77632519,%N000%%l2010004%Will you try putting this into the computer?\K,%N000%%l2010004%Maukah kamu mencoba memasukkan ini ke komputer?\K
+emstr_003:223217,emstr_003,2209,77632697,%N005%%l2050404%What... What's this?,%N005%%l2050404%Apa... Apa ini?
+emstr_003:223254,emstr_003,2209,77632734,It looks like a thin piece of wood... But it's not made of wood.\K,Bentuknya seperti lempengan kayu tipis... Tapi bukan terbuat dari kayu.\K
+emstr_003:223321,emstr_003,2209,77632801,%N002%%l2030005%It's called a floppy disk.,%N002%%l2030005%Ini disebut disket.
+emstr_003:223364,emstr_003,2209,77632844,It's a device for storing computer data.\K,Ini perangkat untuk menyimpan data komputer.\K
+emstr_003:223407,emstr_003,2209,77632887,%N005%%l2050016%Oh...,%N005%%l2050016%Oh...
+emstr_003:223429,emstr_003,2209,77632909,"It's sorta like a toy, isn't it.\K","Mirip mainan, ya.\K"
+emstr_003:223480,emstr_003,2209,77632960,%c(MSG_UP=1)%%N999%%h300%%G0%*swish* *swish*\K,%c(MSG_UP=1)%%N999%%h300%%G0%*wus* *wus*\K
+emstr_003:223541,emstr_003,2209,77633021,%N002%%l2031510%No! Stop that! Don't open and close that part!\K,%N002%%l2031510%Tidak! Hentikan! Jangan buka-tutup bagian itu!\K
+emstr_003:223938,emstr_003,2209,77633418,%N002%%l2030003%You put it in here.\K,%N002%%l2030003%Masukkan ke bagian ini.\K
+emstr_003:223988,emstr_003,2209,77633468,%N005%%l2051104%...Nothing's happening...\K,%N005%%l2051104%...Tidak terjadi apa-apa...\K
+emstr_003:224046,emstr_003,2209,77633526,%N003%%l2040404%Is it broken?\K,%N003%%l2040404%Apa rusak?\K
+emstr_003:224094,emstr_003,2209,77633574,%N005%%l2050402%What?,%N005%%l2050402%Apa?
+emstr_003:224116,emstr_003,2209,77633596,Can just doing that break it?\K,Apa hanya dengan begitu benda ini bisa rusak?\K
 emstr_003:224161,emstr_003,2209,77633641,"%N002%%l2030303%No, I don't think it's that...\K",
 emstr_003:224224,emstr_003,2209,77633704,"%N002%%l2030002%Can you take a look with a Passive, %n0A%?\K",
 emstr_003:224518,emstr_003,2209,77633998,%N000%%l2010802%'Repair Man'!\K,
