@@ -4271,66 +4271,66 @@ emstr_003:284242,emstr_003,2209,77693722,"%N000%%l2010000%Training and earning G
 emstr_003:284309,emstr_003,2209,77693789,Shall I give it a try?\K,Bagaimana kalau kucoba?\K
 emstr_003:284477,emstr_003,2209,77693957,%N000%%l2010002%'Future Movie'!\K,%N000%%l2010002%'Film Masa Depan'!\K
 emstr_003:284972,emstr_003,2209,77694452,"%N049%%h300%Ah, you guys... Sorry.","%N049%%h300%Ah, kalian... Maaf."
-emstr_003:285007,emstr_003,2209,77694487,I can't take on your request.\K,
-emstr_003:285039,emstr_003,2209,77694519,%N001%%l2020004%Please tell us the reason.\K,
-emstr_003:285104,emstr_003,2209,77694584,"%N049%%h300%I went as far as the entrance to the Realm of the Demons, but as soon ",
-emstr_003:285187,emstr_003,2209,77694667,"as I got close to the forest, the horse became oddly scared, and I lost ",
-emstr_003:285260,emstr_003,2209,77694740,the way while I was trying to calm him down...\K,
-emstr_003:285309,emstr_003,2209,77694789,"%N049%%h300%I tried several times, but I can't help but think that there's",
-emstr_003:285384,emstr_003,2209,77694864,"a Passive being used that repels visitors, or something.",
-emstr_003:285444,emstr_003,2209,77694924,%N049%%h300%I'm sorry I have to let you down.\K,
-emstr_003:285507,emstr_003,2209,77694987,%N001%%l2020803%Not at all. Thank you.\K,
-emstr_003:285582,emstr_003,2209,77695062,%N000%%l2011306%Repelling visitors...,
-emstr_003:285620,emstr_003,2209,77695100,So that would be the same for the carriages in other towns.\K,
-emstr_003:285708,emstr_003,2209,77695188,"%N000%%l2010404%Speaking of which, how did you come here, %n2A% and %n3A%?\K",
-emstr_003:285817,emstr_003,2209,77695297,%N003%%l2040301%We walked here.,
-emstr_003:285849,emstr_003,2209,77695329,It took us more than half a month.\K,
-emstr_003:285886,emstr_003,2209,77695366,"%N002%%l2030006%We passed through the forest at that time as well, but we didn't",
-emstr_003:285967,emstr_003,2209,77695447,feel anything special. It might be a mechanism to confuse people,
-emstr_003:286032,emstr_003,2209,77695512,with 'Good' status if they try to invade.\K,
-emstr_003:286097,emstr_003,2209,77695577,"%N001%%l2020706%If we use 'Another Self' and 'Soul Companion', we can get in with",
-emstr_003:286194,emstr_003,2209,77695674,But taking half a month is obviously out of the question.\K,
-emstr_003:286268,emstr_003,2209,77695748,%N001%%l2020303%We need to use some other sort of transportation.\K,
-emstr_003:286519,emstr_003,2209,77695999,"%N000%%l2010004%In that case, do you have any good ideas?\K",
-emstr_003:286579,emstr_003,2209,77696059,"%N005%%l2051104%You sorta skipped over the explanation, but defeating one of the",
-emstr_003:286660,emstr_003,2209,77696140,"Quadrulers of the Heavens is not something to be taken lightly,",
-emstr_003:286724,emstr_003,2209,77696204,is it!\K,
-emstr_003:286733,emstr_003,2209,77696213,%N001%%l2020001%That's right.,
-emstr_003:286763,emstr_003,2209,77696243,Please refresh our Guild Points.\K,
-emstr_003:286815,emstr_003,2209,77696295,%N003%%l2041001%We want lots!\K,
-emstr_003:286862,emstr_003,2209,77696342,%N005%%l2050306%...It's not possible.,
-emstr_003:286900,emstr_003,2209,77696380,That incident wasn't witnessed by even a Guild Member.,
-emstr_003:286955,emstr_003,2209,77696435,So there's nobody who can prove it.\K,
-emstr_003:287007,emstr_003,2209,77696487,%N003%%l2040310%Eh?,
-emstr_003:287027,emstr_003,2209,77696507,We really did defeat him!\K,
-emstr_003:287075,emstr_003,2209,77696555,%N005%%l2050305%Sorry.,
-emstr_003:287098,emstr_003,2209,77696578,"That's the rule, so there's nothing I can do.",
-emstr_003:287144,emstr_003,2209,77696624,"Once it's confirmed, the amount will be added at a later date.\K",
-emstr_003:287229,emstr_003,2209,77696709,"%N000%%l2010806%If it's the rule, I guess there's nothing to be done.\K",
-emstr_003:287301,emstr_003,2209,77696781,%N000%%l2010004%So how about the way to get to the town of the Demons?\K,
-emstr_003:287402,emstr_003,2209,77696882,%N012%%h300%Leave it to me!,
-emstr_003:287430,emstr_003,2209,77696910,I've already researched it.\K,
-emstr_003:287495,emstr_003,2209,77696975,"%N002%%l2030401%Oh, you're so reliable!\K",
-emstr_003:287654,emstr_003,2209,77697134,%N012%%h300%You should ask the carriage driver in the Remote Town of Ulette.,
-emstr_003:287731,emstr_003,2209,77697211,The carriage driver there changes every two months. ,
-emstr_003:287784,emstr_003,2209,77697264,"Starting today, the carriage driver will be a Demon.\K",
-emstr_003:287839,emstr_003,2209,77697319,%N012%%h300%He also undertakes journeys to and from the Realm of the Demons.\K,
-emstr_003:287918,emstr_003,2209,77697398,"%N000%%l2010501%Ulette, eh.",
-emstr_003:287946,emstr_003,2209,77697426,That's good to know. Thanks!\K,
-emstr_003:287993,emstr_003,2209,77697473,"%N012%%h300%It's for you, %n0A%. It's only natural.\K",
-emstr_003:288061,emstr_003,2209,77697541,%N012%%h300%However...,
-emstr_003:288084,emstr_003,2209,77697564,I don't mind if you praise me more?\K,
-emstr_003:288122,emstr_003,2209,77697602,"%N000%%l2010901%Yeah, yeah, okay.",
-emstr_003:288156,emstr_003,2209,77697636,"Well then, let me stroke you from a distance.\K",
-emstr_003:288226,emstr_003,2209,77697706,%N000%%l2010501%*stroke* *stroke*,
-emstr_003:288260,emstr_003,2209,77697740,*stroke* *stroke*\K,
-emstr_003:288419,emstr_003,2209,77697899,%N012%%h300%I feel like my heart's been stroked.,
-emstr_003:288468,emstr_003,2209,77697948,"I'll accept this courtship from you, and...\K",
-emstr_003:288514,emstr_003,2209,77697994,%N000%%l2010302%I intended to stroke your head!\K,
-emstr_003:288584,emstr_003,2209,77698064,"%N005%%l2050704%Even though you're heading to a dangerous land from now on,",
-emstr_003:288660,emstr_003,2209,77698140,there's zero tension...\K,
-emstr_003:288706,emstr_003,2209,77698186,"%N005%%l2050401%Oh, I almost forgot.",
-emstr_003:288743,emstr_003,2209,77698223,"Thanks to the reopening of the Arena, the territory's finances have",
+emstr_003:285007,emstr_003,2209,77694487,I can't take on your request.\K,Aku tidak bisa memenuhi permintaan kalian.\K
+emstr_003:285039,emstr_003,2209,77694519,%N001%%l2020004%Please tell us the reason.\K,%N001%%l2020004%Tolong jelaskan alasannya.\K
+emstr_003:285104,emstr_003,2209,77694584,"%N049%%h300%I went as far as the entrance to the Realm of the Demons, but as soon ","%N049%%h300%Aku sudah sampai di pintu masuk Negeri Para Iblis, tetapi begitu "
+emstr_003:285187,emstr_003,2209,77694667,"as I got close to the forest, the horse became oddly scared, and I lost ","mendekati hutan, kudaku tiba-tiba ketakutan. Saat mencoba menenangkannya, aku kehilangan "
+emstr_003:285260,emstr_003,2209,77694740,the way while I was trying to calm him down...\K,arah jalan...\K
+emstr_003:285309,emstr_003,2209,77694789,"%N049%%h300%I tried several times, but I can't help but think that there's","%N049%%h300%Aku sudah mencobanya beberapa kali, tetapi sepertinya ada"
+emstr_003:285384,emstr_003,2209,77694864,"a Passive being used that repels visitors, or something.","skill Pasif yang menghalau siapa pun yang mencoba masuk, atau semacamnya."
+emstr_003:285444,emstr_003,2209,77694924,%N049%%h300%I'm sorry I have to let you down.\K,%N049%%h300%Maaf karena tidak bisa membantu kalian.\K
+emstr_003:285507,emstr_003,2209,77694987,%N001%%l2020803%Not at all. Thank you.\K,%N001%%l2020803%Tidak apa-apa. Terima kasih.\K
+emstr_003:285582,emstr_003,2209,77695062,%N000%%l2011306%Repelling visitors...,%N000%%l2011306%Menghalau pengunjung...
+emstr_003:285620,emstr_003,2209,77695100,So that would be the same for the carriages in other towns.\K,Berarti kereta dari kota-kota lain juga akan mengalami hal yang sama.\K
+emstr_003:285708,emstr_003,2209,77695188,"%N000%%l2010404%Speaking of which, how did you come here, %n2A% and %n3A%?\K","%N000%%l2010404%Ngomong-ngomong, bagaimana kalian bisa sampai ke sini, %n2A% dan %n3A%?\K"
+emstr_003:285817,emstr_003,2209,77695297,%N003%%l2040301%We walked here.,%N003%%l2040301%Kami berjalan kaki.
+emstr_003:285849,emstr_003,2209,77695329,It took us more than half a month.\K,Perjalanannya memakan waktu lebih dari setengah bulan.\K
+emstr_003:285886,emstr_003,2209,77695366,"%N002%%l2030006%We passed through the forest at that time as well, but we didn't","%N002%%l2030006%Kami juga melewati hutan saat itu, tetapi tidak"
+emstr_003:285967,emstr_003,2209,77695447,feel anything special. It might be a mechanism to confuse people,merasakan sesuatu yang aneh. Mungkin itu mekanisme untuk membingungkan orang 
+emstr_003:286032,emstr_003,2209,77695512,with 'Good' status if they try to invade.\K,berstatus 'Baik' yang mencoba menyusup.\K
+emstr_003:286097,emstr_003,2209,77695577,"%N001%%l2020706%If we use 'Another Self' and 'Soul Companion', we can get in with","%N001%%l2020706%Kalau kita menggunakan 'Diri yang Lain' dan 'Pendamping Jiwa', kita bisa masuk dengan"
+emstr_003:286194,emstr_003,2209,77695674,But taking half a month is obviously out of the question.\K,"Namun, perjalanan setengah bulan jelas bukan pilihan.\K"
+emstr_003:286268,emstr_003,2209,77695748,%N001%%l2020303%We need to use some other sort of transportation.\K,%N001%%l2020303%Kita harus mencari alat transportasi lain.\K
+emstr_003:286519,emstr_003,2209,77695999,"%N000%%l2010004%In that case, do you have any good ideas?\K","%N000%%l2010004%Kalau begitu, apa ada ide bagus?\K"
+emstr_003:286579,emstr_003,2209,77696059,"%N005%%l2051104%You sorta skipped over the explanation, but defeating one of the","%N005%%l2051104%Kamu memang melewatkan penjelasannya, tetapi mengalahkan salah satu"
+emstr_003:286660,emstr_003,2209,77696140,"Quadrulers of the Heavens is not something to be taken lightly,","Empat Penguasa Langit bukan hal yang bisa dianggap enteng,"
+emstr_003:286724,emstr_003,2209,77696204,is it!\K,kan!\K
+emstr_003:286733,emstr_003,2209,77696213,%N001%%l2020001%That's right.,%N001%%l2020001%Benar.
+emstr_003:286763,emstr_003,2209,77696243,Please refresh our Guild Points.\K,Tolong perbarui Poin Guild kami.\K
+emstr_003:286815,emstr_003,2209,77696295,%N003%%l2041001%We want lots!\K,%N003%%l2041001%Kami ingin banyak poin!\K
+emstr_003:286862,emstr_003,2209,77696342,%N005%%l2050306%...It's not possible.,%N005%%l2050306%...Itu tidak mungkin.
+emstr_003:286900,emstr_003,2209,77696380,That incident wasn't witnessed by even a Guild Member.,Bahkan tidak ada anggota Guild yang menyaksikan kejadian itu.
+emstr_003:286955,emstr_003,2209,77696435,So there's nobody who can prove it.\K,"Jadi, tidak ada orang yang bisa membuktikannya.\K"
+emstr_003:287007,emstr_003,2209,77696487,%N003%%l2040310%Eh?,%N003%%l2040310%Eh?
+emstr_003:287027,emstr_003,2209,77696507,We really did defeat him!\K,Padahal kami benar-benar mengalahkannya!\K
+emstr_003:287075,emstr_003,2209,77696555,%N005%%l2050305%Sorry.,%N005%%l2050305%Maaf.
+emstr_003:287098,emstr_003,2209,77696578,"That's the rule, so there's nothing I can do.","Itu aturannya, jadi aku tidak bisa berbuat apa-apa."
+emstr_003:287144,emstr_003,2209,77696624,"Once it's confirmed, the amount will be added at a later date.\K",Poinnya akan ditambahkan nanti setelah semuanya dikonfirmasi.\K
+emstr_003:287229,emstr_003,2209,77696709,"%N000%%l2010806%If it's the rule, I guess there's nothing to be done.\K","%N000%%l2010806%Kalau memang aturannya begitu, tidak ada yang bisa kita lakukan.\K"
+emstr_003:287301,emstr_003,2209,77696781,%N000%%l2010004%So how about the way to get to the town of the Demons?\K,"%N000%%l2010004%Lalu, bagaimana cara menuju kota para Iblis?\K"
+emstr_003:287402,emstr_003,2209,77696882,%N012%%h300%Leave it to me!,%N012%%h300%Serahkan kepadaku!
+emstr_003:287430,emstr_003,2209,77696910,I've already researched it.\K,Aku sudah menyelidikinya.\K
+emstr_003:287495,emstr_003,2209,77696975,"%N002%%l2030401%Oh, you're so reliable!\K","%N002%%l2030401%Wah, bisa diandalkan sekali!\K"
+emstr_003:287654,emstr_003,2209,77697134,%N012%%h300%You should ask the carriage driver in the Remote Town of Ulette.,%N012%%h300%Kalian harus menemui pengemudi kereta di Kota Terpencil Ulette.
+emstr_003:287731,emstr_003,2209,77697211,The carriage driver there changes every two months. ,Pengemudi kereta di sana berganti setiap dua bulan. 
+emstr_003:287784,emstr_003,2209,77697264,"Starting today, the carriage driver will be a Demon.\K","Mulai hari ini, pengemudinya adalah seorang Iblis.\K"
+emstr_003:287839,emstr_003,2209,77697319,%N012%%h300%He also undertakes journeys to and from the Realm of the Demons.\K,%N012%%h300%Dia juga melayani perjalanan menuju dan dari Negeri Para Iblis.\K
+emstr_003:287918,emstr_003,2209,77697398,"%N000%%l2010501%Ulette, eh.","%N000%%l2010501%Ulette, ya."
+emstr_003:287946,emstr_003,2209,77697426,That's good to know. Thanks!\K,Informasi yang bagus. Terima kasih!\K
+emstr_003:287993,emstr_003,2209,77697473,"%N012%%h300%It's for you, %n0A%. It's only natural.\K","%N012%%h300%Ini demi dirimu, %n0A%. Sudah sewajarnya begitu.\K"
+emstr_003:288061,emstr_003,2209,77697541,%N012%%h300%However...,%N012%%h300%Namun...
+emstr_003:288084,emstr_003,2209,77697564,I don't mind if you praise me more?\K,"Tidak masalah kalau kamu memujiku lebih banyak, kan?\K"
+emstr_003:288122,emstr_003,2209,77697602,"%N000%%l2010901%Yeah, yeah, okay.","%N000%%l2010901%Ya, ya, baiklah."
+emstr_003:288156,emstr_003,2209,77697636,"Well then, let me stroke you from a distance.\K","Kalau begitu, dari jauh saja aku akan mengelus kepalamu.\K"
+emstr_003:288226,emstr_003,2209,77697706,%N000%%l2010501%*stroke* *stroke*,%N000%%l2010501%*elus* *elus*
+emstr_003:288260,emstr_003,2209,77697740,*stroke* *stroke*\K,*elus* *elus*\K
+emstr_003:288419,emstr_003,2209,77697899,%N012%%h300%I feel like my heart's been stroked.,%N012%%h300%Rasanya hatiku ikut dielus.
+emstr_003:288468,emstr_003,2209,77697948,"I'll accept this courtship from you, and...\K","Aku akan menerima perhatianmu ini, lalu...\K"
+emstr_003:288514,emstr_003,2209,77697994,%N000%%l2010302%I intended to stroke your head!\K,%N000%%l2010302%Aku hanya berniat mengelus kepalamu!\K
+emstr_003:288584,emstr_003,2209,77698064,"%N005%%l2050704%Even though you're heading to a dangerous land from now on,","%N005%%l2050704%Padahal kalian akan pergi ke negeri berbahaya mulai sekarang,"
+emstr_003:288660,emstr_003,2209,77698140,there's zero tension...\K,tetapi suasananya sama sekali tidak tegang...\K
+emstr_003:288706,emstr_003,2209,77698186,"%N005%%l2050401%Oh, I almost forgot.","%N005%%l2050401%Oh, hampir saja aku lupa."
+emstr_003:288743,emstr_003,2209,77698223,"Thanks to the reopening of the Arena, the territory's finances have","Berkat Arena yang dibuka kembali, keuangan wilayah ini telah"
 emstr_003:288811,emstr_003,2209,77698291,become a little less stretched.\K,
 emstr_003:288864,emstr_003,2209,77698344,"%N005%%l2050501%Therefore, I'll give you a little as a support fund for the Hero",
 emstr_003:288945,emstr_003,2209,77698425,party.,
