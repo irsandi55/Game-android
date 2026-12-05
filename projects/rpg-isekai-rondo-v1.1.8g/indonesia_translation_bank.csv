@@ -4576,66 +4576,66 @@ emstr_003:304943,emstr_003,2209,77714423,"%N160%%h300%This town was quiet until 
 emstr_003:305005,emstr_003,2209,77714485,Now it's flourishing like this... It's amazing.\E,Sekarang menjadi seramai ini... Luar biasa.\E
 emstr_003:305066,emstr_003,2209,77714546,%N160%%h300%Even we can't lose.,%N160%%h300%Bahkan kami pun tidak boleh kalah.
 emstr_003:305098,emstr_003,2209,77714578,We have no choice but to do our best for the sake of the town.\E,Kami harus berusaha sebaik mungkin demi kota ini.\E
-emstr_003:305193,emstr_003,2209,77714673,%N160%%h300%Did you guys defeat that giant?,
-emstr_003:305237,emstr_003,2209,77714717,Thank you so much!\E,
-emstr_003:305269,emstr_003,2209,77714749,%N160%%h300%I'm sure you guys'll be able to defeat the Overlord!\E,
-emstr_003:305391,emstr_003,2209,77714871,%N160%%h300%Erm... Hello...\E,
-emstr_003:305432,emstr_003,2209,77714912,%N160%%h300%Erm... Hello...,
-emstr_003:305460,emstr_003,2209,77714940,The Overlord's Army will be tough... Good luck...\E,
-emstr_003:305523,emstr_003,2209,77715003,%N160%%h300%Erm... Hello...,
-emstr_003:305551,emstr_003,2209,77715031,"You're going to that castle, are you? Do your best.\E",
-emstr_003:305660,emstr_003,2209,77715140,%N160%%h300%Thank you for helping us to evacuate.,
-emstr_003:305710,emstr_003,2209,77715190,I wondered what would happen if my house was destroyed.\E,
-emstr_003:305779,emstr_003,2209,77715259,%N160%%h300%I can't fight.,
-emstr_003:305806,emstr_003,2209,77715286,But I can lend my support.\E,
-emstr_003:305846,emstr_003,2209,77715326,%N160%%h300%First Ashura... And now a castle...?\E,
-emstr_003:305952,emstr_003,2209,77715432,%N160%%h300%The Overlord's Army... ,
-emstr_003:305988,emstr_003,2209,77715468,Things may not be as easy as they have been until now.\E,
-emstr_003:306056,emstr_003,2209,77715536,%N160%%h300%The Overlord has done something unprecedented.,
-emstr_003:306115,emstr_003,2209,77715595,Don't let your guard down.\E,
-emstr_003:306155,emstr_003,2209,77715635,%N160%%h300%That castle where the Overlord is...,
-emstr_003:306204,emstr_003,2209,77715684,I hope you can find a way to get there.\E,
-emstr_003:306251,emstr_003,2209,77715731,"%j(HDE=4, 80:'04ca5f)%\K",
-emstr_003:306276,emstr_003,2209,77715756,%N160%%h300%This town is beautiful!,
-emstr_003:306312,emstr_003,2209,77715792,I wanna live in a town like this one day.\E,
-emstr_003:306367,emstr_003,2209,77715847,%N160%%h300%I decided to clean up my town too!\E,
-emstr_003:306421,emstr_003,2209,77715901,"%j(HDE=5,  5:'04cc92)%\K",
-emstr_003:306471,emstr_003,2209,77715951,"%j(HDE=4, 80:'04cb8d)%\K",
-emstr_003:306496,emstr_003,2209,77715976,"%N024%%h300%A little while ago, unusually, the sheep were having a turf war.\K",
-emstr_003:306575,emstr_003,2209,77716055,Is it a foolish idea to think that it would be nice if we could help,
-emstr_003:306644,emstr_003,2209,77716124,each other?\E,
-emstr_003:306669,emstr_003,2209,77716149,%N024%%h300%I wanna live in harmony with everyone.,
-emstr_003:306720,emstr_003,2209,77716200,"So make sure you defeat the Overlord, and come back safely.\E",
-emstr_003:306793,emstr_003,2209,77716273,"%N024%%h300%There'll be a decisive battle with the Overlord in that castle, right?",
-emstr_003:306876,emstr_003,2209,77716356,Do your best for the future of Facultas.\E,
-emstr_003:306930,emstr_003,2209,77716410,"%N024%%h300%There's no Purification, and the principle of becoming a Demon hasn't",
-emstr_003:307012,emstr_003,2209,77716492,"changed, but it's become a world where everyone can live in harmony.",
-emstr_003:307089,emstr_003,2209,77716569,"%j(HDE=5,  5:'04ce27)%\K",
-emstr_003:307139,emstr_003,2209,77716619,%N022%%h300%Welcome!,
-emstr_003:307160,emstr_003,2209,77716640,We're having a store opening fair!,
-emstr_003:307195,emstr_003,2209,77716675,Eat lots!\E,
-emstr_003:307218,emstr_003,2209,77716698,%N022%%h300%Welcome!,
-emstr_003:307239,emstr_003,2209,77716719,"I'm sure you're confused, but for now, make sure that you eat",
-emstr_003:307301,emstr_003,2209,77716781,something delicious!\E,
-emstr_003:307335,emstr_003,2209,77716815,%N022%%h300%Welcome!,
-emstr_003:307356,emstr_003,2209,77716836,"Even if Facultas is renewed, we'll continue to offer the same taste",
-emstr_003:307424,emstr_003,2209,77716904,as ever!\E,
-emstr_003:307440,emstr_003,2209,77716920,"%j(HDE=5,  5:'04cf8d)%\K",
-emstr_003:307490,emstr_003,2209,77716970,"%N019%%h300%I have such bad teeth, so it's good to have dishes which even I can eat!\E",
-emstr_003:307588,emstr_003,2209,77717068,%N019%%h300%That castle suddenly appeared while we were eating.,
-emstr_003:307652,emstr_003,2209,77717132,Did the Deity Sero make it?\E,
-emstr_003:307693,emstr_003,2209,77717173,%N019%%h300%As tasty as ever...\E,
-emstr_003:307782,emstr_003,2209,77717262,%N025%%h300%Is the food ready yet?,
-emstr_003:307817,emstr_003,2209,77717297,*licking lips*\E,
-emstr_003:307845,emstr_003,2209,77717325,%N025%%h300%I just saw a castle outside!,
-emstr_003:307886,emstr_003,2209,77717366,It was amazing!\E,
-emstr_003:307915,emstr_003,2209,77717395,%N025%%h300%Ah! Heroes!,
-emstr_003:307939,emstr_003,2209,77717419,The food here is really good!\E,
-emstr_003:308051,emstr_003,2209,77717531,%N024%%h300%I'm gonna cook delicious food again today.,
-emstr_003:308106,emstr_003,2209,77717586,*tra-la-la* *tra-la-la*\E,
-emstr_003:308143,emstr_003,2209,77717623,"%N024%%h300%I'm gonna do my best to support you, for the sake of the dishes ",
-emstr_003:308220,emstr_003,2209,77717700,I'm gonna make from now on.\E,
-emstr_003:308261,emstr_003,2209,77717741,%N024%%h300%It's important to take time to think once in a while.,
+emstr_003:305193,emstr_003,2209,77714673,%N160%%h300%Did you guys defeat that giant?,%N160%%h300%Kalian berhasil mengalahkan raksasa itu?
+emstr_003:305237,emstr_003,2209,77714717,Thank you so much!\E,Terima kasih banyak!\E
+emstr_003:305269,emstr_003,2209,77714749,%N160%%h300%I'm sure you guys'll be able to defeat the Overlord!\E,%N160%%h300%Aku yakin kalian akan mampu mengalahkan Overlord!\E
+emstr_003:305391,emstr_003,2209,77714871,%N160%%h300%Erm... Hello...\E,%N160%%h300%Eh... Halo...\E
+emstr_003:305432,emstr_003,2209,77714912,%N160%%h300%Erm... Hello...,%N160%%h300%Eh... Halo...
+emstr_003:305460,emstr_003,2209,77714940,The Overlord's Army will be tough... Good luck...\E,Pasukan Overlord pasti tangguh... Semoga berhasil...\E
+emstr_003:305523,emstr_003,2209,77715003,%N160%%h300%Erm... Hello...,%N160%%h300%Eh... Halo...
+emstr_003:305551,emstr_003,2209,77715031,"You're going to that castle, are you? Do your best.\E","Kalian akan pergi ke kastil itu, ya? Berusahalah sebaik mungkin.\E"
+emstr_003:305660,emstr_003,2209,77715140,%N160%%h300%Thank you for helping us to evacuate.,%N160%%h300%Terima kasih sudah membantu kami mengungsi.
+emstr_003:305710,emstr_003,2209,77715190,I wondered what would happen if my house was destroyed.\E,Aku sempat membayangkan bagaimana jadinya kalau rumahku hancur.\E
+emstr_003:305779,emstr_003,2209,77715259,%N160%%h300%I can't fight.,%N160%%h300%Aku tidak bisa bertarung.
+emstr_003:305806,emstr_003,2209,77715286,But I can lend my support.\E,"Namun, aku bisa memberikan dukungan.\E"
+emstr_003:305846,emstr_003,2209,77715326,%N160%%h300%First Ashura... And now a castle...?\E,%N160%%h300%Pertama Ashura... Sekarang muncul kastil pula...?\E
+emstr_003:305952,emstr_003,2209,77715432,%N160%%h300%The Overlord's Army... ,%N160%%h300%Pasukan Overlord... 
+emstr_003:305988,emstr_003,2209,77715468,Things may not be as easy as they have been until now.\E,Mungkin kali ini tidak akan semudah sebelumnya.\E
+emstr_003:306056,emstr_003,2209,77715536,%N160%%h300%The Overlord has done something unprecedented.,%N160%%h300%Overlord telah melakukan sesuatu yang belum pernah terjadi.
+emstr_003:306115,emstr_003,2209,77715595,Don't let your guard down.\E,Jangan lengah.\E
+emstr_003:306155,emstr_003,2209,77715635,%N160%%h300%That castle where the Overlord is...,%N160%%h300%Kastil tempat Overlord berada itu...
+emstr_003:306204,emstr_003,2209,77715684,I hope you can find a way to get there.\E,Semoga kalian menemukan cara untuk mencapainya.\E
+emstr_003:306251,emstr_003,2209,77715731,"%j(HDE=4, 80:'04ca5f)%\K","%j(HDE=4, 80:'04ca5f)%\K"
+emstr_003:306276,emstr_003,2209,77715756,%N160%%h300%This town is beautiful!,%N160%%h300%Kota ini indah sekali!
+emstr_003:306312,emstr_003,2209,77715792,I wanna live in a town like this one day.\E,"Suatu hari nanti, aku ingin tinggal di kota seperti ini.\E"
+emstr_003:306367,emstr_003,2209,77715847,%N160%%h300%I decided to clean up my town too!\E,%N160%%h300%Aku juga memutuskan untuk membersihkan kotaku!\E
+emstr_003:306421,emstr_003,2209,77715901,"%j(HDE=5,  5:'04cc92)%\K","%j(HDE=5,  5:'04cc92)%\K"
+emstr_003:306471,emstr_003,2209,77715951,"%j(HDE=4, 80:'04cb8d)%\K","%j(HDE=4, 80:'04cb8d)%\K"
+emstr_003:306496,emstr_003,2209,77715976,"%N024%%h300%A little while ago, unusually, the sheep were having a turf war.\K","%N024%%h300%Beberapa waktu lalu, domba-domba itu terlibat perebutan wilayah yang tidak biasa.\K"
+emstr_003:306575,emstr_003,2209,77716055,Is it a foolish idea to think that it would be nice if we could help,Apa terlalu muluk kalau berharap kita bisa saling membantu
+emstr_003:306644,emstr_003,2209,77716124,each other?\E,satu sama lain?\E
+emstr_003:306669,emstr_003,2209,77716149,%N024%%h300%I wanna live in harmony with everyone.,%N024%%h300%Aku ingin hidup rukun bersama semua orang.
+emstr_003:306720,emstr_003,2209,77716200,"So make sure you defeat the Overlord, and come back safely.\E","Jadi, pastikan kalian mengalahkan Overlord dan kembali dengan selamat.\E"
+emstr_003:306793,emstr_003,2209,77716273,"%N024%%h300%There'll be a decisive battle with the Overlord in that castle, right?","%N024%%h300%Pertempuran penentuan melawan Overlord akan berlangsung di kastil itu, kan?"
+emstr_003:306876,emstr_003,2209,77716356,Do your best for the future of Facultas.\E,Berjuanglah demi masa depan Facultas.\E
+emstr_003:306930,emstr_003,2209,77716410,"%N024%%h300%There's no Purification, and the principle of becoming a Demon hasn't","%N024%%h300%Pemurnian memang tidak dilakukan, dan aturan untuk menjadi Iblis belum"
+emstr_003:307012,emstr_003,2209,77716492,"changed, but it's become a world where everyone can live in harmony.","berubah, tetapi sekarang semua orang bisa hidup rukun."
+emstr_003:307089,emstr_003,2209,77716569,"%j(HDE=5,  5:'04ce27)%\K","%j(HDE=5,  5:'04ce27)%\K"
+emstr_003:307139,emstr_003,2209,77716619,%N022%%h300%Welcome!,%N022%%h300%Selamat datang!
+emstr_003:307160,emstr_003,2209,77716640,We're having a store opening fair!,Kami sedang mengadakan promosi pembukaan toko!
+emstr_003:307195,emstr_003,2209,77716675,Eat lots!\E,Makanlah sepuasnya!\E
+emstr_003:307218,emstr_003,2209,77716698,%N022%%h300%Welcome!,%N022%%h300%Selamat datang!
+emstr_003:307239,emstr_003,2209,77716719,"I'm sure you're confused, but for now, make sure that you eat","Aku yakin kalian sedang bingung, tetapi untuk sekarang, pastikan kalian menyantap"
+emstr_003:307301,emstr_003,2209,77716781,something delicious!\E,makanan yang lezat!\E
+emstr_003:307335,emstr_003,2209,77716815,%N022%%h300%Welcome!,%N022%%h300%Selamat datang!
+emstr_003:307356,emstr_003,2209,77716836,"Even if Facultas is renewed, we'll continue to offer the same taste","Sekalipun Facultas mengalami perubahan, kami akan tetap menyajikan cita rasa"
+emstr_003:307424,emstr_003,2209,77716904,as ever!\E,yang sama seperti biasanya!\E
+emstr_003:307440,emstr_003,2209,77716920,"%j(HDE=5,  5:'04cf8d)%\K","%j(HDE=5,  5:'04cf8d)%\K"
+emstr_003:307490,emstr_003,2209,77716970,"%N019%%h300%I have such bad teeth, so it's good to have dishes which even I can eat!\E","%N019%%h300%Gigiku sudah tidak bagus, jadi senang rasanya ada hidangan yang masih bisa kumakan!\E"
+emstr_003:307588,emstr_003,2209,77717068,%N019%%h300%That castle suddenly appeared while we were eating.,%N019%%h300%Kastil itu tiba-tiba muncul saat kami sedang makan.
+emstr_003:307652,emstr_003,2209,77717132,Did the Deity Sero make it?\E,Apa Dewa Sero yang membuatnya?\E
+emstr_003:307693,emstr_003,2209,77717173,%N019%%h300%As tasty as ever...\E,%N019%%h300%Tetap lezat seperti biasanya...\E
+emstr_003:307782,emstr_003,2209,77717262,%N025%%h300%Is the food ready yet?,%N025%%h300%Apa makanannya sudah siap?
+emstr_003:307817,emstr_003,2209,77717297,*licking lips*\E,*menjilat bibir*\E
+emstr_003:307845,emstr_003,2209,77717325,%N025%%h300%I just saw a castle outside!,%N025%%h300%Aku baru saja melihat kastil di luar!
+emstr_003:307886,emstr_003,2209,77717366,It was amazing!\E,Keren sekali!\E
+emstr_003:307915,emstr_003,2209,77717395,%N025%%h300%Ah! Heroes!,%N025%%h300%Ah! Para Pahlawan!
+emstr_003:307939,emstr_003,2209,77717419,The food here is really good!\E,Makanan di sini enak sekali!\E
+emstr_003:308051,emstr_003,2209,77717531,%N024%%h300%I'm gonna cook delicious food again today.,%N024%%h300%Hari ini aku akan memasak makanan lezat lagi.
+emstr_003:308106,emstr_003,2209,77717586,*tra-la-la* *tra-la-la*\E,*la-la-la* *la-la-la*\E
+emstr_003:308143,emstr_003,2209,77717623,"%N024%%h300%I'm gonna do my best to support you, for the sake of the dishes ",%N024%%h300%Aku akan berusaha mendukung kalian melalui hidangan yang
+emstr_003:308220,emstr_003,2209,77717700,I'm gonna make from now on.\E,akan kubuat mulai sekarang.\E
+emstr_003:308261,emstr_003,2209,77717741,%N024%%h300%It's important to take time to think once in a while.,"%N024%%h300%Sesekali, kita perlu meluangkan waktu untuk berpikir."
 emstr_003:308327,emstr_003,2209,77717807,Would you like to eat something delicious?\E,
 emstr_003:308383,emstr_003,2209,77717863,%N024%%h300%I made a real feast today.\E,
 emstr_003:308504,emstr_003,2209,77717984,%N023%%h300%I'm looking forward to preparing meals.\E,
