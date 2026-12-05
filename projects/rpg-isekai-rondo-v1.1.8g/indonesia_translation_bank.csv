@@ -4844,74 +4844,74 @@ emstr_003:325299,emstr_003,2209,77734779,%G0%*drip* *drop*\K,%G0%*tetes* *tetes*
 emstr_003:325319,emstr_003,2209,77734799,%N000%%l2010806%(What's that noise...?)\K,%N000%%l2010806%(Suara apa itu...?)\K
 emstr_003:325436,emstr_003,2209,77734916,What is it...? My thighs feel cool...)\K,Ada apa...? Pahaku terasa dingin...)\K
 emstr_003:325527,emstr_003,2209,77735007,"%N000%%l2010407%Oh, no!\K",%N000%%l2010407%Aduh!\K
-emstr_003:325553,emstr_003,2209,77735033,"%N000%%l2010404%(Surely not... I haven't peed myself, have I?)\K",
-emstr_003:325630,emstr_003,2209,77735110,%N000%%l2010314%(I don't believe it... At my age...)\K,
-emstr_003:325685,emstr_003,2209,77735165,%M011%%N000%%l2010703%(I don't believe it...,
-emstr_003:325836,emstr_003,2209,77735316,%N000%%l2011007%(I hate this... I can't see anyone...,
-emstr_003:326164,emstr_003,2209,77735644,"%N000%%l2010000%This is %n1A%'s bed, isn't it.",
-emstr_003:326211,emstr_003,2209,77735691,"Okay, then...\K",
+emstr_003:325553,emstr_003,2209,77735033,"%N000%%l2010404%(Surely not... I haven't peed myself, have I?)\K","%N000%%l2010404%(Jangan-jangan... Aku mengompol, ya?)\K"
+emstr_003:325630,emstr_003,2209,77735110,%N000%%l2010314%(I don't believe it... At my age...)\K,%N000%%l2010314%(Tidak kusangka... Di usiaku sekarang...)\K
+emstr_003:325685,emstr_003,2209,77735165,%M011%%N000%%l2010703%(I don't believe it...,%M011%%N000%%l2010703%(Tidak kusangka...
+emstr_003:325836,emstr_003,2209,77735316,%N000%%l2011007%(I hate this... I can't see anyone...,%N000%%l2011007%(Aku benci ini... Aku tidak bisa melihat siapa pun...
+emstr_003:326164,emstr_003,2209,77735644,"%N000%%l2010000%This is %n1A%'s bed, isn't it.","%N000%%l2010000%Ini tempat tidur %n1A%, kan?"
+emstr_003:326211,emstr_003,2209,77735691,"Okay, then...\K",Baiklah kalau begitu...\K
 emstr_003:326227,emstr_003,2209,77735707,%N999%%l2010000%%G0%\P Take a Break \P,%N999%%l2010000%%G0%\P Istirahat \P
-emstr_003:326266,emstr_003,2209,77735746,%G0%\P Don't Take a Break \P\M2\U,
-emstr_003:326311,emstr_003,2209,77735791,"%N000%%l2010000%This is %n1A%'s bed, isn't it.",
-emstr_003:326358,emstr_003,2209,77735838,"Okay, then...\K",
-emstr_003:326374,emstr_003,2209,77735854,%N999%%l2010000%%G0%\P Take a Break (To Accident Insurance 06) \P,
-emstr_003:326440,emstr_003,2209,77735920,%G0%\P Don't Take a Break \P\M2\U1,
-emstr_003:326668,emstr_003,2209,77736148,%N000%%l2010805%(What is that...?,
-emstr_003:326702,emstr_003,2209,77736182,There's a really nice smell...)\K,
-emstr_003:326736,emstr_003,2209,77736216,%N000%%l2010505%(Yeah...,
-emstr_003:327335,emstr_003,2209,77736815,"%N000%%l2010310%Wait, Saramandel!",
-emstr_003:328067,emstr_003,2209,77737547,"%N000%%l2010000%This is %n2A%'s bed, isn't it.",
-emstr_003:328114,emstr_003,2209,77737594,"Okay, then...\K",
+emstr_003:326266,emstr_003,2209,77735746,%G0%\P Don't Take a Break \P\M2\U,%G0%\P Jangan Istirahat \P\M2\U
+emstr_003:326311,emstr_003,2209,77735791,"%N000%%l2010000%This is %n1A%'s bed, isn't it.","%N000%%l2010000%Ini tempat tidur %n1A%, kan?"
+emstr_003:326358,emstr_003,2209,77735838,"Okay, then...\K",Baiklah kalau begitu...\K
+emstr_003:326374,emstr_003,2209,77735854,%N999%%l2010000%%G0%\P Take a Break (To Accident Insurance 06) \P,%N999%%l2010000%%G0%\P Istirahat (Menuju Asuransi Kecelakaan 06) \P
+emstr_003:326440,emstr_003,2209,77735920,%G0%\P Don't Take a Break \P\M2\U1,%G0%\P Jangan Istirahat \P\M2\U1
+emstr_003:326668,emstr_003,2209,77736148,%N000%%l2010805%(What is that...?,%N000%%l2010805%(Apa itu...?
+emstr_003:326702,emstr_003,2209,77736182,There's a really nice smell...)\K,Aromanya enak sekali...)\K
+emstr_003:326736,emstr_003,2209,77736216,%N000%%l2010505%(Yeah...,%N000%%l2010505%(Ya...
+emstr_003:327335,emstr_003,2209,77736815,"%N000%%l2010310%Wait, Saramandel!","%N000%%l2010310%Tunggu, Saramandel!"
+emstr_003:328067,emstr_003,2209,77737547,"%N000%%l2010000%This is %n2A%'s bed, isn't it.","%N000%%l2010000%Ini tempat tidur %n2A%, kan?"
+emstr_003:328114,emstr_003,2209,77737594,"Okay, then...\K",Baiklah kalau begitu...\K
 emstr_003:328130,emstr_003,2209,77737610,%N999%%l2010000%%G0%\P Take a Break \P,%N999%%l2010000%%G0%\P Istirahat \P
-emstr_003:328169,emstr_003,2209,77737649,%G0%\P Don't Take a Break \P\M2\U,
-emstr_003:328214,emstr_003,2209,77737694,"%N000%%l2010000%This is %n2A%'s bed, isn't it.",
-emstr_003:328261,emstr_003,2209,77737741,"Okay, then...\K",
-emstr_003:328277,emstr_003,2209,77737757,%N999%%l2010000%%G0%\P Take a Break (To Accident Insurance 07) \P,
-emstr_003:328343,emstr_003,2209,77737823,%G0%\P Don't Take a Break \P\M2\U1,
-emstr_003:328526,emstr_003,2209,77738006,%N000%%l2010505%(It's so soft and fluffy... Maybe Froot aired it for him.)\K,
-emstr_003:328784,emstr_003,2209,77738264,%N002%%l2031009%*ahhhhh*,
-emstr_003:328809,emstr_003,2209,77738289,I worked pretty hard again today!\K,
-emstr_003:328857,emstr_003,2209,77738337,"%N002%%l2030000%Okay, I should go to bed, ready for tomorrow.\K",
-emstr_003:328954,emstr_003,2209,77738434,%N002%%l2030403%(What's this...? A body pillow?)\K,
-emstr_003:329005,emstr_003,2209,77738485,"%N002%%l2030505%(I see, %n3A% must have given me a present secretly.)",
+emstr_003:328169,emstr_003,2209,77737649,%G0%\P Don't Take a Break \P\M2\U,%G0%\P Jangan Istirahat \P\M2\U
+emstr_003:328214,emstr_003,2209,77737694,"%N000%%l2010000%This is %n2A%'s bed, isn't it.","%N000%%l2010000%Ini tempat tidur %n2A%, kan?"
+emstr_003:328261,emstr_003,2209,77737741,"Okay, then...\K",Baiklah kalau begitu...\K
+emstr_003:328277,emstr_003,2209,77737757,%N999%%l2010000%%G0%\P Take a Break (To Accident Insurance 07) \P,%N999%%l2010000%%G0%\P Istirahat (Menuju Asuransi Kecelakaan 07) \P
+emstr_003:328343,emstr_003,2209,77737823,%G0%\P Don't Take a Break \P\M2\U1,%G0%\P Jangan Istirahat \P\M2\U1
+emstr_003:328526,emstr_003,2209,77738006,%N000%%l2010505%(It's so soft and fluffy... Maybe Froot aired it for him.)\K,%N000%%l2010505%(Empuk dan lembut sekali... Mungkin Froot sudah menjemurnya untuknya.)\K
+emstr_003:328784,emstr_003,2209,77738264,%N002%%l2031009%*ahhhhh*,%N002%%l2031009%*ahhhh*
+emstr_003:328809,emstr_003,2209,77738289,I worked pretty hard again today!\K,Hari ini aku bekerja keras lagi!\K
+emstr_003:328857,emstr_003,2209,77738337,"%N002%%l2030000%Okay, I should go to bed, ready for tomorrow.\K","%N002%%l2030000%Baiklah, aku harus tidur agar siap menghadapi hari esok.\K"
+emstr_003:328954,emstr_003,2209,77738434,%N002%%l2030403%(What's this...? A body pillow?)\K,%N002%%l2030403%(Apa ini...? Bantal peluk?)\K
+emstr_003:329005,emstr_003,2209,77738485,"%N002%%l2030505%(I see, %n3A% must have given me a present secretly.)","%N002%%l2030505%(Begitu, rupanya %n3A% diam-diam memberiku hadiah.)"
 emstr_003:329127,emstr_003,2209,77738607,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:329247,emstr_003,2209,77738727,%N002%%l2030402%Eh?,
-emstr_003:329540,emstr_003,2209,77739020,"%N000%%l2010000%This is %n3A%'s bed, isn't it.",
-emstr_003:329587,emstr_003,2209,77739067,"Okay, then...\K",
+emstr_003:329247,emstr_003,2209,77738727,%N002%%l2030402%Eh?,%N002%%l2030402%Eh?
+emstr_003:329540,emstr_003,2209,77739020,"%N000%%l2010000%This is %n3A%'s bed, isn't it.","%N000%%l2010000%Ini tempat tidur %n3A%, kan?"
+emstr_003:329587,emstr_003,2209,77739067,"Okay, then...\K",Baiklah kalau begitu...\K
 emstr_003:329603,emstr_003,2209,77739083,%N999%%l2010000%%G0%\P Take a Break \P,%N999%%l2010000%%G0%\P Istirahat \P
-emstr_003:329642,emstr_003,2209,77739122,%G0%\P Don't Take a Break \P\M2\U,
-emstr_003:329687,emstr_003,2209,77739167,"%N000%%l2010000%This is %n3A%'s bed, isn't it.",
-emstr_003:329734,emstr_003,2209,77739214,"Okay, then...\K",
-emstr_003:329750,emstr_003,2209,77739230,%N999%%l2010000%%G0%\P Take a Break (To Accident Insurance 08) \P,
-emstr_003:329816,emstr_003,2209,77739296,%G0%\P Don't Take a Break \P\M2\U1,
-emstr_003:330086,emstr_003,2209,77739566,%N003%%l2040408%Why are you sleeping in my bed?\K,
-emstr_003:330148,emstr_003,2209,77739628,%N000%%l2010805%Hmmm... *mumble* *mumble*\K,
-emstr_003:330212,emstr_003,2209,77739692,%N003%%l2040900%Are you tired?,
-emstr_003:330243,emstr_003,2209,77739723,"Okay, it can't be helped. Just for a bit.\K",
-emstr_003:330327,emstr_003,2209,77739807,"%N003%%l2040101%...Your hair is so fluffy, %n0A%.",
-emstr_003:330377,emstr_003,2209,77739857,I bet it tastes delicious.\K,
-emstr_003:330428,emstr_003,2209,77739908,"%N003%%l2040315%%n0A%... I'll lend you my bed, so can I eat just a bit of your hair?",
-emstr_003:330528,emstr_003,2209,77740008,"%N000%%l2010808%...Hmmm... Okay... Only my hair, though...\K",
+emstr_003:329642,emstr_003,2209,77739122,%G0%\P Don't Take a Break \P\M2\U,%G0%\P Jangan Istirahat \P\M2\U
+emstr_003:329687,emstr_003,2209,77739167,"%N000%%l2010000%This is %n3A%'s bed, isn't it.","%N000%%l2010000%Ini tempat tidur %n3A%, kan?"
+emstr_003:329734,emstr_003,2209,77739214,"Okay, then...\K",Baiklah kalau begitu...\K
+emstr_003:329750,emstr_003,2209,77739230,%N999%%l2010000%%G0%\P Take a Break (To Accident Insurance 08) \P,%N999%%l2010000%%G0%\P Istirahat (Menuju Asuransi Kecelakaan 08) \P
+emstr_003:329816,emstr_003,2209,77739296,%G0%\P Don't Take a Break \P\M2\U1,%G0%\P Jangan Istirahat \P\M2\U1
+emstr_003:330086,emstr_003,2209,77739566,%N003%%l2040408%Why are you sleeping in my bed?\K,%N003%%l2040408%Kenapa kamu tidur di tempat tidurku?\K
+emstr_003:330148,emstr_003,2209,77739628,%N000%%l2010805%Hmmm... *mumble* *mumble*\K,%N000%%l2010805%Hmm... *gumam* *gumam*\K
+emstr_003:330212,emstr_003,2209,77739692,%N003%%l2040900%Are you tired?,%N003%%l2040900%Kamu kelelahan?
+emstr_003:330243,emstr_003,2209,77739723,"Okay, it can't be helped. Just for a bit.\K","Baiklah, tidak apa-apa. Sebentar saja.\K"
+emstr_003:330327,emstr_003,2209,77739807,"%N003%%l2040101%...Your hair is so fluffy, %n0A%.","%N003%%l2040101%...Rambutmu lembut sekali, %n0A%."
+emstr_003:330377,emstr_003,2209,77739857,I bet it tastes delicious.\K,Pasti rasanya enak.\K
+emstr_003:330428,emstr_003,2209,77739908,"%N003%%l2040315%%n0A%... I'll lend you my bed, so can I eat just a bit of your hair?",%N003%%l2040315%%n0A%... Aku akan meminjamkan tempat tidurku. Boleh aku mencicipi sedikit rambutmu?
+emstr_003:330528,emstr_003,2209,77740008,"%N000%%l2010808%...Hmmm... Okay... Only my hair, though...\K","%N000%%l2010808%...Hmm... Baiklah... Tapi hanya rambutku, ya...\K"
 emstr_003:330650,emstr_003,2209,77740130,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:330677,emstr_003,2209,77740157,%G0%*chomp* *chomp*\K,
-emstr_003:330720,emstr_003,2209,77740200,%N003%%l2041213%One hair isn't enough to know the taste!,
-emstr_003:330777,emstr_003,2209,77740257,"One more, please!\K",
+emstr_003:330677,emstr_003,2209,77740157,%G0%*chomp* *chomp*\K,%G0%*kriuk* *kriuk*\K
+emstr_003:330720,emstr_003,2209,77740200,%N003%%l2041213%One hair isn't enough to know the taste!,%N003%%l2041213%Satu helai rambut saja belum cukup untuk mengetahui rasanya!
+emstr_003:330777,emstr_003,2209,77740257,"One more, please!\K","Satu lagi, ya!\K"
 emstr_003:330817,emstr_003,2209,77740297,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:330844,emstr_003,2209,77740324,%G0%*chomp* *chomp*\K,
-emstr_003:330880,emstr_003,2209,77740360,%N003%%l2041801%I could get addicted to this taste and texture!,
-emstr_003:330944,emstr_003,2209,77740424,"One more, please!\K",
+emstr_003:330844,emstr_003,2209,77740324,%G0%*chomp* *chomp*\K,%G0%*kriuk* *kriuk*\K
+emstr_003:330880,emstr_003,2209,77740360,%N003%%l2041801%I could get addicted to this taste and texture!,%N003%%l2041801%Aku bisa ketagihan dengan rasa dan teksturnya!
+emstr_003:330944,emstr_003,2209,77740424,"One more, please!\K","Satu lagi, ya!\K"
 emstr_003:330984,emstr_003,2209,77740464,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:331011,emstr_003,2209,77740491,%G0%*chomp* *chomp*\K,
-emstr_003:331033,emstr_003,2209,77740513,"%N003%%l2040517%One more, please!\K",
+emstr_003:331011,emstr_003,2209,77740491,%G0%*chomp* *chomp*\K,%G0%*kriuk* *kriuk*\K
+emstr_003:331033,emstr_003,2209,77740513,"%N003%%l2040517%One more, please!\K","%N003%%l2040517%Satu lagi, ya!\K"
 emstr_003:331089,emstr_003,2209,77740569,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:331116,emstr_003,2209,77740596,%G0%*chomp* *chomp*\K,
-emstr_003:331138,emstr_003,2209,77740618,"%N003%%l6040017%One more, please!\K",
-emstr_003:331186,emstr_003,2209,77740666,%N000%%l2010705%Hmmm...,
-emstr_003:331210,emstr_003,2209,77740690,...No more... No...,
-emstr_003:331230,emstr_003,2209,77740710,*mumble* *mumble*\K,
-emstr_003:331360,emstr_003,2209,77740840,%N000%%h300%*sob* My hair... My hair...\K,
-emstr_003:331417,emstr_003,2209,77740897,%N003%%l2040315%Sorry.,
-emstr_003:331440,emstr_003,2209,77740920,I just couldn't stop...\K,
+emstr_003:331116,emstr_003,2209,77740596,%G0%*chomp* *chomp*\K,%G0%*kriuk* *kriuk*\K
+emstr_003:331138,emstr_003,2209,77740618,"%N003%%l6040017%One more, please!\K","%N003%%l6040017%Satu lagi, ya!\K"
+emstr_003:331186,emstr_003,2209,77740666,%N000%%l2010705%Hmmm...,%N000%%l2010705%Hmm...
+emstr_003:331210,emstr_003,2209,77740690,...No more... No...,...Sudah... Jangan lagi...
+emstr_003:331230,emstr_003,2209,77740710,*mumble* *mumble*\K,*gumam* *gumam*\K
+emstr_003:331360,emstr_003,2209,77740840,%N000%%h300%*sob* My hair... My hair...\K,%N000%%h300%*terisak* Rambutku... Rambutku...\K
+emstr_003:331417,emstr_003,2209,77740897,%N003%%l2040315%Sorry.,%N003%%l2040315%Maaf.
+emstr_003:331440,emstr_003,2209,77740920,I just couldn't stop...\K,Aku benar-benar tidak bisa berhenti...\K
 emstr_003:331524,emstr_003,2209,77741004,%N003%%l2040204%But it's okay!,
 emstr_003:331555,emstr_003,2209,77741035,I'm sure it'll grow back fluffy again!\K,
 emstr_003:331611,emstr_003,2209,77741091,"%N003%%l2040501%When it does, please let me eat it again!\K",
