@@ -997,7 +997,8 @@ emstr_003:009453,emstr_003,2209,77418933,Let's do it!\K,Ayo lakukan!\K
 emstr_003:009481,emstr_003,2209,77418961,%N001%%l2020005%That's certainly too premature.,%N001%%l2020005%Itu jelas terlalu terburu-buru.
 emstr_003:009529,emstr_003,2209,77419009,"But keep that spirit, please.\K",Tetapi pertahankan semangat itu.\K
 emstr_003:009583,emstr_003,2209,77419063,%N001%%l2020004%Our first goal is to raise our Guild Rank to S.,%N001%%l2020004%Tujuan pertama kita adalah menaikkan Peringkat Guild hingga S.
-emstr_003:009661,emstr_003,2209,77419141,%N000%%l2010404%That's pretty big. What's the reason?\K,%N000%%l2010404%Itu target besar. Apa alasannya?\Kemstr_003:009733,emstr_003,2209,77419213,%N001%%l2020000%We're gonna defeat the Overlord.,%N001%%l2020000%Kita akan mengalahkan Overlord.
+emstr_003:009661,emstr_003,2209,77419141,%N000%%l2010404%That's pretty big. What's the reason?\K,%N000%%l2010404%Itu target besar. Apa alasannya?\K
+emstr_003:009733,emstr_003,2209,77419213,%N001%%l2020000%We're gonna defeat the Overlord.,%N001%%l2020000%Kita akan mengalahkan Overlord.
 emstr_003:009782,emstr_003,2209,77419262,We need to learn the Passives necessary to do that.\K,Kita harus mempelajari skill Pasif yang diperlukan untuk melakukannya.\K
 emstr_003:009852,emstr_003,2209,77419332,"%N001%%l2020216%Even knowing that he's been revived, why doesn't anyone challenge ","%N001%%l2020216%Meski tahu Overlord telah bangkit kembali, mengapa tidak ada yang menantang"
 emstr_003:009935,emstr_003,2209,77419415,the Overlord?\K,Overlord?\K
@@ -1996,7 +1997,8 @@ emstr_003:114542,emstr_003,2209,77524022,I really am...!\K,Aku sungguh...!\K
 emstr_003:114576,emstr_003,2209,77524056,"%N005%%l2051101%I mean, there are already three Heroes, right?","%N005%%l2051101%Maksudku, sudah ada tiga Pahlawan, bukan?"
 emstr_003:114639,emstr_003,2209,77524119,There's no way there'd be a fourth.\K,Tidak mungkin ada Pahlawan keempat.\K
 emstr_003:114732,emstr_003,2209,77524212,%N001%%l2020203%Please come with me.\K,%N001%%l2020203%Ikutlah denganku.\K
-emstr_003:115088,emstr_003,2209,77524568,"%N000%%l2010402%What's wrong, all of a sudden?\K",%N000%%l2010402%Ada apa tiba-tiba?\Kemstr_003:115201,emstr_003,2209,77524681,"I'd kept it hidden until now, but I'm one of those three Heroes.\K","Selama ini kusembunyikan, tetapi aku adalah salah satu dari tiga Pahlawan itu.\K"
+emstr_003:115088,emstr_003,2209,77524568,"%N000%%l2010402%What's wrong, all of a sudden?\K",%N000%%l2010402%Ada apa tiba-tiba?\K
+emstr_003:115201,emstr_003,2209,77524681,"I'd kept it hidden until now, but I'm one of those three Heroes.\K","Selama ini kusembunyikan, tetapi aku adalah salah satu dari tiga Pahlawan itu.\K"
 emstr_003:115268,emstr_003,2209,77524748,%N000%%l2010006%...Yeah. That's what I could see of you.\K,%N000%%l2010006%...Ya. Itulah yang kulihat tentang dirimu.\K
 emstr_003:115327,emstr_003,2209,77524807,%N001%%l2020302%That's what's strange.\K,%N001%%l2020302%Justru itu yang aneh.\K
 emstr_003:115368,emstr_003,2209,77524848,"%N001%%l2020003%To fool the Overlord's Army, the job of a Hero should be unable to be","%N001%%l2020003%Untuk mengelabui Tentara Overlord, pekerjaan seorang Pahlawan seharusnya tidak bisa"
@@ -2995,7 +2997,8 @@ emstr_003:195647,emstr_003,2209,77605127,can be harvested.,bisa dipanen.
 emstr_003:195665,emstr_003,2209,77605145,...What do you think?\K,...Bagaimana menurut kalian?\K
 emstr_003:195689,emstr_003,2209,77605169,"%N001%%l2020005%We'll have all the townspeople, except for the children, create an ","%N001%%l2020005%Kita akan meminta semua warga kota, kecuali anak-anak, membuat "
 emstr_003:195773,emstr_003,2209,77605253,"opening with the No More Passive Rings, and we'll attack the enemy.","celah dengan Cincin Anti-Pasif, lalu menyerang musuh."
-emstr_003:195841,emstr_003,2209,77605321,It's certainly a good idea.\K,emstr_003:195871,emstr_003,2209,77605351,%N001%%l2020001%We don't have much time left.,
+emstr_003:195841,emstr_003,2209,77605321,It's certainly a good idea.\K,
+emstr_003:195871,emstr_003,2209,77605351,%N001%%l2020001%We don't have much time left.,
 emstr_003:195917,emstr_003,2209,77605397,Let's go with these tactics.\K,Kita gunakan taktik ini.\K
 emstr_003:195966,emstr_003,2209,77605446,%N076%%h300%Okay.,%N076%%h300%Baik.
 emstr_003:195984,emstr_003,2209,77605464,"Now, let me tell you some points to note when obtaining Calamari Ore.\K","Sekarang, akan kujelaskan beberapa hal yang perlu diperhatikan saat mendapatkan Bijih Calamari.\K"
@@ -3994,7 +3997,8 @@ emstr_003:262476,emstr_003,2209,77671956,"%N001%%l2020003%Actually, there's some
 emstr_003:262571,emstr_003,2209,77672051,%N003%%l2040404%What is it?\K,
 emstr_003:262601,emstr_003,2209,77672081,"%N001%%l2020000%When you cornered that thief in the Dungeon, you were talking as if",
 emstr_003:262685,emstr_003,2209,77672165,you knew the internal affairs of the Overlord's Army.,
-emstr_003:262742,emstr_003,2209,77672222,%N001%%l2020003%The Overlord's Army is my enemy.,emstr_003:262791,emstr_003,2209,77672271,"If there's anything you know, please tell me.\K",
+emstr_003:262742,emstr_003,2209,77672222,%N001%%l2020003%The Overlord's Army is my enemy.,
+emstr_003:262791,emstr_003,2209,77672271,"If there's anything you know, please tell me.\K",
 emstr_003:262875,emstr_003,2209,77672355,%n3A% isn't part of the Overlord's Army.\K,
 emstr_003:262939,emstr_003,2209,77672419,"%N001%%l2020203%But she's not completely unconnected, is she?\K",
 emstr_003:263153,emstr_003,2209,77672633,%N003%%l2040305%It's okay. I'm gonna tell them.\K,
@@ -4993,7 +4997,8 @@ emstr_003:338253,emstr_003,2209,77747733,"%N118%%h300%Ah, are you the kids who a
 emstr_003:338342,emstr_003,2209,77747822,%N003%%l2040001%That's right!,
 emstr_003:338383,emstr_003,2209,77747863,"This is %n0A%, and this is %n1A%!\K",
 emstr_003:338419,emstr_003,2209,77747899,"%N118%%h300%Ah, nice to meet you.\K",
-emstr_003:338471,emstr_003,2209,77747951,%N000%%l2010100%You too.\K,emstr_003:338531,emstr_003,2209,77748011,%N001%%l2020400%We heard that you're researching a monster.,
+emstr_003:338471,emstr_003,2209,77747951,%N000%%l2010100%You too.\K,
+emstr_003:338531,emstr_003,2209,77748011,%N001%%l2020400%We heard that you're researching a monster.,
 emstr_003:338591,emstr_003,2209,77748071,What sort of monster is it?\K,
 emstr_003:338653,emstr_003,2209,77748133,%N118%%h300%It's a giant red slime called a Scar Gel.,
 emstr_003:338707,emstr_003,2209,77748187,It only appears in Area 2 of Inzad Cliffs at this time.\K,
@@ -5992,7 +5997,8 @@ emstr_004:051818,emstr_004,2285,79417490,"Also, thank you for your hard work.\K"
 emstr_004:051884,emstr_004,2285,79417556,"%j(HDE=5,  5:'00ebd9)%\K",
 emstr_004:051934,emstr_004,2285,79417606,"%j(HDE=4,  5:'00eacf)%\K",
 emstr_004:052034,emstr_004,2285,79417706,"%N057%%h300%Oh, I've not seen your faces before.",
-emstr_004:052083,emstr_004,2285,79417755,Is it your first time here?\E,emstr_004:052124,emstr_004,2285,79417796,%N057%%h300%It seems that a Rank B party caught the culprit from the property,
+emstr_004:052083,emstr_004,2285,79417755,Is it your first time here?\E,
+emstr_004:052124,emstr_004,2285,79417796,%N057%%h300%It seems that a Rank B party caught the culprit from the property,
 emstr_004:052202,emstr_004,2285,79417874,damage incidents.\E,
 emstr_004:052233,emstr_004,2285,79417905,"%N057%%h300%In the attack this time, Aqua Town and Crystal Town suffered damage.",
 emstr_004:052317,emstr_004,2285,79417989,%N057%%h300%It seems that these two towns couldn't be defended because the attack,
@@ -6991,7 +6997,8 @@ emstr_004:128040,emstr_004,2285,79493712,%N000%%l2011104%You're going to Hichiri
 emstr_004:128123,emstr_004,2285,79493795,"It's a level for those with Rank S, you know?\K",
 emstr_004:128185,emstr_004,2285,79493857,%N169%%h300%I know that...\K,
 emstr_004:128251,emstr_004,2285,79493923,%N169%%h300%I belong to the Night Road Poets.,
-emstr_004:128297,emstr_004,2285,79493969,"It's a party of two, me and my older brother, but in fact, my brother's",emstr_004:128369,emstr_004,2285,79494041,strength alone has made him stand out.\K,
+emstr_004:128297,emstr_004,2285,79493969,"It's a party of two, me and my older brother, but in fact, my brother's",
+emstr_004:128369,emstr_004,2285,79494041,strength alone has made him stand out.\K,
 emstr_004:128431,emstr_004,2285,79494103,%N169%%h300%My brother was very strong and always helped me.,
 emstr_004:128492,emstr_004,2285,79494164,"So even though I was weak, I was able to pass the promotion exams",
 emstr_004:128558,emstr_004,2285,79494230,without difficulty.\K,
@@ -7990,7 +7997,8 @@ emstr_006:042489,emstr_006,2268,79119041,They're in Area 1 of the Holy Waters of
 emstr_006:042538,emstr_006,2268,79119090,Please don't let me down...\K,
 emstr_006:042734,emstr_006,2268,79119286,%N000%%l2010101%We defeated two Bubble Wyverns.,
 emstr_006:042782,emstr_006,2268,79119334,Here's the Catalog.\K,
-emstr_006:042964,emstr_006,2268,79119516,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% emstr_006:042991,emstr_006,2268,79119543,%G0%%C7%Monster Catalog handed over!\K,
+emstr_006:042964,emstr_006,2268,79119516,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
+emstr_006:042991,emstr_006,2268,79119543,%G0%%C7%Monster Catalog handed over!\K,
 emstr_006:043082,emstr_006,2268,79119634,"%N140%%h300%They're registered correctly, it seems.",
 emstr_006:043134,emstr_006,2268,79119686,Thanks a lot.\K,
 emstr_006:043164,emstr_006,2268,79119716,"%N140%%h300%Ah, yeah. I wanted to give you this.\K",
@@ -8989,7 +8997,8 @@ emstr_009:005715,emstr_009,2458,83886043,%N033%%h300%Ah... Maybe I'm dead after 
 emstr_009:005781,emstr_009,2458,83886109,%N033%%h300%But where is this place? There's nothing.\K,
 emstr_009:005839,emstr_009,2458,83886167,%M099%%c(MSG_UP=1)%%N999%%h300%%G0%*rustle* *rustle*\K,
 emstr_009:005914,emstr_009,2458,83886242,%N033%%h300%Can I hear something?\K,
-emstr_009:005980,emstr_009,2458,83886308,%N033%%h300%(What is it? It's like the sound from someone's headphones...)\K,emstr_009:006103,emstr_009,2458,83886431,%c(MSG_UP=1)%%N999%%h300%%G0%*rustle* *rustle*\K,
+emstr_009:005980,emstr_009,2458,83886308,%N033%%h300%(What is it? It's like the sound from someone's headphones...)\K,
+emstr_009:006103,emstr_009,2458,83886431,%c(MSG_UP=1)%%N999%%h300%%G0%*rustle* *rustle*\K,
 emstr_009:006166,emstr_009,2458,83886494,%N033%%h300%(It really is the sound from headphones!)\K,
 emstr_009:006222,emstr_009,2458,83886550,%N033%%h300%(Who is this guy?,
 emstr_009:006252,emstr_009,2458,83886580,"His music is really loud, and he's floating...)\K",
@@ -9988,7 +9997,8 @@ emstr_011:011491,emstr_011,2253,78631963,%c(MSG_UP=1)%%N999%%h300%%G0%*stomach r
 emstr_011:011591,emstr_011,2253,78632063,%N001%%l2021212%...How about we look for food together?,
 emstr_011:011647,emstr_011,2253,78632119,We can leave the talking until after that.\K,
 emstr_011:011692,emstr_011,2253,78632164,"%N000%%l2010501%Yeah, let's do that.\K",
-emstr_011:011731,emstr_011,2253,78632203,%c(MSG_UP=1)% ,%c(MSG_UP=1)% emstr_011:011746,emstr_011,2253,78632218,%M202%%N999%%h300%%G0%%n1A% has joined the party!\K,
+emstr_011:011731,emstr_011,2253,78632203,%c(MSG_UP=1)% ,%c(MSG_UP=1)% 
+emstr_011:011746,emstr_011,2253,78632218,%M202%%N999%%h300%%G0%%n1A% has joined the party!\K,
 emstr_011:011943,emstr_011,2253,78632415,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(403,2)%%F(404,1)%\E",
 emstr_011:012155,emstr_011,2253,78632627,%N000%%l2010404%Is that... Is that a turtle?,
 emstr_011:012200,emstr_011,2253,78632672,(What I'd expect from this parallel universe. It's huge.)\K,
@@ -10987,7 +10997,8 @@ emstr_013:018974,emstr_013,2596,87191158,%N086%%h300%But even so...\K,
 emstr_013:019134,emstr_013,2596,87191318,%N084%%h300%Yeah. What a direct gaze.\K,
 emstr_013:019272,emstr_013,2596,87191456,%N085%%h300%Everyone believes that he can do it!\K,
 emstr_013:019421,emstr_013,2596,87191605,%N000%%l2010806%(It doesn't matter if it's clumsy.)\K,
-emstr_013:019573,emstr_013,2596,87191757,"%N000%%l2010606%(That kind of future, that kind of end...)\K",emstr_013:019732,emstr_013,2596,87191916,%N000%%l2010214%I'm gonna... Definitely...!\K,
+emstr_013:019573,emstr_013,2596,87191757,"%N000%%l2010606%(That kind of future, that kind of end...)\K",
+emstr_013:019732,emstr_013,2596,87191916,%N000%%l2010214%I'm gonna... Definitely...!\K,
 emstr_013:020357,emstr_013,2596,87192541,%N084%%h300%The Calamari Ore!\K,
 emstr_013:020403,emstr_013,2596,87192587,%N003%%l2040404%It's increased!\K,
 emstr_013:020437,emstr_013,2596,87192621,%N000%%l2010210%Here goes again! *arrggghhhh*\K,
@@ -11986,7 +11997,8 @@ emstr_016:031096,emstr_016,2629,88149792,%N003%%l2040001%No problem!\K,
 emstr_016:031274,emstr_016,2629,88149970,%N000%%l2010000%I'm gonna use 'Do-It-Yourselfer'...\K,
 emstr_016:031477,emstr_016,2629,88150173,"%N000%%l2010001%Okay, finished!\K",
 emstr_016:031525,emstr_016,2629,88150221,%N001%%l2020403%What did you do?\K,
-emstr_016:031596,emstr_016,2629,88150292,%N000%%l2010001%By mixing the air sucked in from the other side and the energy of,emstr_016:031678,emstr_016,2629,88150374,"the beam, I remodeled it to generate thrust.",
+emstr_016:031596,emstr_016,2629,88150292,%N000%%l2010001%By mixing the air sucked in from the other side and the energy of,
+emstr_016:031678,emstr_016,2629,88150374,"the beam, I remodeled it to generate thrust.",
 emstr_016:031723,emstr_016,2629,88150419,"In other words, it's a jet engine.\K",
 emstr_016:031834,emstr_016,2629,88150530,"%N000%%l2010301%...Actually, I don't know myself how I made it.",
 emstr_016:031898,emstr_016,2629,88150594,Passives are amazing.\K,
@@ -12985,7 +12997,8 @@ emstr_022:015767,emstr_022,2545,85994511,%N999%%l2010206%%G0%\P Go On \P,%N999%%
 emstr_022:015799,emstr_022,2545,85994543,%G0%\P Don't Go On \P\S1\M1\U,%G0%\P Jangan Lanjutkan \P\S1\M1\U
 emstr_022:016111,emstr_022,2545,85994855,"%M095%%N000%%l2010001%Okay, we defeated it.\K",
 emstr_022:018282,emstr_022,2545,85997026,%N045%%h300%Good work suppressing the level boss.\K,
-emstr_022:018334,emstr_022,2545,85997078,"You need at least Rank A to enter the levels on from here,",emstr_022:018393,emstr_022,2545,85997137,so please come back after you've reached that level.\E,
+emstr_022:018334,emstr_022,2545,85997078,"You need at least Rank A to enter the levels on from here,",
+emstr_022:018393,emstr_022,2545,85997137,so please come back after you've reached that level.\E,
 emstr_022:018458,emstr_022,2545,85997202,"%N045%%h300%Please, pass.\E",
 emstr_022:018550,emstr_022,2545,85997294,"%N045%%h300%You need at least Rank A to enter the levels on from here,",
 emstr_022:018621,emstr_022,2545,85997365,so please come back after you've reached that level.\K,
@@ -13984,7 +13997,8 @@ emstr_029:001722,emstr_029,2443,83422306,%N999%%l2010206%%G0%\P Go On \P,%N999%%
 emstr_029:001754,emstr_029,2443,83422338,%G0%\P Don't Go On \P\S1\M1\U1,
 emstr_029:002040,emstr_029,2443,83422624,"%N010%%h300%Oh, you guys came too, did you.\K",
 emstr_029:002086,emstr_029,2443,83422670,"%N001%%l2020005%You're here too, are you, Kairen.\K",
-emstr_029:002138,emstr_029,2443,83422722,%N010%%h300%Yeah.,emstr_029:002156,emstr_029,2443,83422740,"While exercising, I repeatedly hunted monsters in the depths, ",
+emstr_029:002138,emstr_029,2443,83422722,%N010%%h300%Yeah.,
+emstr_029:002156,emstr_029,2443,83422740,"While exercising, I repeatedly hunted monsters in the depths, ",
 emstr_029:002219,emstr_029,2443,83422803,"and before I knew it, I'd reached the lowest level.\K",
 emstr_029:002289,emstr_029,2443,83422873,%N010%%h300%But it's a bit unsatisfying for me.\K,
 emstr_029:002365,emstr_029,2443,83422949,"%N010%%h300%Ah yeah, won't you guys train with me for a while?\K",
