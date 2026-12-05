@@ -4088,68 +4088,68 @@ emstr_003:268632,emstr_003,2209,77678112,%N000%%l2010803%Choices I won't regret.
 emstr_003:269152,emstr_003,2209,77678632,"%M000%%N000%%l2010803%%n1A%, you told me that I should enjoy my happiness in a place","%M000%%N000%%l2010803%%n1A%, kamu bilang aku harus menikmati kebahagiaanku di tempat"
 emstr_003:269237,emstr_003,2209,77678717,free from conflict.,yang jauh dari konflik.
 emstr_003:269272,emstr_003,2209,77678752,%N000%%l2010202%But I can't live in peace knowing my friends are fighting so close by.,"%N000%%l2010202%Namun, aku tidak bisa hidup tenang saat teman-temanku bertarung begitu dekat."
-emstr_003:269362,emstr_003,2209,77678842,"%N000%%l2010806%I'll end up living with regrets for a long time, wondering why I",
-emstr_003:269443,emstr_003,2209,77678923,couldn't take the first step back then.,
-emstr_003:269483,emstr_003,2209,77678963,That's what I realized.\K,
-emstr_003:269509,emstr_003,2209,77678989,"%N000%%l2010206%In that case, I wanna do what I want to do, so I have no regrets,",
-emstr_003:269591,emstr_003,2209,77679071,and on top of that lead my mellow life.\K,
-emstr_003:269671,emstr_003,2209,77679151,Let me join your Hero party!\K,
-emstr_003:269702,emstr_003,2209,77679182,%N001%%l2020003%Is that really okay?\K,
-emstr_003:269777,emstr_003,2209,77679257,%N001%%l2020105%Thank you.\K,
-emstr_003:269806,emstr_003,2209,77679286,"%N000%%l2010501%It's good to be working with you, %n1A%!\K",
-emstr_003:270057,emstr_003,2209,77679537,"%N049%%h300%Ah, just a minute.\K",
-emstr_003:270090,emstr_003,2209,77679570,"%N049%%h300%Are you heading out, maybe?",
-emstr_003:270130,emstr_003,2209,77679610,"The next town isn't close enough to walk to, and there are many",
-emstr_003:270194,emstr_003,2209,77679674,wild animals around here. It's dangerous.\K,
-emstr_003:270238,emstr_003,2209,77679718,"%N049%%h300%If you let me rest the horse a little more, I can take you by carriage.",
-emstr_003:270322,emstr_003,2209,77679802,Please wait until then.\K,
-emstr_003:270614,emstr_003,2209,77680094,%N049%%h300%Are you heading out somewhere?,
-emstr_003:270657,emstr_003,2209,77680137,"Sorry, but I'm giving my horse a rest right now.",
-emstr_003:270706,emstr_003,2209,77680186,Please wait a bit longer.\E,
-emstr_003:270957,emstr_003,2209,77680437,%N049%%h300%What do you wanna do this time?\K,
+emstr_003:269362,emstr_003,2209,77678842,"%N000%%l2010806%I'll end up living with regrets for a long time, wondering why I","%N000%%l2010806%Aku akan terus hidup dengan penyesalan, bertanya-tanya kenapa dulu aku"
+emstr_003:269443,emstr_003,2209,77678923,couldn't take the first step back then.,tidak berani mengambil langkah pertama.
+emstr_003:269483,emstr_003,2209,77678963,That's what I realized.\K,Itulah yang kusadari.\K
+emstr_003:269509,emstr_003,2209,77678989,"%N000%%l2010206%In that case, I wanna do what I want to do, so I have no regrets,","%N000%%l2010206%Kalau begitu, aku ingin melakukan apa yang kuinginkan tanpa penyesalan,"
+emstr_003:269591,emstr_003,2209,77679071,and on top of that lead my mellow life.\K,sekaligus menjalani kehidupan santai yang kuimpikan.\K
+emstr_003:269671,emstr_003,2209,77679151,Let me join your Hero party!\K,Izinkan aku bergabung dengan kelompok Pahlawan kalian!\K
+emstr_003:269702,emstr_003,2209,77679182,%N001%%l2020003%Is that really okay?\K,%N001%%l2020003%Apa kamu benar-benar yakin?\K
+emstr_003:269777,emstr_003,2209,77679257,%N001%%l2020105%Thank you.\K,%N001%%l2020105%Terima kasih.\K
+emstr_003:269806,emstr_003,2209,77679286,"%N000%%l2010501%It's good to be working with you, %n1A%!\K","%N000%%l2010501%Senang bisa bekerja sama denganmu, %n1A%!\K"
+emstr_003:270057,emstr_003,2209,77679537,"%N049%%h300%Ah, just a minute.\K","%N049%%h300%Ah, tunggu sebentar.\K"
+emstr_003:270090,emstr_003,2209,77679570,"%N049%%h300%Are you heading out, maybe?",%N049%%h300%Apa kalian hendak pergi?
+emstr_003:270130,emstr_003,2209,77679610,"The next town isn't close enough to walk to, and there are many","Kota berikutnya terlalu jauh untuk ditempuh dengan berjalan kaki, dan banyak"
+emstr_003:270194,emstr_003,2209,77679674,wild animals around here. It's dangerous.\K,binatang liar berkeliaran di sekitar sini. Berbahaya.\K
+emstr_003:270238,emstr_003,2209,77679718,"%N049%%h300%If you let me rest the horse a little more, I can take you by carriage.","%N049%%h300%Kalau kalian memberiku sedikit waktu lagi untuk mengistirahatkan kuda, aku bisa mengantar kalian dengan kereta."
+emstr_003:270322,emstr_003,2209,77679802,Please wait until then.\K,Tolong tunggu sampai saat itu.\K
+emstr_003:270614,emstr_003,2209,77680094,%N049%%h300%Are you heading out somewhere?,%N049%%h300%Apa kalian hendak pergi ke suatu tempat?
+emstr_003:270657,emstr_003,2209,77680137,"Sorry, but I'm giving my horse a rest right now.","Maaf, tetapi kudaku sedang beristirahat."
+emstr_003:270706,emstr_003,2209,77680186,Please wait a bit longer.\E,Tolong tunggu sebentar lagi.\E
+emstr_003:270957,emstr_003,2209,77680437,%N049%%h300%What do you wanna do this time?\K,%N049%%h300%Apa yang ingin kalian lakukan kali ini?\K
 emstr_003:271003,emstr_003,2209,77680483,%N999%%h300%%G0%\P Get On the Carriage \P,%N999%%h300%%G0%\P Naik Kereta \P
 emstr_003:271045,emstr_003,2209,77680525,%G0%\P I Wanna Talk \P\S1\M1\U,%G0%\P Aku Mau Bicara \P\S1\M1\U
-emstr_003:271083,emstr_003,2209,77680563,%N049%%h300%Understood!,
-emstr_003:271107,emstr_003,2209,77680587,So please get on the carriage and wait.\K,
-emstr_003:271650,emstr_003,2209,77681130,%N049%%h300%Are you heading out?,
-emstr_003:271683,emstr_003,2209,77681163,"Right now, the horse is full of energy.",
-emstr_003:271723,emstr_003,2209,77681203,He can go as far as you want him to.%J('044c07)%\K,
-emstr_003:271785,emstr_003,2209,77681265,%N049%%h300%Are you heading out?,
-emstr_003:271818,emstr_003,2209,77681298,"If you wanna get to your destination quickly, I recommend using",
-emstr_003:271882,emstr_003,2209,77681362,the carriage.%J('044c07)%\K,
-emstr_003:271921,emstr_003,2209,77681401,%N049%%h300%Even the horse is motivated.,
-emstr_003:271962,emstr_003,2209,77681442,"If anything happens, leave it to me.%J('044c07)%\K",
-emstr_003:272024,emstr_003,2209,77681504,%N049%%h300%Are you heading out?,
-emstr_003:272057,emstr_003,2209,77681537,It seems that the road has been damaged.,
-emstr_003:272098,emstr_003,2209,77681578,There are only limited places you can go to.%J('044c07)%\K,
-emstr_003:272168,emstr_003,2209,77681648,%N049%%h300%The axle broke.,
-emstr_003:272196,emstr_003,2209,77681676,"I'll fix it right away, so just wait for a while.%J('044c07)%\K",
-emstr_003:272271,emstr_003,2209,77681751,%N049%%h300%I just repaired the axle.,
-emstr_003:272309,emstr_003,2209,77681789,We can go as far as you want now.%J('044c07)%\K,
-emstr_003:272368,emstr_003,2209,77681848,%N049%%h300%Are you heading out?,
-emstr_003:272401,emstr_003,2209,77681881,The number of users seems to be increasing recently.,
-emstr_003:272454,emstr_003,2209,77681934,"If you want to use the carriage, now is the time.%J('044c07)%\K",
-emstr_003:272529,emstr_003,2209,77682009,%N049%%h300%Giocosos are sheep-type special monsters.,
-emstr_003:272583,emstr_003,2209,77682063,They appear in Area 3 of Inzad Cliffs.,
-emstr_003:272622,emstr_003,2209,77682102,Please get four of their furs.%J('044c07)%\K,
-emstr_003:272678,emstr_003,2209,77682158,"%N049%%h300%Come on, get on Kraft the Flying Horse.",
-emstr_003:272730,emstr_003,2209,77682210,You can go all the way to Ulette in no time at all.%J('044c07)%\K,
-emstr_003:272807,emstr_003,2209,77682287,%N049%%h300%It may take a while to confirm the route.,
-emstr_003:272861,emstr_003,2209,77682341,Just give me a bit of time.%J('044c07)%\K,
-emstr_003:272914,emstr_003,2209,77682394,%N049%%h300%I'm sorry to disappoint you.%J('044c07)%\K,
-emstr_003:272980,emstr_003,2209,77682460,%N049%%h300%It's crazy to approach that thing.,
-emstr_003:273027,emstr_003,2209,77682507,I can't take responsibility for the lives of you guys.,
-emstr_003:273108,emstr_003,2209,77682588,"%N049%%h300%You gave evacuation guidance to the villagers, but they went",
-emstr_003:273181,emstr_003,2209,77682661,"straight to the Dungeon, did they.",
-emstr_003:273216,emstr_003,2209,77682696,"It's a tough job, but please do your best.%J('044c07)%\K",
-emstr_003:273284,emstr_003,2209,77682764,%N049%%h300%The road to Aria Town and Toccata Village is in a terrible state.,
-emstr_003:273362,emstr_003,2209,77682842,It's unlikely that the carriage will be able to go there for a while.,
-emstr_003:273458,emstr_003,2209,77682938,%N049%%h300%I heard about the situation.,
-emstr_003:273499,emstr_003,2209,77682979,"Come on, get on.%J('044c07)%\K",
-emstr_003:273541,emstr_003,2209,77683021,%N049%%h300%Kraft the Flying Horse is also happy that Froot came back safely.,
-emstr_003:273645,emstr_003,2209,77683125,"%N049%%h300%Kraft the Flying Horse likes Regrette too, so I decided to leave the",
-emstr_003:273726,emstr_003,2209,77683206,carriage to her for a while.,
-emstr_003:273755,emstr_003,2209,77683235,I'm gonna concentrate on appraisals at the entrance.\E,
+emstr_003:271083,emstr_003,2209,77680563,%N049%%h300%Understood!,%N049%%h300%Dimengerti!
+emstr_003:271107,emstr_003,2209,77680587,So please get on the carriage and wait.\K,Silakan naik kereta dan tunggu di sana.\K
+emstr_003:271650,emstr_003,2209,77681130,%N049%%h300%Are you heading out?,%N049%%h300%Kalian hendak pergi?
+emstr_003:271683,emstr_003,2209,77681163,"Right now, the horse is full of energy.",Kudaku sedang bersemangat sekarang.
+emstr_003:271723,emstr_003,2209,77681203,He can go as far as you want him to.%J('044c07)%\K,Dia bisa mengantar kalian sejauh yang diinginkan.%J('044c07)%\K
+emstr_003:271785,emstr_003,2209,77681265,%N049%%h300%Are you heading out?,%N049%%h300%Kalian hendak pergi?
+emstr_003:271818,emstr_003,2209,77681298,"If you wanna get to your destination quickly, I recommend using","Kalau ingin cepat sampai tujuan, aku sarankan menggunakan"
+emstr_003:271882,emstr_003,2209,77681362,the carriage.%J('044c07)%\K,kereta.%J('044c07)%\K
+emstr_003:271921,emstr_003,2209,77681401,%N049%%h300%Even the horse is motivated.,%N049%%h300%Bahkan kudanya pun sedang bersemangat.
+emstr_003:271962,emstr_003,2209,77681442,"If anything happens, leave it to me.%J('044c07)%\K","Kalau terjadi sesuatu, serahkan saja kepadaku.%J('044c07)%\K"
+emstr_003:272024,emstr_003,2209,77681504,%N049%%h300%Are you heading out?,%N049%%h300%Kalian hendak pergi?
+emstr_003:272057,emstr_003,2209,77681537,It seems that the road has been damaged.,Sepertinya jalanan mengalami kerusakan.
+emstr_003:272098,emstr_003,2209,77681578,There are only limited places you can go to.%J('044c07)%\K,Tempat yang bisa kalian tuju jadi terbatas.%J('044c07)%\K
+emstr_003:272168,emstr_003,2209,77681648,%N049%%h300%The axle broke.,%N049%%h300%Poros rodanya patah.
+emstr_003:272196,emstr_003,2209,77681676,"I'll fix it right away, so just wait for a while.%J('044c07)%\K","Aku akan segera memperbaikinya, jadi tunggu sebentar.%J('044c07)%\K"
+emstr_003:272271,emstr_003,2209,77681751,%N049%%h300%I just repaired the axle.,%N049%%h300%Aku baru saja memperbaiki poros rodanya.
+emstr_003:272309,emstr_003,2209,77681789,We can go as far as you want now.%J('044c07)%\K,Sekarang kita bisa pergi sejauh yang kalian inginkan.%J('044c07)%\K
+emstr_003:272368,emstr_003,2209,77681848,%N049%%h300%Are you heading out?,%N049%%h300%Kalian hendak pergi?
+emstr_003:272401,emstr_003,2209,77681881,The number of users seems to be increasing recently.,Sepertinya jumlah pengguna kereta meningkat belakangan ini.
+emstr_003:272454,emstr_003,2209,77681934,"If you want to use the carriage, now is the time.%J('044c07)%\K","Kalau ingin menggunakan kereta, sekaranglah waktunya.%J('044c07)%\K"
+emstr_003:272529,emstr_003,2209,77682009,%N049%%h300%Giocosos are sheep-type special monsters.,%N049%%h300%Giocosos adalah monster khusus berjenis domba.
+emstr_003:272583,emstr_003,2209,77682063,They appear in Area 3 of Inzad Cliffs.,Mereka muncul di Area 3 Tebing Inzad.
+emstr_003:272622,emstr_003,2209,77682102,Please get four of their furs.%J('044c07)%\K,Tolong dapatkan empat lembar kulit mereka.%J('044c07)%\K
+emstr_003:272678,emstr_003,2209,77682158,"%N049%%h300%Come on, get on Kraft the Flying Horse.",%N049%%h300%Ayo naik Kraft si Kuda Terbang.
+emstr_003:272730,emstr_003,2209,77682210,You can go all the way to Ulette in no time at all.%J('044c07)%\K,Kalian bisa sampai ke Ulette dalam waktu singkat.%J('044c07)%\K
+emstr_003:272807,emstr_003,2209,77682287,%N049%%h300%It may take a while to confirm the route.,%N049%%h300%Rute perjalanan membutuhkan waktu untuk dipastikan.
+emstr_003:272861,emstr_003,2209,77682341,Just give me a bit of time.%J('044c07)%\K,Beri aku sedikit waktu.%J('044c07)%\K
+emstr_003:272914,emstr_003,2209,77682394,%N049%%h300%I'm sorry to disappoint you.%J('044c07)%\K,"%N049%%h300%Maaf, aku mengecewakan kalian.%J('044c07)%\K"
+emstr_003:272980,emstr_003,2209,77682460,%N049%%h300%It's crazy to approach that thing.,%N049%%h300%Berbahaya sekali mendekati benda itu.
+emstr_003:273027,emstr_003,2209,77682507,I can't take responsibility for the lives of you guys.,Aku tidak bisa bertanggung jawab atas keselamatan kalian.
+emstr_003:273108,emstr_003,2209,77682588,"%N049%%h300%You gave evacuation guidance to the villagers, but they went","%N049%%h300%Kalian sudah memberi petunjuk evakuasi kepada penduduk desa, tetapi mereka malah pergi"
+emstr_003:273181,emstr_003,2209,77682661,"straight to the Dungeon, did they.",langsung ke Dungeon.
+emstr_003:273216,emstr_003,2209,77682696,"It's a tough job, but please do your best.%J('044c07)%\K","Ini tugas yang berat, tetapi tolong lakukan yang terbaik.%J('044c07)%\K"
+emstr_003:273284,emstr_003,2209,77682764,%N049%%h300%The road to Aria Town and Toccata Village is in a terrible state.,%N049%%h300%Jalan menuju Kota Aria dan Desa Toccata berada dalam kondisi sangat buruk.
+emstr_003:273362,emstr_003,2209,77682842,It's unlikely that the carriage will be able to go there for a while.,Sepertinya kereta tidak akan bisa melewati sana untuk sementara waktu.
+emstr_003:273458,emstr_003,2209,77682938,%N049%%h300%I heard about the situation.,%N049%%h300%Aku sudah mendengar kabarnya.
+emstr_003:273499,emstr_003,2209,77682979,"Come on, get on.%J('044c07)%\K","Ayo, silakan naik.%J('044c07)%\K"
+emstr_003:273541,emstr_003,2209,77683021,%N049%%h300%Kraft the Flying Horse is also happy that Froot came back safely.,%N049%%h300%Kraft si Kuda Terbang juga senang Froot kembali dengan selamat.
+emstr_003:273645,emstr_003,2209,77683125,"%N049%%h300%Kraft the Flying Horse likes Regrette too, so I decided to leave the","%N049%%h300%Kraft si Kuda Terbang juga menyukai Regrette, jadi kuputuskan untuk menyerahkan"
+emstr_003:273726,emstr_003,2209,77683206,carriage to her for a while.,kereta kepadanya untuk sementara.
+emstr_003:273755,emstr_003,2209,77683235,I'm gonna concentrate on appraisals at the entrance.\E,Aku akan berkonsentrasi pada penilaian di pintu masuk.\E
 emstr_003:273821,emstr_003,2209,77683301,%N049%%h300%Even Kraft the Flying Horse can't fly freely through the sky.,
 emstr_003:273909,emstr_003,2209,77683389,%N049%%h300%We hear the names of you guys in Facultas all the time.,
 emstr_003:273977,emstr_003,2209,77683457,You've become even more popular!\E,
