@@ -17,9 +17,9 @@ Updated: 2026-12-05
 - Translation-bank records: 14,939
 - TextAsset groups: 53 (per project extraction notes)
 - Source/translation IDs: exact match; no missing or extra IDs.
-- Current translation rows: 4,863
-- Untranslated rows: 10,076
-- Coverage: 32.55%
+- Current translation rows: 4,923
+- Untranslated rows: 10,016
+- Coverage: 32.95%
 - Malformed CSV rows: 0 after restoring 14 missing record separators at retrieval chunk boundaries.
 - Control-token mismatches: 0 in the current bank.
 - Editable column: `translation` only. Preserve `id`, `asset`, `path_id`, `resource_global_offset`, `original`, and every game control token.
@@ -42,6 +42,7 @@ Updated: 2026-12-05
 - `588b2abe34ca4045344b0cbdd030c8b622729a03` — 60 Ulette/quest dialogues.
 - `c8e7771341038e06bde74636d7ca86eaf484e29e` — 60 Ulette/story entries.
 - `1f9562be59f5fa006424bee53a2cca30aeec35ee` — 60 Ulette/route/story entries.
+- `f85a9f2e20a7655f57f3d8ef37a50f0a549d7e6a` — 60 carriage/territory dialogue entries.
 - `dab9e29957f459d55a310171e399a1552a5c1502` — added full-bank audit to CI.
 - `35c98e4a99109d52fe3bf066b7bc5a2a1e8b162b` — corrected CI shell invocation.
 
@@ -56,7 +57,7 @@ Updated: 2026-12-05
 
 ## Next work
 
-1. Resume from the first blank row after `emstr_003:288743`; continue translating remaining rows in context-aware batches and preserve every control token and placeholder.
+1. Resume from the first blank row after `emstr_003:294620`; continue translating remaining rows in context-aware batches and preserve every control token and placeholder.
 2. Rerun the full-bank audit after each translation batch.
 3. Obtain the APK in a way accessible to GitHub Actions or the local build environment.
 4. Run APK inspection, complete translation build, alignment/signature verification, then test startup, dialogue, choices, quests, scene changes, and save/load.
