@@ -4769,57 +4769,57 @@ emstr_003:318506,emstr_003,2209,77727986,%N005%%l2050909%You achieved the condit
 emstr_003:318583,emstr_003,2209,77728063,"No, faster than expected.\K","Tidak, bahkan lebih cepat dari perkiraanku.\K"
 emstr_003:318611,emstr_003,2209,77728091,%N005%%l2050105%I'll apply for the promotion exam right away.\K,%N005%%l2050105%Aku akan langsung mengajukan permohonan ujian kenaikan peringkat.\K
 emstr_003:318966,emstr_003,2209,77728446,"%N070%%h300%Ah, you're %n0A%, 'White Sage'!","%N070%%h300%Ah, kamu %n0A%, si 'Sage Putih'!"
-emstr_003:319010,emstr_003,2209,77728490,It's an honor to meet you!\K,
-emstr_003:319053,emstr_003,2209,77728533,%N070%%h300%I'll be in charge of your exam!,
-emstr_003:319097,emstr_003,2209,77728577,Please look favorably on me!\K,
-emstr_003:319140,emstr_003,2209,77728620,"%N000%%l2010301%Ah, yeah. It's nice to meet you...\K",
-emstr_003:319213,emstr_003,2209,77728693,"%N070%%h300%...Ah, sorry.",
-emstr_003:319239,emstr_003,2209,77728719,I got carried away a bit there...\K,
-emstr_003:319275,emstr_003,2209,77728755,"%N070%%h300%Actually, I have a connection to Japan myself.",
-emstr_003:319334,emstr_003,2209,77728814,"When I heard that you were Japanese in your previous life, %n0A%,",
-emstr_003:319400,emstr_003,2209,77728880,I volunteered to conduct this exam because I wanted to meet you.\K,
-emstr_003:319481,emstr_003,2209,77728961,%N003%%l2040401%Do you like Japan?,
-emstr_003:319516,emstr_003,2209,77728996,My brother was also born in Japan in his previous life!\K,
-emstr_003:319600,emstr_003,2209,77729080,%N070%%h300%Is that so?\K,
-emstr_003:319639,emstr_003,2209,77729119,%N002%%l2030501%Yes. I was born and brought up there.\K,
-emstr_003:319709,emstr_003,2209,77729189,%N070%%h300%To be able to meet two Japanese people...,
-emstr_003:319763,emstr_003,2209,77729243,I'm so glad I volunteered!\K,
-emstr_003:319824,emstr_003,2209,77729304,%N070%%h300%...Ah.,
-emstr_003:319843,emstr_003,2209,77729323,Sorry. Let's get back to discussing the exam.\K,
-emstr_003:319891,emstr_003,2209,77729371,%N070%%h300%The content of the exam this time is 'to complete the Arena'.\K,
-emstr_003:319967,emstr_003,2209,77729447,"%N070%%h300%Challenge yourselves at the Arena in the Guild here, and complete",
-emstr_003:320045,emstr_003,2209,77729525,the Easy course of the King Cup.\K,
-emstr_003:320080,emstr_003,2209,77729560,"%N070%%h300%Anyway, let's begin the exam.",
-emstr_003:320122,emstr_003,2209,77729602,"Good luck, all of you!\K",
-emstr_003:320272,emstr_003,2209,77729752,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(475,2)%%F(476,1)%\E",
+emstr_003:319010,emstr_003,2209,77728490,It's an honor to meet you!\K,Suatu kehormatan bisa bertemu denganmu!\K
+emstr_003:319053,emstr_003,2209,77728533,%N070%%h300%I'll be in charge of your exam!,%N070%%h300%Aku akan menjadi penguji ujian kalian!
+emstr_003:319097,emstr_003,2209,77728577,Please look favorably on me!\K,Mohon kerja samanya!\K
+emstr_003:319140,emstr_003,2209,77728620,"%N000%%l2010301%Ah, yeah. It's nice to meet you...\K","%N000%%l2010301%Ah, ya. Senang bertemu denganmu...\K"
+emstr_003:319213,emstr_003,2209,77728693,"%N070%%h300%...Ah, sorry.","%N070%%h300%...Ah, maaf."
+emstr_003:319239,emstr_003,2209,77728719,I got carried away a bit there...\K,Aku sedikit terlalu bersemangat...\K
+emstr_003:319275,emstr_003,2209,77728755,"%N070%%h300%Actually, I have a connection to Japan myself.","%N070%%h300%Sebenarnya, aku juga punya hubungan dengan Jepang."
+emstr_003:319334,emstr_003,2209,77728814,"When I heard that you were Japanese in your previous life, %n0A%,","Saat mendengar bahwa di kehidupan sebelumnya kamu berasal dari Jepang, %n0A%,"
+emstr_003:319400,emstr_003,2209,77728880,I volunteered to conduct this exam because I wanted to meet you.\K,aku mengajukan diri menjadi pengujimu karena ingin bertemu denganmu.\K
+emstr_003:319481,emstr_003,2209,77728961,%N003%%l2040401%Do you like Japan?,%N003%%l2040401%Kamu suka Jepang?
+emstr_003:319516,emstr_003,2209,77728996,My brother was also born in Japan in his previous life!\K,Kakakku juga lahir di Jepang pada kehidupan sebelumnya!\K
+emstr_003:319600,emstr_003,2209,77729080,%N070%%h300%Is that so?\K,%N070%%h300%Benarkah?\K
+emstr_003:319639,emstr_003,2209,77729119,%N002%%l2030501%Yes. I was born and brought up there.\K,%N002%%l2030501%Ya. Aku lahir dan dibesarkan di sana.\K
+emstr_003:319709,emstr_003,2209,77729189,%N070%%h300%To be able to meet two Japanese people...,%N070%%h300%Bisa bertemu dengan dua orang Jepang...
+emstr_003:319763,emstr_003,2209,77729243,I'm so glad I volunteered!\K,Aku senang sekali sudah mengajukan diri!\K
+emstr_003:319824,emstr_003,2209,77729304,%N070%%h300%...Ah.,%N070%%h300%...Ah.
+emstr_003:319843,emstr_003,2209,77729323,Sorry. Let's get back to discussing the exam.\K,Maaf. Mari kita kembali membahas ujian.\K
+emstr_003:319891,emstr_003,2209,77729371,%N070%%h300%The content of the exam this time is 'to complete the Arena'.\K,%N070%%h300%Materi ujian kali ini adalah 'menyelesaikan Arena'.\K
+emstr_003:319967,emstr_003,2209,77729447,"%N070%%h300%Challenge yourselves at the Arena in the Guild here, and complete",%N070%%h300%Ikuti tantangan di Arena Guild ini dan selesaikan
+emstr_003:320045,emstr_003,2209,77729525,the Easy course of the King Cup.\K,rute Mudah dari Piala Raja.\K
+emstr_003:320080,emstr_003,2209,77729560,"%N070%%h300%Anyway, let's begin the exam.","%N070%%h300%Baiklah, mari kita mulai ujian."
+emstr_003:320122,emstr_003,2209,77729602,"Good luck, all of you!\K",Semoga kalian berhasil!\K
+emstr_003:320272,emstr_003,2209,77729752,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(475,2)%%F(476,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(475,2)%%F(476,1)%\E"
 emstr_003:320367,emstr_003,2209,77729847,%N005%%l2050404%Eh? Now?,%N005%%l2050404%Eh? Sekarang?
-emstr_003:320392,emstr_003,2209,77729872,You're gonna take the exam now?\K,
+emstr_003:320392,emstr_003,2209,77729872,You're gonna take the exam now?\K,Kalian akan mengikuti ujian sekarang?\K
 emstr_003:320426,emstr_003,2209,77729906,"%N005%%l2050301%Well, it's the rule, so I'll deal with it...","%N005%%l2050301%Yah, itu memang aturannya, jadi akan kuurus..."
 emstr_003:320487,emstr_003,2209,77729967,"Okay, I applied.\K","Baiklah, permohonannya sudah kuajukan.\K"
-emstr_003:320802,emstr_003,2209,77730282,%N005%%l2050803%...So that's what happened.\K,
-emstr_003:320848,emstr_003,2209,77730328,%N005%%l2050901%I was wondering why you wanted to take the exam at a time like,
-emstr_003:320927,emstr_003,2209,77730407,"this, but I understand now.\K",
-emstr_003:320957,emstr_003,2209,77730437,"%N005%%l2050804%But in that case, this exam...\K",
-emstr_003:321038,emstr_003,2209,77730518,"%N005%%l2050401%Ah, here he is.\K",
-emstr_003:321288,emstr_003,2209,77730768,%N002%%l2030402%Surely the examiner for this exam isn't...\K,
-emstr_003:321349,emstr_003,2209,77730829,%N010%%h300%It's me.\K,
-emstr_003:321372,emstr_003,2209,77730852,%N010%%h300%You must have a pretty good reason to want to attempt the exam,
-emstr_003:321447,emstr_003,2209,77730927,for Rank S now.\K,
-emstr_003:321465,emstr_003,2209,77730945,%N001%%l2020204%Yes.,
-emstr_003:321486,emstr_003,2209,77730966,We need it to go to the Overlord's stronghold.\K,
-emstr_003:321535,emstr_003,2209,77731015,%N010%%h300%I understand.,
-emstr_003:321561,emstr_003,2209,77731041,"So then, this exam is a fight with me.\K",
-emstr_003:321614,emstr_003,2209,77731094,"%N000%%l2010404%With you, Kairen?\K",
-emstr_003:321650,emstr_003,2209,77731130,%N010%%h300%*hohoho* Don't worry.,
-emstr_003:321684,emstr_003,2209,77731164,This is an exam. I'll hold back accordingly.\K,
-emstr_003:321731,emstr_003,2209,77731211,"%N010%%h300%However, there'll be no special treatment for you.",
-emstr_003:321794,emstr_003,2209,77731274,Fight seriously.\K,
-emstr_003:321813,emstr_003,2209,77731293,%N010%%h300%Call me as soon as you're prepared.,
-emstr_003:321861,emstr_003,2209,77731341,I'll be waiting for you.\K,
-emstr_003:322084,emstr_003,2209,77731564,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(492,2)%%F(493,1)%\E",
-emstr_003:323046,emstr_003,2209,77732526,%N049%%h300%Didn't %n2A% tell you?,
-emstr_003:323081,emstr_003,2209,77732561,I can't take you anywhere on the carriage because the axle is broken.\K,
-emstr_003:323178,emstr_003,2209,77732658,"%N049%%h300%I'll fix it soon, so please just wait for a while.\K",
+emstr_003:320802,emstr_003,2209,77730282,%N005%%l2050803%...So that's what happened.\K,%N005%%l2050803%...Jadi begitu kejadiannya.\K
+emstr_003:320848,emstr_003,2209,77730328,%N005%%l2050901%I was wondering why you wanted to take the exam at a time like,%N005%%l2050901%Aku sempat bertanya-tanya kenapa kalian ingin mengikuti ujian pada saat seperti
+emstr_003:320927,emstr_003,2209,77730407,"this, but I understand now.\K","ini, tetapi sekarang aku mengerti.\K"
+emstr_003:320957,emstr_003,2209,77730437,"%N005%%l2050804%But in that case, this exam...\K","%N005%%l2050804%Kalau begitu, ujian ini...\K"
+emstr_003:321038,emstr_003,2209,77730518,"%N005%%l2050401%Ah, here he is.\K","%N005%%l2050401%Ah, dia sudah datang.\K"
+emstr_003:321288,emstr_003,2209,77730768,%N002%%l2030402%Surely the examiner for this exam isn't...\K,%N002%%l2030402%Jangan-jangan penguji ujian ini adalah...\K
+emstr_003:321349,emstr_003,2209,77730829,%N010%%h300%It's me.\K,%N010%%h300%Aku orangnya.\K
+emstr_003:321372,emstr_003,2209,77730852,%N010%%h300%You must have a pretty good reason to want to attempt the exam,%N010%%h300%Pasti ada alasan kuat mengapa kalian ingin mencoba ujian
+emstr_003:321447,emstr_003,2209,77730927,for Rank S now.\K,Peringkat S sekarang.\K
+emstr_003:321465,emstr_003,2209,77730945,%N001%%l2020204%Yes.,%N001%%l2020204%Benar.
+emstr_003:321486,emstr_003,2209,77730966,We need it to go to the Overlord's stronghold.\K,Kami membutuhkan peringkat itu untuk pergi ke benteng Overlord.\K
+emstr_003:321535,emstr_003,2209,77731015,%N010%%h300%I understand.,%N010%%h300%Aku mengerti.
+emstr_003:321561,emstr_003,2209,77731041,"So then, this exam is a fight with me.\K","Kalau begitu, ujian ini adalah pertarungan melawanku.\K"
+emstr_003:321614,emstr_003,2209,77731094,"%N000%%l2010404%With you, Kairen?\K","%N000%%l2010404%Melawanmu, Kairen?\K"
+emstr_003:321650,emstr_003,2209,77731130,%N010%%h300%*hohoho* Don't worry.,%N010%%h300%*hohoho* Jangan khawatir.
+emstr_003:321684,emstr_003,2209,77731164,This is an exam. I'll hold back accordingly.\K,Ini hanya ujian. Aku akan menyesuaikan kekuatanku.\K
+emstr_003:321731,emstr_003,2209,77731211,"%N010%%h300%However, there'll be no special treatment for you.","%N010%%h300%Namun, aku tidak akan memberi kalian perlakuan khusus."
+emstr_003:321794,emstr_003,2209,77731274,Fight seriously.\K,Bertarunglah dengan sungguh-sungguh.\K
+emstr_003:321813,emstr_003,2209,77731293,%N010%%h300%Call me as soon as you're prepared.,%N010%%h300%Panggil aku segera setelah kalian siap.
+emstr_003:321861,emstr_003,2209,77731341,I'll be waiting for you.\K,Aku akan menunggu.\K
+emstr_003:322084,emstr_003,2209,77731564,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(492,2)%%F(493,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(492,2)%%F(493,1)%\E"
+emstr_003:323046,emstr_003,2209,77732526,%N049%%h300%Didn't %n2A% tell you?,%N049%%h300%%n2A% tidak memberitahu kalian?
+emstr_003:323081,emstr_003,2209,77732561,I can't take you anywhere on the carriage because the axle is broken.\K,Aku tidak bisa mengantar kalian dengan kereta karena poros rodanya rusak.\K
+emstr_003:323178,emstr_003,2209,77732658,"%N049%%h300%I'll fix it soon, so please just wait for a while.\K","%N049%%h300%Aku akan segera memperbaikinya, jadi tunggu sebentar.\K"
 emstr_003:323371,emstr_003,2209,77732851,"%N000%%l2010007%This is locked, and it won't open.\K",%N000%%l2010007%Terkunci. Pintu ini tidak bisa dibuka.\K
 emstr_003:323466,emstr_003,2209,77732946,%N999%%h300%%G0%The Treasure Storehouse Key can be exchanged for Magistones,%N999%%h300%%G0%Kunci Gudang Harta bisa ditukar dengan Batu Magi
 emstr_003:323637,emstr_003,2209,77733117,%N000%%l2010004%This door looks as though it might open with a Treasure Storehouse Key.\K,%N000%%l2010004%Sepertinya pintu ini bisa dibuka dengan Kunci Gudang Harta.\K
@@ -4830,20 +4830,20 @@ emstr_003:324123,emstr_003,2209,77733603,%N999%%h300%%G0%The Treasure Storehouse
 emstr_003:324294,emstr_003,2209,77733774,%N000%%l2010004%This door looks as though it might open with a Treasure Storehouse Key.\K,%N000%%l2010004%Sepertinya pintu ini bisa dibuka dengan Kunci Gudang Harta.\K
 emstr_003:324384,emstr_003,2209,77733864,%N999%%l2010000%%G0%\P Open the Door \P,%N999%%l2010000%%G0%\P Buka Pintu \P
 emstr_003:324424,emstr_003,2209,77733904,%G0%\P Don't Open the Door \P\S1\M2\U,%G0%\P Jangan Buka Pintu \P\S1\M2\U
-emstr_003:324654,emstr_003,2209,77734134,%G0%Residents Wanted!\E,
-emstr_003:324745,emstr_003,2209,77734225,"%N000%%l2010000%This is my bed, isn't it.",
+emstr_003:324654,emstr_003,2209,77734134,%G0%Residents Wanted!\E,%G0%Dicari penghuni!\E
+emstr_003:324745,emstr_003,2209,77734225,"%N000%%l2010000%This is my bed, isn't it.","%N000%%l2010000%Ini tempat tidurku, kan."
 emstr_003:324799,emstr_003,2209,77734279,%N999%%l2010000%%G0%\P Take a Break \P,%N999%%l2010000%%G0%\P Istirahat \P
-emstr_003:324838,emstr_003,2209,77734318,%G0%\P Don't Take a Break \P\M2\U,
-emstr_003:324883,emstr_003,2209,77734363,"%N000%%l2010000%This is my bed, isn't it.",
-emstr_003:324937,emstr_003,2209,77734417,%N999%%l2010000%%G0%\P Take a Break (To Accident Insurance 05)\P,
-emstr_003:325002,emstr_003,2209,77734482,%G0%\P Don't Take a Break \P\M2\U1,
-emstr_003:325164,emstr_003,2209,77734644,%N000%%l2010805%(*whew*,
-emstr_003:325188,emstr_003,2209,77734668,There's nothing as comfortable as your own bed...)\K,
+emstr_003:324838,emstr_003,2209,77734318,%G0%\P Don't Take a Break \P\M2\U,%G0%\P Jangan Istirahat \P\M2\U
+emstr_003:324883,emstr_003,2209,77734363,"%N000%%l2010000%This is my bed, isn't it.","%N000%%l2010000%Ini tempat tidurku, kan."
+emstr_003:324937,emstr_003,2209,77734417,%N999%%l2010000%%G0%\P Take a Break (To Accident Insurance 05)\P,%N999%%l2010000%%G0%\P Istirahat (Menuju Asuransi Kecelakaan 05) \P
+emstr_003:325002,emstr_003,2209,77734482,%G0%\P Don't Take a Break \P\M2\U1,%G0%\P Jangan Istirahat \P\M2\U1
+emstr_003:325164,emstr_003,2209,77734644,%N000%%l2010805%(*whew*,%N000%%l2010805%(*huft*
+emstr_003:325188,emstr_003,2209,77734668,There's nothing as comfortable as your own bed...)\K,Tidak ada yang senyaman tempat tidur sendiri...)\K
 emstr_003:325272,emstr_003,2209,77734752,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:325299,emstr_003,2209,77734779,%G0%*drip* *drop*\K,
-emstr_003:325319,emstr_003,2209,77734799,%N000%%l2010806%(What's that noise...?)\K,
-emstr_003:325436,emstr_003,2209,77734916,What is it...? My thighs feel cool...)\K,
-emstr_003:325527,emstr_003,2209,77735007,"%N000%%l2010407%Oh, no!\K",
+emstr_003:325299,emstr_003,2209,77734779,%G0%*drip* *drop*\K,%G0%*tetes* *tetes*\K
+emstr_003:325319,emstr_003,2209,77734799,%N000%%l2010806%(What's that noise...?)\K,%N000%%l2010806%(Suara apa itu...?)\K
+emstr_003:325436,emstr_003,2209,77734916,What is it...? My thighs feel cool...)\K,Ada apa...? Pahaku terasa dingin...)\K
+emstr_003:325527,emstr_003,2209,77735007,"%N000%%l2010407%Oh, no!\K",%N000%%l2010407%Aduh!\K
 emstr_003:325553,emstr_003,2209,77735033,"%N000%%l2010404%(Surely not... I haven't peed myself, have I?)\K",
 emstr_003:325630,emstr_003,2209,77735110,%N000%%l2010314%(I don't believe it... At my age...)\K,
 emstr_003:325685,emstr_003,2209,77735165,%M011%%N000%%l2010703%(I don't believe it...,
