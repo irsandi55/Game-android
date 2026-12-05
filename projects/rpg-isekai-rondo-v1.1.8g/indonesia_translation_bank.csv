@@ -2997,8 +2997,8 @@ emstr_003:195647,emstr_003,2209,77605127,can be harvested.,bisa dipanen.
 emstr_003:195665,emstr_003,2209,77605145,...What do you think?\K,...Bagaimana menurut kalian?\K
 emstr_003:195689,emstr_003,2209,77605169,"%N001%%l2020005%We'll have all the townspeople, except for the children, create an ","%N001%%l2020005%Kita akan meminta semua warga kota, kecuali anak-anak, membuat "
 emstr_003:195773,emstr_003,2209,77605253,"opening with the No More Passive Rings, and we'll attack the enemy.","celah dengan Cincin Anti-Pasif, lalu menyerang musuh."
-emstr_003:195841,emstr_003,2209,77605321,It's certainly a good idea.\K,
-emstr_003:195871,emstr_003,2209,77605351,%N001%%l2020001%We don't have much time left.,
+emstr_003:195841,emstr_003,2209,77605321,It's certainly a good idea.\K,Itu memang ide yang bagus.\K
+emstr_003:195871,emstr_003,2209,77605351,%N001%%l2020001%We don't have much time left.,%N001%%l2020001%Waktu kita tidak banyak.
 emstr_003:195917,emstr_003,2209,77605397,Let's go with these tactics.\K,Kita gunakan taktik ini.\K
 emstr_003:195966,emstr_003,2209,77605446,%N076%%h300%Okay.,%N076%%h300%Baik.
 emstr_003:195984,emstr_003,2209,77605464,"Now, let me tell you some points to note when obtaining Calamari Ore.\K","Sekarang, akan kujelaskan beberapa hal yang perlu diperhatikan saat mendapatkan Bijih Calamari.\K"
@@ -3304,64 +3304,64 @@ emstr_003:216300,emstr_003,2209,77625780,%N023%%h300%I said already!\K,%N023%%h3
 emstr_003:216330,emstr_003,2209,77625810,%N023%%h300%I told you to get those dirty evacuees out!,%N023%%h300%Sudah kubilang usir para pengungsi itu!
 emstr_003:216386,emstr_003,2209,77625866,We're tourists who came to spend money here!\K,Kami wisatawan yang datang untuk menghabiskan uang di sini!\K
 emstr_003:216433,emstr_003,2209,77625913,%N005%%l2050505%I understand very well what you want to say.\K,%N005%%l2050505%Aku sangat memahami maksudmu.\K
-emstr_003:216496,emstr_003,2209,77625976,%N023%%h300%In that case...\K,
-emstr_003:216526,emstr_003,2209,77626006,%N005%%l2050202%We don't need people who insult the evacuees to visit us.,
-emstr_003:216600,emstr_003,2209,77626080,I'd like you to leave town right now.,
-emstr_003:216641,emstr_003,2209,77626121,%N005%%l2050210%'Realm of Traps'!,
-emstr_003:216675,emstr_003,2209,77626155,Bound Trap!\K,
-emstr_003:216775,emstr_003,2209,77626255,%N023%%h300%What the...!\K,
-emstr_003:216818,emstr_003,2209,77626298,%N005%%l2050210%'Realm of Traps'!,
-emstr_003:216852,emstr_003,2209,77626332,Go Home!\K,
-emstr_003:217381,emstr_003,2209,77626861,%N000%%l2010901%Ahh... It looks like it's gonna be a tough morning.\K,
-emstr_003:217451,emstr_003,2209,77626931,%N005%%l2050604%You're right there!\K,
-emstr_003:217505,emstr_003,2209,77626985,"%N005%%l2050202%More than that, Angriff!",
-emstr_003:217546,emstr_003,2209,77627026,Why were you just standing there watching silently?\K,
-emstr_003:217612,emstr_003,2209,77627092,%N012%%h300%I judged that you could deal with things on your own.\K,
-emstr_003:217706,emstr_003,2209,77627186,%N005%%l2050401%That's...,
-emstr_003:217732,emstr_003,2209,77627212,So you believed in my ability...\K,
-emstr_003:217826,emstr_003,2209,77627306,"%N012%%h300%Good morning, %n0A%.",
-emstr_003:217859,emstr_003,2209,77627339,Did you sleep well?,
-emstr_003:217879,emstr_003,2209,77627359,You've been shut away ever since you came back. I was worried.\K,
-emstr_003:217944,emstr_003,2209,77627424,%N000%%l2010501%Morning. I feel much better now.\K,
-emstr_003:218019,emstr_003,2209,77627499,%N005%%l2051004%It's too early to lose interest!\K,
-emstr_003:218082,emstr_003,2209,77627562,%N005%%l2050302%But I was worried too.,
-emstr_003:218121,emstr_003,2209,77627601,The number of people has increased in the past two days.,
-emstr_003:218178,emstr_003,2209,77627658,Weren't you surprised when you went outside?\K,
-emstr_003:218245,emstr_003,2209,77627725,"%N000%%l2010002%Yeah. I heard from %n1A% and the others. They're evacuees, right?\K",
-emstr_003:218329,emstr_003,2209,77627809,"%N005%%l2050006%Yes... Thanks to the efforts of influential parties, including yours, ",
-emstr_003:218416,emstr_003,2209,77627896,many lives were saved.,
-emstr_003:218439,emstr_003,2209,77627919,But most of them lost their homes and property.\K,
-emstr_003:218489,emstr_003,2209,77627969,%N002%%l2030706%It was because of that huge thing.,
-emstr_003:218540,emstr_003,2209,77628020,"In a small village, just one step would crush everything.\K",
-emstr_003:218600,emstr_003,2209,77628080,"%N005%%l2050000%This town escaped damage, and so we decided to accept some of",
-emstr_003:218678,emstr_003,2209,77628158,the evacuees here. \K,
-emstr_003:218700,emstr_003,2209,77628180,"%N005%%l2050301%We've sent requests to each town in the territory to accept them too,",
-emstr_003:218786,emstr_003,2209,77628266,"so this is only temporary, but things might be inconvenient for a while.\K",
-emstr_003:218876,emstr_003,2209,77628356,%N001%%l2020105%Please don't let it bother you.,
-emstr_003:218924,emstr_003,2209,77628404,It goes without saying that we help those in need.\K,
-emstr_003:218991,emstr_003,2209,77628471,%N003%%l2041104%But it's troublesome to have difficult people come in.,
-emstr_003:219062,emstr_003,2209,77628542,Didn't he say he was a tourist?\K,
-emstr_003:219096,emstr_003,2209,77628576,%N005%%l2050006%Hearing rumors that the Hero party that defeated Ashura is based,
-emstr_003:219177,emstr_003,2209,77628657,"here, the number of people visiting the town has increased.\K",
-emstr_003:219259,emstr_003,2209,77628739,"%N005%%l2050401%Ah, but not all of them are like that.\K",
-emstr_003:219336,emstr_003,2209,77628816,%N005%%l2051301%Actually!,
-emstr_003:219362,emstr_003,2209,77628842,Even someone who is a fan of mine came!\K,
-emstr_003:219404,emstr_003,2209,77628884,"%N005%%l2050501%Every morning and afternoon, he comes and buys goods with me on",
-emstr_003:219508,emstr_003,2209,77628988,%N005%%l2050705%*hehehehe*,
-emstr_003:219535,emstr_003,2209,77629015,What am I gonna do if I get more fans?,
-emstr_003:219574,emstr_003,2209,77629054,I'll have to think about a special sign!\K,
-emstr_003:219617,emstr_003,2209,77629097,"%N000%%l2010901%Ah, yeah, yeah, that's good.\K",
-emstr_003:219664,emstr_003,2209,77629144,"%N000%%l2010404%More importantly, does everyone know that %n1A% is a Hero?",
-emstr_003:219739,emstr_003,2209,77629219,I was called 'White Sage' too.,
-emstr_003:219795,emstr_003,2209,77629275,"%N005%%l2050404%Yeah! I thought I should wait until everyone was together, so I forgot",
-emstr_003:219882,emstr_003,2209,77629362,to tell you.\K,
-emstr_003:219897,emstr_003,2209,77629377,"%N005%%l2050001%In honor of your achievements in the suppression of Ashura, Guild ",
-emstr_003:219980,emstr_003,2209,77629460,Points have been awarded to %n4A%.,
-emstr_003:220015,emstr_003,2209,77629495,And titles have been given to party members.\K,
-emstr_003:220062,emstr_003,2209,77629542,"%N005%%l2050501%First, the Guild Points.",
-emstr_003:220103,emstr_003,2209,77629583,You have been awarded 120 points.\K,
-emstr_003:220185,emstr_003,2209,77629665,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Guild Point x120 gained!\K,
-emstr_003:220247,emstr_003,2209,77629727,%N005%%l2051305%And your titles...\K,
+emstr_003:216496,emstr_003,2209,77625976,%N023%%h300%In that case...\K,%N023%%h300%Kalau begitu...\K
+emstr_003:216526,emstr_003,2209,77626006,%N005%%l2050202%We don't need people who insult the evacuees to visit us.,%N005%%l2050202%Kami tidak membutuhkan orang yang menghina para pengungsi untuk datang ke sini.
+emstr_003:216600,emstr_003,2209,77626080,I'd like you to leave town right now.,Aku minta kalian segera meninggalkan kota ini.
+emstr_003:216641,emstr_003,2209,77626121,%N005%%l2050210%'Realm of Traps'!,%N005%%l2050210%'Alam Perangkap'!
+emstr_003:216675,emstr_003,2209,77626155,Bound Trap!\K,Perangkap Pengikat!\K
+emstr_003:216775,emstr_003,2209,77626255,%N023%%h300%What the...!\K,%N023%%h300%Apa-apaan...!\K
+emstr_003:216818,emstr_003,2209,77626298,%N005%%l2050210%'Realm of Traps'!,%N005%%l2050210%'Alam Perangkap'!
+emstr_003:216852,emstr_003,2209,77626332,Go Home!\K,Pulang sana!\K
+emstr_003:217381,emstr_003,2209,77626861,%N000%%l2010901%Ahh... It looks like it's gonna be a tough morning.\K,%N000%%l2010901%Ah... Sepertinya pagi ini akan berat.\K
+emstr_003:217451,emstr_003,2209,77626931,%N005%%l2050604%You're right there!\K,%N005%%l2050604%Kamu benar!\K
+emstr_003:217505,emstr_003,2209,77626985,"%N005%%l2050202%More than that, Angriff!","%N005%%l2050202%Ngomong-ngomong, Angriff!"
+emstr_003:217546,emstr_003,2209,77627026,Why were you just standing there watching silently?\K,Kenapa kamu hanya berdiri dan menonton tanpa bicara?\K
+emstr_003:217612,emstr_003,2209,77627092,%N012%%h300%I judged that you could deal with things on your own.\K,%N012%%h300%Aku menilai kamu bisa mengatasinya sendiri.\K
+emstr_003:217706,emstr_003,2209,77627186,%N005%%l2050401%That's...,%N005%%l2050401%Itu...
+emstr_003:217732,emstr_003,2209,77627212,So you believed in my ability...\K,"Jadi, kamu percaya pada kemampuanku...\K"
+emstr_003:217826,emstr_003,2209,77627306,"%N012%%h300%Good morning, %n0A%.","%N012%%h300%Selamat pagi, %n0A%."
+emstr_003:217859,emstr_003,2209,77627339,Did you sleep well?,Tidurmu nyenyak?
+emstr_003:217879,emstr_003,2209,77627359,You've been shut away ever since you came back. I was worried.\K,"Sejak kembali, kamu terus mengurung diri. Aku jadi khawatir.\K"
+emstr_003:217944,emstr_003,2209,77627424,%N000%%l2010501%Morning. I feel much better now.\K,%N000%%l2010501%Pagi. Sekarang perasaanku jauh lebih baik.\K
+emstr_003:218019,emstr_003,2209,77627499,%N005%%l2051004%It's too early to lose interest!\K,%N005%%l2051004%Jangan buru-buru kehilangan semangat!\K
+emstr_003:218082,emstr_003,2209,77627562,%N005%%l2050302%But I was worried too.,%N005%%l2050302%Tapi aku juga khawatir.
+emstr_003:218121,emstr_003,2209,77627601,The number of people has increased in the past two days.,Jumlah orang di sini meningkat dalam dua hari terakhir.
+emstr_003:218178,emstr_003,2209,77627658,Weren't you surprised when you went outside?\K,Kamu tidak terkejut saat keluar tadi?\K
+emstr_003:218245,emstr_003,2209,77627725,"%N000%%l2010002%Yeah. I heard from %n1A% and the others. They're evacuees, right?\K","%N000%%l2010002%Ya. Aku mendengarnya dari %n1A% dan yang lain. Mereka pengungsi, kan?\K"
+emstr_003:218329,emstr_003,2209,77627809,"%N005%%l2050006%Yes... Thanks to the efforts of influential parties, including yours, ","%N005%%l2050006%Ya... Berkat upaya banyak pihak, termasuk kelompokmu, "
+emstr_003:218416,emstr_003,2209,77627896,many lives were saved.,banyak nyawa berhasil diselamatkan.
+emstr_003:218439,emstr_003,2209,77627919,But most of them lost their homes and property.\K,"Namun, sebagian besar kehilangan rumah dan harta benda mereka.\K"
+emstr_003:218489,emstr_003,2209,77627969,%N002%%l2030706%It was because of that huge thing.,%N002%%l2030706%Semua itu terjadi karena makhluk raksasa itu.
+emstr_003:218540,emstr_003,2209,77628020,"In a small village, just one step would crush everything.\K","Di desa kecil, satu langkah saja bisa menghancurkan segalanya.\K"
+emstr_003:218600,emstr_003,2209,77628080,"%N005%%l2050000%This town escaped damage, and so we decided to accept some of","%N005%%l2050000%Kota ini tidak terkena dampaknya, jadi kami memutuskan untuk menampung sebagian"
+emstr_003:218678,emstr_003,2209,77628158,the evacuees here. \K,pengungsi di sini. \K
+emstr_003:218700,emstr_003,2209,77628180,"%N005%%l2050301%We've sent requests to each town in the territory to accept them too,","%N005%%l2050301%Kami juga sudah mengirim permintaan ke setiap kota di wilayah ini agar mereka menampung para pengungsi,"
+emstr_003:218786,emstr_003,2209,77628266,"so this is only temporary, but things might be inconvenient for a while.\K","jadi keadaan ini hanya sementara, meski mungkin akan sedikit merepotkan untuk sementara waktu.\K"
+emstr_003:218876,emstr_003,2209,77628356,%N001%%l2020105%Please don't let it bother you.,%N001%%l2020105%Jangan biarkan hal itu mengganggumu.
+emstr_003:218924,emstr_003,2209,77628404,It goes without saying that we help those in need.\K,Sudah sewajarnya kita membantu mereka yang membutuhkan.\K
+emstr_003:218991,emstr_003,2209,77628471,%N003%%l2041104%But it's troublesome to have difficult people come in.,%N003%%l2041104%Tapi merepotkan juga kalau orang-orang yang sulit dihadapi datang ke sini.
+emstr_003:219062,emstr_003,2209,77628542,Didn't he say he was a tourist?\K,Bukankah dia bilang dirinya wisatawan?\K
+emstr_003:219096,emstr_003,2209,77628576,%N005%%l2050006%Hearing rumors that the Hero party that defeated Ashura is based,%N005%%l2050006%Setelah mendengar kabar bahwa kelompok Pahlawan yang mengalahkan Ashura bermarkas
+emstr_003:219177,emstr_003,2209,77628657,"here, the number of people visiting the town has increased.\K","di sini, jumlah pengunjung kota pun meningkat.\K"
+emstr_003:219259,emstr_003,2209,77628739,"%N005%%l2050401%Ah, but not all of them are like that.\K","%N005%%l2050401%Ah, tapi tidak semuanya seperti itu.\K"
+emstr_003:219336,emstr_003,2209,77628816,%N005%%l2051301%Actually!,%N005%%l2051301%Sebenarnya!
+emstr_003:219362,emstr_003,2209,77628842,Even someone who is a fan of mine came!\K,Bahkan ada penggemarku yang datang!\K
+emstr_003:219404,emstr_003,2209,77628884,"%N005%%l2050501%Every morning and afternoon, he comes and buys goods with me on","%N005%%l2050501%Setiap pagi dan sore, dia datang dan membeli barang bersamaku di"
+emstr_003:219508,emstr_003,2209,77628988,%N005%%l2050705%*hehehehe*,%N005%%l2050705%*hehehehe*
+emstr_003:219535,emstr_003,2209,77629015,What am I gonna do if I get more fans?,Apa yang harus kulakukan kalau penggemarku bertambah?
+emstr_003:219574,emstr_003,2209,77629054,I'll have to think about a special sign!\K,Aku harus memikirkan tanda tangan khusus!\K
+emstr_003:219617,emstr_003,2209,77629097,"%N000%%l2010901%Ah, yeah, yeah, that's good.\K","%N000%%l2010901%Ah, ya, ya, bagus juga.\K"
+emstr_003:219664,emstr_003,2209,77629144,"%N000%%l2010404%More importantly, does everyone know that %n1A% is a Hero?","%N000%%l2010404%Yang lebih penting, apa semua orang tahu bahwa %n1A% adalah Pahlawan?"
+emstr_003:219739,emstr_003,2209,77629219,I was called 'White Sage' too.,Aku juga pernah dipanggil 'Sage Putih'.
+emstr_003:219795,emstr_003,2209,77629275,"%N005%%l2050404%Yeah! I thought I should wait until everyone was together, so I forgot","%N005%%l2050404%Ya! Tadinya aku ingin menunggu sampai semua berkumpul, jadi aku lupa"
+emstr_003:219882,emstr_003,2209,77629362,to tell you.\K,memberitahumu.\K
+emstr_003:219897,emstr_003,2209,77629377,"%N005%%l2050001%In honor of your achievements in the suppression of Ashura, Guild ","%N005%%l2050001%Sebagai penghargaan atas keberhasilan kalian mengalahkan Ashura, Poin Guild "
+emstr_003:219980,emstr_003,2209,77629460,Points have been awarded to %n4A%.,telah diberikan kepada %n4A%.
+emstr_003:220015,emstr_003,2209,77629495,And titles have been given to party members.\K,Gelar juga diberikan kepada para anggota kelompok.\K
+emstr_003:220062,emstr_003,2209,77629542,"%N005%%l2050501%First, the Guild Points.","%N005%%l2050501%Pertama, Poin Guild."
+emstr_003:220103,emstr_003,2209,77629583,You have been awarded 120 points.\K,Kalian menerima 120 poin.\K
+emstr_003:220185,emstr_003,2209,77629665,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Guild Point x120 gained!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Poin Guild x120 diperoleh!\K
+emstr_003:220247,emstr_003,2209,77629727,%N005%%l2051305%And your titles...\K,%N005%%l2051305%Lalu gelar kalian...\K
 emstr_003:220298,emstr_003,2209,77629778,"%N005%%l2050205%%n0A%, you're 'White Sage'.\K",
 emstr_003:220358,emstr_003,2209,77629838,"%N005%%l2051301%%n2A%, you're 'Finest Farmer'.\K",
 emstr_003:220421,emstr_003,2209,77629901,"%N005%%l2050505%And %n3A%, you're 'Naughty Stomach'.\K",
