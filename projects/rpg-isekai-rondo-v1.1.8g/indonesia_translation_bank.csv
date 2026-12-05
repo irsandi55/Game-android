@@ -4396,66 +4396,66 @@ emstr_003:294433,emstr_003,2209,77703913,"%j(HDE=4,  5:'049cdb)%\K","%j(HDE=4,  
 emstr_003:294483,emstr_003,2209,77703963,"%N024%%h300%There are holes in this house, but if we ask the owner of the",%N024%%h300%Ada beberapa bagian rumah ini yang berlubang. Kalau kita meminta pemilik
 emstr_003:294557,emstr_003,2209,77704037,"woodworking shop, maybe he'll repair it for me...\E","bengkel kayu memperbaikinya, mungkin dia mau...\E"
 emstr_003:294620,emstr_003,2209,77704100,"%N024%%h300%If that's also something made by the Deity Sero, what's it used for?","%N024%%h300%Kalau itu juga ciptaan Dewa Sero, untuk apa benda itu digunakan?"
-emstr_003:294715,emstr_003,2209,77704195,"%N024%%h300%You guys defeated that monster, didn't you?",
-emstr_003:294771,emstr_003,2209,77704251,"As I'd expect from you, Heroes! Great!\E",
-emstr_003:294823,emstr_003,2209,77704303,%N024%%h300%You guys defeated the giant.,
-emstr_003:294864,emstr_003,2209,77704344,So you're sure to be able to deal with the Overlord's Army.\E,
-emstr_003:294937,emstr_003,2209,77704417,"%N024%%h300%The Overlord is in that castle, yeah?",
-emstr_003:294987,emstr_003,2209,77704467,But how can you get there?\E,
-emstr_003:295027,emstr_003,2209,77704507,%N024%%h300%I heard that Purification isn't happening.,
-emstr_003:295082,emstr_003,2209,77704562,Is it okay to have 'Bad' Demons left?\E,
-emstr_003:295338,emstr_003,2209,77704818,%N021%%h300%I got a little extra money.,
-emstr_003:295378,emstr_003,2209,77704858,I built a new building. Please take a look.\E,
-emstr_003:295435,emstr_003,2209,77704915,"%N021%%h300%Pay money to challenge yourselves at the Arena, and if you're",
-emstr_003:295509,emstr_003,2209,77704989,successful you can get awards... This is pretty cool.,
-emstr_003:295563,emstr_003,2209,77705043,It's designed to be profitable.\E,
-emstr_003:295608,emstr_003,2209,77705088,"%N021%%h300%Spread that title, attract more people, and help Kokiriko Town prosper.",
-emstr_003:295706,emstr_003,2209,77705186,"%N021%%h300%Hey hey, gimme a break.",
-emstr_003:295742,emstr_003,2209,77705222,What is that?\E,
-emstr_003:295769,emstr_003,2209,77705249,"%N021%%h300%The number of tourists has increased, and this town is no longer so",
-emstr_003:295870,emstr_003,2209,77705350,"%N021%%h300%Only the Heroes can defeat the Overlord, right?",
-emstr_003:295930,emstr_003,2209,77705410,"You guys, do your best.\E",
-emstr_003:295967,emstr_003,2209,77705447,%N021%%h300%That castle looks like it would cost a lot to destroy it...\E,
-emstr_003:296052,emstr_003,2209,77705532,"%N021%%h300%You Heroes who changed Facultas, please continue to support this",
-emstr_003:296373,emstr_003,2209,77705853,"%j(HDE=2, 20:'04a4ae)%\K",
-emstr_003:296423,emstr_003,2209,77705903,"%j(HDE=1, 80:'04a3dd)%\K",
-emstr_003:296448,emstr_003,2209,77705928,%N025%%h300%We always play hide-and-seek here!,
-emstr_003:296509,emstr_003,2209,77705989,%N025%%h300%Do you wanna play hide-and-seek?,
-emstr_003:296554,emstr_003,2209,77706034,You can join in from the next time!\E,
-emstr_003:296603,emstr_003,2209,77706083,%N025%%h300%We're gonna have a race next. Do you wanna take part?,
-emstr_003:296669,emstr_003,2209,77706149,It's fun when we all play together!\E,
-emstr_003:296718,emstr_003,2209,77706198,%N025%%h300%Leave it to me if it's hide-and-seek!,
-emstr_003:296768,emstr_003,2209,77706248,I'm really good at it!\E,
-emstr_003:296804,emstr_003,2209,77706284,%N025%%h300%Thanks for protecting the town for us!\E,
-emstr_003:296868,emstr_003,2209,77706348,%N025%%h300%There are more places we can play now!,
-emstr_003:296919,emstr_003,2209,77706399,We can play so many different games!\E,
-emstr_003:296969,emstr_003,2209,77706449,%N025%%h300%We've made a lot of new friends lately.,
-emstr_003:297021,emstr_003,2209,77706501,Playing has become more fun!\E,
-emstr_003:297063,emstr_003,2209,77706543,"%N025%%h300%Recently it's hot, so we play in the water in that fountain just",
-emstr_003:297160,emstr_003,2209,77706640,%N025%%h300%I want you to bounce me up and down!\E,
-emstr_003:297222,emstr_003,2209,77706702,%N025%%h300%Is it okay to play with the evacuee kids?\E,
-emstr_003:297289,emstr_003,2209,77706769,"%N025%%h300%When the Overlord has gone, it'll be okay to play in lots of",
-emstr_003:297362,emstr_003,2209,77706842,different places! So do your best!\E,
-emstr_003:297410,emstr_003,2209,77706890,%N025%%h300%The castle is flying! How does it do that?\E,
-emstr_003:297478,emstr_003,2209,77706958,"%N025%%h300%It's peaceful now, so we can play a lot!",
-emstr_003:297531,emstr_003,2209,77707011,Let's play together!\E,
-emstr_003:297564,emstr_003,2209,77707044,"%j(HDE=5,  5:'04adef)%\K",
-emstr_003:297614,emstr_003,2209,77707094,"%j(HDE=4, 80:'04ad1e)%\K",
-emstr_003:297639,emstr_003,2209,77707119,"%j(HDE=4,  5:'04acc0)%\K",
-emstr_003:297689,emstr_003,2209,77707169,"%j(HDE=3,  5:'04abf0)%\K",
-emstr_003:297739,emstr_003,2209,77707219,"%j(HDE=2, 95:'04ab36)%\K",
-emstr_003:297764,emstr_003,2209,77707244,"%j(HDE=2, 40:'04aae0)%\K",
-emstr_003:297789,emstr_003,2209,77707269,"%j(HDE=2, 20:'04aaab)%\K",
-emstr_003:297864,emstr_003,2209,77707344,"%N026%%h300%There are no monsters, but there might be wild dogs.",
-emstr_003:297929,emstr_003,2209,77707409,We can't go any further than this.,
-emstr_003:297978,emstr_003,2209,77707458,"%N026%%h300%They say that in a town somewhere, there's a huge Dungeon.",
-emstr_003:298049,emstr_003,2209,77707529,"If we could play there, it'd be fun, for sure!\E",
-emstr_003:298109,emstr_003,2209,77707589,%N026%%h300%I found out the name of the town where there's the huge Dungeon.,
-emstr_003:298186,emstr_003,2209,77707666,It's in a place called the Central Town of Kentron.\E,
-emstr_003:298251,emstr_003,2209,77707731,"%N026%%h300%Do your best, you guys, okay?",
-emstr_003:298304,emstr_003,2209,77707784,%N026%%h300%My mom told me to thank you all before playing in the town.,
-emstr_003:298390,emstr_003,2209,77707870,"%N026%%h300%Since the paths have become better, we can play now in more",
-emstr_003:298462,emstr_003,2209,77707942,different places.\E,
+emstr_003:294715,emstr_003,2209,77704195,"%N024%%h300%You guys defeated that monster, didn't you?","%N024%%h300%Kalian berhasil mengalahkan monster itu, kan?"
+emstr_003:294771,emstr_003,2209,77704251,"As I'd expect from you, Heroes! Great!\E",Seperti yang kuduga dari para Pahlawan! Hebat!\E
+emstr_003:294823,emstr_003,2209,77704303,%N024%%h300%You guys defeated the giant.,%N024%%h300%Kalian berhasil mengalahkan raksasa itu.
+emstr_003:294864,emstr_003,2209,77704344,So you're sure to be able to deal with the Overlord's Army.\E,"Jadi, kalian pasti bisa menghadapi pasukan Overlord.\E"
+emstr_003:294937,emstr_003,2209,77704417,"%N024%%h300%The Overlord is in that castle, yeah?","%N024%%h300%Overlord berada di kastil itu, ya?"
+emstr_003:294987,emstr_003,2209,77704467,But how can you get there?\E,Tapi bagaimana kalian bisa sampai ke sana?\E
+emstr_003:295027,emstr_003,2209,77704507,%N024%%h300%I heard that Purification isn't happening.,%N024%%h300%Katanya Pemurnian tidak dilakukan.
+emstr_003:295082,emstr_003,2209,77704562,Is it okay to have 'Bad' Demons left?\E,Apa tidak masalah membiarkan Iblis berstatus 'Buruk'?\E
+emstr_003:295338,emstr_003,2209,77704818,%N021%%h300%I got a little extra money.,%N021%%h300%Aku mendapat sedikit uang tambahan.
+emstr_003:295378,emstr_003,2209,77704858,I built a new building. Please take a look.\E,Aku membangun gedung baru. Silakan lihat.\E
+emstr_003:295435,emstr_003,2209,77704915,"%N021%%h300%Pay money to challenge yourselves at the Arena, and if you're","%N021%%h300%Kalian membayar untuk mengikuti tantangan di Arena, lalu jika berhasil bisa mendapatkan hadiah..."
+emstr_003:295509,emstr_003,2209,77704989,successful you can get awards... This is pretty cool.,Konsep ini cukup menarik.
+emstr_003:295563,emstr_003,2209,77705043,It's designed to be profitable.\E,Sistemnya memang dirancang agar menghasilkan keuntungan.\E
+emstr_003:295608,emstr_003,2209,77705088,"%N021%%h300%Spread that title, attract more people, and help Kokiriko Town prosper.","%N021%%h300%Sebarkan gelar itu, tarik lebih banyak orang, dan bantu Kota Kokiriko menjadi makmur."
+emstr_003:295706,emstr_003,2209,77705186,"%N021%%h300%Hey hey, gimme a break.","%N021%%h300%Hei, hei, beri aku kelonggaran."
+emstr_003:295742,emstr_003,2209,77705222,What is that?\E,Apa itu?\E
+emstr_003:295769,emstr_003,2209,77705249,"%N021%%h300%The number of tourists has increased, and this town is no longer so","%N021%%h300%Jumlah wisatawan meningkat, dan kota ini tidak lagi begitu"
+emstr_003:295870,emstr_003,2209,77705350,"%N021%%h300%Only the Heroes can defeat the Overlord, right?","%N021%%h300%Hanya para Pahlawan yang bisa mengalahkan Overlord, kan?"
+emstr_003:295930,emstr_003,2209,77705410,"You guys, do your best.\E","Kalian, berusahalah sebaik mungkin.\E"
+emstr_003:295967,emstr_003,2209,77705447,%N021%%h300%That castle looks like it would cost a lot to destroy it...\E,%N021%%h300%Sepertinya biaya untuk menghancurkan kastil itu sangat besar...\E
+emstr_003:296052,emstr_003,2209,77705532,"%N021%%h300%You Heroes who changed Facultas, please continue to support this","%N021%%h300%Kalian para Pahlawan yang telah mengubah Facultas, teruslah mendukung wilayah ini"
+emstr_003:296373,emstr_003,2209,77705853,"%j(HDE=2, 20:'04a4ae)%\K","%j(HDE=2, 20:'04a4ae)%\K"
+emstr_003:296423,emstr_003,2209,77705903,"%j(HDE=1, 80:'04a3dd)%\K","%j(HDE=1, 80:'04a3dd)%\K"
+emstr_003:296448,emstr_003,2209,77705928,%N025%%h300%We always play hide-and-seek here!,%N025%%h300%Kami selalu bermain petak umpet di sini!
+emstr_003:296509,emstr_003,2209,77705989,%N025%%h300%Do you wanna play hide-and-seek?,%N025%%h300%Mau bermain petak umpet?
+emstr_003:296554,emstr_003,2209,77706034,You can join in from the next time!\E,Kalian bisa ikut bermain lain kali!\E
+emstr_003:296603,emstr_003,2209,77706083,%N025%%h300%We're gonna have a race next. Do you wanna take part?,%N025%%h300%Berikutnya kami akan mengadakan lomba lari. Mau ikut?
+emstr_003:296669,emstr_003,2209,77706149,It's fun when we all play together!\E,Bermain bersama-sama itu menyenangkan!\E
+emstr_003:296718,emstr_003,2209,77706198,%N025%%h300%Leave it to me if it's hide-and-seek!,"%N025%%h300%Kalau petak umpet, serahkan kepadaku!"
+emstr_003:296768,emstr_003,2209,77706248,I'm really good at it!\E,Aku sangat pandai bermain itu!\E
+emstr_003:296804,emstr_003,2209,77706284,%N025%%h300%Thanks for protecting the town for us!\E,%N025%%h300%Terima kasih sudah melindungi kota kami!\E
+emstr_003:296868,emstr_003,2209,77706348,%N025%%h300%There are more places we can play now!,%N025%%h300%Sekarang ada lebih banyak tempat untuk bermain!
+emstr_003:296919,emstr_003,2209,77706399,We can play so many different games!\E,Kita bisa memainkan banyak permainan berbeda!\E
+emstr_003:296969,emstr_003,2209,77706449,%N025%%h300%We've made a lot of new friends lately.,%N025%%h300%Belakangan ini kami mendapat banyak teman baru.
+emstr_003:297021,emstr_003,2209,77706501,Playing has become more fun!\E,Bermain jadi semakin menyenangkan!\E
+emstr_003:297063,emstr_003,2209,77706543,"%N025%%h300%Recently it's hot, so we play in the water in that fountain just","%N025%%h300%Akhir-akhir ini cuaca panas, jadi kami bermain air di air mancur itu saja"
+emstr_003:297160,emstr_003,2209,77706640,%N025%%h300%I want you to bounce me up and down!\E,%N025%%h300%Aku ingin kalian melempar dan menangkapku!\E
+emstr_003:297222,emstr_003,2209,77706702,%N025%%h300%Is it okay to play with the evacuee kids?\E,%N025%%h300%Apa boleh bermain bersama anak-anak pengungsi?\E
+emstr_003:297289,emstr_003,2209,77706769,"%N025%%h300%When the Overlord has gone, it'll be okay to play in lots of","%N025%%h300%Setelah Overlord pergi, kita bisa bermain di banyak tempat"
+emstr_003:297362,emstr_003,2209,77706842,different places! So do your best!\E,"yang berbeda! Jadi, berusahalah sebaik mungkin!\E"
+emstr_003:297410,emstr_003,2209,77706890,%N025%%h300%The castle is flying! How does it do that?\E,%N025%%h300%Kastilnya terbang! Bagaimana bisa begitu?\E
+emstr_003:297478,emstr_003,2209,77706958,"%N025%%h300%It's peaceful now, so we can play a lot!","%N025%%h300%Sekarang sudah damai, jadi kita bisa banyak bermain!"
+emstr_003:297531,emstr_003,2209,77707011,Let's play together!\E,Ayo bermain bersama!\E
+emstr_003:297564,emstr_003,2209,77707044,"%j(HDE=5,  5:'04adef)%\K","%j(HDE=5,  5:'04adef)%\K"
+emstr_003:297614,emstr_003,2209,77707094,"%j(HDE=4, 80:'04ad1e)%\K","%j(HDE=4, 80:'04ad1e)%\K"
+emstr_003:297639,emstr_003,2209,77707119,"%j(HDE=4,  5:'04acc0)%\K","%j(HDE=4,  5:'04acc0)%\K"
+emstr_003:297689,emstr_003,2209,77707169,"%j(HDE=3,  5:'04abf0)%\K","%j(HDE=3,  5:'04abf0)%\K"
+emstr_003:297739,emstr_003,2209,77707219,"%j(HDE=2, 95:'04ab36)%\K","%j(HDE=2, 95:'04ab36)%\K"
+emstr_003:297764,emstr_003,2209,77707244,"%j(HDE=2, 40:'04aae0)%\K","%j(HDE=2, 40:'04aae0)%\K"
+emstr_003:297789,emstr_003,2209,77707269,"%j(HDE=2, 20:'04aaab)%\K","%j(HDE=2, 20:'04aaab)%\K"
+emstr_003:297864,emstr_003,2209,77707344,"%N026%%h300%There are no monsters, but there might be wild dogs.","%N026%%h300%Tidak ada monster, tetapi mungkin ada anjing liar."
+emstr_003:297929,emstr_003,2209,77707409,We can't go any further than this.,Kita tidak bisa melangkah lebih jauh dari sini.
+emstr_003:297978,emstr_003,2209,77707458,"%N026%%h300%They say that in a town somewhere, there's a huge Dungeon.",%N026%%h300%Katanya ada Dungeon yang sangat besar di suatu kota.
+emstr_003:298049,emstr_003,2209,77707529,"If we could play there, it'd be fun, for sure!\E",Pasti menyenangkan kalau kita bisa bermain di sana!\E
+emstr_003:298109,emstr_003,2209,77707589,%N026%%h300%I found out the name of the town where there's the huge Dungeon.,%N026%%h300%Aku sudah tahu nama kota tempat Dungeon besar itu berada.
+emstr_003:298186,emstr_003,2209,77707666,It's in a place called the Central Town of Kentron.\E,Tempat itu bernama Kota Pusat Kentron.\E
+emstr_003:298251,emstr_003,2209,77707731,"%N026%%h300%Do your best, you guys, okay?","%N026%%h300%Semangat terus, ya, kalian!"
+emstr_003:298304,emstr_003,2209,77707784,%N026%%h300%My mom told me to thank you all before playing in the town.,%N026%%h300%Ibuku menyuruhku berterima kasih kepada kalian semua sebelum bermain di kota ini.
+emstr_003:298390,emstr_003,2209,77707870,"%N026%%h300%Since the paths have become better, we can play now in more","%N026%%h300%Karena jalan-jalan sudah diperbaiki, sekarang kami bisa bermain di lebih banyak"
+emstr_003:298462,emstr_003,2209,77707942,different places.\E,tempat.\E
 emstr_003:298493,emstr_003,2209,77707973,%N026%%h300%I wanna play in the Arena.,
 emstr_003:298532,emstr_003,2209,77708012,But my mom told me I couldn't.\E,
 emstr_003:298576,emstr_003,2209,77708056,%N026%%h300%Someone told me to make sure I didn't bump into people when I was,
