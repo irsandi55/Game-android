@@ -17,9 +17,9 @@ Updated: 2026-12-05
 - Translation-bank records: 14,939
 - TextAsset groups: 53 (per project extraction notes)
 - Source/translation IDs: exact match; no missing or extra IDs.
-- Current translation rows: 3,952
-- Untranslated rows: 10,987
-- Coverage: 26.45%
+- Current translation rows: 4,863
+- Untranslated rows: 10,076
+- Coverage: 32.55%
 - Malformed CSV rows: 0 after restoring 14 missing record separators at retrieval chunk boundaries.
 - Control-token mismatches: 0 in the current bank.
 - Editable column: `translation` only. Preserve `id`, `asset`, `path_id`, `resource_global_offset`, `original`, and every game control token.
@@ -31,6 +31,17 @@ Updated: 2026-12-05
 - `c2f8643f19dff76a51035a742302dd70104fd40e` — restored 14 record separators.
 - `4c1045af7816ff3b72d8f3d34b54c0ef908f4594` — 60 dialogue entries.
 - `9ac8df42e2bb9e427d01013e566a1dbbd90d999d` — 60 dialogue entries.
+- `41e9cf0de4ff2a221c392073e068d50a7b59a366` — 60 Kokiriko town dialogue entries.
+- `a37425e88ef1bbe2592e9678ff62819edd70a2bd` — 60 townspeople dialogue entries.
+- `6f6bab4527730d8523454388bc47ec2e90b2f5bd` — 60 additional town dialogues.
+- `57d14bff36f943c18d8d22181bc8a2b203007a60` — 60 Arena/town dialogues.
+- `3abd765b64020a91c1f6dc973cc0ea543b7319d2` — 60 rank/Arena dialogue entries.
+- `efc67b6320994018992c031fcf7e86bac377cb0d` — 60 story dialogue entries.
+- `3687489aa5909afa07ddab63ba1b8f14ed9828c0` — 60 story dialogue entries.
+- `37aca0ed06bd0b984eab3d922952434839c43f50` — 60 carriage/quest dialogues.
+- `588b2abe34ca4045344b0cbdd030c8b622729a03` — 60 Ulette/quest dialogues.
+- `c8e7771341038e06bde74636d7ca86eaf484e29e` — 60 Ulette/story entries.
+- `1f9562be59f5fa006424bee53a2cca30aeec35ee` — 60 Ulette/route/story entries.
 - `dab9e29957f459d55a310171e399a1552a5c1502` — added full-bank audit to CI.
 - `35c98e4a99109d52fe3bf066b7bc5a2a1e8b162b` — corrected CI shell invocation.
 
@@ -45,7 +56,7 @@ Updated: 2026-12-05
 
 ## Next work
 
-1. Continue translating blank rows in context-aware batches; keep every control token and placeholder unchanged.
+1. Resume from the first blank row after `emstr_003:288743`; continue translating remaining rows in context-aware batches and preserve every control token and placeholder.
 2. Rerun the full-bank audit after each translation batch.
 3. Obtain the APK in a way accessible to GitHub Actions or the local build environment.
 4. Run APK inspection, complete translation build, alignment/signature verification, then test startup, dialogue, choices, quests, scene changes, and save/load.
