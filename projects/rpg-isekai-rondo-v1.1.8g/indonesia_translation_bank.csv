@@ -3604,68 +3604,68 @@ emstr_003:238268,emstr_003,2209,77647748,"%N148%%h300%Actually, the prison was o
 emstr_003:238349,emstr_003,2209,77647829,"damaged, so some of the prisoners were able to escape.\K","rusak, sehingga beberapa tahanan berhasil melarikan diri.\K"
 emstr_003:238420,emstr_003,2209,77647900,%N200%%h300%We were right in the middle of dealing with that.\K,%N200%%h300%Kami sedang menangani masalah itu.\K
 emstr_003:238484,emstr_003,2209,77647964,%N001%%l2020002%I understand.,%N001%%l2020002%Aku mengerti.
-emstr_003:238514,emstr_003,2209,77647994,We'll head to capture Gilo and rescue Froot.,
-emstr_003:238559,emstr_003,2209,77648039,"Please return to your duties, Spice Yellow.\K",
-emstr_003:238904,emstr_003,2209,77648384,"%N001%%l2020206%If it's Corrundum, it must be Corrundum Plain, the 9th level.",
-emstr_003:238982,emstr_003,2209,77648462,No doubt about it.,
-emstr_003:239004,emstr_003,2209,77648484,%N001%%l2020203%We don't know when he might attack.,
-emstr_003:239056,emstr_003,2209,77648536,"After we enter the level, we need to be vigilant at all times.\K",
-emstr_003:239225,emstr_003,2209,77648705,%N000%%l2010001%It's okay.,
-emstr_003:239252,emstr_003,2209,77648732,We'll be sure to rescue Froot.,
-emstr_003:239283,emstr_003,2209,77648763,So please look after this place until then.\K,
-emstr_003:239343,emstr_003,2209,77648823,%N012%%h300%I understand.,
-emstr_003:239369,emstr_003,2209,77648849,Good luck.\K,
-emstr_003:239636,emstr_003,2209,77649116,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(478,2)%%F(479,1)%\E",
-emstr_003:239731,emstr_003,2209,77649211,"%j(HDE=5,  5:'03cce3)%\K",
-emstr_003:239781,emstr_003,2209,77649261,"%j(HDE=4, 80:'03cc41)%\K",
-emstr_003:239806,emstr_003,2209,77649286,"%j(HDE=4, 46:'03cbd1)%\K",
-emstr_003:239831,emstr_003,2209,77649311,"%j(HDE=4, 35:'03cb5c)%\K",
-emstr_003:239856,emstr_003,2209,77649336,"%j(HDE=4,  5:'03cad4)%\K",
-emstr_003:239906,emstr_003,2209,77649386,"%j(HDE=3,  5:'03c9ed)%\K",
-emstr_003:239981,emstr_003,2209,77649461,"%j(HDE=2, 40:'03c8af)%\K",
+emstr_003:238514,emstr_003,2209,77647994,We'll head to capture Gilo and rescue Froot.,Kita akan menangkap Gilo dan menyelamatkan Froot.
+emstr_003:238559,emstr_003,2209,77648039,"Please return to your duties, Spice Yellow.\K","Kembalilah ke tugasmu, Spice Yellow.\K"
+emstr_003:238904,emstr_003,2209,77648384,"%N001%%l2020206%If it's Corrundum, it must be Corrundum Plain, the 9th level.","%N001%%l2020206%Kalau Corrundum, pasti Dataran Corrundum, area kesembilan."
+emstr_003:238982,emstr_003,2209,77648462,No doubt about it.,Tidak salah lagi.
+emstr_003:239004,emstr_003,2209,77648484,%N001%%l2020203%We don't know when he might attack.,%N001%%l2020203%Kita tidak tahu kapan dia akan menyerang.
+emstr_003:239056,emstr_003,2209,77648536,"After we enter the level, we need to be vigilant at all times.\K","Setelah memasuki area itu, kita harus selalu waspada.\K"
+emstr_003:239225,emstr_003,2209,77648705,%N000%%l2010001%It's okay.,%N000%%l2010001%Tidak apa-apa.
+emstr_003:239252,emstr_003,2209,77648732,We'll be sure to rescue Froot.,Kami pasti akan menyelamatkan Froot.
+emstr_003:239283,emstr_003,2209,77648763,So please look after this place until then.\K,"Jadi, tolong jaga tempat ini sampai saat itu.\K"
+emstr_003:239343,emstr_003,2209,77648823,%N012%%h300%I understand.,%N012%%h300%Mengerti.
+emstr_003:239369,emstr_003,2209,77648849,Good luck.\K,Semoga berhasil.\K
+emstr_003:239636,emstr_003,2209,77649116,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(478,2)%%F(479,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(478,2)%%F(479,1)%\E"
+emstr_003:239731,emstr_003,2209,77649211,"%j(HDE=5,  5:'03cce3)%\K","%j(HDE=5,  5:'03cce3)%\K"
+emstr_003:239781,emstr_003,2209,77649261,"%j(HDE=4, 80:'03cc41)%\K","%j(HDE=4, 80:'03cc41)%\K"
+emstr_003:239806,emstr_003,2209,77649286,"%j(HDE=4, 46:'03cbd1)%\K","%j(HDE=4, 46:'03cbd1)%\K"
+emstr_003:239831,emstr_003,2209,77649311,"%j(HDE=4, 35:'03cb5c)%\K","%j(HDE=4, 35:'03cb5c)%\K"
+emstr_003:239856,emstr_003,2209,77649336,"%j(HDE=4,  5:'03cad4)%\K","%j(HDE=4,  5:'03cad4)%\K"
+emstr_003:239906,emstr_003,2209,77649386,"%j(HDE=3,  5:'03c9ed)%\K","%j(HDE=3,  5:'03c9ed)%\K"
+emstr_003:239981,emstr_003,2209,77649461,"%j(HDE=2, 40:'03c8af)%\K","%j(HDE=2, 40:'03c8af)%\K"
 emstr_003:240056,emstr_003,2209,77649536,%N048%%h300%Do you have some business with the Lord?\K,%N048%%h300%Ada keperluan dengan Lord?\K
 emstr_003:240111,emstr_003,2209,77649591,The Lord is recuperating.,Saat ini Lord sedang memulihkan diri.
-emstr_003:240137,emstr_003,2209,77649617,His granddaughter is at the Guild. You should pay a visit there.\E,
-emstr_003:240215,emstr_003,2209,77649695,%N048%%h300%The Lord is in the separate building.,
-emstr_003:240265,emstr_003,2209,77649745,Please do not be rude.\E,
-emstr_003:240301,emstr_003,2209,77649781,%N048%%h300%Everyone in the town is preparing for the attack.,
-emstr_003:240363,emstr_003,2209,77649843,Make sure you succeed.\E,
-emstr_003:240399,emstr_003,2209,77649879,%N048%%h300%The defense was successful. Well done.,
-emstr_003:240450,emstr_003,2209,77649930,"With this, the Lord can rest easy.\E",
-emstr_003:240498,emstr_003,2209,77649978,%N048%%h300%It seems that the Lord's granddaughter is doing her best to create,
-emstr_003:240577,emstr_003,2209,77650057,an Arena in the Guild of this town.\E,
-emstr_003:240626,emstr_003,2209,77650106,"%N048%%h300%The Arena is complete, apparently.",
-emstr_003:240673,emstr_003,2209,77650153,Use it to test your abilities.\E,
-emstr_003:240717,emstr_003,2209,77650197,%N048%%h300%You reached a title and Rank C so quickly...,
-emstr_003:240774,emstr_003,2209,77650254,I hear you guys are the talk of the town.\E,
-emstr_003:240829,emstr_003,2209,77650309,%N048%%h300%It seems that something huge appeared suddenly a little while ago.,
-emstr_003:240908,emstr_003,2209,77650388,"Just in case, be vigilant.\E",
-emstr_003:240948,emstr_003,2209,77650428,"%N048%%h300%How are you guys? You've made some great achievements, but just be",
-emstr_003:241027,emstr_003,2209,77650507,sure not to say rude things about the Lord.\E,
-emstr_003:241084,emstr_003,2209,77650564,%N048%%h300%Do you know anything about the Lord's granddaughter?,
-emstr_003:241149,emstr_003,2209,77650629,I haven't seen her around for a while.\E,
-emstr_003:241201,emstr_003,2209,77650681,%N048%%h300%I never expected the Lord's granddaughter had been kidnapped.,
-emstr_003:241275,emstr_003,2209,77650755,Thanks for rescuing her.\E,
-emstr_003:241313,emstr_003,2209,77650793,%N048%%h300%I heard from my granddaughter.,
-emstr_003:241356,emstr_003,2209,77650836,Just be careful not to do anything crazy.\E,
-emstr_003:241411,emstr_003,2209,77650891,%N048%%h300%Why did a castle appear in the sky...?\E,
-emstr_003:241475,emstr_003,2209,77650955,"%N048%%h300%The Lord's granddaughter's older brother has come back, they say.",
-emstr_003:241611,emstr_003,2209,77651091,"%j(HDE=4, 80:'03d3ae)%\K",
-emstr_003:241836,emstr_003,2209,77651316,"%j(HDE=1, 80:'03ced7)%\K",
-emstr_003:241861,emstr_003,2209,77651341,%N054%%h300%Everything we sell here is from the Mujika Territory.,
-emstr_003:241927,emstr_003,2209,77651407,"Everything looks delicious, yeah?",
-emstr_003:241975,emstr_003,2209,77651455,"%N054%%h300%In the Central Town of Kentron, there are items harvested from each",
-emstr_003:242055,emstr_003,2209,77651535,territory.,
-emstr_003:242066,emstr_003,2209,77651546,"If you have chance, why don't you stop by once?\E",
-emstr_003:242127,emstr_003,2209,77651607,%N054%%h300%The fruits and vegetables that are handed over to the Lord are of the,
-emstr_003:242209,emstr_003,2209,77651689,highest quality among those harvested in the Mujika Territory.,
-emstr_003:242286,emstr_003,2209,77651766,"%N054%%h300%If the Deity Sero's power may not be able to protect us, then we",
-emstr_003:242363,emstr_003,2209,77651843,have no choice but to fight together.\E,
-emstr_003:242414,emstr_003,2209,77651894,"%N054%%h300%We showed you how a bad Hero is, didn't we.",
-emstr_003:242470,emstr_003,2209,77651950,I'm really grateful to you guys.\E,
-emstr_003:242516,emstr_003,2209,77651996,%N054%%h300%Apparently a new shop has opened in Kokiriko Town.,
-emstr_003:242579,emstr_003,2209,77652059,"If you have time, why don't you stop by?\E",
-emstr_003:242633,emstr_003,2209,77652113,"%N054%%h300%They might not match the Central Town of Kentron, but the shop's",
+emstr_003:240137,emstr_003,2209,77649617,His granddaughter is at the Guild. You should pay a visit there.\E,Cucu perempuannya ada di Guild. Sebaiknya kamu mengunjunginya.\E
+emstr_003:240215,emstr_003,2209,77649695,%N048%%h300%The Lord is in the separate building.,%N048%%h300%Tuan Wilayah berada di bangunan terpisah.
+emstr_003:240265,emstr_003,2209,77649745,Please do not be rude.\E,Tolong jangan bersikap kasar.\E
+emstr_003:240301,emstr_003,2209,77649781,%N048%%h300%Everyone in the town is preparing for the attack.,%N048%%h300%Semua warga kota sedang bersiap menghadapi serangan.
+emstr_003:240363,emstr_003,2209,77649843,Make sure you succeed.\E,Pastikan kalian berhasil.\E
+emstr_003:240399,emstr_003,2209,77649879,%N048%%h300%The defense was successful. Well done.,%N048%%h300%Pertahanannya berhasil. Kerja bagus.
+emstr_003:240450,emstr_003,2209,77649930,"With this, the Lord can rest easy.\E","Dengan begitu, Tuan Wilayah bisa tenang.\E"
+emstr_003:240498,emstr_003,2209,77649978,%N048%%h300%It seems that the Lord's granddaughter is doing her best to create,%N048%%h300%Sepertinya cucu perempuan Tuan Wilayah sedang berusaha membangun
+emstr_003:240577,emstr_003,2209,77650057,an Arena in the Guild of this town.\E,Arena di Guild kota ini.\E
+emstr_003:240626,emstr_003,2209,77650106,"%N048%%h300%The Arena is complete, apparently.",%N048%%h300%Sepertinya Arena sudah selesai.
+emstr_003:240673,emstr_003,2209,77650153,Use it to test your abilities.\E,Gunakan tempat itu untuk menguji kemampuanmu.\E
+emstr_003:240717,emstr_003,2209,77650197,%N048%%h300%You reached a title and Rank C so quickly...,%N048%%h300%Kamu berhasil mendapatkan gelar dan mencapai Peringkat C secepat ini...
+emstr_003:240774,emstr_003,2209,77650254,I hear you guys are the talk of the town.\E,Katanya kalian sedang jadi bahan pembicaraan seluruh kota.\E
+emstr_003:240829,emstr_003,2209,77650309,%N048%%h300%It seems that something huge appeared suddenly a little while ago.,%N048%%h300%Sepertinya baru-baru ini sesuatu yang sangat besar tiba-tiba muncul.
+emstr_003:240908,emstr_003,2209,77650388,"Just in case, be vigilant.\E","Untuk berjaga-jaga, tetaplah waspada.\E"
+emstr_003:240948,emstr_003,2209,77650428,"%N048%%h300%How are you guys? You've made some great achievements, but just be","%N048%%h300%Bagaimana keadaan kalian? Kalian sudah mencapai banyak hal hebat, tapi jangan sampai"
+emstr_003:241027,emstr_003,2209,77650507,sure not to say rude things about the Lord.\E,mengatakan hal buruk tentang Tuan Wilayah.\E
+emstr_003:241084,emstr_003,2209,77650564,%N048%%h300%Do you know anything about the Lord's granddaughter?,%N048%%h300%Apa kamu tahu sesuatu tentang cucu perempuan Tuan Wilayah?
+emstr_003:241149,emstr_003,2209,77650629,I haven't seen her around for a while.\E,Sudah beberapa waktu aku tidak melihatnya.\E
+emstr_003:241201,emstr_003,2209,77650681,%N048%%h300%I never expected the Lord's granddaughter had been kidnapped.,%N048%%h300%Aku tidak menyangka cucu perempuan Tuan Wilayah telah diculik.
+emstr_003:241275,emstr_003,2209,77650755,Thanks for rescuing her.\E,Terima kasih sudah menyelamatkannya.\E
+emstr_003:241313,emstr_003,2209,77650793,%N048%%h300%I heard from my granddaughter.,%N048%%h300%Aku sudah mendengar kabarnya dari cucuku.
+emstr_003:241356,emstr_003,2209,77650836,Just be careful not to do anything crazy.\E,Berhati-hatilah dan jangan melakukan hal yang gegabah.\E
+emstr_003:241411,emstr_003,2209,77650891,%N048%%h300%Why did a castle appear in the sky...?\E,%N048%%h300%Kenapa kastil muncul di langit...?\E
+emstr_003:241475,emstr_003,2209,77650955,"%N048%%h300%The Lord's granddaughter's older brother has come back, they say.",%N048%%h300%Katanya kakak laki-laki cucu Tuan Wilayah sudah kembali.
+emstr_003:241611,emstr_003,2209,77651091,"%j(HDE=4, 80:'03d3ae)%\K","%j(HDE=4, 80:'03d3ae)%\K"
+emstr_003:241836,emstr_003,2209,77651316,"%j(HDE=1, 80:'03ced7)%\K","%j(HDE=1, 80:'03ced7)%\K"
+emstr_003:241861,emstr_003,2209,77651341,%N054%%h300%Everything we sell here is from the Mujika Territory.,%N054%%h300%Semua barang yang kami jual di sini berasal dari Wilayah Mujika.
+emstr_003:241927,emstr_003,2209,77651407,"Everything looks delicious, yeah?","Semuanya terlihat lezat, ya?"
+emstr_003:241975,emstr_003,2209,77651455,"%N054%%h300%In the Central Town of Kentron, there are items harvested from each","%N054%%h300%Di Kota Pusat Kentron, ada barang-barang hasil panen dari setiap"
+emstr_003:242055,emstr_003,2209,77651535,territory.,wilayah.
+emstr_003:242066,emstr_003,2209,77651546,"If you have chance, why don't you stop by once?\E","Kalau ada kesempatan, kenapa tidak mampir?\E"
+emstr_003:242127,emstr_003,2209,77651607,%N054%%h300%The fruits and vegetables that are handed over to the Lord are of the,%N054%%h300%Buah dan sayuran yang diberikan kepada Tuan Wilayah memiliki
+emstr_003:242209,emstr_003,2209,77651689,highest quality among those harvested in the Mujika Territory.,kualitas terbaik di antara hasil panen di Wilayah Mujika.
+emstr_003:242286,emstr_003,2209,77651766,"%N054%%h300%If the Deity Sero's power may not be able to protect us, then we","%N054%%h300%Jika kekuatan Dewa Sero tidak mampu melindungi kita, kita"
+emstr_003:242363,emstr_003,2209,77651843,have no choice but to fight together.\E,tidak punya pilihan selain bertarung bersama.\E
+emstr_003:242414,emstr_003,2209,77651894,"%N054%%h300%We showed you how a bad Hero is, didn't we.","%N054%%h300%Kami sudah menunjukkan seperti apa Pahlawan yang buruk itu, bukan?"
+emstr_003:242470,emstr_003,2209,77651950,I'm really grateful to you guys.\E,Aku benar-benar berterima kasih kepada kalian.\E
+emstr_003:242516,emstr_003,2209,77651996,%N054%%h300%Apparently a new shop has opened in Kokiriko Town.,%N054%%h300%Katanya toko baru telah dibuka di Kota Kokiriko.
+emstr_003:242579,emstr_003,2209,77652059,"If you have time, why don't you stop by?\E","Kalau ada waktu, kenapa tidak mampir?\E"
+emstr_003:242633,emstr_003,2209,77652113,"%N054%%h300%They might not match the Central Town of Kentron, but the shop's","%N054%%h300%Mungkin tidak sebaik Kota Pusat Kentron, tetapi toko itu"
 emstr_003:242710,emstr_003,2209,77652190,sales are increasing.\E,
 emstr_003:242745,emstr_003,2209,77652225,%N054%%h300%Do you like your title?,
 emstr_003:242781,emstr_003,2209,77652261,It's been well received in Kokiriko Town.\E,
