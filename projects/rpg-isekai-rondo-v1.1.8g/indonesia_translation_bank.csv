@@ -5225,69 +5225,69 @@ emstr_003:358743,emstr_003,2209,77768223,"%N000%%l2010000%We need to repair this
 emstr_003:359071,emstr_003,2209,77768551,%N000%%l2011304%*whew* That was easy enough.\K,%N000%%l2011304%*huft* Ternyata cukup mudah.\K
 emstr_003:359169,emstr_003,2209,77768649,"%N002%%l2030001%Okay, let's head to the next place we need to repair!\K","%N002%%l2030001%Baiklah, ayo ke tempat berikutnya yang perlu diperbaiki!\K"
 emstr_003:359450,emstr_003,2209,77768930,"%N000%%l2010000%We need to repair this place, right.\K","%N000%%l2010000%Kita perlu memperbaiki tempat ini, kan?\K"
-emstr_003:359779,emstr_003,2209,77769259,%N000%%l2011304%*whew* That was easy enough.\K,
-emstr_003:359877,emstr_003,2209,77769357,"%N002%%l2030000%Okay, let's head to the next place we need to repair!\K",
-emstr_003:360053,emstr_003,2209,77769533,%N002%%l2030101%That's everything.,
-emstr_003:360088,emstr_003,2209,77769568,Let's go back to the client!\K,
-emstr_003:360370,emstr_003,2209,77769850,%N002%%l2030100%We finished the repairs.\K,
-emstr_003:360428,emstr_003,2209,77769908,%N143%%h300%Thank you.,
-emstr_003:360451,emstr_003,2209,77769931,"The repairs seem to have been done better than I expected, and",
-emstr_003:360514,emstr_003,2209,77769994,I'm hearing happy voices from the residents.\K,
-emstr_003:360561,emstr_003,2209,77770041,"%N143%%h300%As I expected, %n4A%, you guys are good at carpentry work!\K",
-emstr_003:360634,emstr_003,2209,77770114,"%N000%%l2010909%Well, we've learned a lot.\K",
-emstr_003:360679,emstr_003,2209,77770159,"%N000%%l2010105%Anyway, we'll give these back.\K",
+emstr_003:359779,emstr_003,2209,77769259,%N000%%l2011304%*whew* That was easy enough.\K,%N000%%l2011304%*huft* Ternyata cukup mudah.\K
+emstr_003:359877,emstr_003,2209,77769357,"%N002%%l2030000%Okay, let's head to the next place we need to repair!\K","%N002%%l2030000%Baiklah, ayo ke tempat berikutnya yang perlu diperbaiki!\K"
+emstr_003:360053,emstr_003,2209,77769533,%N002%%l2030101%That's everything.,%N002%%l2030101%Semuanya sudah selesai.
+emstr_003:360088,emstr_003,2209,77769568,Let's go back to the client!\K,Ayo kembali menemui peminta bantuan!\K
+emstr_003:360370,emstr_003,2209,77769850,%N002%%l2030100%We finished the repairs.\K,%N002%%l2030100%Kami sudah menyelesaikan perbaikannya.\K
+emstr_003:360428,emstr_003,2209,77769908,%N143%%h300%Thank you.,%N143%%h300%Terima kasih.
+emstr_003:360451,emstr_003,2209,77769931,"The repairs seem to have been done better than I expected, and","Hasil perbaikannya ternyata lebih baik dari dugaanku, dan"
+emstr_003:360514,emstr_003,2209,77769994,I'm hearing happy voices from the residents.\K,aku mendengar suara gembira dari para penduduk.\K
+emstr_003:360561,emstr_003,2209,77770041,"%N143%%h300%As I expected, %n4A%, you guys are good at carpentry work!\K","%N143%%h300%Seperti dugaanku, %n4A%, kalian memang pandai bertukang!\K"
+emstr_003:360634,emstr_003,2209,77770114,"%N000%%l2010909%Well, we've learned a lot.\K","%N000%%l2010909%Yah, kami jadi belajar banyak hal.\K"
+emstr_003:360679,emstr_003,2209,77770159,"%N000%%l2010105%Anyway, we'll give these back.\K","%N000%%l2010105%Bagaimanapun, kami kembalikan alat-alat ini.\K"
 emstr_003:360899,emstr_003,2209,77770379,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:360926,emstr_003,2209,77770406,%G0%%C7%Repair Tools returned!\K,
-emstr_003:361018,emstr_003,2209,77770498,"%N143%%h300%Yeah, they're all there.\K",
-emstr_003:361072,emstr_003,2209,77770552,"%N143%%h300%Thanks to you two, I was able to deal with the other requests with ",
-emstr_003:361152,emstr_003,2209,77770632,no problems. Thank you!\K,
-emstr_003:361192,emstr_003,2209,77770672,"%N143%%h300%Come to think of it, I got a Ghost Pumpkin Bulb in thanks for",
-emstr_003:361266,emstr_003,2209,77770746,dealing with a separate request.,
-emstr_003:361299,emstr_003,2209,77770779,But there are no people with agricultural knowledge in my family.\K,
-emstr_003:361421,emstr_003,2209,77770901,"%N143%%h300%You're very knowledgeable about agriculture, aren't you, %n2A%.",
-emstr_003:361497,emstr_003,2209,77770977,Would you please take it?\K,
-emstr_003:361655,emstr_003,2209,77771135,%N002%%l2030501%Is that okay?,
-emstr_003:361685,emstr_003,2209,77771165,"If that's the case, I'll take it with pleasure.",
-emstr_003:361810,emstr_003,2209,77771290,%M201%%N999%%h300%%G0%%c(MSG_UP=1)% ,
-emstr_003:361847,emstr_003,2209,77771327,%G0%%C7%Ghost Pumpkin Bulb received!\K,
-emstr_003:361886,emstr_003,2209,77771366,%M202%%N999%%h300%%G0%You completed the quest 'Building Repairs'.,
-emstr_003:361952,emstr_003,2209,77771432,%G0%You can collect the award at the Guild where you took on the quest.\K,
-emstr_003:362142,emstr_003,2209,77771622,%N143%%h300%It is our duty to help people living in the Mujika Territory live better,
-emstr_003:362246,emstr_003,2209,77771726,%N005%%l2050000%I've processed your acceptance.,
-emstr_003:362294,emstr_003,2209,77771774,Please do your best.\K,
-emstr_003:362483,emstr_003,2209,77771963,%N161%%h300%Are you the guys who've taken on my request?\K,
+emstr_003:360926,emstr_003,2209,77770406,%G0%%C7%Repair Tools returned!\K,%G0%%C7%Peralatan Perbaikan dikembalikan!\K
+emstr_003:361018,emstr_003,2209,77770498,"%N143%%h300%Yeah, they're all there.\K","%N143%%h300%Ya, semuanya lengkap.\K"
+emstr_003:361072,emstr_003,2209,77770552,"%N143%%h300%Thanks to you two, I was able to deal with the other requests with ","%N143%%h300%Berkat kalian berdua, aku bisa menangani permintaan lainnya"
+emstr_003:361152,emstr_003,2209,77770632,no problems. Thank you!\K,tanpa masalah. Terima kasih!\K
+emstr_003:361192,emstr_003,2209,77770672,"%N143%%h300%Come to think of it, I got a Ghost Pumpkin Bulb in thanks for","%N143%%h300%Ngomong-ngomong, aku mendapat Umbi Labu Hantu sebagai ucapan terima kasih"
+emstr_003:361266,emstr_003,2209,77770746,dealing with a separate request.,karena menangani permintaan lain.
+emstr_003:361299,emstr_003,2209,77770779,But there are no people with agricultural knowledge in my family.\K,"Namun, tidak ada seorang pun di keluargaku yang memahami pertanian.\K"
+emstr_003:361421,emstr_003,2209,77770901,"%N143%%h300%You're very knowledgeable about agriculture, aren't you, %n2A%.","%N143%%h300%Kamu sangat memahami pertanian, bukan, %n2A%?"
+emstr_003:361497,emstr_003,2209,77770977,Would you please take it?\K,Maukah kamu menerimanya?\K
+emstr_003:361655,emstr_003,2209,77771135,%N002%%l2030501%Is that okay?,"%N002%%l2030501%Boleh, memangnya tidak apa-apa?"
+emstr_003:361685,emstr_003,2209,77771165,"If that's the case, I'll take it with pleasure.","Kalau begitu, dengan senang hati akan kuterima."
+emstr_003:361810,emstr_003,2209,77771290,%M201%%N999%%h300%%G0%%c(MSG_UP=1)% ,%M201%%N999%%h300%%G0%%c(MSG_UP=1)% 
+emstr_003:361847,emstr_003,2209,77771327,%G0%%C7%Ghost Pumpkin Bulb received!\K,%G0%%C7%Umbi Labu Hantu diterima!\K
+emstr_003:361886,emstr_003,2209,77771366,%M202%%N999%%h300%%G0%You completed the quest 'Building Repairs'.,%M202%%N999%%h300%%G0%Quest 'Perbaikan Bangunan' selesai.
+emstr_003:361952,emstr_003,2209,77771432,%G0%You can collect the award at the Guild where you took on the quest.\K,%G0%Kalian bisa mengambil hadiahnya di Guild tempat kalian menerima quest.\K
+emstr_003:362142,emstr_003,2209,77771622,%N143%%h300%It is our duty to help people living in the Mujika Territory live better,%N143%%h300%Sudah menjadi tugas kami untuk membantu penduduk Wilayah Mujika agar hidup lebih baik
+emstr_003:362246,emstr_003,2209,77771726,%N005%%l2050000%I've processed your acceptance.,%N005%%l2050000%Penerimaan kalian sudah kuproses.
+emstr_003:362294,emstr_003,2209,77771774,Please do your best.\K,Semoga berhasil.\K
+emstr_003:362483,emstr_003,2209,77771963,%N161%%h300%Are you the guys who've taken on my request?\K,%N161%%h300%Apakah kalian yang menerima permintaanku?\K
 emstr_003:362560,emstr_003,2209,77772040,%N001%%l2020000%That's right.,%N001%%l2020000%Benar.
-emstr_003:362590,emstr_003,2209,77772070,Please give us the details.\K,
-emstr_003:362675,emstr_003,2209,77772155,"In Area 1 of the Turquoise Wetlands, there is a monster called a",
-emstr_003:362740,emstr_003,2209,77772220,"Manufacture Turtle, that creates metal material inside its body.",
-emstr_003:362820,emstr_003,2209,77772300,%N161%%h300%I want you to defeat it and get the metal material.\K,
-emstr_003:362899,emstr_003,2209,77772379,%N000%%l2010001%I understand.,
-emstr_003:362929,emstr_003,2209,77772409,Leave the suppression of the monster to us.\K,
-emstr_003:362996,emstr_003,2209,77772476,"%N161%%h300%It's a timid creature, so you'll have to be patient as you look for it.",
-emstr_003:363080,emstr_003,2209,77772560,You'll need to use Passives and so on.\K,
-emstr_003:363121,emstr_003,2209,77772601,"%N161%%h300%Anyway, please do your best.\K",
-emstr_003:363269,emstr_003,2209,77772749,"%N001%%l2020100%Okay then, let's head to the site.\K",
-emstr_003:363562,emstr_003,2209,77773042,%N161%%h300%I want you to get the metal material from the Manufacture Turtle in ,
-emstr_003:363643,emstr_003,2209,77773123,Area 1 of the Turquoise Wetlands.,
-emstr_003:363680,emstr_003,2209,77773160,"%N161%%h300%It's a timid creature, so you'll have to be patient as you look for it.",
-emstr_003:363764,emstr_003,2209,77773244,You'll need to use Passives and so on.,
-emstr_003:363803,emstr_003,2209,77773283,Please do your best.\K,
-emstr_003:364053,emstr_003,2209,77773533,%N000%%l2010001%Sorry to have kept you waiting.,
-emstr_003:364101,emstr_003,2209,77773581,We got the metal material from the Manufacture Turtle.\K,
-emstr_003:364195,emstr_003,2209,77773675,%N001%%l2020000%This is the material we got. Please check it.\K,
+emstr_003:362590,emstr_003,2209,77772070,Please give us the details.\K,Tolong jelaskan rinciannya.\K
+emstr_003:362675,emstr_003,2209,77772155,"In Area 1 of the Turquoise Wetlands, there is a monster called a","Di Area 1 Rawa Pirus, ada monster bernama Kura-Kura Manufaktur"
+emstr_003:362740,emstr_003,2209,77772220,"Manufacture Turtle, that creates metal material inside its body.",yang menghasilkan bahan logam di dalam tubuhnya.
+emstr_003:362820,emstr_003,2209,77772300,%N161%%h300%I want you to defeat it and get the metal material.\K,%N161%%h300%Aku ingin kalian mengalahkannya dan mengambil bahan logam itu.\K
+emstr_003:362899,emstr_003,2209,77772379,%N000%%l2010001%I understand.,%N000%%l2010001%Aku mengerti.
+emstr_003:362929,emstr_003,2209,77772409,Leave the suppression of the monster to us.\K,Serahkan urusan mengalahkan monster itu kepada kami.\K
+emstr_003:362996,emstr_003,2209,77772476,"%N161%%h300%It's a timid creature, so you'll have to be patient as you look for it.","%N161%%h300%Makhluk itu penakut, jadi kalian harus sabar saat mencarinya."
+emstr_003:363080,emstr_003,2209,77772560,You'll need to use Passives and so on.\K,Kalian perlu menggunakan skill Pasif dan sebagainya.\K
+emstr_003:363121,emstr_003,2209,77772601,"%N161%%h300%Anyway, please do your best.\K","%N161%%h300%Bagaimanapun, semoga berhasil.\K"
+emstr_003:363269,emstr_003,2209,77772749,"%N001%%l2020100%Okay then, let's head to the site.\K","%N001%%l2020100%Baiklah, ayo menuju lokasinya.\K"
+emstr_003:363562,emstr_003,2209,77773042,%N161%%h300%I want you to get the metal material from the Manufacture Turtle in ,%N161%%h300%Aku ingin kalian mendapatkan bahan logam dari Kura-Kura Manufaktur di
+emstr_003:363643,emstr_003,2209,77773123,Area 1 of the Turquoise Wetlands.,Area 1 Rawa Pirus.
+emstr_003:363680,emstr_003,2209,77773160,"%N161%%h300%It's a timid creature, so you'll have to be patient as you look for it.","%N161%%h300%Makhluk itu penakut, jadi kalian harus sabar saat mencarinya."
+emstr_003:363764,emstr_003,2209,77773244,You'll need to use Passives and so on.,Kalian perlu menggunakan skill Pasif dan sebagainya.
+emstr_003:363803,emstr_003,2209,77773283,Please do your best.\K,Semoga berhasil.\K
+emstr_003:364053,emstr_003,2209,77773533,%N000%%l2010001%Sorry to have kept you waiting.,%N000%%l2010001%Maaf sudah membuatmu menunggu.
+emstr_003:364101,emstr_003,2209,77773581,We got the metal material from the Manufacture Turtle.\K,Kami mendapatkan bahan logam dari Kura-Kura Manufaktur.\K
+emstr_003:364195,emstr_003,2209,77773675,%N001%%l2020000%This is the material we got. Please check it.\K,%N001%%l2020000%Inilah bahan yang kami dapatkan. Silakan periksa.\K
 emstr_003:364541,emstr_003,2209,77774021,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:364568,emstr_003,2209,77774048,%G0%%C7%Shiny Metal Material handed over!\K,
-emstr_003:364612,emstr_003,2209,77774092,%N161%%h300%Oh... This is really it...,
-emstr_003:364651,emstr_003,2209,77774131,I never thought you'd actually get it for me...\K,
-emstr_003:364761,emstr_003,2209,77774241,%N000%%l2010404%Is it so difficult to find Manufacture Turtles?,
-emstr_003:364880,emstr_003,2209,77774360,%N161%%h300%I've asked Adventurers who've learned Exploration Passives,
-emstr_003:364951,emstr_003,2209,77774431,"any number of times, but nobody has been able to find one for me.",
-emstr_003:365020,emstr_003,2209,77774500,%N161%%h300%What sort of Exploration Passive did you guys use?\K,
-emstr_003:365098,emstr_003,2209,77774578,%N000%%l2010100%'Precious Metal Detection'.\K,
-emstr_003:365163,emstr_003,2209,77774643,"%N161%%h300%I see... Even it can dodge Passives that detect monsters, it can't",
-emstr_003:365242,emstr_003,2209,77774722,hide the metal it generates.\K,
-emstr_003:365285,emstr_003,2209,77774765,"%N161%%h300%So now, I can finally make an accessory for my wife...\K",
-emstr_003:365373,emstr_003,2209,77774853,"%N161%%h300%Ah, I nearly forgot to ask! What are your names?\K",
+emstr_003:364568,emstr_003,2209,77774048,%G0%%C7%Shiny Metal Material handed over!\K,%G0%%C7%Bahan Logam Berkilau diserahkan!\K
+emstr_003:364612,emstr_003,2209,77774092,%N161%%h300%Oh... This is really it...,%N161%%h300%Oh... Ini benar-benar bahan itu...
+emstr_003:364651,emstr_003,2209,77774131,I never thought you'd actually get it for me...\K,Aku tidak menyangka kalian benar-benar bisa mendapatkannya untukku...\K
+emstr_003:364761,emstr_003,2209,77774241,%N000%%l2010404%Is it so difficult to find Manufacture Turtles?,%N000%%l2010404%Apakah Kura-Kura Manufaktur sulit ditemukan?
+emstr_003:364880,emstr_003,2209,77774360,%N161%%h300%I've asked Adventurers who've learned Exploration Passives,%N161%%h300%Aku sudah berkali-kali meminta bantuan Petualang yang mempelajari
+emstr_003:364951,emstr_003,2209,77774431,"any number of times, but nobody has been able to find one for me.","skill Pasif Eksplorasi, tetapi tak seorang pun berhasil menemukannya."
+emstr_003:365020,emstr_003,2209,77774500,%N161%%h300%What sort of Exploration Passive did you guys use?\K,%N161%%h300%Skill Pasif Eksplorasi apa yang kalian gunakan?\K
+emstr_003:365098,emstr_003,2209,77774578,%N000%%l2010100%'Precious Metal Detection'.\K,%N000%%l2010100%'Deteksi Logam Berharga'.\K
+emstr_003:365163,emstr_003,2209,77774643,"%N161%%h300%I see... Even it can dodge Passives that detect monsters, it can't","%N161%%h300%Begitu... Meski dia bisa menghindari skill Pasif pendeteksi monster, dia tidak bisa"
+emstr_003:365242,emstr_003,2209,77774722,hide the metal it generates.\K,menyembunyikan logam yang dihasilkannya.\K
+emstr_003:365285,emstr_003,2209,77774765,"%N161%%h300%So now, I can finally make an accessory for my wife...\K","%N161%%h300%Jadi sekarang, akhirnya aku bisa membuat aksesori untuk istriku...\K"
+emstr_003:365373,emstr_003,2209,77774853,"%N161%%h300%Ah, I nearly forgot to ask! What are your names?\K","%N161%%h300%Ah, hampir lupa bertanya! Siapa nama kalian?\K"
 emstr_003:365462,emstr_003,2209,77774942,%N000%%l2010505%I'm %n0A%. This is %n1A%.,
 emstr_003:365504,emstr_003,2209,77774984,We belong to the %n4A% party.\K,
 emstr_003:365536,emstr_003,2209,77775016,%N161%%h300%Hmmm... I'll remember that.\K,
