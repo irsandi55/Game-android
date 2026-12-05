@@ -3666,66 +3666,66 @@ emstr_003:242470,emstr_003,2209,77651950,I'm really grateful to you guys.\E,Aku 
 emstr_003:242516,emstr_003,2209,77651996,%N054%%h300%Apparently a new shop has opened in Kokiriko Town.,%N054%%h300%Katanya toko baru telah dibuka di Kota Kokiriko.
 emstr_003:242579,emstr_003,2209,77652059,"If you have time, why don't you stop by?\E","Kalau ada waktu, kenapa tidak mampir?\E"
 emstr_003:242633,emstr_003,2209,77652113,"%N054%%h300%They might not match the Central Town of Kentron, but the shop's","%N054%%h300%Mungkin tidak sebaik Kota Pusat Kentron, tetapi toko itu"
-emstr_003:242710,emstr_003,2209,77652190,sales are increasing.\E,
-emstr_003:242745,emstr_003,2209,77652225,%N054%%h300%Do you like your title?,
-emstr_003:242781,emstr_003,2209,77652261,It's been well received in Kokiriko Town.\E,
-emstr_003:242836,emstr_003,2209,77652316,%N054%%h300%Apparently giants have appeared around the border between the Humans,
-emstr_003:242917,emstr_003,2209,77652397,and the Demons.\K,
-emstr_003:242935,emstr_003,2209,77652415,"%N054%%h300%It's a little bit difficult to believe, but I guess the existence of that giant",
-emstr_003:243027,emstr_003,2209,77652507,backs up that fact.\E,
-emstr_003:243060,emstr_003,2209,77652540,%N054%%h300%We shared fruit and other things with the evacuees who'd lost their homes.,
-emstr_003:243147,emstr_003,2209,77652627,It's nice to see people eating and enjoying the food.\K,
-emstr_003:243214,emstr_003,2209,77652694,%N054%%h300%Are you going to the hideout of the Overlord's Army?,
-emstr_003:243279,emstr_003,2209,77652759,Be sure that you come back.\E,
-emstr_003:243320,emstr_003,2209,77652800,%N054%%h300%The Overlord... What's he intending to do there...?\E,
-emstr_003:243397,emstr_003,2209,77652877,%N054%%h300%I heard from Froot and the others.,
-emstr_003:243444,emstr_003,2209,77652924,You seem to be enjoying your mellow life.\E,
-emstr_003:243618,emstr_003,2209,77653098,%N113%%h300%Welcome!,
-emstr_003:243639,emstr_003,2209,77653119,We have fresh fish!\E,
-emstr_003:243672,emstr_003,2209,77653152,%N113%%h300%Welcome!,
-emstr_003:243693,emstr_003,2209,77653173,"When you feel uneasy, there's nothing to beat delicious fish.\E",
-emstr_003:243768,emstr_003,2209,77653248,%N113%%h300%Welcome! Today's another happy day!,
-emstr_003:243816,emstr_003,2209,77653296,You can buy this Happy Fish at a great price!\E,
-emstr_003:243875,emstr_003,2209,77653355,%N113%%h300%Welcome! Today's another day of competition!,
-emstr_003:243932,emstr_003,2209,77653412,You can buy this Winner Fish at a great price!\E,
-emstr_003:243992,emstr_003,2209,77653472,%N113%%h300%Welcome! It's fine to pay attention to that castle in the sky...,
-emstr_003:244069,emstr_003,2209,77653549,But don't you care about this Jumping Fish?\E,
-emstr_003:244126,emstr_003,2209,77653606,"%N113%%h300%Welcome! If you wanna live in peace, you should eat this fish!",
-emstr_003:244201,emstr_003,2209,77653681,It's called a Peace Shark!\E,
-emstr_003:244235,emstr_003,2209,77653715,"%j(HDE=5,  5:'03ddcc)%\K",
-emstr_003:244285,emstr_003,2209,77653765,"%j(HDE=4, 80:'03dd0d)%\K",
-emstr_003:244310,emstr_003,2209,77653790,"%j(HDE=4,  5:'03dccb)%\K",
-emstr_003:244360,emstr_003,2209,77653840,"%j(HDE=3,  5:'03dc18)%\K",
-emstr_003:244410,emstr_003,2209,77653890,"%j(HDE=2, 95:'03db3a)%\K",
-emstr_003:244435,emstr_003,2209,77653915,"%j(HDE=2, 40:'03dad5)%\K",
-emstr_003:244460,emstr_003,2209,77653940,"%j(HDE=2, 20:'03da6b)%\K",
-emstr_003:244535,emstr_003,2209,77654015,"%N019%%h300%In the past, this town was still prosperous.",
-emstr_003:244592,emstr_003,2209,77654072,Things got like this after the Lord became ill.,
-emstr_003:244640,emstr_003,2209,77654120,"Froot seems to be trying her hardest, but...\E",
-emstr_003:244698,emstr_003,2209,77654178,%N019%%h300%Froot works too hard for the sake of the town.,
-emstr_003:244757,emstr_003,2209,77654237,She should take a break sometimes...\E,
-emstr_003:244807,emstr_003,2209,77654287,%N019%%h300%Apparently a woodworking shop has opened.,
-emstr_003:244861,emstr_003,2209,77654341,I hope it's a trigger that'll make this town prosper once again.\E,
-emstr_003:244939,emstr_003,2209,77654419,"%N019%%h300%We're all gonna work together, and we're gonna be sure to protect",
-emstr_003:245017,emstr_003,2209,77654497,Kokiriko Town.\E,
-emstr_003:245045,emstr_003,2209,77654525,%N019%%h300%I was surprised when Froot gave that Hero a Guild withdrawal,
-emstr_003:245146,emstr_003,2209,77654626,"%N019%%h300%Thanks to Froot and you guys, I really feel that this town is so",
-emstr_003:245223,emstr_003,2209,77654703,full of energy.\E,
-emstr_003:245252,emstr_003,2209,77654732,%N019%%h300%An Arena... I guess all I can do is watch the young people as they,
-emstr_003:245331,emstr_003,2209,77654811,take on the challenges.\E,
-emstr_003:245368,emstr_003,2209,77654848,%N019%%h300%The population of Kokiriko Town has increased again.,
-emstr_003:245433,emstr_003,2209,77654913,Now nobody will say that the town isn't flourishing.\E,
-emstr_003:245499,emstr_003,2209,77654979,%N019%%h300%What is that giant...?\E,
-emstr_003:245547,emstr_003,2209,77655027,%N019%%h300%*hohoho* This scenery is so nostalgic...\E,
-emstr_003:245613,emstr_003,2209,77655093,%N019%%h300%The hideout is the territory of the Overlord's Army.,
-emstr_003:245678,emstr_003,2209,77655158,Be careful.\E,
-emstr_003:245703,emstr_003,2209,77655183,%N019%%h300%I heard that the Overlord made that that castle...,
-emstr_003:245766,emstr_003,2209,77655246,But is that really true?\E,
-emstr_003:245804,emstr_003,2209,77655284,"%N019%%h300%Peace, eh...",
-emstr_003:245829,emstr_003,2209,77655309,That has a good ring to it.\E,
-emstr_003:245989,emstr_003,2209,77655469,"%j(HDE=3,  5:'03df88)%\K",
-emstr_003:246039,emstr_003,2209,77655519,%N020%%h300%This town is very quiet. It's an easy town to live in.,
-emstr_003:246106,emstr_003,2209,77655586,I really like it.\E,
+emstr_003:242710,emstr_003,2209,77652190,sales are increasing.\E,Penjualan semakin meningkat.\E
+emstr_003:242745,emstr_003,2209,77652225,%N054%%h300%Do you like your title?,%N054%%h300%Kamu suka dengan gelarmu?
+emstr_003:242781,emstr_003,2209,77652261,It's been well received in Kokiriko Town.\E,Gelarmu diterima dengan baik di Kota Kokiriko.\E
+emstr_003:242836,emstr_003,2209,77652316,%N054%%h300%Apparently giants have appeared around the border between the Humans,%N054%%h300%Katanya para raksasa muncul di sekitar perbatasan antara manusia
+emstr_003:242917,emstr_003,2209,77652397,and the Demons.\K,dan iblis.\K
+emstr_003:242935,emstr_003,2209,77652415,"%N054%%h300%It's a little bit difficult to believe, but I guess the existence of that giant","%N054%%h300%Awalnya sulit dipercaya, tetapi keberadaan raksasa itu sepertinya"
+emstr_003:243027,emstr_003,2209,77652507,backs up that fact.\E,membuktikan kebenaran kabar tersebut.\E
+emstr_003:243060,emstr_003,2209,77652540,%N054%%h300%We shared fruit and other things with the evacuees who'd lost their homes.,%N054%%h300%Kami berbagi buah dan makanan lainnya dengan para pengungsi yang kehilangan rumah.
+emstr_003:243147,emstr_003,2209,77652627,It's nice to see people eating and enjoying the food.\K,Senang melihat mereka makan dan menikmati hidangan itu.\K
+emstr_003:243214,emstr_003,2209,77652694,%N054%%h300%Are you going to the hideout of the Overlord's Army?,%N054%%h300%Apa kalian akan pergi ke tempat persembunyian pasukan Overlord?
+emstr_003:243279,emstr_003,2209,77652759,Be sure that you come back.\E,Pastikan kalian kembali dengan selamat.\E
+emstr_003:243320,emstr_003,2209,77652800,%N054%%h300%The Overlord... What's he intending to do there...?\E,%N054%%h300%Overlord... Apa yang ingin dia lakukan di sana...?\E
+emstr_003:243397,emstr_003,2209,77652877,%N054%%h300%I heard from Froot and the others.,%N054%%h300%Aku sudah mendengarnya dari Froot dan yang lainnya.
+emstr_003:243444,emstr_003,2209,77652924,You seem to be enjoying your mellow life.\E,Sepertinya kalian menikmati hidup dengan santai.\E
+emstr_003:243618,emstr_003,2209,77653098,%N113%%h300%Welcome!,%N113%%h300%Selamat datang!
+emstr_003:243639,emstr_003,2209,77653119,We have fresh fish!\E,Kami punya ikan segar!\E
+emstr_003:243672,emstr_003,2209,77653152,%N113%%h300%Welcome!,%N113%%h300%Selamat datang!
+emstr_003:243693,emstr_003,2209,77653173,"When you feel uneasy, there's nothing to beat delicious fish.\E","Saat merasa gelisah, tidak ada yang mengalahkan ikan lezat.\E"
+emstr_003:243768,emstr_003,2209,77653248,%N113%%h300%Welcome! Today's another happy day!,%N113%%h300%Selamat datang! Hari ini juga hari yang menyenangkan!
+emstr_003:243816,emstr_003,2209,77653296,You can buy this Happy Fish at a great price!\E,Kalian bisa membeli Ikan Bahagia ini dengan harga murah!\E
+emstr_003:243875,emstr_003,2209,77653355,%N113%%h300%Welcome! Today's another day of competition!,%N113%%h300%Selamat datang! Hari ini hari perlombaan lagi!
+emstr_003:243932,emstr_003,2209,77653412,You can buy this Winner Fish at a great price!\E,Kalian bisa membeli Ikan Pemenang ini dengan harga murah!\E
+emstr_003:243992,emstr_003,2209,77653472,%N113%%h300%Welcome! It's fine to pay attention to that castle in the sky...,%N113%%h300%Selamat datang! Tak apa memperhatikan kastil di langit...
+emstr_003:244069,emstr_003,2209,77653549,But don't you care about this Jumping Fish?\E,Tapi bagaimana dengan Ikan Pelompat ini?\E
+emstr_003:244126,emstr_003,2209,77653606,"%N113%%h300%Welcome! If you wanna live in peace, you should eat this fish!","%N113%%h300%Selamat datang! Kalau ingin hidup damai, sebaiknya makan ikan ini!"
+emstr_003:244201,emstr_003,2209,77653681,It's called a Peace Shark!\E,Namanya Hiu Perdamaian!\E
+emstr_003:244235,emstr_003,2209,77653715,"%j(HDE=5,  5:'03ddcc)%\K","%j(HDE=5,  5:'03ddcc)%\K"
+emstr_003:244285,emstr_003,2209,77653765,"%j(HDE=4, 80:'03dd0d)%\K","%j(HDE=4, 80:'03dd0d)%\K"
+emstr_003:244310,emstr_003,2209,77653790,"%j(HDE=4,  5:'03dccb)%\K","%j(HDE=4,  5:'03dccb)%\K"
+emstr_003:244360,emstr_003,2209,77653840,"%j(HDE=3,  5:'03dc18)%\K","%j(HDE=3,  5:'03dc18)%\K"
+emstr_003:244410,emstr_003,2209,77653890,"%j(HDE=2, 95:'03db3a)%\K","%j(HDE=2, 95:'03db3a)%\K"
+emstr_003:244435,emstr_003,2209,77653915,"%j(HDE=2, 40:'03dad5)%\K","%j(HDE=2, 40:'03dad5)%\K"
+emstr_003:244460,emstr_003,2209,77653940,"%j(HDE=2, 20:'03da6b)%\K","%j(HDE=2, 20:'03da6b)%\K"
+emstr_003:244535,emstr_003,2209,77654015,"%N019%%h300%In the past, this town was still prosperous.","%N019%%h300%Dulu, kota ini masih makmur."
+emstr_003:244592,emstr_003,2209,77654072,Things got like this after the Lord became ill.,Keadaan menjadi seperti ini setelah Tuan Wilayah jatuh sakit.
+emstr_003:244640,emstr_003,2209,77654120,"Froot seems to be trying her hardest, but...\E","Froot sepertinya sudah berusaha sekuat tenaga, tetapi...\E"
+emstr_003:244698,emstr_003,2209,77654178,%N019%%h300%Froot works too hard for the sake of the town.,%N019%%h300%Froot bekerja terlalu keras demi kota ini.
+emstr_003:244757,emstr_003,2209,77654237,She should take a break sometimes...\E,Sesekali dia seharusnya beristirahat...\E
+emstr_003:244807,emstr_003,2209,77654287,%N019%%h300%Apparently a woodworking shop has opened.,%N019%%h300%Katanya bengkel kayu telah dibuka.
+emstr_003:244861,emstr_003,2209,77654341,I hope it's a trigger that'll make this town prosper once again.\E,Semoga itu menjadi awal yang membuat kota ini makmur kembali.\E
+emstr_003:244939,emstr_003,2209,77654419,"%N019%%h300%We're all gonna work together, and we're gonna be sure to protect",%N019%%h300%Kita semua akan bekerja sama dan pasti melindungi
+emstr_003:245017,emstr_003,2209,77654497,Kokiriko Town.\E,Kota Kokiriko.\E
+emstr_003:245045,emstr_003,2209,77654525,%N019%%h300%I was surprised when Froot gave that Hero a Guild withdrawal,%N019%%h300%Aku terkejut saat Froot memberikan surat pengunduran diri dari Guild kepada Pahlawan itu.
+emstr_003:245146,emstr_003,2209,77654626,"%N019%%h300%Thanks to Froot and you guys, I really feel that this town is so","%N019%%h300%Berkat Froot dan kalian, aku benar-benar merasa kota ini menjadi sangat"
+emstr_003:245223,emstr_003,2209,77654703,full of energy.\E,hidup kembali.\E
+emstr_003:245252,emstr_003,2209,77654732,%N019%%h300%An Arena... I guess all I can do is watch the young people as they,%N019%%h300%Arena... Kurasa yang bisa kulakukan hanya menyaksikan anak-anak muda saat mereka
+emstr_003:245331,emstr_003,2209,77654811,take on the challenges.\E,menghadapi tantangan.\E
+emstr_003:245368,emstr_003,2209,77654848,%N019%%h300%The population of Kokiriko Town has increased again.,%N019%%h300%Jumlah penduduk Kota Kokiriko bertambah lagi.
+emstr_003:245433,emstr_003,2209,77654913,Now nobody will say that the town isn't flourishing.\E,Sekarang tidak akan ada lagi yang bilang kota ini tidak makmur.\E
+emstr_003:245499,emstr_003,2209,77654979,%N019%%h300%What is that giant...?\E,%N019%%h300%Raksasa apa itu...?\E
+emstr_003:245547,emstr_003,2209,77655027,%N019%%h300%*hohoho* This scenery is so nostalgic...\E,%N019%%h300%*hohoho* Pemandangan ini begitu mengingatkanku pada masa lalu...\E
+emstr_003:245613,emstr_003,2209,77655093,%N019%%h300%The hideout is the territory of the Overlord's Army.,%N019%%h300%Tempat persembunyian itu berada di wilayah pasukan Overlord.
+emstr_003:245678,emstr_003,2209,77655158,Be careful.\E,Hati-hati.\E
+emstr_003:245703,emstr_003,2209,77655183,%N019%%h300%I heard that the Overlord made that that castle...,%N019%%h300%Aku dengar Overlord yang membangun kastil itu...
+emstr_003:245766,emstr_003,2209,77655246,But is that really true?\E,Tapi benarkah begitu?\E
+emstr_003:245804,emstr_003,2209,77655284,"%N019%%h300%Peace, eh...","%N019%%h300%Perdamaian, ya..."
+emstr_003:245829,emstr_003,2209,77655309,That has a good ring to it.\E,Kedengarannya indah.\E
+emstr_003:245989,emstr_003,2209,77655469,"%j(HDE=3,  5:'03df88)%\K","%j(HDE=3,  5:'03df88)%\K"
+emstr_003:246039,emstr_003,2209,77655519,%N020%%h300%This town is very quiet. It's an easy town to live in.,%N020%%h300%Kota ini sangat tenang. Nyaman sekali untuk ditinggali.
+emstr_003:246106,emstr_003,2209,77655586,I really like it.\E,Aku sangat menyukainya.\E
 emstr_003:246137,emstr_003,2209,77655617,%N020%%h300%The girl who's the Guild Chief of this town...,
 emstr_003:246196,emstr_003,2209,77655676,Why does she wear those false ears...?\E,
 emstr_003:246248,emstr_003,2209,77655728,"%N020%%h300%The girl who's the Guild Chief... She's called Froot, if I remember right.",
