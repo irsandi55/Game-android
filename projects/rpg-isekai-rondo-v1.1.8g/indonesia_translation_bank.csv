@@ -3181,66 +3181,66 @@ emstr_003:207920,emstr_003,2209,77617400,"status, and people in that town will t
 emstr_003:207993,emstr_003,2209,77617473,%N012%%h300%And it would be perfect if the Passives activated by 'Soul Companion',%N012%%h300%Akan lebih sempurna jika skill Pasif yang diaktifkan oleh 'Pendamping Jiwa' 
 emstr_003:208075,emstr_003,2209,77617555,were also reflected in the henchmen!\K,juga tercermin pada para pengikut!\K
 emstr_003:208131,emstr_003,2209,77617611,"%N003%%l2040202%By henchmen, do you mean us?",%N003%%l2040202%Maksudmu para pengikut itu kami? 
-emstr_003:208176,emstr_003,2209,77617656,We're allies!\K,
-emstr_003:208320,emstr_003,2209,77617800,%N012%%h300%Are you saying you're not satisfied with being %n0A%'s henchmen?,
-emstr_003:208397,emstr_003,2209,77617877,"You're pretty arrogant, kid.\K",
-emstr_003:208450,emstr_003,2209,77617930,"%N002%%l2030210%Hey, what did you call %n3A%?\K",
-emstr_003:208514,emstr_003,2209,77617994,%N012%%h300%*hmph* Didn't you hear?,
-emstr_003:208550,emstr_003,2209,77618030,"I called her an arrogant, impolite little girl...\K",
-emstr_003:208614,emstr_003,2209,77618094,%N000%%l2011010%That's enough!\K,
-emstr_003:208647,emstr_003,2209,77618127,%N000%%l2010202%Angriff! Stop talking to my friends like that!\K,
-emstr_003:208779,emstr_003,2209,77618259,"%N000%%l2010706%I apologize to you too, %n3A%.\K",
-emstr_003:208844,emstr_003,2209,77618324,"%N003%%l2040808%I'm just a little annoyed, so it's okay.\K",
-emstr_003:208944,emstr_003,2209,77618424,"%N003%%l2040004%More than that, how can we learn those two Passives?",
-emstr_003:209045,emstr_003,2209,77618525,%N012%%h300%...There are examples of both being learned from Area 3 of Toona,
-emstr_003:209135,emstr_003,2209,77618615,%N012%%h300%You can learn 'Another Self' from the fountain.,
-emstr_003:209195,emstr_003,2209,77618675,'Soul Companion' is said to have been learned by someone who ate,
-emstr_003:209260,emstr_003,2209,77618740,the flesh of the fish-type special monster Ichthus.\K,
-emstr_003:209326,emstr_003,2209,77618806,%N001%%l2020003%Toona Sanctuary is a level we can enter with the next Guild Rank.,
-emstr_003:209422,emstr_003,2209,77618902,"%N000%%l2010001%Okay, shall we give it a try?\K",
-emstr_003:209481,emstr_003,2209,77618961,"%N000%%l2010501%Thanks, Angriff. Good info!\K",
-emstr_003:209559,emstr_003,2209,77619039,%N012%%h300%(%n0A% praised me!,
-emstr_003:209590,emstr_003,2209,77619070,"Ah, what joy! What good fortune!)\K",
-emstr_003:209642,emstr_003,2209,77619122,%N012%%h300%(More... I wanna be praised more!)\K,
-emstr_003:209808,emstr_003,2209,77619288,I've finished researching the information you wanted to know!,
-emstr_003:209870,emstr_003,2209,77619350,Do you want to hear it?\K,
-emstr_003:209896,emstr_003,2209,77619376,%N000%%l2010406%Information I wanted to know?,
-emstr_003:209942,emstr_003,2209,77619422,Was there something?\K,
-emstr_003:209979,emstr_003,2209,77619459,%N012%%h300%About Froot's parents and brother.,
-emstr_003:210026,emstr_003,2209,77619506,You must have been curious about the reason for their absence!\K,
-emstr_003:210143,emstr_003,2209,77619623,"%N012%%h300%Her father, Oboe, and her mother, Keina, used most of the money ",
-emstr_003:210220,emstr_003,2209,77619700,"in the territory, and then ran off five years ago!\K",
-emstr_003:210359,emstr_003,2209,77619839,%N012%%h300%And her brother Figgot also followed his parents two years ago...\K,
-emstr_003:210510,emstr_003,2209,77619990,%N012%%h300%%n0A%? What are you angry about?\K,
-emstr_003:210557,emstr_003,2209,77620037,%N000%%l2010602%...Come here.\K,
-emstr_003:210766,emstr_003,2209,77620246,"%N012%%h300%What do you wanna do with me, bringing me to a place like this?",
-emstr_003:210842,emstr_003,2209,77620322,"I'll accept whatever you do, though...\K",
-emstr_003:210950,emstr_003,2209,77620430,"%N000%%l2010706%(It's okay to call him here, but how do I get angry or scold him?",
-emstr_003:211032,emstr_003,2209,77620512,"In my previous life, I was always fired before I got any subordinates...)\K",
-emstr_003:211108,emstr_003,2209,77620588,%N000%%l2010206%(But I'm probably the only one who Angriff listens to.,
-emstr_003:211179,emstr_003,2209,77620659,I guess I'll just have to do what I can.)\K,
-emstr_003:211237,emstr_003,2209,77620717,%N000%%l2010003%Angriff.,
-emstr_003:211262,emstr_003,2209,77620742,"Why did you investigate Froot's family without permission,",
-emstr_003:211321,emstr_003,2209,77620801,"and on top of that, talk to us about it?\K",
-emstr_003:211364,emstr_003,2209,77620844,"%N012%%h300%I wanted to make you happy, that's why.\K",
-emstr_003:211418,emstr_003,2209,77620898,%N000%%l2010302%Do you think I'd be happy about something like that?,
-emstr_003:211487,emstr_003,2209,77620967,Don't do things that other people would dislike. Isn't that normal?\K,
-emstr_003:211620,emstr_003,2209,77621100,"%N000%%l2010403%(Ah, yeah.",
-emstr_003:211647,emstr_003,2209,77621127,Angriff's status changed because of 'Absolute Loyalty'.)\K,
-emstr_003:211706,emstr_003,2209,77621186,"%N000%%l2010806%(So at his root, his status might still be 'Bad'.)",
-emstr_003:211776,emstr_003,2209,77621256,"%N000%%l2011306%(But even so, I can't just brush it off as 'it can't be helped'.",
-emstr_003:211857,emstr_003,2209,77621337,"If I can't change Angriff's way of thinking at this point, sooner",
-emstr_003:211923,emstr_003,2209,77621403,or later we'll end up in more than an argument.)\K,
-emstr_003:211974,emstr_003,2209,77621454,"%N000%%l2010803%(For Angriff, I'm number one.",
-emstr_003:212020,emstr_003,2209,77621500,"So if I use myself as a standard, he'll understand, won't he?)",
-emstr_003:212086,emstr_003,2209,77621566,%N000%%l2010006%Angriff.,
-emstr_003:212111,emstr_003,2209,77621591,What would you think if I was called someone's henchman?\K,
-emstr_003:212184,emstr_003,2209,77621664,%N012%%h300%I'd cut the person into pieces.\K,
-emstr_003:212242,emstr_003,2209,77621722,%N000%%l2011004%Such strong murderous intent!\K,
-emstr_003:212290,emstr_003,2209,77621770,"%N000%%l2010004%But you'd be angry, right?",
-emstr_003:212333,emstr_003,2209,77621813,So what if there was someone who revealed my personal information ,
-emstr_003:212400,emstr_003,2209,77621880,without permission?\K,
-emstr_003:212436,emstr_003,2209,77621916,"%N012%%h300%I'd smash them into pieces without leaving even the bones, and then ",
+emstr_003:208176,emstr_003,2209,77617656,We're allies!\K,Kita ini sekutu!\K
+emstr_003:208320,emstr_003,2209,77617800,%N012%%h300%Are you saying you're not satisfied with being %n0A%'s henchmen?,%N012%%h300%Maksudmu kamu tidak puas hanya menjadi anak buah %n0A%?
+emstr_003:208397,emstr_003,2209,77617877,"You're pretty arrogant, kid.\K","Kau cukup sombong, bocah.\K"
+emstr_003:208450,emstr_003,2209,77617930,"%N002%%l2030210%Hey, what did you call %n3A%?\K","%N002%%l2030210%Hei, apa yang tadi kau katakan tentang %n3A%?\K"
+emstr_003:208514,emstr_003,2209,77617994,%N012%%h300%*hmph* Didn't you hear?,%N012%%h300%*hmph* Apa kau tidak dengar?
+emstr_003:208550,emstr_003,2209,77618030,"I called her an arrogant, impolite little girl...\K",Aku menyebutnya gadis kecil yang sombong dan tidak sopan...\K
+emstr_003:208614,emstr_003,2209,77618094,%N000%%l2011010%That's enough!\K,%N000%%l2011010%Cukup!\K
+emstr_003:208647,emstr_003,2209,77618127,%N000%%l2010202%Angriff! Stop talking to my friends like that!\K,%N000%%l2010202%Angriff! Jangan bicara seperti itu kepada teman-temanku!\K
+emstr_003:208779,emstr_003,2209,77618259,"%N000%%l2010706%I apologize to you too, %n3A%.\K","%N000%%l2010706%Aku juga minta maaf kepadamu, %n3A%.\K"
+emstr_003:208844,emstr_003,2209,77618324,"%N003%%l2040808%I'm just a little annoyed, so it's okay.\K","%N003%%l2040808%Aku hanya sedikit kesal, jadi tidak apa-apa.\K"
+emstr_003:208944,emstr_003,2209,77618424,"%N003%%l2040004%More than that, how can we learn those two Passives?","%N003%%l2040004%Selain itu, bagaimana cara kita mempelajari kedua skill Pasif itu?"
+emstr_003:209045,emstr_003,2209,77618525,%N012%%h300%...There are examples of both being learned from Area 3 of Toona,%N012%%h300%Ada contoh orang yang mempelajari keduanya di Area 3 Toona
+emstr_003:209135,emstr_003,2209,77618615,%N012%%h300%You can learn 'Another Self' from the fountain.,%N012%%h300%Kamu bisa mempelajari 'Diri yang Lain' dari air mancur.
+emstr_003:209195,emstr_003,2209,77618675,'Soul Companion' is said to have been learned by someone who ate,'Pendamping Jiwa' kabarnya dipelajari oleh seseorang yang memakan
+emstr_003:209260,emstr_003,2209,77618740,the flesh of the fish-type special monster Ichthus.\K,daging monster khusus jenis ikan bernama Ichthus.\K
+emstr_003:209326,emstr_003,2209,77618806,%N001%%l2020003%Toona Sanctuary is a level we can enter with the next Guild Rank.,%N001%%l2020003%Kuil Toona adalah area yang bisa kita masuki setelah naik satu Peringkat Guild lagi.
+emstr_003:209422,emstr_003,2209,77618902,"%N000%%l2010001%Okay, shall we give it a try?\K","%N000%%l2010001%Baiklah, mau kita coba?\K"
+emstr_003:209481,emstr_003,2209,77618961,"%N000%%l2010501%Thanks, Angriff. Good info!\K","%N000%%l2010501%Terima kasih, Angriff. Informasinya bagus!\K"
+emstr_003:209559,emstr_003,2209,77619039,%N012%%h300%(%n0A% praised me!,%N012%%h300%( %n0A% memujiku!
+emstr_003:209590,emstr_003,2209,77619070,"Ah, what joy! What good fortune!)\K","Ah, senangnya! Betapa beruntungnya aku!)\K"
+emstr_003:209642,emstr_003,2209,77619122,%N012%%h300%(More... I wanna be praised more!)\K,%N012%%h300%(Lagi... Aku ingin dipuji lebih banyak lagi!)\K
+emstr_003:209808,emstr_003,2209,77619288,I've finished researching the information you wanted to know!,Aku sudah selesai mencari tahu informasi yang ingin kamu ketahui!
+emstr_003:209870,emstr_003,2209,77619350,Do you want to hear it?\K,Mau mendengarnya?\K
+emstr_003:209896,emstr_003,2209,77619376,%N000%%l2010406%Information I wanted to know?,%N000%%l2010406%Informasi yang ingin kuketahui?
+emstr_003:209942,emstr_003,2209,77619422,Was there something?\K,Memangnya ada sesuatu?\K
+emstr_003:209979,emstr_003,2209,77619459,%N012%%h300%About Froot's parents and brother.,%N012%%h300%Tentang orang tua dan kakak laki-laki Froot.
+emstr_003:210026,emstr_003,2209,77619506,You must have been curious about the reason for their absence!\K,Kamu pasti penasaran kenapa mereka tidak ada!\K
+emstr_003:210143,emstr_003,2209,77619623,"%N012%%h300%Her father, Oboe, and her mother, Keina, used most of the money ","%N012%%h300%Ayahnya, Oboe, dan ibunya, Keina, menghabiskan sebagian besar uang wilayah "
+emstr_003:210220,emstr_003,2209,77619700,"in the territory, and then ran off five years ago!\K",lalu melarikan diri lima tahun lalu!\K
+emstr_003:210359,emstr_003,2209,77619839,%N012%%h300%And her brother Figgot also followed his parents two years ago...\K,"%N012%%h300%Dan kakaknya, Figgot, juga mengikuti orang tuanya dua tahun lalu...\K"
+emstr_003:210510,emstr_003,2209,77619990,%N012%%h300%%n0A%? What are you angry about?\K,%N012%%h300%%n0A%? Kenapa kamu marah?\K
+emstr_003:210557,emstr_003,2209,77620037,%N000%%l2010602%...Come here.\K,%N000%%l2010602%...Kemari.\K
+emstr_003:210766,emstr_003,2209,77620246,"%N012%%h300%What do you wanna do with me, bringing me to a place like this?",%N012%%h300%Apa yang ingin kamu lakukan padaku sampai membawaku ke tempat seperti ini?
+emstr_003:210842,emstr_003,2209,77620322,"I'll accept whatever you do, though...\K",Tapi aku akan mengikuti apa pun keputusanmu...\K
+emstr_003:210950,emstr_003,2209,77620430,"%N000%%l2010706%(It's okay to call him here, but how do I get angry or scold him?","%N000%%l2010706%(Tidak masalah memanggilnya kemari, tapi bagaimana caranya agar aku bisa marah atau menegurnya?"
+emstr_003:211032,emstr_003,2209,77620512,"In my previous life, I was always fired before I got any subordinates...)\K","Di kehidupan sebelumnya, aku selalu dipecat sebelum sempat punya bawahan...)\K"
+emstr_003:211108,emstr_003,2209,77620588,%N000%%l2010206%(But I'm probably the only one who Angriff listens to.,%N000%%l2010206%(Tapi mungkin hanya aku satu-satunya orang yang mau didengarkan Angriff.
+emstr_003:211179,emstr_003,2209,77620659,I guess I'll just have to do what I can.)\K,Kurasa aku harus melakukan yang terbaik.)\K
+emstr_003:211237,emstr_003,2209,77620717,%N000%%l2010003%Angriff.,%N000%%l2010003%Angriff.
+emstr_003:211262,emstr_003,2209,77620742,"Why did you investigate Froot's family without permission,","Kenapa kamu menyelidiki keluarga Froot tanpa izin,"
+emstr_003:211321,emstr_003,2209,77620801,"and on top of that, talk to us about it?\K",dan malah menceritakannya kepada kami?\K
+emstr_003:211364,emstr_003,2209,77620844,"%N012%%h300%I wanted to make you happy, that's why.\K",%N012%%h300%Aku ingin membuatmu bahagia. Itu sebabnya.\K
+emstr_003:211418,emstr_003,2209,77620898,%N000%%l2010302%Do you think I'd be happy about something like that?,%N000%%l2010302%Apa kamu pikir aku akan senang mendengar hal seperti itu?
+emstr_003:211487,emstr_003,2209,77620967,Don't do things that other people would dislike. Isn't that normal?\K,"Jangan lakukan sesuatu yang tidak disukai orang lain. Itu hal yang wajar, bukan?\K"
+emstr_003:211620,emstr_003,2209,77621100,"%N000%%l2010403%(Ah, yeah.","%N000%%l2010403%(Ah, benar juga."
+emstr_003:211647,emstr_003,2209,77621127,Angriff's status changed because of 'Absolute Loyalty'.)\K,Status Angriff berubah karena 'Kesetiaan Mutlak'.)\K
+emstr_003:211706,emstr_003,2209,77621186,"%N000%%l2010806%(So at his root, his status might still be 'Bad'.)","%N000%%l2010806%(Jadi, mungkin pada dasarnya statusnya masih 'Buruk'.)"
+emstr_003:211776,emstr_003,2209,77621256,"%N000%%l2011306%(But even so, I can't just brush it off as 'it can't be helped'.","%N000%%l2011306%(Meski begitu, aku tidak bisa begitu saja menganggapnya sebagai 'tidak bisa dihindari'."
+emstr_003:211857,emstr_003,2209,77621337,"If I can't change Angriff's way of thinking at this point, sooner","Kalau aku tidak bisa mengubah cara berpikir Angriff sekarang,"
+emstr_003:211923,emstr_003,2209,77621403,or later we'll end up in more than an argument.)\K,cepat atau lambat kita akan bertengkar lebih hebat.)\K
+emstr_003:211974,emstr_003,2209,77621454,"%N000%%l2010803%(For Angriff, I'm number one.","%N000%%l2010803%(Bagi Angriff, akulah yang paling penting."
+emstr_003:212020,emstr_003,2209,77621500,"So if I use myself as a standard, he'll understand, won't he?)","Jadi, kalau aku menjadikan diriku sebagai contoh, dia pasti akan mengerti, kan?)"
+emstr_003:212086,emstr_003,2209,77621566,%N000%%l2010006%Angriff.,%N000%%l2010006%Angriff.
+emstr_003:212111,emstr_003,2209,77621591,What would you think if I was called someone's henchman?\K,Bagaimana perasaanmu kalau aku disebut anak buah seseorang?\K
+emstr_003:212184,emstr_003,2209,77621664,%N012%%h300%I'd cut the person into pieces.\K,%N012%%h300%Aku akan menghajar orang itu habis-habisan.\K
+emstr_003:212242,emstr_003,2209,77621722,%N000%%l2011004%Such strong murderous intent!\K,%N000%%l2011004%Niat bertarungmu kuat sekali!\K
+emstr_003:212290,emstr_003,2209,77621770,"%N000%%l2010004%But you'd be angry, right?","%N000%%l2010004%Tapi kamu pasti akan marah, kan?"
+emstr_003:212333,emstr_003,2209,77621813,So what if there was someone who revealed my personal information ,Bagaimana kalau ada seseorang yang membocorkan informasi pribadiku 
+emstr_003:212400,emstr_003,2209,77621880,without permission?\K,tanpa izin?\K
+emstr_003:212436,emstr_003,2209,77621916,"%N012%%h300%I'd smash them into pieces without leaving even the bones, and then ","%N012%%h300%Aku akan membuatnya menyesal seumur hidup, lalu "
 emstr_003:212517,emstr_003,2209,77621997,sink them in sewage.\K,
 emstr_003:212552,emstr_003,2209,77622032,"%N000%%l2010702%Again, such strong murderous intent!\K",
 emstr_003:212607,emstr_003,2209,77622087,%N000%%l2010006%But that's what it's like.,
