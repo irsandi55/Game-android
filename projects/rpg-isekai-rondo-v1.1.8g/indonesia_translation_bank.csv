@@ -4983,66 +4983,66 @@ emstr_003:337125,emstr_003,2209,77746605,%G0%will change to 'Move to Guild'.\K,%
 emstr_003:337163,emstr_003,2209,77746643,"%N999%%h300%%G0%For quests where this button is displayed, if you make a report ","%N999%%h300%%G0%Untuk quest yang menampilkan tombol ini, jika kalian melapor"
 emstr_003:337244,emstr_003,2209,77746724,"%G0%at the Guild where you took on the quest, you can receive the award.\K","%G0%ke Guild tempat menerima quest, kalian bisa mengambil hadiahnya.\K"
 emstr_003:337319,emstr_003,2209,77746799,"%N999%%h300%%G0%Report your quest achievements,","%N999%%h300%%G0%Laporkan hasil penyelesaian quest kalian,"
-emstr_003:337367,emstr_003,2209,77746847,%G0%and gain Guild Points and Guild Coins.\K,
-emstr_003:337568,emstr_003,2209,77747048,"%N105%%h300%This is a ring that has been passed down from parent to child, ",
-emstr_003:337644,emstr_003,2209,77747124,as an item that attracts happiness.\E,
-emstr_003:337692,emstr_003,2209,77747172,%N105%%h300%A golden-haired female?,
-emstr_003:337728,emstr_003,2209,77747208,I've not seen her...\E,
-emstr_003:337761,emstr_003,2209,77747241,%N000%%l2010206%Now we need to look for %n1A%...\E,
-emstr_003:337822,emstr_003,2209,77747302,%N005%%l2050000%I've processed your acceptance.,
-emstr_003:337870,emstr_003,2209,77747350,Please do your best.\K,
-emstr_003:337990,emstr_003,2209,77747470,%N005%%l2050000%I've processed your acceptance.,
-emstr_003:338038,emstr_003,2209,77747518,Please do your best.\K,
-emstr_003:338253,emstr_003,2209,77747733,"%N118%%h300%Ah, are you the kids who are gonna take part in my research?\K",
-emstr_003:338342,emstr_003,2209,77747822,%N003%%l2040001%That's right!,
-emstr_003:338383,emstr_003,2209,77747863,"This is %n0A%, and this is %n1A%!\K",
-emstr_003:338419,emstr_003,2209,77747899,"%N118%%h300%Ah, nice to meet you.\K",
-emstr_003:338471,emstr_003,2209,77747951,%N000%%l2010100%You too.\K,
-emstr_003:338531,emstr_003,2209,77748011,%N001%%l2020400%We heard that you're researching a monster.,
-emstr_003:338591,emstr_003,2209,77748071,What sort of monster is it?\K,
-emstr_003:338653,emstr_003,2209,77748133,%N118%%h300%It's a giant red slime called a Scar Gel.,
-emstr_003:338707,emstr_003,2209,77748187,It only appears in Area 2 of Inzad Cliffs at this time.\K,
-emstr_003:338799,emstr_003,2209,77748279,"%N118%%h300%I wanna go myself, but I have a research topic that I wanna pursue",
-emstr_003:338878,emstr_003,2209,77748358,at the same time. ,
-emstr_003:338897,emstr_003,2209,77748377,I'd like you guys to defeat the monster for me.\K,
-emstr_003:338959,emstr_003,2209,77748439,%N000%%l2010404%Is it okay just to defeat the monster?,
-emstr_003:339014,emstr_003,2209,77748494,"If you're doing research, don't you need samples or something...?\K",
-emstr_003:339097,emstr_003,2209,77748577,"%N118%%h300%Ah, sorry, sorry. I didn't explain.\K",
-emstr_003:339432,emstr_003,2209,77748912,%N001%%l2021111%What was that just now...?\K,
-emstr_003:339505,emstr_003,2209,77748985,"%N118%%h300%That was my Passive, 'Info Sharing'.",
-emstr_003:339554,emstr_003,2209,77749034,"With this, I can get info about the monster you're looking at.\K",
-emstr_003:339640,emstr_003,2209,77749120,%N003%%l2040501%So with this you can do your research!,
-emstr_003:339695,emstr_003,2209,77749175,Awesome! Awesome!\K,
-emstr_003:339715,emstr_003,2209,77749195,%N118%%h300%*haha* Thanks.\K,
-emstr_003:339744,emstr_003,2209,77749224,"%N118%%h300%Anyway, please do your best.",
-emstr_003:339785,emstr_003,2209,77749265,I'll be waiting in front of the Guild.\K,
-emstr_003:339841,emstr_003,2209,77749321,%N001%%l2020000%No problem.\K,
-emstr_003:339996,emstr_003,2209,77749476,%N000%%l2010101%Okay! Let's go defeat that Scar Gel!\K,
-emstr_003:340066,emstr_003,2209,77749546,"%N003%%l2040000%Yeah, let's!\K",
-emstr_003:340433,emstr_003,2209,77749913,%N118%%h300%The Scar Gel is a huge red slime.,
-emstr_003:340479,emstr_003,2209,77749959,It's in Area 2 of Inzad Cliffs.\K,
-emstr_003:340513,emstr_003,2209,77749993,"%N118%%h300%I'm using 'Info Sharing', so all you have to do is defeat it.",
-emstr_003:340884,emstr_003,2209,77750364,%N003%%l2040001%We defeated the Scar Gel!\K,
-emstr_003:340928,emstr_003,2209,77750408,%N118%%h300%Good work. So now I can continue my Scar Gel research.\K,
-emstr_003:341037,emstr_003,2209,77750517,"%N000%%l2010105%You got the info no problem, even though we only defeated it?",
-emstr_003:341115,emstr_003,2209,77750595,That's a relief.\K,
-emstr_003:341161,emstr_003,2209,77750641,%N118%%h300%At first I was skeptical myself.,
-emstr_003:341206,emstr_003,2209,77750686,"But ever since I learned how effective it is, I always use it in",
-emstr_003:341271,emstr_003,2209,77750751,my research.\K,
-emstr_003:341310,emstr_003,2209,77750790,"%N118%%h300%Now, I can't imagine doing research without this Passive.",
-emstr_003:341395,emstr_003,2209,77750875,"%N118%%h300%Anyway, this is the end of my request.",
-emstr_003:341446,emstr_003,2209,77750926,Don't forget to receive the award from the Guild.\K,
-emstr_003:341498,emstr_003,2209,77750978,%M202%%N999%%h300%%G0%You completed the quest 'Monster Ecology Survey'.,
-emstr_003:341570,emstr_003,2209,77751050,%G0%You can collect the award at the Guild where you took on the quest.\K,
-emstr_003:341762,emstr_003,2209,77751242,%N118%%h300%I learned 'Info Sharing' a few years ago.,
-emstr_003:341816,emstr_003,2209,77751296,It was then that I began my research in earnest.\E,
-emstr_003:341877,emstr_003,2209,77751357,%N005%%l2050000%I've processed your acceptance.,
-emstr_003:341925,emstr_003,2209,77751405,Please do your best.\K,
-emstr_003:342098,emstr_003,2209,77751578,%N119%%h300%Nice to meet you. I'm Garnet.,
-emstr_003:342140,emstr_003,2209,77751620,Thank you very much for accepting a request like this.\K,
-emstr_003:342223,emstr_003,2209,77751703,"%N119%%h300%Anyway, let me tell you the details right away.",
-emstr_003:342283,emstr_003,2209,77751763,"My son is going on an adventure, so I made him a boxed lunch.",
-emstr_003:342345,emstr_003,2209,77751825,"But, maybe because he was in a hurry, he forgot it...\K",
+emstr_003:337367,emstr_003,2209,77746847,%G0%and gain Guild Points and Guild Coins.\K,%G0%dan mendapatkan Poin Guild serta Koin Guild.\K
+emstr_003:337568,emstr_003,2209,77747048,"%N105%%h300%This is a ring that has been passed down from parent to child, ","%N105%%h300%Cincin ini diwariskan dari orang tua kepada anak,"
+emstr_003:337644,emstr_003,2209,77747124,as an item that attracts happiness.\E,sebagai benda yang dipercaya membawa kebahagiaan.\E
+emstr_003:337692,emstr_003,2209,77747172,%N105%%h300%A golden-haired female?,%N105%%h300%Perempuan berambut pirang?
+emstr_003:337728,emstr_003,2209,77747208,I've not seen her...\E,Aku belum pernah melihatnya...\E
+emstr_003:337761,emstr_003,2209,77747241,%N000%%l2010206%Now we need to look for %n1A%...\E,%N000%%l2010206%Sekarang kita harus mencari %n1A%...\E
+emstr_003:337822,emstr_003,2209,77747302,%N005%%l2050000%I've processed your acceptance.,%N005%%l2050000%Penerimaan kalian sudah kuproses.
+emstr_003:337870,emstr_003,2209,77747350,Please do your best.\K,Semoga berhasil.\K
+emstr_003:337990,emstr_003,2209,77747470,%N005%%l2050000%I've processed your acceptance.,%N005%%l2050000%Penerimaan kalian sudah kuproses.
+emstr_003:338038,emstr_003,2209,77747518,Please do your best.\K,Semoga berhasil.\K
+emstr_003:338253,emstr_003,2209,77747733,"%N118%%h300%Ah, are you the kids who are gonna take part in my research?\K","%N118%%h300%Ah, kalian anak-anak yang akan ikut dalam penelitianku, ya?\K"
+emstr_003:338342,emstr_003,2209,77747822,%N003%%l2040001%That's right!,%N003%%l2040001%Benar!
+emstr_003:338383,emstr_003,2209,77747863,"This is %n0A%, and this is %n1A%!\K","Ini %n0A%, dan ini %n1A%!\K"
+emstr_003:338419,emstr_003,2209,77747899,"%N118%%h300%Ah, nice to meet you.\K","%N118%%h300%Ah, senang bertemu dengan kalian.\K"
+emstr_003:338471,emstr_003,2209,77747951,%N000%%l2010100%You too.\K,%N000%%l2010100%Senang bertemu denganmu juga.\K
+emstr_003:338531,emstr_003,2209,77748011,%N001%%l2020400%We heard that you're researching a monster.,%N001%%l2020400%Kami dengar kamu sedang meneliti monster.
+emstr_003:338591,emstr_003,2209,77748071,What sort of monster is it?\K,Monster seperti apa itu?\K
+emstr_003:338653,emstr_003,2209,77748133,%N118%%h300%It's a giant red slime called a Scar Gel.,"%N118%%h300%Namanya Scar Gel, slime merah raksasa."
+emstr_003:338707,emstr_003,2209,77748187,It only appears in Area 2 of Inzad Cliffs at this time.\K,Monster itu hanya muncul saat ini di Area 2 Tebing Inzad.\K
+emstr_003:338799,emstr_003,2209,77748279,"%N118%%h300%I wanna go myself, but I have a research topic that I wanna pursue","%N118%%h300%Aku ingin pergi sendiri, tetapi ada topik penelitian lain yang juga ingin kutekuni"
+emstr_003:338878,emstr_003,2209,77748358,at the same time. ,pada saat yang sama.
+emstr_003:338897,emstr_003,2209,77748377,I'd like you guys to defeat the monster for me.\K,"Jadi, aku ingin kalian mengalahkan monster itu untukku.\K"
+emstr_003:338959,emstr_003,2209,77748439,%N000%%l2010404%Is it okay just to defeat the monster?,%N000%%l2010404%Apa cukup hanya mengalahkan monsternya?
+emstr_003:339014,emstr_003,2209,77748494,"If you're doing research, don't you need samples or something...?\K",Bukankah penelitian membutuhkan sampel atau semacamnya...?\K
+emstr_003:339097,emstr_003,2209,77748577,"%N118%%h300%Ah, sorry, sorry. I didn't explain.\K","%N118%%h300%Ah, maaf, maaf. Aku belum menjelaskannya.\K"
+emstr_003:339432,emstr_003,2209,77748912,%N001%%l2021111%What was that just now...?\K,%N001%%l2021111%Apa yang baru saja terjadi...?\K
+emstr_003:339505,emstr_003,2209,77748985,"%N118%%h300%That was my Passive, 'Info Sharing'.","%N118%%h300%Itu skill Pasifku, 'Berbagi Informasi'."
+emstr_003:339554,emstr_003,2209,77749034,"With this, I can get info about the monster you're looking at.\K","Dengan skill ini, aku bisa memperoleh informasi tentang monster yang sedang kalian lihat.\K"
+emstr_003:339640,emstr_003,2209,77749120,%N003%%l2040501%So with this you can do your research!,"%N003%%l2040501%Jadi, kamu bisa melakukan penelitian dengan skill itu!"
+emstr_003:339695,emstr_003,2209,77749175,Awesome! Awesome!\K,Hebat! Hebat sekali!\K
+emstr_003:339715,emstr_003,2209,77749195,%N118%%h300%*haha* Thanks.\K,%N118%%h300%*haha* Terima kasih.\K
+emstr_003:339744,emstr_003,2209,77749224,"%N118%%h300%Anyway, please do your best.","%N118%%h300%Bagaimanapun, semoga berhasil."
+emstr_003:339785,emstr_003,2209,77749265,I'll be waiting in front of the Guild.\K,Aku akan menunggu di depan Guild.\K
+emstr_003:339841,emstr_003,2209,77749321,%N001%%l2020000%No problem.\K,%N001%%l2020000%Tidak masalah.\K
+emstr_003:339996,emstr_003,2209,77749476,%N000%%l2010101%Okay! Let's go defeat that Scar Gel!\K,%N000%%l2010101%Baiklah! Ayo kita kalahkan Scar Gel!\K
+emstr_003:340066,emstr_003,2209,77749546,"%N003%%l2040000%Yeah, let's!\K","%N003%%l2040000%Ya, ayo!\K"
+emstr_003:340433,emstr_003,2209,77749913,%N118%%h300%The Scar Gel is a huge red slime.,%N118%%h300%Scar Gel adalah slime merah berukuran besar.
+emstr_003:340479,emstr_003,2209,77749959,It's in Area 2 of Inzad Cliffs.\K,Monster itu berada di Area 2 Tebing Inzad.\K
+emstr_003:340513,emstr_003,2209,77749993,"%N118%%h300%I'm using 'Info Sharing', so all you have to do is defeat it.","%N118%%h300%Aku menggunakan 'Berbagi Informasi', jadi kalian hanya perlu mengalahkannya."
+emstr_003:340884,emstr_003,2209,77750364,%N003%%l2040001%We defeated the Scar Gel!\K,%N003%%l2040001%Kami berhasil mengalahkan Scar Gel!\K
+emstr_003:340928,emstr_003,2209,77750408,%N118%%h300%Good work. So now I can continue my Scar Gel research.\K,%N118%%h300%Kerja bagus. Sekarang aku bisa melanjutkan penelitian tentang Scar Gel.\K
+emstr_003:341037,emstr_003,2209,77750517,"%N000%%l2010105%You got the info no problem, even though we only defeated it?","%N000%%l2010105%Kamu bisa mendapatkan informasinya dengan mudah, padahal kami hanya mengalahkannya?"
+emstr_003:341115,emstr_003,2209,77750595,That's a relief.\K,Syukurlah.\K
+emstr_003:341161,emstr_003,2209,77750641,%N118%%h300%At first I was skeptical myself.,%N118%%h300%Awalnya aku sendiri juga ragu.
+emstr_003:341206,emstr_003,2209,77750686,"But ever since I learned how effective it is, I always use it in","Namun, sejak mengetahui betapa efektifnya skill ini, aku selalu menggunakannya dalam"
+emstr_003:341271,emstr_003,2209,77750751,my research.\K,penelitianku.\K
+emstr_003:341310,emstr_003,2209,77750790,"%N118%%h300%Now, I can't imagine doing research without this Passive.",%N118%%h300%Sekarang aku tidak bisa membayangkan melakukan penelitian tanpa skill Pasif ini.
+emstr_003:341395,emstr_003,2209,77750875,"%N118%%h300%Anyway, this is the end of my request.","%N118%%h300%Bagaimanapun, permintaanku sudah selesai."
+emstr_003:341446,emstr_003,2209,77750926,Don't forget to receive the award from the Guild.\K,Jangan lupa mengambil hadiah di Guild.\K
+emstr_003:341498,emstr_003,2209,77750978,%M202%%N999%%h300%%G0%You completed the quest 'Monster Ecology Survey'.,%M202%%N999%%h300%%G0%Quest 'Survei Ekologi Monster' selesai.
+emstr_003:341570,emstr_003,2209,77751050,%G0%You can collect the award at the Guild where you took on the quest.\K,%G0%Kalian bisa mengambil hadiahnya di Guild tempat kalian menerima quest.\K
+emstr_003:341762,emstr_003,2209,77751242,%N118%%h300%I learned 'Info Sharing' a few years ago.,%N118%%h300%Aku mempelajari 'Berbagi Informasi' beberapa tahun lalu.
+emstr_003:341816,emstr_003,2209,77751296,It was then that I began my research in earnest.\E,Sejak itulah aku mulai serius melakukan penelitian.\E
+emstr_003:341877,emstr_003,2209,77751357,%N005%%l2050000%I've processed your acceptance.,%N005%%l2050000%Penerimaan kalian sudah kuproses.
+emstr_003:341925,emstr_003,2209,77751405,Please do your best.\K,Semoga berhasil.\K
+emstr_003:342098,emstr_003,2209,77751578,%N119%%h300%Nice to meet you. I'm Garnet.,%N119%%h300%Senang bertemu denganmu. Namaku Garnet.
+emstr_003:342140,emstr_003,2209,77751620,Thank you very much for accepting a request like this.\K,Terima kasih banyak sudah menerima permintaan seperti ini.\K
+emstr_003:342223,emstr_003,2209,77751703,"%N119%%h300%Anyway, let me tell you the details right away.","%N119%%h300%Bagaimanapun, akan kujelaskan rinciannya sekarang."
+emstr_003:342283,emstr_003,2209,77751763,"My son is going on an adventure, so I made him a boxed lunch.","Putraku akan pergi berpetualang, jadi aku menyiapkan bekal makan siang untuknya."
+emstr_003:342345,emstr_003,2209,77751825,"But, maybe because he was in a hurry, he forgot it...\K","Namun, mungkin karena terburu-buru, dia malah melupakannya...\K"
 emstr_003:342422,emstr_003,2209,77751902,"%N119%%h300%I worked hard to make it, so I want him to eat it.",
 emstr_003:342485,emstr_003,2209,77751965,"But I don't belong to the Guild, so I can't go that far.",
 emstr_003:342660,emstr_003,2209,77752140,%N119%%h300%Would you take it to him for me?\K,
