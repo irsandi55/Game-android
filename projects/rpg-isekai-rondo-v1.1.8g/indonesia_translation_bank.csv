@@ -5088,7 +5088,7 @@ emstr_003:345725,emstr_003,2209,77755205,%N122%%h300%Please do your best.\K,%N12
 emstr_003:346013,emstr_003,2209,77755493,%N122%%h300%I want you to suppress six of the Cool-Headed Frogs that live in ,%N122%%h300%Aku ingin kalian menumpas enam Katak Berkepala Dingin yang hidup di
 emstr_003:346091,emstr_003,2209,77755571,"Area 1 of Toona Sanctuary, %n0A%.","Area 1 Kuil Toona, %n0A%."
 emstr_003:346128,emstr_003,2209,77755608,"%N122%%h300%Although they'll appear again in the future, we can't do anything other","%N122%%h300%Walaupun mereka akan muncul lagi nanti, untuk saat ini hanya inilah yang bisa kita lakukan."
-emstr_003:346212,emstr_003,2209,77755692,than this for now.\K,
+emstr_003:346212,emstr_003,2209,77755692,than this for now.\K,untuk saat ini.\K
 emstr_003:346233,emstr_003,2209,77755713,%N122%%h300%Please don't let me down.\K,%N122%%h300%Jangan mengecewakanku.\K
 emstr_003:346442,emstr_003,2209,77755922,%N000%%l2010001%We defeated six of the Cool-Headed Frogs.\K,%N000%%l2010001%Kami sudah mengalahkan enam Katak Berkepala Dingin.\K
 emstr_003:346502,emstr_003,2209,77755982,%N122%%h300%Thank you.\K,%N122%%h300%Terima kasih.\K
@@ -5104,65 +5104,65 @@ emstr_003:347096,emstr_003,2209,77756576,%N122%%h300%We can't afford to wait unt
 emstr_003:347161,emstr_003,2209,77756641,We need to try our best to solve the problem.\E,Kita harus berusaha menyelesaikan masalah ini sebaik mungkin.\E
 emstr_003:347219,emstr_003,2209,77756699,%N005%%l2050000%I've processed your acceptance.,%N005%%l2050000%Penerimaan kalian sudah kuproses.
 emstr_003:347267,emstr_003,2209,77756747,Please do your best.\K,Semoga berhasil.\K
-emstr_003:347504,emstr_003,2209,77756984,%N000%%l2010001%Are you Regelo?,
-emstr_003:347536,emstr_003,2209,77757016,I'm %n0A%. I took on your request.,
-emstr_003:347571,emstr_003,2209,77757051,Can you tell me the details?\K,
-emstr_003:347617,emstr_003,2209,77757097,%N137%%h300%Eh? You...?\K,
-emstr_003:347747,emstr_003,2209,77757227,"%N137%%h300%Sorry. %n0A%, did you say your name was?",
-emstr_003:347800,emstr_003,2209,77757280,My older brother has suffered from hearing loss a few years ago.\K,
-emstr_003:347891,emstr_003,2209,77757371,"%N137%%h300%He liked the music he made more than anything else, but he even ",
-emstr_003:347968,emstr_003,2209,77757448,stopped composing...\K,
-emstr_003:348017,emstr_003,2209,77757497,%N000%%l2011100%Couldn't he be cured by a doctor?\K,
-emstr_003:348090,emstr_003,2209,77757570,"%N137%%h300%He traveled to all the territories, and asked famous doctors.",
-emstr_003:348164,emstr_003,2209,77757644,But not one of them could heal him.\K,
-emstr_003:348202,emstr_003,2209,77757682,"%N137%%h300%At that time, I had a thought.",
-emstr_003:348245,emstr_003,2209,77757725,"Someone with a Recovery Passive might be able to cure him, even if",
-emstr_003:348312,emstr_003,2209,77757792,they weren't a doctor.\K,
-emstr_003:348368,emstr_003,2209,77757848,"%N137%%h300%If you've taken on the request, you must have some idea, right?",
-emstr_003:348444,emstr_003,2209,77757924,"Please, give my brother back his hearing...!\K",
-emstr_003:348491,emstr_003,2209,77757971,"%N000%%l2010100%Yeah, leave it to me.\K",
-emstr_003:348576,emstr_003,2209,77758056,%N000%%l2010410%Perfect Heal!\K,
-emstr_003:349014,emstr_003,2209,77758494,%N137%%h300%Brother... How is it?\K,
-emstr_003:349094,emstr_003,2209,77758574,%N138%%h300%Ah... Ahhh...!\K,
-emstr_003:349146,emstr_003,2209,77758626,%N137%%h300%I can hear! I can hear!\K,
-emstr_003:349224,emstr_003,2209,77758704,"%N138%%h300%Yeah, really!",
-emstr_003:349250,emstr_003,2209,77758730,"As proof of it, your gentle voice is reaching me, Regelo!",
-emstr_003:349391,emstr_003,2209,77758871,"%N138%%h300%The long cold season has passed, and spring has finally come to me!",
-emstr_003:349471,emstr_003,2209,77758951,"At the very end, the Deity Sero has smiled on me!\K",
-emstr_003:349595,emstr_003,2209,77759075,%N137%%h300%So now you can continue with your music...?\K,
-emstr_003:349722,emstr_003,2209,77759202,%N137%%h300%*sob* *sob*\K,
-emstr_003:349888,emstr_003,2209,77759368,"%N138%%h300%Regelo, have you calmed down?\K",
-emstr_003:350034,emstr_003,2209,77759514,"%N137%%h300%Thank you for curing my brother's hearing loss, %n0A%.",
-emstr_003:350104,emstr_003,2209,77759584,%N137%%h300%Won't you let me thank you somehow?\K,
-emstr_003:350173,emstr_003,2209,77759653,"%N000%%l2010101%No, the award already decided is enough.",
-emstr_003:350230,emstr_003,2209,77759710,"More than that, it's good your brother is better.\K",
-emstr_003:350298,emstr_003,2209,77759778,%N138%%h300%Let me thank you too.,
-emstr_003:350332,emstr_003,2209,77759812,Thank you so much.\K,
-emstr_003:350353,emstr_003,2209,77759833,"%N000%%l2010505%Okay, I'll say goodbye here.",
-emstr_003:350398,emstr_003,2209,77759878,"Keep composing music, won't you.\K",
-emstr_003:350448,emstr_003,2209,77759928,"%N138%%h300%Yeah, of course!\K",
-emstr_003:350479,emstr_003,2209,77759959,%M202%%N999%%h300%%G0%You completed the quest 'Hearing Loss'.,
-emstr_003:350541,emstr_003,2209,77760021,%G0%You can collect the award at the Guild where you took on the quest.\K,
-emstr_003:350702,emstr_003,2209,77760182,%N138%%h300%I'm gonna make my next song about 'a ray of light extended to a man,
-emstr_003:350782,emstr_003,2209,77760262,who was in the depths of despair'!,
-emstr_003:350826,emstr_003,2209,77760306,"%N137%%h300%I liked the music my brother made, so I really hoped he wouldn't ",
-emstr_003:350904,emstr_003,2209,77760384,have to stop making his music.\E,
-emstr_003:350947,emstr_003,2209,77760427,%N005%%l2050000%I've processed your acceptance.,
-emstr_003:350995,emstr_003,2209,77760475,Please do your best.\K,
-emstr_003:351210,emstr_003,2209,77760690,"%N139%%h300%Ah, are you guys %n4A%?",
-emstr_003:351246,emstr_003,2209,77760726,Are you gonna collect the Blue Treant Leaves for me?\K,
-emstr_003:351320,emstr_003,2209,77760800,"%N001%%l2020001%Yeah, that's right.\K",
-emstr_003:351400,emstr_003,2209,77760880,%N139%%h300%Thank you for taking this on.,
-emstr_003:351442,emstr_003,2209,77760922,"I'm not registered as an Adventurer, so I can't go as far as Toona",
-emstr_003:351524,emstr_003,2209,77761004,%N000%%l2010100%It's okay.,
-emstr_003:351551,emstr_003,2209,77761031,We'll be sure to go and get them.\K,
-emstr_003:351602,emstr_003,2209,77761082,%N139%%h300%Thank you!,
-emstr_003:351625,emstr_003,2209,77761105,So please get me five Blue Treant Leaves!\K,
-emstr_003:352094,emstr_003,2209,77761574,%N139%%h300%Did you collect the Blue Treant Leaves?\K,
-emstr_003:352148,emstr_003,2209,77761628,%N139%%h300%Eh... Not yet...?\K,
-emstr_003:352180,emstr_003,2209,77761660,%N139%%h300%I need five Blue Treant Leaves to be able to graduate from being,
-emstr_003:352257,emstr_003,2209,77761737,an apprentice Alchemist.\K,
-emstr_003:352284,emstr_003,2209,77761764,"%N139%%h300%Blue Treants show up in Area 1 of Toona Sanctuary, apparently.",
+emstr_003:347504,emstr_003,2209,77756984,%N000%%l2010001%Are you Regelo?,%N000%%l2010001%Apa kamu Regelo?
+emstr_003:347536,emstr_003,2209,77757016,I'm %n0A%. I took on your request.,Aku %n0A%. Aku menerima permintaanmu.
+emstr_003:347571,emstr_003,2209,77757051,Can you tell me the details?\K,Bisakah kamu menjelaskan rinciannya?\K
+emstr_003:347617,emstr_003,2209,77757097,%N137%%h300%Eh? You...?\K,%N137%%h300%Eh? Kamu...?\K
+emstr_003:347747,emstr_003,2209,77757227,"%N137%%h300%Sorry. %n0A%, did you say your name was?","%N137%%h300%Maaf. Namamu %n0A%, benar?"
+emstr_003:347800,emstr_003,2209,77757280,My older brother has suffered from hearing loss a few years ago.\K,Kakak laki-lakiku mengalami gangguan pendengaran beberapa tahun lalu.\K
+emstr_003:347891,emstr_003,2209,77757371,"%N137%%h300%He liked the music he made more than anything else, but he even ","%N137%%h300%Dia paling menyukai musik yang dibuatnya sendiri, tetapi bahkan"
+emstr_003:347968,emstr_003,2209,77757448,stopped composing...\K,berhenti menggubah musik...\K
+emstr_003:348017,emstr_003,2209,77757497,%N000%%l2011100%Couldn't he be cured by a doctor?\K,%N000%%l2011100%Bukankah dokter bisa menyembuhkannya?\K
+emstr_003:348090,emstr_003,2209,77757570,"%N137%%h300%He traveled to all the territories, and asked famous doctors.",%N137%%h300%Dia sudah pergi ke berbagai wilayah dan menemui dokter-dokter terkenal.
+emstr_003:348164,emstr_003,2209,77757644,But not one of them could heal him.\K,"Namun, tidak satu pun dari mereka bisa menyembuhkannya.\K"
+emstr_003:348202,emstr_003,2209,77757682,"%N137%%h300%At that time, I had a thought.","%N137%%h300%Saat itu, aku mendapat sebuah ide."
+emstr_003:348245,emstr_003,2209,77757725,"Someone with a Recovery Passive might be able to cure him, even if","Mungkin seseorang yang memiliki skill Pasif Pemulihan bisa menyembuhkannya, meskipun"
+emstr_003:348312,emstr_003,2209,77757792,they weren't a doctor.\K,orang itu bukan dokter.\K
+emstr_003:348368,emstr_003,2209,77757848,"%N137%%h300%If you've taken on the request, you must have some idea, right?","%N137%%h300%Kalau kalian menerima permintaanku, berarti kalian punya suatu cara, kan?"
+emstr_003:348444,emstr_003,2209,77757924,"Please, give my brother back his hearing...!\K",Tolong kembalikan pendengaran kakakku...!\K
+emstr_003:348491,emstr_003,2209,77757971,"%N000%%l2010100%Yeah, leave it to me.\K","%N000%%l2010100%Ya, serahkan kepadaku.\K"
+emstr_003:348576,emstr_003,2209,77758056,%N000%%l2010410%Perfect Heal!\K,%N000%%l2010410%Pemulihan Sempurna!\K
+emstr_003:349014,emstr_003,2209,77758494,%N137%%h300%Brother... How is it?\K,%N137%%h300%Kak... Bagaimana?\K
+emstr_003:349094,emstr_003,2209,77758574,%N138%%h300%Ah... Ahhh...!\K,%N138%%h300%Ah... Ahhh...!\K
+emstr_003:349146,emstr_003,2209,77758626,%N137%%h300%I can hear! I can hear!\K,%N137%%h300%Aku bisa mendengar! Aku bisa mendengar!\K
+emstr_003:349224,emstr_003,2209,77758704,"%N138%%h300%Yeah, really!","%N138%%h300%Ya, benar!"
+emstr_003:349250,emstr_003,2209,77758730,"As proof of it, your gentle voice is reaching me, Regelo!","Sebagai buktinya, suaramu yang lembut terdengar jelas olehku, Regelo!"
+emstr_003:349391,emstr_003,2209,77758871,"%N138%%h300%The long cold season has passed, and spring has finally come to me!","%N138%%h300%Musim dingin yang panjang dan berat akhirnya berlalu, dan musim semi pun datang untukku!"
+emstr_003:349471,emstr_003,2209,77758951,"At the very end, the Deity Sero has smiled on me!\K","Pada akhirnya, Dewa Sero tersenyum kepadaku!\K"
+emstr_003:349595,emstr_003,2209,77759075,%N137%%h300%So now you can continue with your music...?\K,%N137%%h300%Jadi sekarang kamu bisa kembali bermusik...?\K
+emstr_003:349722,emstr_003,2209,77759202,%N137%%h300%*sob* *sob*\K,%N137%%h300%*terisak* *terisak*\K
+emstr_003:349888,emstr_003,2209,77759368,"%N138%%h300%Regelo, have you calmed down?\K","%N138%%h300%Regelo, sudah tenang?\K"
+emstr_003:350034,emstr_003,2209,77759514,"%N137%%h300%Thank you for curing my brother's hearing loss, %n0A%.","%N137%%h300%Terima kasih sudah menyembuhkan gangguan pendengaran kakakku, %n0A%."
+emstr_003:350104,emstr_003,2209,77759584,%N137%%h300%Won't you let me thank you somehow?\K,%N137%%h300%Bolehkah aku melakukan sesuatu untuk membalas kebaikanmu?\K
+emstr_003:350173,emstr_003,2209,77759653,"%N000%%l2010101%No, the award already decided is enough.","%N000%%l2010101%Tidak, hadiah yang sudah ditentukan itu sudah cukup."
+emstr_003:350230,emstr_003,2209,77759710,"More than that, it's good your brother is better.\K","Lebih dari itu, aku senang kakakmu sudah sembuh.\K"
+emstr_003:350298,emstr_003,2209,77759778,%N138%%h300%Let me thank you too.,%N138%%h300%Izinkan aku ikut berterima kasih.
+emstr_003:350332,emstr_003,2209,77759812,Thank you so much.\K,Terima kasih banyak.\K
+emstr_003:350353,emstr_003,2209,77759833,"%N000%%l2010505%Okay, I'll say goodbye here.","%N000%%l2010505%Baiklah, sampai di sini dulu."
+emstr_003:350398,emstr_003,2209,77759878,"Keep composing music, won't you.\K","Teruslah menggubah musik, ya.\K"
+emstr_003:350448,emstr_003,2209,77759928,"%N138%%h300%Yeah, of course!\K","%N138%%h300%Ya, tentu saja!\K"
+emstr_003:350479,emstr_003,2209,77759959,%M202%%N999%%h300%%G0%You completed the quest 'Hearing Loss'.,%M202%%N999%%h300%%G0%Quest 'Gangguan Pendengaran' selesai.
+emstr_003:350541,emstr_003,2209,77760021,%G0%You can collect the award at the Guild where you took on the quest.\K,%G0%Kalian bisa mengambil hadiahnya di Guild tempat kalian menerima quest.\K
+emstr_003:350702,emstr_003,2209,77760182,%N138%%h300%I'm gonna make my next song about 'a ray of light extended to a man,%N138%%h300%Lagu berikutnya akan kubuat tentang 'seberkas cahaya yang datang kepada seseorang
+emstr_003:350782,emstr_003,2209,77760262,who was in the depths of despair'!,yang sedang terpuruk dalam keputusasaan'!
+emstr_003:350826,emstr_003,2209,77760306,"%N137%%h300%I liked the music my brother made, so I really hoped he wouldn't ","%N137%%h300%Aku menyukai musik yang dibuat kakakku, jadi aku benar-benar berharap dia tidak perlu"
+emstr_003:350904,emstr_003,2209,77760384,have to stop making his music.\E,berhenti bermusik.\E
+emstr_003:350947,emstr_003,2209,77760427,%N005%%l2050000%I've processed your acceptance.,%N005%%l2050000%Penerimaan kalian sudah kuproses.
+emstr_003:350995,emstr_003,2209,77760475,Please do your best.\K,Semoga berhasil.\K
+emstr_003:351210,emstr_003,2209,77760690,"%N139%%h300%Ah, are you guys %n4A%?","%N139%%h300%Ah, kalian %n4A%, ya?"
+emstr_003:351246,emstr_003,2209,77760726,Are you gonna collect the Blue Treant Leaves for me?\K,Apa kalian akan mengumpulkan Daun Treant Biru untukku?\K
+emstr_003:351320,emstr_003,2209,77760800,"%N001%%l2020001%Yeah, that's right.\K","%N001%%l2020001%Ya, benar.\K"
+emstr_003:351400,emstr_003,2209,77760880,%N139%%h300%Thank you for taking this on.,%N139%%h300%Terima kasih sudah menerima permintaan ini.
+emstr_003:351442,emstr_003,2209,77760922,"I'm not registered as an Adventurer, so I can't go as far as Toona","Aku tidak terdaftar sebagai Petualang, jadi tidak bisa pergi sejauh Kuil Toona."
+emstr_003:351524,emstr_003,2209,77761004,%N000%%l2010100%It's okay.,%N000%%l2010100%Tidak apa-apa.
+emstr_003:351551,emstr_003,2209,77761031,We'll be sure to go and get them.\K,Kami pasti akan pergi mengambilnya.\K
+emstr_003:351602,emstr_003,2209,77761082,%N139%%h300%Thank you!,%N139%%h300%Terima kasih!
+emstr_003:351625,emstr_003,2209,77761105,So please get me five Blue Treant Leaves!\K,"Jadi, tolong ambilkan lima Daun Treant Biru!\K"
+emstr_003:352094,emstr_003,2209,77761574,%N139%%h300%Did you collect the Blue Treant Leaves?\K,%N139%%h300%Apa kalian sudah mengumpulkan Daun Treant Biru?\K
+emstr_003:352148,emstr_003,2209,77761628,%N139%%h300%Eh... Not yet...?\K,%N139%%h300%Eh... Belum...?\K
+emstr_003:352180,emstr_003,2209,77761660,%N139%%h300%I need five Blue Treant Leaves to be able to graduate from being,%N139%%h300%Aku membutuhkan lima Daun Treant Biru agar bisa lulus dari status
+emstr_003:352257,emstr_003,2209,77761737,an apprentice Alchemist.\K,Asisten Alkemis.\K
+emstr_003:352284,emstr_003,2209,77761764,"%N139%%h300%Blue Treants show up in Area 1 of Toona Sanctuary, apparently.",%N139%%h300%Katanya Treant Biru muncul di Area 1 Kuil Toona.
 emstr_003:352359,emstr_003,2209,77761839,Please do your best.,
 emstr_003:352485,emstr_003,2209,77761965,%N002%%l2030101%Sorry we kept you waiting. The Blue Treant Leaves.\K,
 emstr_003:352836,emstr_003,2209,77762316,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
