@@ -11,6 +11,7 @@ on:
     paths:
       - "tools/isekai_rondo/**"
       - ".github/workflows/isekai-rondo-*.yml"
+      - "projects/rpg-isekai-rondo-v1.1.8g/indonesia_translation_bank.csv"
   workflow_dispatch:
 
 permissions:
@@ -31,6 +32,14 @@ jobs:
 
       - name: Compile Python tools
         run: python -m compileall -q tools/isekai_rondo
+
+      - name: Audit cumulative Indonesian translation bank
+        run: |
+          python tools/isekai_rondo/validate_translation.py \\
+            --input projects/rpg-isekai-rondo-v1.1.8g/indonesia_translation_bank.csv \\
+            --output-dir /tmp/isekai-bank-audit \\
+            --allow-empty
+          test -s /tmp/isekai-bank-audit/translation_audit.json
 
       - name: Smoke-test relocation bank using extracted source CSV
         run: |
