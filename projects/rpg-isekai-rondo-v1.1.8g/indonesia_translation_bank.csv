@@ -3482,67 +3482,67 @@ emstr_003:228331,emstr_003,2209,77637811,"%N000%%l2010306%...If he loses his lif
 emstr_003:228398,emstr_003,2209,77637878,"Without a life, there's nothing you can do...\K","Tanpa nyawa, tidak ada yang bisa dilakukan...\K"
 emstr_003:228545,emstr_003,2209,77638025,"%N002%%l2030002%Anyway, let's leave that to one side.","%N002%%l2030002%Bagaimanapun, mari kita kesampingkan dulu hal itu."
 emstr_003:228599,emstr_003,2209,77638079,"Will you lend us the computer, Froot?\K","Froot, boleh kami menggunakan komputermu?\K"
-emstr_003:228653,emstr_003,2209,77638133,"%N005%%l2050001%Ah, yeah. Of course.\K",
-emstr_003:228735,emstr_003,2209,77638215,"%N001%%l2020000%Do your stuff, %n0A%.\K",
-emstr_003:228775,emstr_003,2209,77638255,%N000%%l2010001%No problem.\K,
-emstr_003:229270,emstr_003,2209,77638750,"%N000%%l2010202%'Repair Man'!%I(4,022,1)%\K",
-emstr_003:229371,emstr_003,2209,77638851,%N000%%l2010206%We put in the Tricolor Tentacle here...\K,
-emstr_003:229441,emstr_003,2209,77638921,%N000%%l2010401%Great! It's mended!,
-emstr_003:229477,emstr_003,2209,77638957,"So now we just put the floppy disk in, and...\K",
-emstr_003:229552,emstr_003,2209,77639032,"%N002%%l2031102%A password again, eh.",
-emstr_003:229590,emstr_003,2209,77639070,"It's asking for something different than before, but can you do it?\K",
-emstr_003:229670,emstr_003,2209,77639150,"%N000%%l2010005%Yeah, I can think of something related to the company.\K",
-emstr_003:229757,emstr_003,2209,77639237,%N000%%l2010403%This is...\K,
-emstr_003:229800,emstr_003,2209,77639280,%N003%%l2040404%Is it a code?\K,
-emstr_003:229845,emstr_003,2209,77639325,"%N002%%l2030003%No. It's the native language of Japan, our previous life.",
-emstr_003:229919,emstr_003,2209,77639399,It says 'The Circle Project'.,
-emstr_003:229949,emstr_003,2209,77639429,It means something that's round.\K,
-emstr_003:230003,emstr_003,2209,77639483,%N000%%l2011106%I get the feeling I've heard it somewhere...,
-emstr_003:230064,emstr_003,2209,77639544,"Anyway, let's check the contents.\K",
-emstr_003:230171,emstr_003,2209,77639651,%N002%%l2030402%This is...\K,
-emstr_003:230216,emstr_003,2209,77639696,%N005%%l2050404%Did you find something out?\K,
-emstr_003:230274,emstr_003,2209,77639754,%N002%%l2030206%We didn't find out the location of the base.,
-emstr_003:230335,emstr_003,2209,77639815,But what we found out instead is the aim of the Overlord.\K,
-emstr_003:230408,emstr_003,2209,77639888,"%N002%%l2030002%First, about the Overlord's Passive, 'Overwork', by which he's",
-emstr_003:230487,emstr_003,2209,77639967,controlling the bodies of Ataruya and the others.\K,
-emstr_003:230539,emstr_003,2209,77640019,%N002%%l2030006%'Overwork' seems to be a Passive that forcibly moves a soul to the ,
-emstr_003:230623,emstr_003,2209,77640103,user just before the target dies.\K,
-emstr_003:230659,emstr_003,2209,77640139,"%N002%%l2030002%Using this, the Overlord has stolen the souls that should have been",
-emstr_003:230743,emstr_003,2209,77640223,"guided to the Deity Sero, put them in new bodies, and made them ",
-emstr_003:230808,emstr_003,2209,77640288,work even after they've died.\K,
-emstr_003:230840,emstr_003,2209,77640320,%N000%%l2010206%'Overwork' can only be used on targets that are loyal to the user.\K,
-emstr_003:230925,emstr_003,2209,77640405,"%N000%%l2010202%He's gonna change those conditions, and control every living thing",
-emstr_003:231008,emstr_003,2209,77640488,in Facultas.\K,
-emstr_003:231023,emstr_003,2209,77640503,%N000%%l2010206%That's the plan of the Overlord. The Circle Project.\K,
+emstr_003:228653,emstr_003,2209,77638133,"%N005%%l2050001%Ah, yeah. Of course.\K","%N005%%l2050001%Ah, ya. Tentu saja.\K"
+emstr_003:228735,emstr_003,2209,77638215,"%N001%%l2020000%Do your stuff, %n0A%.\K","%N001%%l2020000%Silakan, lakukan saja, %n0A%.\K"
+emstr_003:228775,emstr_003,2209,77638255,%N000%%l2010001%No problem.\K,%N000%%l2010001%Tidak masalah.\K
+emstr_003:229270,emstr_003,2209,77638750,"%N000%%l2010202%'Repair Man'!%I(4,022,1)%\K","%N000%%l2010202%'Tukang Reparasi'!%I(4,022,1)%\K"
+emstr_003:229371,emstr_003,2209,77638851,%N000%%l2010206%We put in the Tricolor Tentacle here...\K,%N000%%l2010206%Kita masukkan Tentakel Tiga Warna di sini...\K
+emstr_003:229441,emstr_003,2209,77638921,%N000%%l2010401%Great! It's mended!,%N000%%l2010401%Bagus! Sudah diperbaiki!
+emstr_003:229477,emstr_003,2209,77638957,"So now we just put the floppy disk in, and...\K","Sekarang kita tinggal memasukkan disketnya, lalu...\K"
+emstr_003:229552,emstr_003,2209,77639032,"%N002%%l2031102%A password again, eh.","%N002%%l2031102%Kata sandi lagi, ya."
+emstr_003:229590,emstr_003,2209,77639070,"It's asking for something different than before, but can you do it?\K",Kali ini yang diminta berbeda dari sebelumnya. Apa kamu bisa mengatasinya?\K
+emstr_003:229670,emstr_003,2209,77639150,"%N000%%l2010005%Yeah, I can think of something related to the company.\K","%N000%%l2010005%Ya, aku bisa memikirkan sesuatu yang berkaitan dengan perusahaan.\K"
+emstr_003:229757,emstr_003,2209,77639237,%N000%%l2010403%This is...\K,%N000%%l2010403%Ini...\K
+emstr_003:229800,emstr_003,2209,77639280,%N003%%l2040404%Is it a code?\K,%N003%%l2040404%Apa ini kode?\K
+emstr_003:229845,emstr_003,2209,77639325,"%N002%%l2030003%No. It's the native language of Japan, our previous life.","%N002%%l2030003%Bukan. Ini bahasa Jepang, bahasa yang kita gunakan di kehidupan sebelumnya."
+emstr_003:229919,emstr_003,2209,77639399,It says 'The Circle Project'.,Tulisan ini berbunyi 'Proyek Lingkaran'.
+emstr_003:229949,emstr_003,2209,77639429,It means something that's round.\K,Artinya sesuatu yang berbentuk lingkaran.\K
+emstr_003:230003,emstr_003,2209,77639483,%N000%%l2011106%I get the feeling I've heard it somewhere...,%N000%%l2011106%Sepertinya aku pernah mendengarnya di suatu tempat...
+emstr_003:230064,emstr_003,2209,77639544,"Anyway, let's check the contents.\K","Bagaimanapun, mari kita periksa isinya.\K"
+emstr_003:230171,emstr_003,2209,77639651,%N002%%l2030402%This is...\K,%N002%%l2030402%Ini...\K
+emstr_003:230216,emstr_003,2209,77639696,%N005%%l2050404%Did you find something out?\K,%N005%%l2050404%Kamu menemukan sesuatu?\K
+emstr_003:230274,emstr_003,2209,77639754,%N002%%l2030206%We didn't find out the location of the base.,%N002%%l2030206%Kita belum menemukan lokasi markasnya.
+emstr_003:230335,emstr_003,2209,77639815,But what we found out instead is the aim of the Overlord.\K,"Namun, kita justru mengetahui tujuan Overlord.\K"
+emstr_003:230408,emstr_003,2209,77639888,"%N002%%l2030002%First, about the Overlord's Passive, 'Overwork', by which he's","%N002%%l2030002%Pertama, mengenai skill Pasif Overlord, 'Kerja Paksa', yang digunakannya untuk"
+emstr_003:230487,emstr_003,2209,77639967,controlling the bodies of Ataruya and the others.\K,mengendalikan tubuh Ataruya dan yang lainnya.\K
+emstr_003:230539,emstr_003,2209,77640019,%N002%%l2030006%'Overwork' seems to be a Passive that forcibly moves a soul to the ,%N002%%l2030006%'Kerja Paksa' tampaknya merupakan skill Pasif yang memindahkan jiwa target secara paksa ke 
+emstr_003:230623,emstr_003,2209,77640103,user just before the target dies.\K,penggunanya sesaat sebelum target meninggal.\K
+emstr_003:230659,emstr_003,2209,77640139,"%N002%%l2030002%Using this, the Overlord has stolen the souls that should have been","%N002%%l2030002%Dengan kemampuan ini, Overlord mencuri jiwa yang seharusnya dibimbing"
+emstr_003:230743,emstr_003,2209,77640223,"guided to the Deity Sero, put them in new bodies, and made them ","menuju Dewa Sero, memasukkannya ke tubuh baru, lalu membuat mereka "
+emstr_003:230808,emstr_003,2209,77640288,work even after they've died.\K,tetap bekerja meski sudah meninggal.\K
+emstr_003:230840,emstr_003,2209,77640320,%N000%%l2010206%'Overwork' can only be used on targets that are loyal to the user.\K,%N000%%l2010206%'Kerja Paksa' hanya bisa digunakan pada target yang setia kepada penggunanya.\K
+emstr_003:230925,emstr_003,2209,77640405,"%N000%%l2010202%He's gonna change those conditions, and control every living thing",%N000%%l2010202%Dia akan mengubah syarat itu dan mengendalikan semua makhluk hidup
+emstr_003:231008,emstr_003,2209,77640488,in Facultas.\K,di Facultas.\K
+emstr_003:231023,emstr_003,2209,77640503,%N000%%l2010206%That's the plan of the Overlord. The Circle Project.\K,%N000%%l2010206%Itulah rencana Overlord. Proyek Lingkaran.\K
 emstr_003:231108,emstr_003,2209,77640588,%N001%%l2020402%Please wait.\K,%N001%%l2020402%Tunggu sebentar.\K
-emstr_003:231139,emstr_003,2209,77640619,"%N001%%l2020003%It's true that by combining Passives, it's possible to extract more",
-emstr_003:231223,emstr_003,2209,77640703,power than they originally possess.\K,
-emstr_003:231261,emstr_003,2209,77640741,%N001%%l2020202%But to change the trigger conditions...,
-emstr_003:231317,emstr_003,2209,77640797,That much is impossible.\K,
-emstr_003:231358,emstr_003,2209,77640838,%N005%%l2050304%That's right.,
-emstr_003:231388,emstr_003,2209,77640868,"And what's more, the Deity Sero would never allow something like that.",
-emstr_003:231459,emstr_003,2209,77640939,He'll put a stop to things like he did with Ashura!\K,
-emstr_003:231525,emstr_003,2209,77641005,%N000%%l2010603%Leaving aside how much that haphazard deity would actually do...\K,
-emstr_003:231619,emstr_003,2209,77641099,%N000%%l2010206%What if the Overlord becomes a deity?\K,
-emstr_003:231715,emstr_003,2209,77641195,"%N000%%l2010006%At the end of The Circle Project, there's something about that.",
-emstr_003:231795,emstr_003,2209,77641275,Something about getting all the 'Keen Eyes'.\K,
-emstr_003:231856,emstr_003,2209,77641336,%N005%%l2050303%The 'Keen Eyes'... Stealing the power of the deity?,
-emstr_003:231924,emstr_003,2209,77641404,Are you saying that's possible?\K,
-emstr_003:231970,emstr_003,2209,77641450,%N002%%l2030006%There's nothing written about the method.,
-emstr_003:232028,emstr_003,2209,77641508,"But if he's planning to do that, it means there must be some way.",
-emstr_003:232127,emstr_003,2209,77641607,%N012%%h300%It's pretty lacking in reality.,
-emstr_003:232171,emstr_003,2209,77641651,"But if it does become a reality,...\K",
-emstr_003:232227,emstr_003,2209,77641707,%N000%%l2010402%That's right. I remember.\K,
-emstr_003:232282,emstr_003,2209,77641762,%N000%%l2010006%When I was working for president Akuno's company in my previous,
-emstr_003:232362,emstr_003,2209,77641842,"life, I happened to access the president's top secret materials because",
-emstr_003:232434,emstr_003,2209,77641914,of something my colleague did.\K,
-emstr_003:232467,emstr_003,2209,77641947,%N000%%l2010203%The Eternal Circle Project.\K,
-emstr_003:232513,emstr_003,2209,77641993,"%N000%%l2010206%Company employees were to be married within the company, or to ",
-emstr_003:232593,emstr_003,2209,77642073,"workers in prestigious companies to give birth, and the children were",
-emstr_003:232663,emstr_003,2209,77642143,to be brought up and educated according to company policies.\K,
-emstr_003:232726,emstr_003,2209,77642206,"%N000%%l2010203%Everything up to the place of employment was to be specified, to",
-emstr_003:232807,emstr_003,2209,77642287,create a corps that would act completely according to the president's ,
-emstr_003:232904,emstr_003,2209,77642384,"%N002%%l2031306%An eternal circle, eh.",
+emstr_003:231139,emstr_003,2209,77640619,"%N001%%l2020003%It's true that by combining Passives, it's possible to extract more","%N001%%l2020003%Memang benar, dengan menggabungkan beberapa skill Pasif, seseorang bisa mengeluarkan kekuatan lebih besar"
+emstr_003:231223,emstr_003,2209,77640703,power than they originally possess.\K,daripada kemampuan aslinya.\K
+emstr_003:231261,emstr_003,2209,77640741,%N001%%l2020202%But to change the trigger conditions...,%N001%%l2020202%Tapi mengubah syarat pemicunya...
+emstr_003:231317,emstr_003,2209,77640797,That much is impossible.\K,Itu mustahil dilakukan.\K
+emstr_003:231358,emstr_003,2209,77640838,%N005%%l2050304%That's right.,%N005%%l2050304%Benar.
+emstr_003:231388,emstr_003,2209,77640868,"And what's more, the Deity Sero would never allow something like that.","Selain itu, Dewa Sero tidak akan pernah membiarkan hal seperti itu."
+emstr_003:231459,emstr_003,2209,77640939,He'll put a stop to things like he did with Ashura!\K,"Dia pasti akan menghentikannya, seperti saat menghadapi Ashura!\K"
+emstr_003:231525,emstr_003,2209,77641005,%N000%%l2010603%Leaving aside how much that haphazard deity would actually do...\K,%N000%%l2010603%Entah seberapa banyak yang akan dilakukan dewa ceroboh itu...\K
+emstr_003:231619,emstr_003,2209,77641099,%N000%%l2010206%What if the Overlord becomes a deity?\K,%N000%%l2010206%Bagaimana kalau Overlord menjadi dewa?\K
+emstr_003:231715,emstr_003,2209,77641195,"%N000%%l2010006%At the end of The Circle Project, there's something about that.","%N000%%l2010006%Di akhir Proyek Lingkaran, ada sesuatu tentang hal itu."
+emstr_003:231795,emstr_003,2209,77641275,Something about getting all the 'Keen Eyes'.\K,Ada juga pembahasan tentang mengumpulkan semua 'Mata Jeli'.\K
+emstr_003:231856,emstr_003,2209,77641336,%N005%%l2050303%The 'Keen Eyes'... Stealing the power of the deity?,%N005%%l2050303%'Mata Jeli'... Mencuri kekuatan dewa?
+emstr_003:231924,emstr_003,2209,77641404,Are you saying that's possible?\K,Maksudmu itu mungkin dilakukan?\K
+emstr_003:231970,emstr_003,2209,77641450,%N002%%l2030006%There's nothing written about the method.,%N002%%l2030006%Tidak ada penjelasan tentang caranya.
+emstr_003:232028,emstr_003,2209,77641508,"But if he's planning to do that, it means there must be some way.","Namun, kalau dia berencana melakukannya, berarti pasti ada suatu cara."
+emstr_003:232127,emstr_003,2209,77641607,%N012%%h300%It's pretty lacking in reality.,%N012%%h300%Kedengarannya sulit dipercaya.
+emstr_003:232171,emstr_003,2209,77641651,"But if it does become a reality,...\K","Tapi kalau itu benar-benar terjadi,...\K"
+emstr_003:232227,emstr_003,2209,77641707,%N000%%l2010402%That's right. I remember.\K,%N000%%l2010402%Benar. Aku ingat sekarang.\K
+emstr_003:232282,emstr_003,2209,77641762,%N000%%l2010006%When I was working for president Akuno's company in my previous,"%N000%%l2010006%Saat bekerja di perusahaan Presiden Akuno dalam kehidupan sebelumnya,"
+emstr_003:232362,emstr_003,2209,77641842,"life, I happened to access the president's top secret materials because",aku tanpa sengaja mengakses dokumen rahasia tingkat tertinggi milik presiden karena
+emstr_003:232434,emstr_003,2209,77641914,of something my colleague did.\K,ulah salah satu rekan kerjaku.\K
+emstr_003:232467,emstr_003,2209,77641947,%N000%%l2010203%The Eternal Circle Project.\K,%N000%%l2010203%Proyek Lingkaran Abadi.\K
+emstr_003:232513,emstr_003,2209,77641993,"%N000%%l2010206%Company employees were to be married within the company, or to ","%N000%%l2010206%Para karyawan perusahaan diwajibkan menikah dengan sesama karyawan, atau dengan "
+emstr_003:232593,emstr_003,2209,77642073,"workers in prestigious companies to give birth, and the children were",pegawai perusahaan ternama untuk memiliki anak. Anak-anak itu kemudian
+emstr_003:232663,emstr_003,2209,77642143,to be brought up and educated according to company policies.\K,dibesarkan dan dididik sesuai kebijakan perusahaan.\K
+emstr_003:232726,emstr_003,2209,77642206,"%N000%%l2010203%Everything up to the place of employment was to be specified, to","%N000%%l2010203%Bahkan pekerjaan mereka kelak sudah ditentukan, demi"
+emstr_003:232807,emstr_003,2209,77642287,create a corps that would act completely according to the president's ,menciptakan kelompok yang sepenuhnya bertindak sesuai keinginan presiden 
+emstr_003:232904,emstr_003,2209,77642384,"%N002%%l2031306%An eternal circle, eh.","%N002%%l2031306%Lingkaran abadi, ya."
 emstr_003:232943,emstr_003,2209,77642423,It's more like a cage than a circle.\K,
 emstr_003:232982,emstr_003,2209,77642462,%N000%%l2010702%Yeah.,
 emstr_003:233004,emstr_003,2209,77642484,"However, there's no way that could be realized in Japan.",
