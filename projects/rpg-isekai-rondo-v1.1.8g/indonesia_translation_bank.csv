@@ -4150,67 +4150,67 @@ emstr_003:273541,emstr_003,2209,77683021,%N049%%h300%Kraft the Flying Horse is a
 emstr_003:273645,emstr_003,2209,77683125,"%N049%%h300%Kraft the Flying Horse likes Regrette too, so I decided to leave the","%N049%%h300%Kraft si Kuda Terbang juga menyukai Regrette, jadi kuputuskan untuk menyerahkan"
 emstr_003:273726,emstr_003,2209,77683206,carriage to her for a while.,kereta kepadanya untuk sementara.
 emstr_003:273755,emstr_003,2209,77683235,I'm gonna concentrate on appraisals at the entrance.\E,Aku akan berkonsentrasi pada penilaian di pintu masuk.\E
-emstr_003:273821,emstr_003,2209,77683301,%N049%%h300%Even Kraft the Flying Horse can't fly freely through the sky.,
-emstr_003:273909,emstr_003,2209,77683389,%N049%%h300%We hear the names of you guys in Facultas all the time.,
-emstr_003:273977,emstr_003,2209,77683457,You've become even more popular!\E,
-emstr_003:274390,emstr_003,2209,77683870,"%N049%%h300%Hi, you guys.",
-emstr_003:274416,emstr_003,2209,77683896,Where are you going today?\K,
-emstr_003:274445,emstr_003,2209,77683925,"%N001%%l2020005%Take us to the Remote Town of Ulette in the Marley Territory, please.\K",
-emstr_003:274547,emstr_003,2209,77684027,%N049%%h300%...That's another troublesome place.\K,
-emstr_003:274598,emstr_003,2209,77684078,%N003%%l2040304%Can't you go there?\K,
-emstr_003:274651,emstr_003,2209,77684131,%N049%%h300%I know the route.,
-emstr_003:274681,emstr_003,2209,77684161,"But there are many dangers on the way, so I can't just take out",
-emstr_003:274745,emstr_003,2209,77684225,the carriage so easily.\K,
-emstr_003:274791,emstr_003,2209,77684271,"%N049%%h300%Ah, I know.",
-emstr_003:274815,emstr_003,2209,77684295,Please help me with the strengthening of the carriage.,
-emstr_003:274870,emstr_003,2209,77684350,Then I'll gladly take you to Ulette.\K,
-emstr_003:274909,emstr_003,2209,77684389,%N001%%l2020003%It depends on the difficulty.,
-emstr_003:274955,emstr_003,2209,77684435,Please tell us the details.\K,
-emstr_003:274999,emstr_003,2209,77684479,%N049%%h300%It's pretty simple.,
-emstr_003:275031,emstr_003,2209,77684511,Get four Giocoso Furs from the Dungeon.,
-emstr_003:275074,emstr_003,2209,77684554,%N049%%h300%Giocosos are sheep-type special monsters. ,
-emstr_003:275129,emstr_003,2209,77684609,They appear in Area 3 of Inzad Cliffs.\K,
-emstr_003:275170,emstr_003,2209,77684650,%N049%%h300%It's easy to tell when you see them because they spend most of,
-emstr_003:275245,emstr_003,2209,77684725,the day shivering.\K,
-emstr_003:275266,emstr_003,2209,77684746,%N001%%l2020000%Inzad Cliffs is a level we can go to now.,
-emstr_003:275324,emstr_003,2209,77684804,"Okay, we'll go look for them.\K",
-emstr_003:275356,emstr_003,2209,77684836,%N049%%h300%Do your best.\K,
-emstr_003:275527,emstr_003,2209,77685007,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(436,2)%%F(437,1)%\E",
-emstr_003:275975,emstr_003,2209,77685455,"%N049%%h300%Hi, you guys.",
-emstr_003:276001,emstr_003,2209,77685481,Did you get the Giocoso Furs?\K,
-emstr_003:276048,emstr_003,2209,77685528,%N000%%l2010000%These are them.,
-emstr_003:276080,emstr_003,2209,77685560,"There's this too.%I(4,016,4)%%I(4,017,1)%\K",
-emstr_003:276160,emstr_003,2209,77685640,%c(MSG_UP=1)%%N999%%h300%%G0%%C7%Giocoso Fur x4 %C0% & %C7%Giocoso Head handed over!\K,
-emstr_003:276261,emstr_003,2209,77685741,%N049%%h300%This is high-quality fur... And a head?,
-emstr_003:276313,emstr_003,2209,77685793,Do you want me to put it somewhere as a decoration?\K,
-emstr_003:276367,emstr_003,2209,77685847,"%N000%%l2010001%If you use that well, I think the speed of the carriage will increase.",
-emstr_003:276454,emstr_003,2209,77685934,"If you don't mind, please give it a try.\K",
-emstr_003:276497,emstr_003,2209,77685977,%N049%%h300%The Giocoso head...?,
-emstr_003:276530,emstr_003,2209,77686010,"Well, if you guys say so, I'll ask the contractors.",
+emstr_003:273821,emstr_003,2209,77683301,%N049%%h300%Even Kraft the Flying Horse can't fly freely through the sky.,%N049%%h300%Bahkan Kraft si Kuda Terbang pun tidak bisa terbang bebas di langit.
+emstr_003:273909,emstr_003,2209,77683389,%N049%%h300%We hear the names of you guys in Facultas all the time.,%N049%%h300%Nama kalian sering sekali terdengar di seluruh Facultas.
+emstr_003:273977,emstr_003,2209,77683457,You've become even more popular!\E,Kalian semakin terkenal!\E
+emstr_003:274390,emstr_003,2209,77683870,"%N049%%h300%Hi, you guys.","%N049%%h300%Halo, kalian."
+emstr_003:274416,emstr_003,2209,77683896,Where are you going today?\K,Hari ini kalian mau pergi ke mana?\K
+emstr_003:274445,emstr_003,2209,77683925,"%N001%%l2020005%Take us to the Remote Town of Ulette in the Marley Territory, please.\K",%N001%%l2020005%Tolong antar kami ke Kota Terpencil Ulette di Wilayah Marley.\K
+emstr_003:274547,emstr_003,2209,77684027,%N049%%h300%...That's another troublesome place.\K,%N049%%h300%...Tempat itu juga cukup merepotkan.\K
+emstr_003:274598,emstr_003,2209,77684078,%N003%%l2040304%Can't you go there?\K,%N003%%l2040304%Apa kamu tidak bisa pergi ke sana?\K
+emstr_003:274651,emstr_003,2209,77684131,%N049%%h300%I know the route.,%N049%%h300%Aku tahu rutenya.
+emstr_003:274681,emstr_003,2209,77684161,"But there are many dangers on the way, so I can't just take out","Namun, ada banyak bahaya di sepanjang jalan, jadi aku tidak bisa begitu saja"
+emstr_003:274745,emstr_003,2209,77684225,the carriage so easily.\K,mengeluarkan kereta untuk pergi ke sana.\K
+emstr_003:274791,emstr_003,2209,77684271,"%N049%%h300%Ah, I know.","%N049%%h300%Ah, aku punya ide."
+emstr_003:274815,emstr_003,2209,77684295,Please help me with the strengthening of the carriage.,Tolong bantu memperkuat keretaku.
+emstr_003:274870,emstr_003,2209,77684350,Then I'll gladly take you to Ulette.\K,"Setelah itu, dengan senang hati akan kuantar kalian ke Ulette.\K"
+emstr_003:274909,emstr_003,2209,77684389,%N001%%l2020003%It depends on the difficulty.,%N001%%l2020003%Tergantung tingkat kesulitannya.
+emstr_003:274955,emstr_003,2209,77684435,Please tell us the details.\K,Tolong jelaskan rinciannya.\K
+emstr_003:274999,emstr_003,2209,77684479,%N049%%h300%It's pretty simple.,%N049%%h300%Sederhana saja.
+emstr_003:275031,emstr_003,2209,77684511,Get four Giocoso Furs from the Dungeon.,Dapatkan empat Bulu Giocoso dari Dungeon.
+emstr_003:275074,emstr_003,2209,77684554,%N049%%h300%Giocosos are sheep-type special monsters. ,%N049%%h300%Giocoso adalah monster khusus berjenis domba. 
+emstr_003:275129,emstr_003,2209,77684609,They appear in Area 3 of Inzad Cliffs.\K,Mereka muncul di Area 3 Tebing Inzad.\K
+emstr_003:275170,emstr_003,2209,77684650,%N049%%h300%It's easy to tell when you see them because they spend most of,%N049%%h300%Kalian akan mudah mengenalinya karena mereka menghabiskan sebagian besar
+emstr_003:275245,emstr_003,2209,77684725,the day shivering.\K,waktunya dengan menggigil.\K
+emstr_003:275266,emstr_003,2209,77684746,%N001%%l2020000%Inzad Cliffs is a level we can go to now.,%N001%%l2020000%Tebing Inzad adalah area yang sekarang bisa kita kunjungi.
+emstr_003:275324,emstr_003,2209,77684804,"Okay, we'll go look for them.\K","Baiklah, kami akan mencarinya.\K"
+emstr_003:275356,emstr_003,2209,77684836,%N049%%h300%Do your best.\K,%N049%%h300%Semoga berhasil.\K
+emstr_003:275527,emstr_003,2209,77685007,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(436,2)%%F(437,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(436,2)%%F(437,1)%\E"
+emstr_003:275975,emstr_003,2209,77685455,"%N049%%h300%Hi, you guys.","%N049%%h300%Halo, kalian."
+emstr_003:276001,emstr_003,2209,77685481,Did you get the Giocoso Furs?\K,Apa kalian sudah mendapatkan Bulu Giocoso?\K
+emstr_003:276048,emstr_003,2209,77685528,%N000%%l2010000%These are them.,%N000%%l2010000%Ini dia.
+emstr_003:276080,emstr_003,2209,77685560,"There's this too.%I(4,016,4)%%I(4,017,1)%\K","Ada ini juga.%I(4,016,4)%%I(4,017,1)%\K"
+emstr_003:276160,emstr_003,2209,77685640,%c(MSG_UP=1)%%N999%%h300%%G0%%C7%Giocoso Fur x4 %C0% & %C7%Giocoso Head handed over!\K,%c(MSG_UP=1)%%N999%%h300%%G0%%C7%Bulu Giocoso x4 %C0% dan %C7%Kepala Giocoso telah diserahkan!\K
+emstr_003:276261,emstr_003,2209,77685741,%N049%%h300%This is high-quality fur... And a head?,%N049%%h300%Bulu ini berkualitas tinggi... Dan ini kepala?
+emstr_003:276313,emstr_003,2209,77685793,Do you want me to put it somewhere as a decoration?\K,Apa kalian ingin aku memasangnya sebagai hiasan?\K
+emstr_003:276367,emstr_003,2209,77685847,"%N000%%l2010001%If you use that well, I think the speed of the carriage will increase.","%N000%%l2010001%Kalau kamu memanfaatkannya dengan baik, kurasa kecepatan kereta bisa meningkat."
+emstr_003:276454,emstr_003,2209,77685934,"If you don't mind, please give it a try.\K","Kalau tidak keberatan, cobalah.\K"
+emstr_003:276497,emstr_003,2209,77685977,%N049%%h300%The Giocoso head...?,%N049%%h300%Kepala Giocoso... ya?
+emstr_003:276530,emstr_003,2209,77686010,"Well, if you guys say so, I'll ask the contractors.","Baiklah, kalau kalian yang meminta, aku akan berbicara dengan para pekerja."
 emstr_003:276999,emstr_003,2209,77686479,"%N012%%h300%Good morning, %n0A%.","%N012%%h300%Selamat pagi, %n0A%."
-emstr_003:277032,emstr_003,2209,77686512,It looks like you slept well last night.\K,
-emstr_003:277221,emstr_003,2209,77686701,%N000%%l2010402%Hey! What are you doing?\K,
-emstr_003:277264,emstr_003,2209,77686744,%N012%%h300%I will protect your sound sleep.\K,
-emstr_003:277323,emstr_003,2209,77686803,%N000%%l2011010%You don't need to!\K,
-emstr_003:277378,emstr_003,2209,77686858,%N012%%h300%But!,
-emstr_003:277395,emstr_003,2209,77686875,"You're an ally of the Hero, right?",
-emstr_003:277430,emstr_003,2209,77686910,Then you must keep your mind and body healthy!\K,
-emstr_003:277493,emstr_003,2209,77686973,%N001%%l2020203%How did you...?\K,
-emstr_003:277527,emstr_003,2209,77687007,"%N000%%l2010206%...I haven't told you yet, have I.\K",
-emstr_003:277596,emstr_003,2209,77687076,%N012%%h300%*hmph* I'm pretty confident about gathering info.,
-emstr_003:277658,emstr_003,2209,77687138,Even more so when it comes to you!\K,
-emstr_003:277729,emstr_003,2209,77687209,%N012%%h300%How often you turn over in your sleep! Your smile when you receive ,
-emstr_003:277809,emstr_003,2209,77687289,your favorite late-night snack! The time when you bumped your little ,
-emstr_003:277879,emstr_003,2209,77687359,toe while doing flexibility exercises in a small space!\K,
-emstr_003:277955,emstr_003,2209,77687435,%N012%%h300%What you're wearing today...\K,
-emstr_003:278056,emstr_003,2209,77687536,%N000%%l2010202%Hey! You! What do you think you're doing?,
-emstr_003:278114,emstr_003,2209,77687594,I'll sue you for sexual harassment!\K,
-emstr_003:278166,emstr_003,2209,77687646,%N012%%h300%What?,
-emstr_003:278184,emstr_003,2209,77687664,I just wanna get to know you more!\K,
-emstr_003:278221,emstr_003,2209,77687701,"%N002%%l2030006%Oh, nothing more than a groupie, eh?\K",
-emstr_003:278276,emstr_003,2209,77687756,%N001%%l2020800%I don't think he's gonna become our enemy...\K,
-emstr_003:278352,emstr_003,2209,77687832,%N003%%l2040505%You can feel safe!\K,
-emstr_003:278414,emstr_003,2209,77687894,%N000%%l2010302%I can't feel safe even one millimeter!\K,
+emstr_003:277032,emstr_003,2209,77686512,It looks like you slept well last night.\K,Sepertinya tadi malam kamu tidur nyenyak.\K
+emstr_003:277221,emstr_003,2209,77686701,%N000%%l2010402%Hey! What are you doing?\K,%N000%%l2010402%Hei! Apa yang sedang kamu lakukan?\K
+emstr_003:277264,emstr_003,2209,77686744,%N012%%h300%I will protect your sound sleep.\K,%N012%%h300%Aku akan menjaga tidur nyenyakmu.\K
+emstr_003:277323,emstr_003,2209,77686803,%N000%%l2011010%You don't need to!\K,%N000%%l2011010%Tidak perlu!\K
+emstr_003:277378,emstr_003,2209,77686858,%N012%%h300%But!,%N012%%h300%Tapi!
+emstr_003:277395,emstr_003,2209,77686875,"You're an ally of the Hero, right?","Kamu sekutu Pahlawan, bukan?"
+emstr_003:277430,emstr_003,2209,77686910,Then you must keep your mind and body healthy!\K,"Kalau begitu, kamu harus menjaga kesehatan tubuh dan pikiran!\K"
+emstr_003:277493,emstr_003,2209,77686973,%N001%%l2020203%How did you...?\K,%N001%%l2020203%Bagaimana kamu tahu...?\K
+emstr_003:277527,emstr_003,2209,77687007,"%N000%%l2010206%...I haven't told you yet, have I.\K","%N000%%l2010206%...Aku belum memberitahumu, ya?\K"
+emstr_003:277596,emstr_003,2209,77687076,%N012%%h300%*hmph* I'm pretty confident about gathering info.,%N012%%h300%*hmph* Aku cukup ahli dalam mengumpulkan informasi.
+emstr_003:277658,emstr_003,2209,77687138,Even more so when it comes to you!\K,Terlebih lagi kalau menyangkut dirimu!\K
+emstr_003:277729,emstr_003,2209,77687209,%N012%%h300%How often you turn over in your sleep! Your smile when you receive ,%N012%%h300%Seberapa sering kamu membalikkan badan saat tidur! Senyummu saat menerima 
+emstr_003:277809,emstr_003,2209,77687289,your favorite late-night snack! The time when you bumped your little ,camilan tengah malam kesukaanmu! Saat jari kelingking kakimu terbentur 
+emstr_003:277879,emstr_003,2209,77687359,toe while doing flexibility exercises in a small space!\K,ketika melakukan latihan kelenturan di ruang sempit!\K
+emstr_003:277955,emstr_003,2209,77687435,%N012%%h300%What you're wearing today...\K,%N012%%h300%Pakaian yang kamu kenakan hari ini...\K
+emstr_003:278056,emstr_003,2209,77687536,%N000%%l2010202%Hey! You! What do you think you're doing?,%N000%%l2010202%Hei! Kamu! Apa yang kamu lakukan?
+emstr_003:278114,emstr_003,2209,77687594,I'll sue you for sexual harassment!\K,Aku akan menuntutmu atas pelecehan seksual!\K
+emstr_003:278166,emstr_003,2209,77687646,%N012%%h300%What?,%N012%%h300%Apa?
+emstr_003:278184,emstr_003,2209,77687664,I just wanna get to know you more!\K,Aku hanya ingin mengenalmu lebih dekat!\K
+emstr_003:278221,emstr_003,2209,77687701,"%N002%%l2030006%Oh, nothing more than a groupie, eh?\K","%N002%%l2030006%Oh, jadi dia cuma penggemar fanatik, ya?\K"
+emstr_003:278276,emstr_003,2209,77687756,%N001%%l2020800%I don't think he's gonna become our enemy...\K,%N001%%l2020800%Kurasa dia tidak akan menjadi musuh kita...\K
+emstr_003:278352,emstr_003,2209,77687832,%N003%%l2040505%You can feel safe!\K,%N003%%l2040505%Tenang saja! Kami akan menjagamu!\K
+emstr_003:278414,emstr_003,2209,77687894,%N000%%l2010302%I can't feel safe even one millimeter!\K,%N000%%l2010302%Aku sama sekali tidak merasa tenang!\K
 emstr_003:278659,emstr_003,2209,77688139,"%N005%%l2050904%I'm late, I'm late!\K",
 emstr_003:278976,emstr_003,2209,77688456,"%N000%%l2011102%Come on, what are you doing?\K",
 emstr_003:279175,emstr_003,2209,77688655,%N005%%l2050704%Uh... Sorry for the inconvenience.\K,
