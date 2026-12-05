@@ -5288,67 +5288,67 @@ emstr_003:365163,emstr_003,2209,77774643,"%N161%%h300%I see... Even it can dodge
 emstr_003:365242,emstr_003,2209,77774722,hide the metal it generates.\K,menyembunyikan logam yang dihasilkannya.\K
 emstr_003:365285,emstr_003,2209,77774765,"%N161%%h300%So now, I can finally make an accessory for my wife...\K","%N161%%h300%Jadi sekarang, akhirnya aku bisa membuat aksesori untuk istriku...\K"
 emstr_003:365373,emstr_003,2209,77774853,"%N161%%h300%Ah, I nearly forgot to ask! What are your names?\K","%N161%%h300%Ah, hampir lupa bertanya! Siapa nama kalian?\K"
-emstr_003:365462,emstr_003,2209,77774942,%N000%%l2010505%I'm %n0A%. This is %n1A%.,
-emstr_003:365504,emstr_003,2209,77774984,We belong to the %n4A% party.\K,
-emstr_003:365536,emstr_003,2209,77775016,%N161%%h300%Hmmm... I'll remember that.\K,
-emstr_003:365578,emstr_003,2209,77775058,%N161%%h300%You really were a great help.,
-emstr_003:365620,emstr_003,2209,77775100,Thank you... Thank you so much...\K,
-emstr_003:365656,emstr_003,2209,77775136,%M202%%N999%%h300%%G0%You completed the quest 'Metal-Making Turtle'.,
-emstr_003:365725,emstr_003,2209,77775205,%G0%You can collect the award at the Guild where you took on the quest.\K,
-emstr_003:365883,emstr_003,2209,77775363,%N161%%h300%I'd never have thought of a Metal-Detecting Passive...,
-emstr_003:365950,emstr_003,2209,77775430,I'm glad you took on my request.\E,
-emstr_003:365995,emstr_003,2209,77775475,%N005%%l2050000%I've processed your acceptance.,
-emstr_003:366043,emstr_003,2209,77775523,Please do your best.\K,
-emstr_003:366179,emstr_003,2209,77775659,"%N118%%h300%Hi, %n0A%. It's been a while.\K",
-emstr_003:366239,emstr_003,2209,77775719,"%N000%%l2010001%Yeah, long time no see.\K",
-emstr_003:366308,emstr_003,2209,77775788,"%N118%%h300%This time, I want you to defeat some Blaze Turtles, and get six",
-emstr_003:366384,emstr_003,2209,77775864,Sun Shells from them.\K,
-emstr_003:366428,emstr_003,2209,77775908,%N118%%h300%I really wanna know why the insides of the Blaze Turtle Sun Shells,
-emstr_003:366507,emstr_003,2209,77775987,are so bright.\K,
-emstr_003:366545,emstr_003,2209,77776025,%N000%%l2011104%Don't we need to use the Passive for the survey this time?\K,
-emstr_003:366643,emstr_003,2209,77776123,"%N118%%h300%No, it's not particularly necessary.",
-emstr_003:366692,emstr_003,2209,77776172,"As long as I have the shells, I can proceed with the research.\K",
-emstr_003:366787,emstr_003,2209,77776267,%N118%%h300%Please do your best.\K,
-emstr_003:367092,emstr_003,2209,77776572,%N118%%h300%Did you bring me the Blaze Turtle Sun Shells?\K,
-emstr_003:367152,emstr_003,2209,77776632,%N118%%h300%Oh... It seems you don't have them yet.,
-emstr_003:367204,emstr_003,2209,77776684,The Blaze Turtles are in Area 2 of Corrundum Plain.,
-emstr_003:367256,emstr_003,2209,77776736,I want six of their Sun Shells.\K,
-emstr_003:367290,emstr_003,2209,77776770,%N118%%h300%I really need them for my research.,
-emstr_003:367338,emstr_003,2209,77776818,Please do your best.\K,
-emstr_003:367422,emstr_003,2209,77776902,%N000%%l2010001%Sorry we kept you waiting.,
-emstr_003:367465,emstr_003,2209,77776945,We brought you six Blaze Turtle Sun Shells.\K,
+emstr_003:365462,emstr_003,2209,77774942,%N000%%l2010505%I'm %n0A%. This is %n1A%.,%N000%%l2010505%Aku %n0A%. Ini %n1A%.
+emstr_003:365504,emstr_003,2209,77774984,We belong to the %n4A% party.\K,Kami berasal dari kelompok %n4A%.\K
+emstr_003:365536,emstr_003,2209,77775016,%N161%%h300%Hmmm... I'll remember that.\K,%N161%%h300%Hmm... Akan kuingat itu.\K
+emstr_003:365578,emstr_003,2209,77775058,%N161%%h300%You really were a great help.,%N161%%h300%Kalian benar-benar sangat membantu.
+emstr_003:365620,emstr_003,2209,77775100,Thank you... Thank you so much...\K,Terima kasih... Terima kasih banyak...\K
+emstr_003:365656,emstr_003,2209,77775136,%M202%%N999%%h300%%G0%You completed the quest 'Metal-Making Turtle'.,%M202%%N999%%h300%%G0%Quest 'Kura-Kura Pembuat Logam' selesai.
+emstr_003:365725,emstr_003,2209,77775205,%G0%You can collect the award at the Guild where you took on the quest.\K,%G0%Kalian bisa mengambil hadiahnya di Guild tempat kalian menerima quest.\K
+emstr_003:365883,emstr_003,2209,77775363,%N161%%h300%I'd never have thought of a Metal-Detecting Passive...,%N161%%h300%Aku tak pernah terpikir tentang skill Pasif Pendeteksi Logam...
+emstr_003:365950,emstr_003,2209,77775430,I'm glad you took on my request.\E,Senang kalian menerima permintaanku.\E
+emstr_003:365995,emstr_003,2209,77775475,%N005%%l2050000%I've processed your acceptance.,%N005%%l2050000%Penerimaan kalian sudah kuproses.
+emstr_003:366043,emstr_003,2209,77775523,Please do your best.\K,Semoga berhasil.\K
+emstr_003:366179,emstr_003,2209,77775659,"%N118%%h300%Hi, %n0A%. It's been a while.\K","%N118%%h300%Halo, %n0A%. Lama tidak bertemu.\K"
+emstr_003:366239,emstr_003,2209,77775719,"%N000%%l2010001%Yeah, long time no see.\K","%N000%%l2010001%Ya, lama tidak bertemu.\K"
+emstr_003:366308,emstr_003,2209,77775788,"%N118%%h300%This time, I want you to defeat some Blaze Turtles, and get six",%N118%%h300%Kali ini aku ingin kalian mengalahkan Kura-Kura Bara dan mengambil enam
+emstr_003:366384,emstr_003,2209,77775864,Sun Shells from them.\K,Cangkang Matahari dari mereka.\K
+emstr_003:366428,emstr_003,2209,77775908,%N118%%h300%I really wanna know why the insides of the Blaze Turtle Sun Shells,%N118%%h300%Aku benar-benar ingin tahu kenapa bagian dalam Cangkang Matahari Kura-Kura Bara
+emstr_003:366507,emstr_003,2209,77775987,are so bright.\K,begitu bercahaya.\K
+emstr_003:366545,emstr_003,2209,77776025,%N000%%l2011104%Don't we need to use the Passive for the survey this time?\K,%N000%%l2011104%Kali ini kita tidak perlu memakai skill Pasif untuk survei?\K
+emstr_003:366643,emstr_003,2209,77776123,"%N118%%h300%No, it's not particularly necessary.","%N118%%h300%Tidak, kali ini tidak terlalu diperlukan."
+emstr_003:366692,emstr_003,2209,77776172,"As long as I have the shells, I can proceed with the research.\K","Asalkan aku mendapatkan cangkangnya, penelitian bisa kulanjutkan.\K"
+emstr_003:366787,emstr_003,2209,77776267,%N118%%h300%Please do your best.\K,%N118%%h300%Semoga berhasil.\K
+emstr_003:367092,emstr_003,2209,77776572,%N118%%h300%Did you bring me the Blaze Turtle Sun Shells?\K,%N118%%h300%Apa kalian sudah membawa Cangkang Matahari Kura-Kura Bara?\K
+emstr_003:367152,emstr_003,2209,77776632,%N118%%h300%Oh... It seems you don't have them yet.,%N118%%h300%Oh... Sepertinya kalian belum mendapatkannya.
+emstr_003:367204,emstr_003,2209,77776684,The Blaze Turtles are in Area 2 of Corrundum Plain.,Kura-Kura Bara berada di Area 2 Dataran Corrundum.
+emstr_003:367256,emstr_003,2209,77776736,I want six of their Sun Shells.\K,Aku membutuhkan enam Cangkang Matahari mereka.\K
+emstr_003:367290,emstr_003,2209,77776770,%N118%%h300%I really need them for my research.,%N118%%h300%Aku benar-benar membutuhkannya untuk penelitianku.
+emstr_003:367338,emstr_003,2209,77776818,Please do your best.\K,Semoga berhasil.\K
+emstr_003:367422,emstr_003,2209,77776902,%N000%%l2010001%Sorry we kept you waiting.,%N000%%l2010001%Maaf sudah membuatmu menunggu.
+emstr_003:367465,emstr_003,2209,77776945,We brought you six Blaze Turtle Sun Shells.\K,Kami membawa enam Cangkang Matahari Kura-Kura Bara.\K
 emstr_003:367684,emstr_003,2209,77777164,%N999%%h300%%c(MSG_UP=1)% ,%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:367711,emstr_003,2209,77777191,%G0%%C7%Blaze Turtle Sun Shell x6 handed over!\K,
-emstr_003:367815,emstr_003,2209,77777295,"%N118%%h300%Ah, thanks.",
-emstr_003:367839,emstr_003,2209,77777319,So now I can continue my research.\K,
-emstr_003:367876,emstr_003,2209,77777356,%M202%%N999%%h300%%G0%You completed the quest 'Survey (Continued)'.,
-emstr_003:367944,emstr_003,2209,77777424,%G0%You can collect the award at the Guild where you took on the quest.\K,
-emstr_003:368101,emstr_003,2209,77777581,%N118%%h300%Why do the insides of the Blaze Turtle Sun Shells shine so bright?,
-emstr_003:368180,emstr_003,2209,77777660,"There must have been people who were curious about it, but no one ",
-emstr_003:368247,emstr_003,2209,77777727,has figured it out yet. There must be some reason for that.\K,
-emstr_003:368309,emstr_003,2209,77777789,%N118%%h300%That's why I'm gonna solve the mystery.,
-emstr_003:368361,emstr_003,2209,77777841,"When I think about what kind of mysteries are hidden, I can't help",
-emstr_003:368428,emstr_003,2209,77777908,but be excited.\E,
-emstr_003:368456,emstr_003,2209,77777936,%N005%%l2050000%I've processed your acceptance.,
-emstr_003:368504,emstr_003,2209,77777984,Please do your best.\K,
-emstr_003:368855,emstr_003,2209,77778335,"%N001%%l2020000%You guys are Skanda's Blade, aren't you.\K",
-emstr_003:368935,emstr_003,2209,77778415,%N162%%h300%Correct. We're Skanda's Blade.\K,
-emstr_003:368998,emstr_003,2209,77778478,%N164%%h300%Members of %n4A%.,
-emstr_003:369028,emstr_003,2209,77778508,This request is to suppress the Chief Wraith and Head Wraith ,
-emstr_003:369126,emstr_003,2209,77778606,"%N165%%h300%They're in different areas, but in fact they're connected, so unless",
-emstr_003:369207,emstr_003,2209,77778687,"they're both defeated at the same time, they come back to life.\K",
-emstr_003:369321,emstr_003,2209,77778801,"%N002%%l2030606%They're pretty troublesome monsters, then, aren't they.\K",
-emstr_003:369419,emstr_003,2209,77778899,%N162%%h300%It's regrettable that an Adventurer who didn't know that fact,
-emstr_003:369493,emstr_003,2209,77778973,was defeated by a resurrected Wraith...\K,
-emstr_003:369559,emstr_003,2209,77779039,%N003%%l2041111%But how do you beat them at the same time?\K,
-emstr_003:369635,emstr_003,2209,77779115,"%N164%%h300%The leader has found a winning formula, using Passives that he has",
-emstr_003:369714,emstr_003,2209,77779194,mastered through training.\K,
-emstr_003:369770,emstr_003,2209,77779250,"%N165%%h300%Please do your thing, leader.\K",
-emstr_003:369841,emstr_003,2209,77779321,%N162%%h300%Pay attention.\K,
-emstr_003:370203,emstr_003,2209,77779683,%N000%%l2010403%Eh...?,
-emstr_003:370226,emstr_003,2209,77779706,It doesn't look like anything has changed... Maybe it's failed?\K,
-emstr_003:370339,emstr_003,2209,77779819,%N163%%h300%(It's a success.)\K,
-emstr_003:370384,emstr_003,2209,77779864,%N000%%l2010410%Wow! I can hear the voice inside my brain...!\K,
+emstr_003:367711,emstr_003,2209,77777191,%G0%%C7%Blaze Turtle Sun Shell x6 handed over!\K,%G0%%C7%Cangkang Matahari Kura-Kura Bara x6 diserahkan!\K
+emstr_003:367815,emstr_003,2209,77777295,"%N118%%h300%Ah, thanks.","%N118%%h300%Ah, terima kasih."
+emstr_003:367839,emstr_003,2209,77777319,So now I can continue my research.\K,Sekarang aku bisa melanjutkan penelitianku.\K
+emstr_003:367876,emstr_003,2209,77777356,%M202%%N999%%h300%%G0%You completed the quest 'Survey (Continued)'.,%M202%%N999%%h300%%G0%Quest 'Survei (Lanjutan)' selesai.
+emstr_003:367944,emstr_003,2209,77777424,%G0%You can collect the award at the Guild where you took on the quest.\K,%G0%Kalian bisa mengambil hadiahnya di Guild tempat kalian menerima quest.\K
+emstr_003:368101,emstr_003,2209,77777581,%N118%%h300%Why do the insides of the Blaze Turtle Sun Shells shine so bright?,%N118%%h300%Kenapa bagian dalam Cangkang Matahari Kura-Kura Bara begitu bercahaya?
+emstr_003:368180,emstr_003,2209,77777660,"There must have been people who were curious about it, but no one ","Pasti ada orang-orang yang penasaran, tetapi belum ada yang"
+emstr_003:368247,emstr_003,2209,77777727,has figured it out yet. There must be some reason for that.\K,berhasil mengungkapnya. Pasti ada alasannya.\K
+emstr_003:368309,emstr_003,2209,77777789,%N118%%h300%That's why I'm gonna solve the mystery.,%N118%%h300%Karena itulah aku akan memecahkan misterinya.
+emstr_003:368361,emstr_003,2209,77777841,"When I think about what kind of mysteries are hidden, I can't help","Saat membayangkan misteri apa yang tersembunyi di dalamnya, aku jadi"
+emstr_003:368428,emstr_003,2209,77777908,but be excited.\E,sangat bersemangat.\E
+emstr_003:368456,emstr_003,2209,77777936,%N005%%l2050000%I've processed your acceptance.,%N005%%l2050000%Penerimaan kalian sudah kuproses.
+emstr_003:368504,emstr_003,2209,77777984,Please do your best.\K,Semoga berhasil.\K
+emstr_003:368855,emstr_003,2209,77778335,"%N001%%l2020000%You guys are Skanda's Blade, aren't you.\K","%N001%%l2020000%Kalian Pedang Skanda, bukan?\K"
+emstr_003:368935,emstr_003,2209,77778415,%N162%%h300%Correct. We're Skanda's Blade.\K,%N162%%h300%Benar. Kami Pedang Skanda.\K
+emstr_003:368998,emstr_003,2209,77778478,%N164%%h300%Members of %n4A%.,%N164%%h300%Kami anggota %n4A%.
+emstr_003:369028,emstr_003,2209,77778508,This request is to suppress the Chief Wraith and Head Wraith ,Permintaan ini adalah untuk menumpas Hantu Pemimpin dan Hantu Kepala 
+emstr_003:369126,emstr_003,2209,77778606,"%N165%%h300%They're in different areas, but in fact they're connected, so unless","%N165%%h300%Mereka berada di area berbeda, tetapi sebenarnya saling terhubung. Jika"
+emstr_003:369207,emstr_003,2209,77778687,"they're both defeated at the same time, they come back to life.\K","keduanya tidak dikalahkan pada saat yang sama, mereka akan hidup kembali.\K"
+emstr_003:369321,emstr_003,2209,77778801,"%N002%%l2030606%They're pretty troublesome monsters, then, aren't they.\K","%N002%%l2030606%Jadi, mereka monster yang cukup merepotkan.\K"
+emstr_003:369419,emstr_003,2209,77778899,%N162%%h300%It's regrettable that an Adventurer who didn't know that fact,"%N162%%h300%Sayangnya, seorang Petualang yang tidak mengetahui fakta itu"
+emstr_003:369493,emstr_003,2209,77778973,was defeated by a resurrected Wraith...\K,pernah dikalahkan oleh Hantu yang bangkit kembali...\K
+emstr_003:369559,emstr_003,2209,77779039,%N003%%l2041111%But how do you beat them at the same time?\K,%N003%%l2041111%Tapi bagaimana cara mengalahkan keduanya sekaligus?\K
+emstr_003:369635,emstr_003,2209,77779115,"%N164%%h300%The leader has found a winning formula, using Passives that he has",%N164%%h300%Pemimpin kami telah menemukan cara yang tepat dengan menggunakan skill Pasif yang
+emstr_003:369714,emstr_003,2209,77779194,mastered through training.\K,dia kuasai melalui latihan.\K
+emstr_003:369770,emstr_003,2209,77779250,"%N165%%h300%Please do your thing, leader.\K","%N165%%h300%Silakan tunjukkan kemampuanmu, Ketua!\K"
+emstr_003:369841,emstr_003,2209,77779321,%N162%%h300%Pay attention.\K,%N162%%h300%Perhatikan baik-baik.\K
+emstr_003:370203,emstr_003,2209,77779683,%N000%%l2010403%Eh...?,%N000%%l2010403%Eh...?
+emstr_003:370226,emstr_003,2209,77779706,It doesn't look like anything has changed... Maybe it's failed?\K,Sepertinya tidak ada yang berubah... Apa gagal?\K
+emstr_003:370339,emstr_003,2209,77779819,%N163%%h300%(It's a success.)\K,%N163%%h300%(Berhasil.)\K
+emstr_003:370384,emstr_003,2209,77779864,%N000%%l2010410%Wow! I can hear the voice inside my brain...!\K,%N000%%l2010410%Wah! Aku bisa mendengar suara di dalam pikiranku...!\K
 emstr_003:370500,emstr_003,2209,77779980,"%N163%%h300%(*hehehe* You can't hide your surprise, can you!",
 emstr_003:370561,emstr_003,2209,77780041,This is precisely what I learned after my training...)\K,
 emstr_003:370665,emstr_003,2209,77780145,%N163%%h300%(It's the Passive 'Ninja Art: Brain Talk'!)\K,
