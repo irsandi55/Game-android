@@ -4700,75 +4700,75 @@ emstr_003:312551,emstr_003,2209,77722031,"%N070%%h300%By the way, you'll be cond
 emstr_003:312680,emstr_003,2209,77722160,%N071%%l2030006%My sister might be connected to the incidents.\K,%N071%%l2030006%Adikku mungkin ada kaitannya dengan kasus-kasus itu.\K
 emstr_003:312745,emstr_003,2209,77722225,"%N071%%l2030000%She wasn't trained to do bad things, but my little sister just","%N071%%l2030000%Dia tidak pernah diajari melakukan hal buruk, tetapi adik perempuanku tiba-tiba"
 emstr_003:312824,emstr_003,2209,77722304,disappeared this morning.,menghilang pagi ini.
-emstr_003:312850,emstr_003,2209,77722330,I'd like us to confirm the truth together.\K,
-emstr_003:312911,emstr_003,2209,77722391,%N000%%l2010001%I understand.,
-emstr_003:312981,emstr_003,2209,77722461,Nice to meet you.\K,
-emstr_003:313070,emstr_003,2209,77722550,%N002%%l2030501%I'm %n2A%. Nice to meet you!\K,
-emstr_003:313117,emstr_003,2209,77722597,%N000%%l2010000%What's your little sister like?,
-emstr_003:313165,emstr_003,2209,77722645,Do you have a photo or something?\K,
-emstr_003:313255,emstr_003,2209,77722735,%N001%%l2020003%What's a 'photo'?\K,
-emstr_003:313307,emstr_003,2209,77722787,%N000%%l2010404%It's a tool to instantly copy landscapes and people onto paper.,
-emstr_003:313387,emstr_003,2209,77722867,Do you not have them here?\K,
-emstr_003:313437,emstr_003,2209,77722917,%N001%%l2021104%I don't think they exist here.,
-emstr_003:313484,emstr_003,2209,77722964,What happens to the people copied on to the paper?\K,
-emstr_003:313567,emstr_003,2209,77723047,%N001%%l2020401%Surely they don't get caught up inside the paper?\K,
-emstr_003:313648,emstr_003,2209,77723128,"%N000%%l2010300%No, it's like drawing a picture, so nothing happens when you take",
-emstr_003:313743,emstr_003,2209,77723223,"%N000%%l2011616%In the past, though, there was a superstition that the soul would be ",
-emstr_003:313829,emstr_003,2209,77723309,pulled out.\K,
-emstr_003:313857,emstr_003,2209,77723337,%N001%%l2020403%A painting manufacture device that extracts the soul!\K,
-emstr_003:313966,emstr_003,2209,77723446,%N001%%l2020605%That's really interesting.,
-emstr_003:314056,emstr_003,2209,77723536,%N002%%l2031103%What's the matter with her?\K,
-emstr_003:314118,emstr_003,2209,77723598,"%N000%%l2010701%Ah, don't worry about it.",
-emstr_003:314160,emstr_003,2209,77723640,She's just celebrating life.\K,
-emstr_003:314205,emstr_003,2209,77723685,%N002%%l2030501%That's good!\K,
-emstr_003:314236,emstr_003,2209,77723716,"%N002%%l2030000%Ah, yeah.",
-emstr_003:314262,emstr_003,2209,77723742,"I don't have a photo of my sister, but I do have a picture.\K",
-emstr_003:314449,emstr_003,2209,77723929,%N002%%l2030001%Her name is %n3A%.,
-emstr_003:314484,emstr_003,2209,77723964,"She's lively and cute, and she loves to eat. I'm proud of her!\K",
-emstr_003:314549,emstr_003,2209,77724029,%N000%%l2010005%So we should make sure we find her as soon as possible.\K,
-emstr_003:314689,emstr_003,2209,77724169,%N001%%l2020000%The place where the incident occurred was a furniture store.,
-emstr_003:314766,emstr_003,2209,77724246,I'm pretty sure it's in the west area.\K,
-emstr_003:314807,emstr_003,2209,77724287,"%N001%%l2020004%First let's take the carriage to Kentron, visit the furniture store",
-emstr_003:314891,emstr_003,2209,77724371,"in the west area, and see what the owner has to say.",
-emstr_003:315089,emstr_003,2209,77724569,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%%n2A% has joined the party!\K,
-emstr_003:315214,emstr_003,2209,77724694,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(412,2)%%F(413,1)%\E",
+emstr_003:312850,emstr_003,2209,77722330,I'd like us to confirm the truth together.\K,Aku ingin kita memastikan kebenarannya bersama-sama.\K
+emstr_003:312911,emstr_003,2209,77722391,%N000%%l2010001%I understand.,%N000%%l2010001%Aku mengerti.
+emstr_003:312981,emstr_003,2209,77722461,Nice to meet you.\K,Senang bertemu denganmu.\K
+emstr_003:313070,emstr_003,2209,77722550,%N002%%l2030501%I'm %n2A%. Nice to meet you!\K,%N002%%l2030501%Namaku %n2A%. Senang bertemu denganmu!\K
+emstr_003:313117,emstr_003,2209,77722597,%N000%%l2010000%What's your little sister like?,%N000%%l2010000%Seperti apa adik perempuanmu?
+emstr_003:313165,emstr_003,2209,77722645,Do you have a photo or something?\K,Apa kamu punya foto atau semacamnya?\K
+emstr_003:313255,emstr_003,2209,77722735,%N001%%l2020003%What's a 'photo'?\K,%N001%%l2020003%Apa itu 'foto'?\K
+emstr_003:313307,emstr_003,2209,77722787,%N000%%l2010404%It's a tool to instantly copy landscapes and people onto paper.,%N000%%l2010404%Itu alat untuk menyalin pemandangan dan orang ke atas kertas secara instan.
+emstr_003:313387,emstr_003,2209,77722867,Do you not have them here?\K,Apa benda seperti itu tidak ada di sini?\K
+emstr_003:313437,emstr_003,2209,77722917,%N001%%l2021104%I don't think they exist here.,%N001%%l2021104%Kurasa benda seperti itu tidak ada di sini.
+emstr_003:313484,emstr_003,2209,77722964,What happens to the people copied on to the paper?\K,Apa yang terjadi pada orang-orang yang disalin ke dalam kertas?\K
+emstr_003:313567,emstr_003,2209,77723047,%N001%%l2020401%Surely they don't get caught up inside the paper?\K,%N001%%l2020401%Jangan-jangan mereka terperangkap di dalam kertas?\K
+emstr_003:313648,emstr_003,2209,77723128,"%N000%%l2010300%No, it's like drawing a picture, so nothing happens when you take","%N000%%l2010300%Bukan, ini seperti menggambar, jadi tidak ada yang terjadi pada orang yang"
+emstr_003:313743,emstr_003,2209,77723223,"%N000%%l2011616%In the past, though, there was a superstition that the soul would be ","%N000%%l2011616%Dahulu, memang ada kepercayaan bahwa jiwa seseorang akan"
+emstr_003:313829,emstr_003,2209,77723309,pulled out.\K,tertarik keluar.\K
+emstr_003:313857,emstr_003,2209,77723337,%N001%%l2020403%A painting manufacture device that extracts the soul!\K,%N001%%l2020403%Alat pembuat lukisan yang bisa menarik jiwa seseorang!\K
+emstr_003:313966,emstr_003,2209,77723446,%N001%%l2020605%That's really interesting.,%N001%%l2020605%Menarik sekali.
+emstr_003:314056,emstr_003,2209,77723536,%N002%%l2031103%What's the matter with her?\K,%N002%%l2031103%Ada apa dengannya?\K
+emstr_003:314118,emstr_003,2209,77723598,"%N000%%l2010701%Ah, don't worry about it.","%N000%%l2010701%Ah, jangan khawatirkan dia."
+emstr_003:314160,emstr_003,2209,77723640,She's just celebrating life.\K,Dia hanya sedang merayakan kehidupan.\K
+emstr_003:314205,emstr_003,2209,77723685,%N002%%l2030501%That's good!\K,%N002%%l2030501%Baguslah!\K
+emstr_003:314236,emstr_003,2209,77723716,"%N002%%l2030000%Ah, yeah.","%N002%%l2030000%Ah, ya."
+emstr_003:314262,emstr_003,2209,77723742,"I don't have a photo of my sister, but I do have a picture.\K","Aku memang tidak punya foto adikku, tetapi aku punya sebuah gambar.\K"
+emstr_003:314449,emstr_003,2209,77723929,%N002%%l2030001%Her name is %n3A%.,%N002%%l2030001%Namanya %n3A%.
+emstr_003:314484,emstr_003,2209,77723964,"She's lively and cute, and she loves to eat. I'm proud of her!\K","Dia ceria dan manis, serta suka makan. Aku bangga padanya!\K"
+emstr_003:314549,emstr_003,2209,77724029,%N000%%l2010005%So we should make sure we find her as soon as possible.\K,"%N000%%l2010005%Kalau begitu, kita harus menemukannya secepat mungkin.\K"
+emstr_003:314689,emstr_003,2209,77724169,%N001%%l2020000%The place where the incident occurred was a furniture store.,%N001%%l2020000%Tempat kejadian itu adalah sebuah toko perabot.
+emstr_003:314766,emstr_003,2209,77724246,I'm pretty sure it's in the west area.\K,Kurasa lokasinya di wilayah barat.\K
+emstr_003:314807,emstr_003,2209,77724287,"%N001%%l2020004%First let's take the carriage to Kentron, visit the furniture store","%N001%%l2020004%Pertama, kita naik kereta ke Kentron, lalu mengunjungi toko perabot"
+emstr_003:314891,emstr_003,2209,77724371,"in the west area, and see what the owner has to say.",di wilayah barat dan menanyakan keterangannya kepada pemilik toko.
+emstr_003:315089,emstr_003,2209,77724569,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%%n2A% has joined the party!\K,%c(MSG_UP=1)%%M201%%N999%%h300%%G0%%n2A% telah bergabung dengan kelompok!\K
+emstr_003:315214,emstr_003,2209,77724694,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(412,2)%%F(413,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(412,2)%%F(413,1)%\E"
 emstr_003:315309,emstr_003,2209,77724789,"%N005%%l2050401%Ah, you achieved the regulation points!","%N005%%l2050401%Ah, kalian sudah mencapai jumlah Poin yang disyaratkan!"
 emstr_003:315365,emstr_003,2209,77724845,I'll make an application for the promotion exam.\K,Aku akan mengajukan permohonan ujian kenaikan peringkat.\K
-emstr_003:315729,emstr_003,2209,77725209,%N070%%h300%I'm the examiner who'll be in charge of your exam.\K,
-emstr_003:315794,emstr_003,2209,77725274,%N070%%h300%The content of this test is 'victory against a designated monster'.,
-emstr_003:315874,emstr_003,2209,77725354,"Discover a Rutile, a monster that appears in Area 3 in Zircon Forest,",
-emstr_003:315944,emstr_003,2209,77725424,and defeat it.\K,
-emstr_003:315961,emstr_003,2209,77725441,%N070%%h300%Rutiles are butterfly-type special monsters with red and white wings.,
-emstr_003:316043,emstr_003,2209,77725523,Use this information to find one.\K,
-emstr_003:316079,emstr_003,2209,77725559,%N070%%h300%I wish you all good luck.\K,
-emstr_003:316294,emstr_003,2209,77725774,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(431,2)%%F(432,1)%\E",
+emstr_003:315729,emstr_003,2209,77725209,%N070%%h300%I'm the examiner who'll be in charge of your exam.\K,%N070%%h300%Aku adalah penguji yang akan bertanggung jawab atas ujian kalian.\K
+emstr_003:315794,emstr_003,2209,77725274,%N070%%h300%The content of this test is 'victory against a designated monster'.,%N070%%h300%Materi ujian ini adalah 'mengalahkan monster yang ditentukan'.
+emstr_003:315874,emstr_003,2209,77725354,"Discover a Rutile, a monster that appears in Area 3 in Zircon Forest,","Temukan Rutile, monster yang muncul di Area 3 Hutan Zirkon,"
+emstr_003:315944,emstr_003,2209,77725424,and defeat it.\K,lalu kalahkan monster itu.\K
+emstr_003:315961,emstr_003,2209,77725441,%N070%%h300%Rutiles are butterfly-type special monsters with red and white wings.,%N070%%h300%Rutile adalah monster khusus berjenis kupu-kupu dengan sayap merah dan putih.
+emstr_003:316043,emstr_003,2209,77725523,Use this information to find one.\K,Gunakan informasi ini untuk menemukannya.\K
+emstr_003:316079,emstr_003,2209,77725559,%N070%%h300%I wish you all good luck.\K,%N070%%h300%Semoga kalian berhasil.\K
+emstr_003:316294,emstr_003,2209,77725774,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(431,2)%%F(432,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(431,2)%%F(432,1)%\E"
 emstr_003:316389,emstr_003,2209,77725869,"%N005%%l2050401%Ah, you achieved the regulation points!","%N005%%l2050401%Ah, kalian sudah mencapai jumlah Poin yang disyaratkan!"
 emstr_003:316445,emstr_003,2209,77725925,I'll make an application for the promotion exam.\K,Aku akan mengajukan permohonan ujian kenaikan peringkat.\K
-emstr_003:316792,emstr_003,2209,77726272,"%N070%%h300%Yes, yes, I'm the examiner in charge of your exam this time.",
-emstr_003:316865,emstr_003,2209,77726345,"It's good to be working with you, even if only for  a short time.\K",
-emstr_003:316933,emstr_003,2209,77726413,%N070%%h300%This exam is really simple. You need to get the specified amount ,
-emstr_003:317011,emstr_003,2209,77726491,of damage in a virtual monster battle.\K,
-emstr_003:317052,emstr_003,2209,77726532,%N070%%h300%I've prepared a virtual monster for you to get a record in the Arena.,
-emstr_003:317134,emstr_003,2209,77726614,Inflict 5000 damage with one attack.\K,
-emstr_003:317173,emstr_003,2209,77726653,%N070%%h300%Only one attack by one person is counted. You can act as many times ,
-emstr_003:317254,emstr_003,2209,77726734,"as you want as long as you don't inflict damage, so you can try ",
-emstr_003:317319,emstr_003,2209,77726799,"various things, such as increasing your attack power.\K",
-emstr_003:317375,emstr_003,2209,77726855,"%N070%%h300%Okay, when you're ready, call me.\K",
-emstr_003:317538,emstr_003,2209,77727018,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(445,2)%%F(446,1)%\E",
+emstr_003:316792,emstr_003,2209,77726272,"%N070%%h300%Yes, yes, I'm the examiner in charge of your exam this time.","%N070%%h300%Ya, ya. Kali ini aku penguji yang bertanggung jawab atas ujian kalian."
+emstr_003:316865,emstr_003,2209,77726345,"It's good to be working with you, even if only for  a short time.\K","Senang bisa bekerja sama dengan kalian, meski hanya sebentar.\K"
+emstr_003:316933,emstr_003,2209,77726413,%N070%%h300%This exam is really simple. You need to get the specified amount ,%N070%%h300%Ujian ini sangat sederhana. Kalian harus menghasilkan jumlah 
+emstr_003:317011,emstr_003,2209,77726491,of damage in a virtual monster battle.\K,kerusakan tertentu dalam pertarungan monster virtual.\K
+emstr_003:317052,emstr_003,2209,77726532,%N070%%h300%I've prepared a virtual monster for you to get a record in the Arena.,%N070%%h300%Aku sudah menyiapkan monster virtual untuk mencatat rekor kalian di Arena.
+emstr_003:317134,emstr_003,2209,77726614,Inflict 5000 damage with one attack.\K,Berikan 5.000 poin kerusakan dalam satu serangan.\K
+emstr_003:317173,emstr_003,2209,77726653,%N070%%h300%Only one attack by one person is counted. You can act as many times ,%N070%%h300%Hanya satu serangan dari satu orang yang akan dihitung. Kalian boleh bertindak sebanyak yang diinginkan 
+emstr_003:317254,emstr_003,2209,77726734,"as you want as long as you don't inflict damage, so you can try ","selama tidak menghasilkan kerusakan, jadi kalian bisa mencoba"
+emstr_003:317319,emstr_003,2209,77726799,"various things, such as increasing your attack power.\K","berbagai hal, misalnya meningkatkan kekuatan serangan.\K"
+emstr_003:317375,emstr_003,2209,77726855,"%N070%%h300%Okay, when you're ready, call me.\K","%N070%%h300%Baiklah, panggil aku kalau kalian sudah siap.\K"
+emstr_003:317538,emstr_003,2209,77727018,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(445,2)%%F(446,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(445,2)%%F(446,1)%\E"
 emstr_003:317633,emstr_003,2209,77727113,%N005%%l2050003%...Cheat King.\K,%N005%%l2050003%...Raja Curang.\K
-emstr_003:317693,emstr_003,2209,77727173,%N005%%l2050401%Oh! No! I didn't say anything!,
+emstr_003:317693,emstr_003,2209,77727173,%N005%%l2050401%Oh! No! I didn't say anything!,%N005%%l2050401%Oh! Tidak! Aku tidak mengatakan apa-apa!
 emstr_003:317740,emstr_003,2209,77727220,I'll make an application for the promotion exam.\K,Aku akan mengajukan permohonan ujian kenaikan peringkat.\K
-emstr_003:317985,emstr_003,2209,77727465,%N070%%h300%I am the examiner in charge of this exam.,
-emstr_003:318039,emstr_003,2209,77727519,I'll explain the contents of the test immediately.\K,
-emstr_003:318092,emstr_003,2209,77727572,%N070%%h300%The test this time is victory against a virtual monster.,
-emstr_003:318161,emstr_003,2209,77727641,The location is the Arena here.\K,
-emstr_003:318195,emstr_003,2209,77727675,%N070%%h300%The preparations for this exam have already been completed.,
-emstr_003:318267,emstr_003,2209,77727747,Call me when you're ready.\K,
-emstr_003:318411,emstr_003,2209,77727891,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(466,2)%%F(467,1)%\E",
+emstr_003:317985,emstr_003,2209,77727465,%N070%%h300%I am the examiner in charge of this exam.,%N070%%h300%Aku adalah penguji yang bertanggung jawab atas ujian ini.
+emstr_003:318039,emstr_003,2209,77727519,I'll explain the contents of the test immediately.\K,Aku akan segera menjelaskan isi ujiannya.\K
+emstr_003:318092,emstr_003,2209,77727572,%N070%%h300%The test this time is victory against a virtual monster.,%N070%%h300%Ujian kali ini adalah mengalahkan monster virtual.
+emstr_003:318161,emstr_003,2209,77727641,The location is the Arena here.\K,Lokasinya di Arena ini.\K
+emstr_003:318195,emstr_003,2209,77727675,%N070%%h300%The preparations for this exam have already been completed.,%N070%%h300%Persiapan untuk ujian ini sudah selesai.
+emstr_003:318267,emstr_003,2209,77727747,Call me when you're ready.\K,Panggil aku kalau kalian sudah siap.\K
+emstr_003:318411,emstr_003,2209,77727891,"%c(MSG_UP=1)%%M202%%N999%%h300%%G0%The story has been updated.%F(466,2)%%F(467,1)%\E","%c(MSG_UP=1)%%M202%%N999%%h300%%G0%Cerita telah diperbarui.%F(466,2)%%F(467,1)%\E"
 emstr_003:318506,emstr_003,2209,77727986,%N005%%l2050909%You achieved the conditions to take the exam as expected... ,%N005%%l2050909%Kalian berhasil memenuhi syarat untuk mengikuti ujian seperti yang kuduga... 
 emstr_003:318583,emstr_003,2209,77728063,"No, faster than expected.\K","Tidak, bahkan lebih cepat dari perkiraanku.\K"
 emstr_003:318611,emstr_003,2209,77728091,%N005%%l2050105%I'll apply for the promotion exam right away.\K,%N005%%l2050105%Aku akan langsung mengajukan permohonan ujian kenaikan peringkat.\K
-emstr_003:318966,emstr_003,2209,77728446,"%N070%%h300%Ah, you're %n0A%, 'White Sage'!",
+emstr_003:318966,emstr_003,2209,77728446,"%N070%%h300%Ah, you're %n0A%, 'White Sage'!","%N070%%h300%Ah, kamu %n0A%, si 'Sage Putih'!"
 emstr_003:319010,emstr_003,2209,77728490,It's an honor to meet you!\K,
 emstr_003:319053,emstr_003,2209,77728533,%N070%%h300%I'll be in charge of your exam!,
 emstr_003:319097,emstr_003,2209,77728577,Please look favorably on me!\K,
