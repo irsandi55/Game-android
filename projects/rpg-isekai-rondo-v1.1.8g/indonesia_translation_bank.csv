@@ -5043,67 +5043,67 @@ emstr_003:342140,emstr_003,2209,77751620,Thank you very much for accepting a req
 emstr_003:342223,emstr_003,2209,77751703,"%N119%%h300%Anyway, let me tell you the details right away.","%N119%%h300%Bagaimanapun, akan kujelaskan rinciannya sekarang."
 emstr_003:342283,emstr_003,2209,77751763,"My son is going on an adventure, so I made him a boxed lunch.","Putraku akan pergi berpetualang, jadi aku menyiapkan bekal makan siang untuknya."
 emstr_003:342345,emstr_003,2209,77751825,"But, maybe because he was in a hurry, he forgot it...\K","Namun, mungkin karena terburu-buru, dia malah melupakannya...\K"
-emstr_003:342422,emstr_003,2209,77751902,"%N119%%h300%I worked hard to make it, so I want him to eat it.",
-emstr_003:342485,emstr_003,2209,77751965,"But I don't belong to the Guild, so I can't go that far.",
-emstr_003:342660,emstr_003,2209,77752140,%N119%%h300%Would you take it to him for me?\K,
-emstr_003:342722,emstr_003,2209,77752202,%N002%%l2030502%No problem at all!\K,
+emstr_003:342422,emstr_003,2209,77751902,"%N119%%h300%I worked hard to make it, so I want him to eat it.","%N119%%h300%Aku sudah berusaha keras membuatnya, jadi aku ingin dia memakannya."
+emstr_003:342485,emstr_003,2209,77751965,"But I don't belong to the Guild, so I can't go that far.","Namun, aku bukan anggota Guild, jadi tidak bisa mengantarkannya sendiri."
+emstr_003:342660,emstr_003,2209,77752140,%N119%%h300%Would you take it to him for me?\K,%N119%%h300%Maukah kalian mengantarkannya untukku?\K
+emstr_003:342722,emstr_003,2209,77752202,%N002%%l2030502%No problem at all!\K,%N002%%l2030502%Tidak masalah!\K
 emstr_003:342912,emstr_003,2209,77752392,%M201%%N999%%h300%%c(MSG_UP=1)% ,%M201%%N999%%h300%%c(MSG_UP=1)% 
-emstr_003:342945,emstr_003,2209,77752425,%G0%%C7%Boxed Lunch received!\K,
-emstr_003:343029,emstr_003,2209,77752509,%N119%%h300%Thanks. My son's name is Coral.,
-emstr_003:343073,emstr_003,2209,77752553,He said he was going to Area 1 of Zircon Forest.\K,
-emstr_003:343124,emstr_003,2209,77752604,%N119%%h300%Please do your best.\K,
-emstr_003:343262,emstr_003,2209,77752742,"%N000%%l2010001%Okay, let's deliver it right away!\K",
-emstr_003:343543,emstr_003,2209,77753023,"%N119%%h300%I'd like you to deliver the boxed lunch to my son, Coral.",
-emstr_003:343613,emstr_003,2209,77753093,He said he was going to Area 1 of Zircon Forest.\K,
-emstr_003:343664,emstr_003,2209,77753144,%N119%%h300%I worked hard to make the boxed lunch.,
-emstr_003:343715,emstr_003,2209,77753195,Please don't let me down.\K,
-emstr_003:343973,emstr_003,2209,77753453,"%N000%%l2010000%We delivered the boxed lunch, Garnet.\K",
-emstr_003:344091,emstr_003,2209,77753571,%N119%%h300%...And... Did Coral eat it?\K,
-emstr_003:344148,emstr_003,2209,77753628,%N002%%l2030501%Yeah.,
-emstr_003:344170,emstr_003,2209,77753650,"He gobbled it down, saying it was delicious.\K",
-emstr_003:344238,emstr_003,2209,77753718,"%N119%%h300%That's good. It was worth making it for him, then.",
-emstr_003:344301,emstr_003,2209,77753781,Thank you so much. Erm...\K,
-emstr_003:344384,emstr_003,2209,77753864,This is %n2A%.\K,
-emstr_003:344412,emstr_003,2209,77753892,"%N119%%h300%%n0A% and %n2A%, from %n4A%.",
-emstr_003:344453,emstr_003,2209,77753933,I'll tell the town council that you're very kind people.\K,
-emstr_003:344512,emstr_003,2209,77753992,%M202%%N999%%h300%%G0%You completed the quest 'A Forgotten Boxed Lunch'.,
-emstr_003:344585,emstr_003,2209,77754065,%G0%You can collect the award at the Guild where you took on the quest.\K,
-emstr_003:344752,emstr_003,2209,77754232,%N119%%h300%I'm glad I did my best to check the seasoning.,
-emstr_003:344811,emstr_003,2209,77754291,Thank you very much for delivering the boxed lunch.\E,
-emstr_003:344875,emstr_003,2209,77754355,%N005%%l2050000%I've processed your acceptance.,
-emstr_003:344923,emstr_003,2209,77754403,Please do your best.\K,
-emstr_003:345062,emstr_003,2209,77754542,"%N122%%h300%You're %n0A% from %n4A%, aren't you.",
-emstr_003:345111,emstr_003,2209,77754591,Thank you for accepting my request.\K,
-emstr_003:345149,emstr_003,2209,77754629,%N122%%h300%I'd like you to defeat six Cool-Headed Frogs in Area 1 of Toona,
-emstr_003:345225,emstr_003,2209,77754705,Sanctuary.,
-emstr_003:345252,emstr_003,2209,77754732,%N000%%l2011103%Okay. But the number of monsters will go back to how it was before,
-emstr_003:345335,emstr_003,2209,77754815,in a short while.,
-emstr_003:345353,emstr_003,2209,77754833,It's not gonna be a long-term solution.\K,
-emstr_003:345419,emstr_003,2209,77754899,%N122%%h300%I fully understand that.,
-emstr_003:345456,emstr_003,2209,77754936,"However, if the Cool-Headed Frogs are left unattended, the damage",
-emstr_003:345522,emstr_003,2209,77755002,from their poison will continue.\K,
-emstr_003:345578,emstr_003,2209,77755058,"%N122%%h300%Even though I know it's a temporary fix, this is the only way I can ",
-emstr_003:345659,emstr_003,2209,77755139,think of to deal with the situation at this stage.,
-emstr_003:345725,emstr_003,2209,77755205,%N122%%h300%Please do your best.\K,
-emstr_003:346013,emstr_003,2209,77755493,%N122%%h300%I want you to suppress six of the Cool-Headed Frogs that live in ,
-emstr_003:346091,emstr_003,2209,77755571,"Area 1 of Toona Sanctuary, %n0A%.",
-emstr_003:346128,emstr_003,2209,77755608,"%N122%%h300%Although they'll appear again in the future, we can't do anything other",
+emstr_003:342945,emstr_003,2209,77752425,%G0%%C7%Boxed Lunch received!\K,%G0%%C7%Bekal makan siang diterima!\K
+emstr_003:343029,emstr_003,2209,77752509,%N119%%h300%Thanks. My son's name is Coral.,%N119%%h300%Terima kasih. Nama putraku Coral.
+emstr_003:343073,emstr_003,2209,77752553,He said he was going to Area 1 of Zircon Forest.\K,Katanya dia pergi ke Area 1 Hutan Zirkon.\K
+emstr_003:343124,emstr_003,2209,77752604,%N119%%h300%Please do your best.\K,%N119%%h300%Semoga berhasil.\K
+emstr_003:343262,emstr_003,2209,77752742,"%N000%%l2010001%Okay, let's deliver it right away!\K","%N000%%l2010001%Baiklah, ayo segera kita antar!\K"
+emstr_003:343543,emstr_003,2209,77753023,"%N119%%h300%I'd like you to deliver the boxed lunch to my son, Coral.","%N119%%h300%Aku ingin kalian mengantarkan bekal makan siang ini kepada putraku, Coral."
+emstr_003:343613,emstr_003,2209,77753093,He said he was going to Area 1 of Zircon Forest.\K,Katanya dia pergi ke Area 1 Hutan Zirkon.\K
+emstr_003:343664,emstr_003,2209,77753144,%N119%%h300%I worked hard to make the boxed lunch.,%N119%%h300%Aku sudah berusaha keras menyiapkan bekal makan siang itu.
+emstr_003:343715,emstr_003,2209,77753195,Please don't let me down.\K,Jangan mengecewakanku.\K
+emstr_003:343973,emstr_003,2209,77753453,"%N000%%l2010000%We delivered the boxed lunch, Garnet.\K","%N000%%l2010000%Garnet, bekal makan siangnya sudah kami antar.\K"
+emstr_003:344091,emstr_003,2209,77753571,%N119%%h300%...And... Did Coral eat it?\K,%N119%%h300%...Lalu... Apakah Coral memakannya?\K
+emstr_003:344148,emstr_003,2209,77753628,%N002%%l2030501%Yeah.,%N002%%l2030501%Ya.
+emstr_003:344170,emstr_003,2209,77753650,"He gobbled it down, saying it was delicious.\K",Dia melahapnya sambil berkata bahwa rasanya enak.\K
+emstr_003:344238,emstr_003,2209,77753718,"%N119%%h300%That's good. It was worth making it for him, then.",%N119%%h300%Syukurlah. Berarti usahaku menyiapkannya tidak sia-sia.
+emstr_003:344301,emstr_003,2209,77753781,Thank you so much. Erm...\K,Terima kasih banyak. Eh...\K
+emstr_003:344384,emstr_003,2209,77753864,This is %n2A%.\K,Ini %n2A%.\K
+emstr_003:344412,emstr_003,2209,77753892,"%N119%%h300%%n0A% and %n2A%, from %n4A%.","%N119%%h300%%n0A% dan %n2A%, dari kelompok %n4A%."
+emstr_003:344453,emstr_003,2209,77753933,I'll tell the town council that you're very kind people.\K,Aku akan memberi tahu dewan kota bahwa kalian orang-orang yang baik hati.\K
+emstr_003:344512,emstr_003,2209,77753992,%M202%%N999%%h300%%G0%You completed the quest 'A Forgotten Boxed Lunch'.,%M202%%N999%%h300%%G0%Quest 'Bekal Makan Siang yang Terlupakan' selesai.
+emstr_003:344585,emstr_003,2209,77754065,%G0%You can collect the award at the Guild where you took on the quest.\K,%G0%Kalian bisa mengambil hadiahnya di Guild tempat kalian menerima quest.\K
+emstr_003:344752,emstr_003,2209,77754232,%N119%%h300%I'm glad I did my best to check the seasoning.,%N119%%h300%Syukurlah aku sudah berusaha memeriksa rasanya.
+emstr_003:344811,emstr_003,2209,77754291,Thank you very much for delivering the boxed lunch.\E,Terima kasih banyak sudah mengantarkan bekal makan siangnya.\E
+emstr_003:344875,emstr_003,2209,77754355,%N005%%l2050000%I've processed your acceptance.,%N005%%l2050000%Penerimaan kalian sudah kuproses.
+emstr_003:344923,emstr_003,2209,77754403,Please do your best.\K,Semoga berhasil.\K
+emstr_003:345062,emstr_003,2209,77754542,"%N122%%h300%You're %n0A% from %n4A%, aren't you.","%N122%%h300%Kalian %n0A% dari kelompok %n4A%, bukan?"
+emstr_003:345111,emstr_003,2209,77754591,Thank you for accepting my request.\K,Terima kasih sudah menerima permintaanku.\K
+emstr_003:345149,emstr_003,2209,77754629,%N122%%h300%I'd like you to defeat six Cool-Headed Frogs in Area 1 of Toona,%N122%%h300%Aku ingin kalian mengalahkan enam Katak Berkepala Dingin di Area 1
+emstr_003:345225,emstr_003,2209,77754705,Sanctuary.,Kuil Toona.
+emstr_003:345252,emstr_003,2209,77754732,%N000%%l2011103%Okay. But the number of monsters will go back to how it was before,"%N000%%l2011103%Baiklah. Namun, jumlah monster itu akan kembali seperti semula"
+emstr_003:345335,emstr_003,2209,77754815,in a short while.,dalam waktu singkat.
+emstr_003:345353,emstr_003,2209,77754833,It's not gonna be a long-term solution.\K,"Jadi, ini bukan solusi jangka panjang.\K"
+emstr_003:345419,emstr_003,2209,77754899,%N122%%h300%I fully understand that.,%N122%%h300%Aku sepenuhnya memahami hal itu.
+emstr_003:345456,emstr_003,2209,77754936,"However, if the Cool-Headed Frogs are left unattended, the damage","Namun, kalau Katak Berkepala Dingin dibiarkan, kerusakan"
+emstr_003:345522,emstr_003,2209,77755002,from their poison will continue.\K,akibat racun mereka akan terus terjadi.\K
+emstr_003:345578,emstr_003,2209,77755058,"%N122%%h300%Even though I know it's a temporary fix, this is the only way I can ","%N122%%h300%Meski aku tahu ini hanya solusi sementara, saat ini hanya cara inilah yang bisa kupikirkan"
+emstr_003:345659,emstr_003,2209,77755139,think of to deal with the situation at this stage.,untuk menangani situasi tersebut.
+emstr_003:345725,emstr_003,2209,77755205,%N122%%h300%Please do your best.\K,%N122%%h300%Semoga berhasil.\K
+emstr_003:346013,emstr_003,2209,77755493,%N122%%h300%I want you to suppress six of the Cool-Headed Frogs that live in ,%N122%%h300%Aku ingin kalian menumpas enam Katak Berkepala Dingin yang hidup di
+emstr_003:346091,emstr_003,2209,77755571,"Area 1 of Toona Sanctuary, %n0A%.","Area 1 Kuil Toona, %n0A%."
+emstr_003:346128,emstr_003,2209,77755608,"%N122%%h300%Although they'll appear again in the future, we can't do anything other","%N122%%h300%Walaupun mereka akan muncul lagi nanti, untuk saat ini hanya inilah yang bisa kita lakukan."
 emstr_003:346212,emstr_003,2209,77755692,than this for now.\K,
-emstr_003:346233,emstr_003,2209,77755713,%N122%%h300%Please don't let me down.\K,
-emstr_003:346442,emstr_003,2209,77755922,%N000%%l2010001%We defeated six of the Cool-Headed Frogs.\K,
-emstr_003:346502,emstr_003,2209,77755982,%N122%%h300%Thank you.\K,
-emstr_003:346537,emstr_003,2209,77756017,%N000%%l2010807%So let's hope that the damage from poison becomes even a little less.\K,
-emstr_003:346646,emstr_003,2209,77756126,%N122%%h300%Yeah.,
-emstr_003:346664,emstr_003,2209,77756144,"Using this time, we think of a better way to deal with them.\K",
-emstr_003:346740,emstr_003,2209,77756220,"%N000%%l2010500%I'm sure we'll be busy, but if anything comes up, please send a request",
-emstr_003:346828,emstr_003,2209,77756308,to the Guild.\K,
-emstr_003:346859,emstr_003,2209,77756339,%N122%%h300%I will. Thank you!\K,
-emstr_003:346892,emstr_003,2209,77756372,%M202%%N999%%h300%%G0%You completed the quest 'Damage from Poison'.,
-emstr_003:346960,emstr_003,2209,77756440,%G0%You can collect the award at the Guild where you took on the quest.\K,
-emstr_003:347096,emstr_003,2209,77756576,%N122%%h300%We can't afford to wait until the monsters reappear.,
-emstr_003:347161,emstr_003,2209,77756641,We need to try our best to solve the problem.\E,
-emstr_003:347219,emstr_003,2209,77756699,%N005%%l2050000%I've processed your acceptance.,
-emstr_003:347267,emstr_003,2209,77756747,Please do your best.\K,
+emstr_003:346233,emstr_003,2209,77755713,%N122%%h300%Please don't let me down.\K,%N122%%h300%Jangan mengecewakanku.\K
+emstr_003:346442,emstr_003,2209,77755922,%N000%%l2010001%We defeated six of the Cool-Headed Frogs.\K,%N000%%l2010001%Kami sudah mengalahkan enam Katak Berkepala Dingin.\K
+emstr_003:346502,emstr_003,2209,77755982,%N122%%h300%Thank you.\K,%N122%%h300%Terima kasih.\K
+emstr_003:346537,emstr_003,2209,77756017,%N000%%l2010807%So let's hope that the damage from poison becomes even a little less.\K,%N000%%l2010807%Semoga kerusakan akibat racun bisa sedikit berkurang.\K
+emstr_003:346646,emstr_003,2209,77756126,%N122%%h300%Yeah.,%N122%%h300%Ya.
+emstr_003:346664,emstr_003,2209,77756144,"Using this time, we think of a better way to deal with them.\K","Dengan waktu yang ada, kita akan memikirkan cara yang lebih baik untuk mengatasinya.\K"
+emstr_003:346740,emstr_003,2209,77756220,"%N000%%l2010500%I'm sure we'll be busy, but if anything comes up, please send a request","%N000%%l2010500%Kurasa kita akan sibuk, tetapi kalau ada masalah lain, silakan kirim permintaan"
+emstr_003:346828,emstr_003,2209,77756308,to the Guild.\K,melalui Guild.\K
+emstr_003:346859,emstr_003,2209,77756339,%N122%%h300%I will. Thank you!\K,%N122%%h300%Tentu. Terima kasih!\K
+emstr_003:346892,emstr_003,2209,77756372,%M202%%N999%%h300%%G0%You completed the quest 'Damage from Poison'.,%M202%%N999%%h300%%G0%Quest 'Dampak Racun' selesai.
+emstr_003:346960,emstr_003,2209,77756440,%G0%You can collect the award at the Guild where you took on the quest.\K,%G0%Kalian bisa mengambil hadiahnya di Guild tempat kalian menerima quest.\K
+emstr_003:347096,emstr_003,2209,77756576,%N122%%h300%We can't afford to wait until the monsters reappear.,%N122%%h300%Kita tidak bisa menunggu sampai monster-monster itu muncul kembali.
+emstr_003:347161,emstr_003,2209,77756641,We need to try our best to solve the problem.\E,Kita harus berusaha menyelesaikan masalah ini sebaik mungkin.\E
+emstr_003:347219,emstr_003,2209,77756699,%N005%%l2050000%I've processed your acceptance.,%N005%%l2050000%Penerimaan kalian sudah kuproses.
+emstr_003:347267,emstr_003,2209,77756747,Please do your best.\K,Semoga berhasil.\K
 emstr_003:347504,emstr_003,2209,77756984,%N000%%l2010001%Are you Regelo?,
 emstr_003:347536,emstr_003,2209,77757016,I'm %n0A%. I took on your request.,
 emstr_003:347571,emstr_003,2209,77757051,Can you tell me the details?\K,
