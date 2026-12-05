@@ -4636,70 +4636,70 @@ emstr_003:308106,emstr_003,2209,77717586,*tra-la-la* *tra-la-la*\E,*la-la-la* *l
 emstr_003:308143,emstr_003,2209,77717623,"%N024%%h300%I'm gonna do my best to support you, for the sake of the dishes ",%N024%%h300%Aku akan berusaha mendukung kalian melalui hidangan yang
 emstr_003:308220,emstr_003,2209,77717700,I'm gonna make from now on.\E,akan kubuat mulai sekarang.\E
 emstr_003:308261,emstr_003,2209,77717741,%N024%%h300%It's important to take time to think once in a while.,"%N024%%h300%Sesekali, kita perlu meluangkan waktu untuk berpikir."
-emstr_003:308327,emstr_003,2209,77717807,Would you like to eat something delicious?\E,
-emstr_003:308383,emstr_003,2209,77717863,%N024%%h300%I made a real feast today.\E,
-emstr_003:308504,emstr_003,2209,77717984,%N023%%h300%I'm looking forward to preparing meals.\E,
-emstr_003:308569,emstr_003,2209,77718049,%N023%%h300%I'm making various preparations just in case.,
-emstr_003:308627,emstr_003,2209,77718107,I'm sure they'll be useful for something.\E,
-emstr_003:308682,emstr_003,2209,77718162,"%N023%%h300%Hmmm... I've prepared plenty of plates, just in case.",
-emstr_003:308748,emstr_003,2209,77718228,"You can't use them to go that castle, though...\E",
-emstr_003:308809,emstr_003,2209,77718289,%N023%%h300%The patterns on the extra plates are perfect for good food.,
-emstr_003:308881,emstr_003,2209,77718361,They double the deliciousness.\E,
-emstr_003:308919,emstr_003,2209,77718399,%N082%%h300%Both of you are still inexperienced at cooking.\E,
-emstr_003:308986,emstr_003,2209,77718466,"%N172%%h300%Actually, a long time ago, %n1A% came to visit this town too.",
-emstr_003:309060,emstr_003,2209,77718540,"She probably doesn't remember, though, because she was still a baby.",
-emstr_003:309137,emstr_003,2209,77718617,%N173%%h300%Even the large cupboard was completely destroyed.,
-emstr_003:309199,emstr_003,2209,77718679,Such a sight I'm sure I'll never see again.,
-emstr_003:309243,emstr_003,2209,77718723,I wanted to show it to %n1A%.\E,
-emstr_003:309317,emstr_003,2209,77718797,"%N012%%h300%Oh, %n0A%! I wanted to see you!",
-emstr_003:309361,emstr_003,2209,77718841,It was the right decision to wait here.\K,
-emstr_003:309403,emstr_003,2209,77718883,"%N012%%h300%By the way, %n0A%.",
-emstr_003:309434,emstr_003,2209,77718914,Do you ever have problems with having too much money?\K,
-emstr_003:309490,emstr_003,2209,77718970,"%N012%%h300%If you want, %n0A%, I can give you 40 of my Guild Coins,",
-emstr_003:309559,emstr_003,2209,77719039,"in exchange for 12,800,000 Gold.",
-emstr_003:309650,emstr_003,2209,77719130,"%N012%%h300%However, be careful about how many Guild Coins you can have.",
-emstr_003:309723,emstr_003,2209,77719203,"If you exchange when you can only get one more Guild Coin,",
-emstr_003:309782,emstr_003,2209,77719262,the other 39 coins will be lost.\K,
-emstr_003:309848,emstr_003,2209,77719328,%c(YDPLT=2)%%N999%%h300%%G0%\P Exchange \P,
-emstr_003:309891,emstr_003,2209,77719371,%G0%\P Don't Exchange \P\M2\S1\U\K,
-emstr_003:310009,emstr_003,2209,77719489,"%c(YDPLT=0)%%N012%%h300%Okay, that's the money, no problem. So please take the Guild Coins. ",
-emstr_003:310102,emstr_003,2209,77719582,I've been warming them in my purse for you.%y(-12800000)%\K,
-emstr_003:310198,emstr_003,2209,77719678,"%M201%%N999%%h300%%G0%12,800,000 Gold paid,",
-emstr_003:310242,emstr_003,2209,77719722,%G0%%Y0%and Guild Coin x40 received!\K,
-emstr_003:310281,emstr_003,2209,77719761,%N012%%h300%I still have more Guild Coins.,
-emstr_003:310324,emstr_003,2209,77719804,"...Ah, before you get to the Guild, %n0A%, I'll have returned",
-emstr_003:310386,emstr_003,2209,77719866,"there myself, so don't worry.\K",
-emstr_003:310465,emstr_003,2209,77719945,"%c(YDPLT=0)%%N012%%h300%I see. Anyway, I accept exchanges at any time.",
-emstr_003:310536,emstr_003,2209,77720016,"...Ah, before you get to the Guild, %n0A%, I'll have returned",
-emstr_003:310598,emstr_003,2209,77720078,"there myself, so don't worry.\K",
-emstr_003:310677,emstr_003,2209,77720157,"%c(YDPLT=0)%%N012%%h300%This is... Sorry, %n0A%.",
-emstr_003:310726,emstr_003,2209,77720206,I can't give you Guild Coins unless I exchange them for Gold.,
-emstr_003:310788,emstr_003,2209,77720268,Let's do this some other time.\K,
-emstr_003:310821,emstr_003,2209,77720301,"%N012%%h300%...Ah, before you get to the Guild, %n0A%, I'll have returned",
-emstr_003:310895,emstr_003,2209,77720375,"there myself, so don't worry.\K",
-emstr_003:310974,emstr_003,2209,77720454,"%c(YDPLT=0)%%N012%%h300%Oh, %n0A%!",
-emstr_003:311009,emstr_003,2209,77720489,"I'm happy that you want my services, but it seems that you already",
-emstr_003:311076,emstr_003,2209,77720556,have a considerable number of coins.\K,
-emstr_003:311115,emstr_003,2209,77720595,"%N012%%h300%First of all, you should spend them on something to reduce the number ",
-emstr_003:311198,emstr_003,2209,77720678,you have. Then come and find me.\K,
-emstr_003:311233,emstr_003,2209,77720713,"%N012%%h300%...Ah, before you get to the Guild, %n0A%, I'll have returned",
-emstr_003:311307,emstr_003,2209,77720787,"there myself, so don't worry.",
-emstr_003:311337,emstr_003,2209,77720817,"There's no way I'll miss your brave figure, right?\K",
+emstr_003:308327,emstr_003,2209,77717807,Would you like to eat something delicious?\E,Maukah kalian menyantap sesuatu yang lezat?\E
+emstr_003:308383,emstr_003,2209,77717863,%N024%%h300%I made a real feast today.\E,%N024%%h300%Hari ini aku menyiapkan hidangan yang sangat istimewa.\E
+emstr_003:308504,emstr_003,2209,77717984,%N023%%h300%I'm looking forward to preparing meals.\E,%N023%%h300%Aku tidak sabar untuk menyiapkan makanan.\E
+emstr_003:308569,emstr_003,2209,77718049,%N023%%h300%I'm making various preparations just in case.,%N023%%h300%Aku sedang menyiapkan berbagai hal untuk berjaga-jaga.
+emstr_003:308627,emstr_003,2209,77718107,I'm sure they'll be useful for something.\E,Kurasa semuanya akan berguna.\E
+emstr_003:308682,emstr_003,2209,77718162,"%N023%%h300%Hmmm... I've prepared plenty of plates, just in case.",%N023%%h300%Hmm... Aku sudah menyiapkan banyak piring untuk berjaga-jaga.
+emstr_003:308748,emstr_003,2209,77718228,"You can't use them to go that castle, though...\E","Namun, piring-piring itu tidak bisa digunakan untuk pergi ke kastil...\E"
+emstr_003:308809,emstr_003,2209,77718289,%N023%%h300%The patterns on the extra plates are perfect for good food.,%N023%%h300%Motif pada piring tambahan ini sangat cocok untuk menyajikan makanan lezat.
+emstr_003:308881,emstr_003,2209,77718361,They double the deliciousness.\E,Rasanya jadi dua kali lebih nikmat.\E
+emstr_003:308919,emstr_003,2209,77718399,%N082%%h300%Both of you are still inexperienced at cooking.\E,%N082%%h300%Kalian berdua masih belum berpengalaman dalam memasak.\E
+emstr_003:308986,emstr_003,2209,77718466,"%N172%%h300%Actually, a long time ago, %n1A% came to visit this town too.","%N172%%h300%Sebenarnya, dahulu kala %n1A% juga pernah mengunjungi kota ini."
+emstr_003:309060,emstr_003,2209,77718540,"She probably doesn't remember, though, because she was still a baby.","Namun, mungkin dia tidak ingat karena saat itu masih bayi."
+emstr_003:309137,emstr_003,2209,77718617,%N173%%h300%Even the large cupboard was completely destroyed.,%N173%%h300%Bahkan lemari besar itu hancur sepenuhnya.
+emstr_003:309199,emstr_003,2209,77718679,Such a sight I'm sure I'll never see again.,Pemandangan seperti itu mungkin tidak akan pernah kulihat lagi.
+emstr_003:309243,emstr_003,2209,77718723,I wanted to show it to %n1A%.\E,Aku ingin menunjukkannya kepada %n1A%.\E
+emstr_003:309317,emstr_003,2209,77718797,"%N012%%h300%Oh, %n0A%! I wanted to see you!","%N012%%h300%Oh, %n0A%! Aku ingin sekali bertemu denganmu!"
+emstr_003:309361,emstr_003,2209,77718841,It was the right decision to wait here.\K,Keputusanku menunggu di sini ternyata tepat.\K
+emstr_003:309403,emstr_003,2209,77718883,"%N012%%h300%By the way, %n0A%.","%N012%%h300%Ngomong-ngomong, %n0A%."
+emstr_003:309434,emstr_003,2209,77718914,Do you ever have problems with having too much money?\K,Apa kamu pernah kesulitan karena memiliki terlalu banyak uang?\K
+emstr_003:309490,emstr_003,2209,77718970,"%N012%%h300%If you want, %n0A%, I can give you 40 of my Guild Coins,","%N012%%h300%Kalau kamu mau, %n0A%, aku bisa memberimu 40 Koin Guild"
+emstr_003:309559,emstr_003,2209,77719039,"in exchange for 12,800,000 Gold.",sebagai ganti 12.800.000 Gold.
+emstr_003:309650,emstr_003,2209,77719130,"%N012%%h300%However, be careful about how many Guild Coins you can have.","%N012%%h300%Namun, perhatikan batas jumlah Koin Guild yang bisa kamu miliki."
+emstr_003:309723,emstr_003,2209,77719203,"If you exchange when you can only get one more Guild Coin,","Kalau kamu menukarnya saat hanya bisa menerima satu Koin Guild lagi,"
+emstr_003:309782,emstr_003,2209,77719262,the other 39 coins will be lost.\K,39 koin sisanya akan hilang.\K
+emstr_003:309848,emstr_003,2209,77719328,%c(YDPLT=2)%%N999%%h300%%G0%\P Exchange \P,%c(YDPLT=2)%%N999%%h300%%G0%\P Tukar \P
+emstr_003:309891,emstr_003,2209,77719371,%G0%\P Don't Exchange \P\M2\S1\U\K,%G0%\P Jangan Tukar \P\M2\S1\U\K
+emstr_003:310009,emstr_003,2209,77719489,"%c(YDPLT=0)%%N012%%h300%Okay, that's the money, no problem. So please take the Guild Coins. ","%c(YDPLT=0)%%N012%%h300%Baiklah, uangnya tidak masalah. Jadi, silakan ambil Koin Guild ini. "
+emstr_003:310102,emstr_003,2209,77719582,I've been warming them in my purse for you.%y(-12800000)%\K,Aku sudah menyimpannya di dompetku khusus untukmu.%y(-12800000)%\K
+emstr_003:310198,emstr_003,2209,77719678,"%M201%%N999%%h300%%G0%12,800,000 Gold paid,","%M201%%N999%%h300%%G0%12.800.000 Gold dibayarkan,"
+emstr_003:310242,emstr_003,2209,77719722,%G0%%Y0%and Guild Coin x40 received!\K,%G0%%Y0%dan Koin Guild x40 diterima!\K
+emstr_003:310281,emstr_003,2209,77719761,%N012%%h300%I still have more Guild Coins.,%N012%%h300%Aku masih punya Koin Guild lainnya.
+emstr_003:310324,emstr_003,2209,77719804,"...Ah, before you get to the Guild, %n0A%, I'll have returned","...Ah, sebelum kamu sampai ke Guild, %n0A%, aku akan kembali"
+emstr_003:310386,emstr_003,2209,77719866,"there myself, so don't worry.\K","ke sana lebih dulu, jadi jangan khawatir.\K"
+emstr_003:310465,emstr_003,2209,77719945,"%c(YDPLT=0)%%N012%%h300%I see. Anyway, I accept exchanges at any time.","%c(YDPLT=0)%%N012%%h300%Begitu, ya. Bagaimanapun, aku selalu menerima penukaran kapan saja."
+emstr_003:310536,emstr_003,2209,77720016,"...Ah, before you get to the Guild, %n0A%, I'll have returned","...Ah, sebelum kamu sampai ke Guild, %n0A%, aku akan kembali"
+emstr_003:310598,emstr_003,2209,77720078,"there myself, so don't worry.\K","ke sana lebih dulu, jadi jangan khawatir.\K"
+emstr_003:310677,emstr_003,2209,77720157,"%c(YDPLT=0)%%N012%%h300%This is... Sorry, %n0A%.","%c(YDPLT=0)%%N012%%h300%Ini... Maaf, %n0A%."
+emstr_003:310726,emstr_003,2209,77720206,I can't give you Guild Coins unless I exchange them for Gold.,Aku tidak bisa memberikan Koin Guild sebelum menukarkannya dengan Gold.
+emstr_003:310788,emstr_003,2209,77720268,Let's do this some other time.\K,Mari kita lakukan lain kali.\K
+emstr_003:310821,emstr_003,2209,77720301,"%N012%%h300%...Ah, before you get to the Guild, %n0A%, I'll have returned","%N012%%h300%...Ah, sebelum kamu sampai ke Guild, %n0A%, aku akan kembali"
+emstr_003:310895,emstr_003,2209,77720375,"there myself, so don't worry.\K","ke sana lebih dulu, jadi jangan khawatir.\K"
+emstr_003:310974,emstr_003,2209,77720454,"%c(YDPLT=0)%%N012%%h300%Oh, %n0A%!","%c(YDPLT=0)%%N012%%h300%Oh, %n0A%!"
+emstr_003:311009,emstr_003,2209,77720489,"I'm happy that you want my services, but it seems that you already","Aku senang kamu ingin menggunakan jasaku, tetapi sepertinya kamu sudah"
+emstr_003:311076,emstr_003,2209,77720556,have a considerable number of coins.\K,memiliki cukup banyak koin.\K
+emstr_003:311115,emstr_003,2209,77720595,"%N012%%h300%First of all, you should spend them on something to reduce the number ","%N012%%h300%Pertama, gunakan sebagian koinmu untuk mengurangi jumlah yang dimiliki."
+emstr_003:311198,emstr_003,2209,77720678,you have. Then come and find me.\K,"Setelah itu, datanglah dan temui aku.\K"
+emstr_003:311233,emstr_003,2209,77720713,"%N012%%h300%...Ah, before you get to the Guild, %n0A%, I'll have returned","%N012%%h300%...Ah, sebelum kamu sampai ke Guild, %n0A%, aku akan kembali"
+emstr_003:311307,emstr_003,2209,77720787,"there myself, so don't worry.","ke sana lebih dulu, jadi jangan khawatir."
+emstr_003:311337,emstr_003,2209,77720817,"There's no way I'll miss your brave figure, right?\K","Mana mungkin aku melewatkan sosokmu yang gagah berani, kan?\K"
 emstr_003:311465,emstr_003,2209,77720945,"%N001%%l2020401%This is one of the 44 Hero Tools, isn't it!\K","%N001%%l2020401%Ini salah satu dari 44 Peralatan Pahlawan, bukan!\K"
 emstr_003:311527,emstr_003,2209,77721007,%N001%%l2020805%Thanks to the guidance of the White Light!\K,%N001%%l2020805%Berkat bimbingan Cahaya Putih!\K
-emstr_003:311656,emstr_003,2209,77721136,"%c(MSG_UP=1)%%M201%%N999%%h300%%G0%One of the 44 Hero Tools, %C7%'Young Hero's Shield'%C0% gained!\K",
+emstr_003:311656,emstr_003,2209,77721136,"%c(MSG_UP=1)%%M201%%N999%%h300%%G0%One of the 44 Hero Tools, %C7%'Young Hero's Shield'%C0% gained!\K","%c(MSG_UP=1)%%M201%%N999%%h300%%G0%Salah satu dari 44 Peralatan Pahlawan, %C7%'Perisai Pahlawan Muda'%C0%, diperoleh!\K"
 emstr_003:311803,emstr_003,2209,77721283,"%N005%%l2050401%Ah, you achieved the regulation points!","%N005%%l2050401%Ah, kalian sudah mencapai jumlah Poin yang disyaratkan!"
 emstr_003:311859,emstr_003,2209,77721339,I'll make an application for the promotion exam.\K,Aku akan mengajukan permohonan ujian kenaikan peringkat.\K
-emstr_003:312162,emstr_003,2209,77721642,%N070%%h300%I'm the examiner who'll be in charge of your exam.\K,
-emstr_003:312227,emstr_003,2209,77721707,%N070%%h300%The exam content is the investigation of property damage incidents.,
-emstr_003:312307,emstr_003,2209,77721787,Recently there have been a number of incidents of vandalism in shops,
-emstr_003:312376,emstr_003,2209,77721856,"in Kentron, and this morning a furniture store was also damaged.\K",
-emstr_003:312443,emstr_003,2209,77721923,"%N070%%h300%I want you guys to identify the perpetrators of the incidents and,",
-emstr_003:312522,emstr_003,2209,77722002,"if possible, capture them.\K",
-emstr_003:312551,emstr_003,2209,77722031,"%N070%%h300%By the way, you'll be conducting the investigation with him.\K",
-emstr_003:312680,emstr_003,2209,77722160,%N071%%l2030006%My sister might be connected to the incidents.\K,
-emstr_003:312745,emstr_003,2209,77722225,"%N071%%l2030000%She wasn't trained to do bad things, but my little sister just",
-emstr_003:312824,emstr_003,2209,77722304,disappeared this morning.,
+emstr_003:312162,emstr_003,2209,77721642,%N070%%h300%I'm the examiner who'll be in charge of your exam.\K,%N070%%h300%Aku adalah penguji yang akan bertanggung jawab atas ujian kalian.\K
+emstr_003:312227,emstr_003,2209,77721707,%N070%%h300%The exam content is the investigation of property damage incidents.,%N070%%h300%Materi ujian adalah penyelidikan kasus perusakan properti.
+emstr_003:312307,emstr_003,2209,77721787,Recently there have been a number of incidents of vandalism in shops,Belakangan ini terjadi beberapa kasus perusakan toko
+emstr_003:312376,emstr_003,2209,77721856,"in Kentron, and this morning a furniture store was also damaged.\K","di Kentron, dan pagi ini sebuah toko perabot juga dirusak.\K"
+emstr_003:312443,emstr_003,2209,77721923,"%N070%%h300%I want you guys to identify the perpetrators of the incidents and,","%N070%%h300%Aku ingin kalian mengidentifikasi pelaku dari kasus-kasus tersebut dan,"
+emstr_003:312522,emstr_003,2209,77722002,"if possible, capture them.\K","kalau memungkinkan, menangkap mereka.\K"
+emstr_003:312551,emstr_003,2209,77722031,"%N070%%h300%By the way, you'll be conducting the investigation with him.\K","%N070%%h300%Ngomong-ngomong, kalian akan melakukan penyelidikan bersama dia.\K"
+emstr_003:312680,emstr_003,2209,77722160,%N071%%l2030006%My sister might be connected to the incidents.\K,%N071%%l2030006%Adikku mungkin ada kaitannya dengan kasus-kasus itu.\K
+emstr_003:312745,emstr_003,2209,77722225,"%N071%%l2030000%She wasn't trained to do bad things, but my little sister just","%N071%%l2030000%Dia tidak pernah diajari melakukan hal buruk, tetapi adik perempuanku tiba-tiba"
+emstr_003:312824,emstr_003,2209,77722304,disappeared this morning.,menghilang pagi ini.
 emstr_003:312850,emstr_003,2209,77722330,I'd like us to confirm the truth together.\K,
 emstr_003:312911,emstr_003,2209,77722391,%N000%%l2010001%I understand.,
 emstr_003:312981,emstr_003,2209,77722461,Nice to meet you.\K,
